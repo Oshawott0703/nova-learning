@@ -1,0 +1,186 @@
+import streamlit as st
+import random
+
+st.set_page_config(page_title="NOVA | Learn without limits", page_icon="✦", layout="wide")
+
+st.markdown("""
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+:root{--bg:#090b14;--panel:#111522;--line:#252b3d;--muted:#929bb2;--text:#f3f5ff;--violet:#9274ff;--cyan:#57d9e8}
+html,body,[class*="css"]{font-family:'DM Sans',sans-serif;color:var(--text)}
+.stApp{background:radial-gradient(ellipse at 78% 0%,rgba(91,66,180,.16),transparent 34%),var(--bg)}
+[data-testid="stSidebar"]{background:#0d101b;border-right:1px solid var(--line)}
+h1,h2,h3,.brand{font-family:'Space Grotesk',sans-serif}
+h1{letter-spacing:-1.5px}
+.brand{font-size:25px;font-weight:700;letter-spacing:2px;color:#fff}
+.brand span{color:var(--violet)}
+.muted{color:var(--muted)}
+.eyebrow{color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+.hero{padding:34px 36px;border:1px solid #34304f;border-radius:22px;background:linear-gradient(115deg,rgba(93,69,174,.28),rgba(17,21,34,.94) 65%);margin:8px 0 26px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:22px;height:100%}
+.metric{font-family:'Space Grotesk';font-size:30px;font-weight:700}
+div.stButton>button{border-radius:10px;border:1px solid #51447f;background:#765be0;color:white;font-weight:700;min-height:43px}
+div.stButton>button:hover{border-color:var(--cyan);background:#654acb;color:white}
+.stSelectbox>div>div,.stTextInput>div>div,.stTextArea textarea{background:#111522!important;border-color:#30374b!important;color:#f3f5ff!important}
+hr{border-color:var(--line)}
+section[data-testid="stSidebar"] .stRadio label{padding:5px 0}
+.small-note{font-size:12px;color:var(--muted)}
+</style>
+""", unsafe_allow_html=True)
+
+ASSESSMENTS = ["JMSS", "NAPLAN", "Selective school exams", "Academic scholarships", "ICAS", "VHAP", "University entrance preparation", "Other school entrance examinations"]
+QUESTIONS = {
+    "JMSS": [
+        {"topic":"Mathematical reasoning","q":"A bacteria culture contains 1,000 bacteria and doubles every hour. How many bacteria will there be after 3 hours?","choices":["3,000","4,000","8,000","9,000"],"answer":"8,000","why":"The amount doubles three times: 1,000 → 2,000 → 4,000 → 8,000."},
+        {"topic":"Scientific reasoning","q":"A student changes the amount of light reaching a plant and measures its growth. What is the independent variable?","choices":["Plant growth","Amount of light","Type of ruler","Number of leaves"],"answer":"Amount of light","why":"The independent variable is the factor deliberately changed: the amount of light."},
+        {"topic":"Logical reasoning","q":"All glips are round. Some round objects are blue. Which statement must be true?","choices":["All glips are blue","Some glips are blue","All glips are round","No glips are blue"],"answer":"All glips are round","why":"This is directly stated in the first premise. The information does not tell us whether any glips are blue."}
+    ],
+    "NAPLAN": [
+        {"topic":"Numeracy","q":"A book costs $12. A student buys 3 books. What is the total cost?","choices":["$24","$30","$36","$42"],"answer":"$36","why":"12 × 3 = 36, so the total is $36."},
+        {"topic":"Numeracy","q":"Which fraction is equivalent to 0.5?","choices":["1/4","1/2","1/3","3/4"],"answer":"1/2","why":"One half is equal to 0.5 or 50%."}
+    ],
+    "Selective school exams": [
+        {"topic":"Numerical reasoning","q":"A sequence is 4, 7, 10, 13, __. What is the next number?","choices":["14","15","16","17"],"answer":"16","why":"Each term increases by 3, so 13 + 3 = 16."}
+    ],
+    "Academic scholarships": [
+        {"topic":"Problem solving","q":"A club has 24 members. One quarter are absent. How many attend?","choices":["6","12","18","20"],"answer":"18","why":"One quarter of 24 is 6 absent, leaving 24 − 6 = 18."}
+    ],
+    "ICAS": [
+        {"topic":"Mathematics","q":"What is 15% of 200?","choices":["15","20","30","45"],"answer":"30","why":"10% of 200 is 20 and 5% is 10; together they make 30."}
+    ],
+    "VHAP": [
+        {"topic":"Critical thinking","q":"A claim is supported by several carefully collected observations. What is the strongest next step?","choices":["Ignore conflicting evidence","Check whether the method was reliable","Assume the claim is always true","Stop collecting information"],"answer":"Check whether the method was reliable","why":"Reliable methods and evidence quality help determine how strongly observations support a claim."}
+    ],
+    "University entrance preparation": [
+        {"topic":"Quantitative reasoning","q":"If 5x = 35, what is x?","choices":["5","6","7","8"],"answer":"7","why":"Divide both sides by 5: x = 35 ÷ 5 = 7."}
+    ],
+    "Other school entrance examinations": [
+        {"topic":"Reasoning","q":"Which word does not belong: triangle, square, circle, cube?","choices":["Triangle","Square","Circle","Cube"],"answer":"Cube","why":"A cube is a three-dimensional solid; the others are two-dimensional shapes."}
+    ]
+}
+
+if "page" not in st.session_state: st.session_state.page = "Dashboard"
+if "exam_index" not in st.session_state: st.session_state.exam_index = 0
+if "exam_score" not in st.session_state: st.session_state.exam_score = 0
+if "exam_answers" not in st.session_state: st.session_state.exam_answers = []
+if "exam_active" not in st.session_state: st.session_state.exam_active = False
+if "tutor_messages" not in st.session_state: st.session_state.tutor_messages = []
+
+with st.sidebar:
+    st.markdown('<div class="brand">N<span>✦</span>VA</div><div class="small-note">LEARN WITHOUT LIMITS</div>', unsafe_allow_html=True)
+    st.markdown("---")
+    pages = ["Dashboard","Discover","My Learning","AI Tutor","Exam Centre","Achievements","My Progress"]
+    selected = st.radio("WORKSPACE", pages, index=pages.index(st.session_state.page), label_visibility="visible")
+    st.session_state.page = selected
+    st.markdown("---")
+    st.markdown('<div class="small-note">NOVA EDUCATION PLATFORM<br>Australia first · Open to everyone</div>', unsafe_allow_html=True)
+
+def heading(kicker, title, subtitle):
+    st.markdown(f'<div class="eyebrow">{kicker}</div><h1>{title}</h1><p class="muted">{subtitle}</p>', unsafe_allow_html=True)
+
+def local_tutor_reply(prompt):
+    p = prompt.lower()
+    if any(x in p for x in ["hello","hi","hey"]): return "Hi! What are you learning today? I can explain concepts, create a short revision plan, or help you work through a practice question."
+    if "fraction" in p: return "A fraction represents part of a whole. The top number (numerator) tells you how many parts you have; the bottom number (denominator) tells you how many equal parts make the whole. For example, 3/4 means 3 out of 4 equal parts."
+    if any(x in p for x in ["photosynthesis","plant"]): return "Photosynthesis is the process plants use to make glucose. They use light energy, water and carbon dioxide, and release oxygen. A simple summary is: carbon dioxide + water + light energy → glucose + oxygen."
+    if any(x in p for x in ["algebra","equation"]): return "In algebra, a variable is a symbol representing an unknown number. To solve an equation, use inverse operations on both sides. For example, if x + 4 = 9, subtract 4 from both sides to get x = 5."
+    if any(x in p for x in ["study","revise","revision"]): return "Try a focused study cycle: choose one small goal, review the key idea, answer a few questions without notes, then check and correct your work. Finish by writing down one thing to revisit."
+    return "I can help with a range of school topics. Try asking me to explain a concept, solve a maths example step by step, or make a short revision plan. This starter tutor uses built-in responses and does not yet connect to a live AI service."
+
+page = st.session_state.page
+if page == "Dashboard":
+    st.markdown('<div class="hero"><div class="eyebrow">YOUR LEARNING SPACE</div><h1>Think bigger. Learn smarter.</h1><p class="muted">Build knowledge, practise with purpose, and make progress every day.</p></div>', unsafe_allow_html=True)
+    a,b,c = st.columns(3)
+    for col,number,label in [(a,"01","Learning paths"),(b,"08","Exam categories"),(c,"∞","Room to grow")]:
+        with col: st.markdown(f'<div class="panel"><div class="metric">{number}</div><div class="muted">{label}</div></div>',unsafe_allow_html=True)
+    st.write("")
+    left,right = st.columns([1.2,1])
+    with left:
+        st.subheader("Pick up where you left off")
+        st.markdown('<div class="panel"><div class="eyebrow">NOVA EXAM CENTRE</div><h3>Prepare with purpose</h3><p class="muted">Practise reasoning, build confidence and learn from every answer.</p></div>',unsafe_allow_html=True)
+        if st.button("Open Exam Centre",use_container_width=True): st.session_state.page="Exam Centre"; st.rerun()
+    with right:
+        st.subheader("Your learning toolkit")
+        for name,desc in [("Discover","Explore subjects and skills"),("AI Tutor","Get help understanding concepts"),("My Progress","Review your learning journey")]:
+            st.markdown(f'<div class="panel" style="padding:14px 18px;margin-bottom:10px"><b>{name}</b><div class="small-note">{desc}</div></div>',unsafe_allow_html=True)
+elif page == "Discover":
+    heading("EXPLORE","Discover","Find a subject or skill you want to build.")
+    for title,desc in [("Mathematics","Number, algebra, geometry and problem solving"),("Science","Biology, chemistry, physics and scientific thinking"),("English","Reading, writing, vocabulary and comprehension"),("Reasoning","Critical, verbal, numerical and abstract reasoning")]:
+        st.markdown(f'<div class="panel" style="margin-bottom:12px"><h3>{title}</h3><p class="muted">{desc}</p><span class="small-note">Learning pathway · Coming soon</span></div>',unsafe_allow_html=True)
+elif page == "My Learning":
+    heading("YOUR WORKSPACE","My Learning","Your courses and saved learning will appear here.")
+    st.info("Learning-path enrolments and saved progress will be added in a future update.")
+    st.markdown('<div class="panel"><h3>Start exploring</h3><p class="muted">Visit Discover to see the learning pathways planned for NOVA.</p></div>',unsafe_allow_html=True)
+elif page == "AI Tutor":
+    heading("LEARNING SUPPORT","AI Tutor","Ask a question and get a clear starting explanation.")
+    st.caption("Starter version: uses built-in educational responses. It is not connected to a live AI model.")
+    for msg in st.session_state.tutor_messages:
+        with st.chat_message(msg["role"]): st.write(msg["content"])
+    prompt = st.chat_input("Ask about a topic, concept or question...")
+    if prompt:
+        st.session_state.tutor_messages.append({"role":"user","content":prompt})
+        reply = local_tutor_reply(prompt)
+        st.session_state.tutor_messages.append({"role":"assistant","content":reply})
+        st.rerun()
+    if st.button("Clear conversation"):
+        st.session_state.tutor_messages=[]; st.rerun()
+elif page == "Exam Centre":
+    heading("NOVA EXAM CENTRE","Practise with purpose","Choose an assessment and work through original practice questions.")
+    st.warning("NOVA questions are unofficial practice material. They are not official exam papers and are not endorsed by any assessment provider.")
+    if not st.session_state.exam_active:
+        assessment = st.selectbox("Assessment",ASSESSMENTS,index=0)
+        fmt = st.selectbox("Practice format",["Individual practice","Full mock exam (coming soon)"])
+        difficulty = st.selectbox("Difficulty",["Beginner","Intermediate","Advanced"],index=1)
+        st.selectbox("Region",["Australia","International"])
+        st.markdown('<div class="small-note">Australia is the first region supported. More assessment-specific content will be added over time.</div>',unsafe_allow_html=True)
+        if st.button("Start practice session",use_container_width=True):
+            if fmt.startswith("Full mock"):
+                st.info("Full timed mock exams are planned but are not available in this starter version. Choose Individual practice to begin.")
+            else:
+                st.session_state.assessment=assessment
+                st.session_state.difficulty=difficulty
+                st.session_state.exam_questions=QUESTIONS.get(assessment,QUESTIONS["JMSS"])
+                st.session_state.exam_index=0
+                st.session_state.exam_score=0
+                st.session_state.exam_answers=[]
+                st.session_state.exam_active=True
+                st.rerun()
+    else:
+        questions=st.session_state.exam_questions
+        idx=st.session_state.exam_index
+        if idx < len(questions):
+            q=questions[idx]
+            st.progress(idx/len(questions),text=f"Question {idx+1} of {len(questions)} · {st.session_state.assessment}")
+            st.markdown(f'<div class="eyebrow">{q["topic"]} · {st.session_state.difficulty}</div>',unsafe_allow_html=True)
+            st.subheader(q["q"])
+            answer=st.radio("Choose your answer",q["choices"],key=f"answer_{idx}",index=None)
+            if st.button("Check answer",disabled=answer is None):
+                correct=answer==q["answer"]
+                if correct: st.session_state.exam_score+=1
+                st.session_state.exam_answers.append({"correct":correct,"chosen":answer,"expected":q["answer"],"why":q["why"]})
+                st.session_state.exam_index+=1
+                st.rerun()
+            if idx>0:
+                previous=st.session_state.exam_answers[idx-1]
+                st.markdown("---")
+                st.success("Correct!" if previous["correct"] else f'Not quite. Correct answer: {previous["expected"]}')
+                st.write(previous["why"])
+        else:
+            st.markdown('<div class="hero"><div class="eyebrow">SESSION COMPLETE</div><h2>Nice work. Every question is progress.</h2></div>',unsafe_allow_html=True)
+            st.metric("Your score",f'{st.session_state.exam_score} / {len(questions)}')
+            for i,item in enumerate(st.session_state.exam_answers,1):
+                st.markdown(f'**Question {i}:** {"Correct" if item["correct"] else "Review"}')
+                if not item["correct"]: st.write(f'Correct answer: {item["expected"]}. {item["why"]}')
+            if st.button("Finish and return to setup"):
+                st.session_state.exam_active=False; st.rerun()
+        if st.button("End session"):
+            st.session_state.exam_active=False; st.rerun()
+elif page == "Achievements":
+    heading("MILESTONES","Achievements","Celebrate the learning milestones you reach.")
+    st.markdown('<div class="panel"><h3>First steps</h3><p class="muted">Complete your first practice session to begin collecting achievements.</p><span class="small-note">Achievement tracking coming soon</span></div>',unsafe_allow_html=True)
+elif page == "My Progress":
+    heading("YOUR DEVELOPMENT","My Progress","A clear view of your learning growth.")
+    st.markdown('<div class="panel"><h3>Your progress dashboard is being built</h3><p class="muted">When accounts and saved progress are added, this space will show practice history, strengths and topics to revisit.</p></div>',unsafe_allow_html=True)
+
+st.markdown("---")
+st.markdown('<div class="small-note">NOVA · Learn without limits · Built for curious minds</div>',unsafe_allow_html=True)
