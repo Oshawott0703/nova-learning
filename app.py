@@ -1,5 +1,6 @@
 import streamlit as st
 import random
+from datetime import date, timedelta
 
 st.set_page_config(page_title="NOVA | Learn without limits", page_icon="✦", layout="wide")
 
@@ -119,9 +120,36 @@ if "exam_active" not in st.session_state: st.session_state.exam_active = False
 if "tutor_messages" not in st.session_state: st.session_state.tutor_messages = []
 if "completed_lessons" not in st.session_state: st.session_state.completed_lessons = []
 if "lesson_quiz_results" not in st.session_state: st.session_state.lesson_quiz_results = {}
+if "quiz_history" not in st.session_state: st.session_state.quiz_history = []
+if "exam_history" not in st.session_state: st.session_state.exam_history = []
+if "xp" not in st.session_state: st.session_state.xp = 0
+if "activity_dates" not in st.session_state: st.session_state.activity_dates = []
+if "profile_name" not in st.session_state: st.session_state.profile_name = "Learner"
+if "exam_recorded" not in st.session_state: st.session_state.exam_recorded = False
+
+def record_activity():
+    today = date.today().isoformat()
+    if today not in st.session_state.activity_dates:
+        st.session_state.activity_dates.append(today)
+
+def current_streak():
+    days = set(st.session_state.activity_dates)
+    today = date.today()
+    check = today if today.isoformat() in days else today - timedelta(days=1)
+    streak = 0
+    while check.isoformat() in days:
+        streak += 1
+        check -= timedelta(days=1)
+    return streak
+
+def learner_level(xp):
+    return (xp // 100) + 1
 
 with st.sidebar:
     st.markdown('<div class="brand">N<span>✦</span>VA</div><div class="small-note">LEARN WITHOUT LIMITS</div>', unsafe_allow_html=True)
+    st.markdown("---")
+    st.session_state.profile_name = st.text_input("LEARNER PROFILE", value=st.session_state.profile_name, max_chars=30)
+    st.caption(f"⭐ {st.session_state.xp} XP · Level {learner_level(st.session_state.xp)}")
     st.markdown("---")
     pages = ["Dashboard","Discover","Lessons & Quizzes","My Learning","AI Tutor","Exam Centre","Achievements","My Progress"]
     selected = st.radio("WORKSPACE", pages, index=pages.index(st.session_state.page), label_visibility="visible")
@@ -143,9 +171,9 @@ def local_tutor_reply(prompt):
 
 page = st.session_state.page
 if page == "Dashboard":
-    st.markdown('<div class="hero"><div class="eyebrow">YOUR LEARNING SPACE</div><h1>Think bigger. Learn smarter.</h1><p class="muted">Build knowledge, practise with purpose, and make progress every day.</p></div>', unsafe_allow_html=True)
+    st.markdown(f'<div class="hero"><div class="eyebrow">YOUR LEARNING SPACE</div><h1>Welcome back, {st.session_state.profile_name}.</h1><p class="muted">Build knowledge, practise with purpose, and make progress every day.</p></div>', unsafe_allow_html=True)
     a,b,c = st.columns(3)
-    for col,number,label in [(a,"01","Learning paths"),(b,"08","Exam categories"),(c,"∞","Room to grow")]:
+    for col,number,label in [(a,str(st.session_state.xp),"Total XP"),(b,str(len(st.session_state.completed_lessons)),"Lessons completed"),(c,str(current_streak()),"Day streak")]:
         with col: st.markdown(f'<div class="panel"><div class="metric">{number}</div><div class="muted">{label}</div></div>',unsafe_allow_html=True)
     st.write("")
     left,right = st.columns([1.2,1])
@@ -155,7 +183,7 @@ if page == "Dashboard":
         if st.button("Open Exam Centre",use_container_width=True): st.session_state.page="Exam Centre"; st.rerun()
     with right:
         st.subheader("Your learning toolkit")
-        for name,desc in [("Discover","Explore subjects and skills"),("AI Tutor","Get help understanding concepts"),("My Progress","Review your learning journey")]:
+        for name,desc in [("Discover","Explore subjects and skills"),("Lessons & Quizzes","Learn through interactive lessons"),("AI Tutor","Get help understanding concepts"),("My Progress","Review your learning journey")]:
             st.markdown(f'<div class="panel" style="padding:14px 18px;margin-bottom:10px"><b>{name}</b><div class="small-note">{desc}</div></div>',unsafe_allow_html=True)
 elif page == "Discover":
     heading("EXPLORE","Discover","Find a subject or skill you want to build.")
@@ -189,6 +217,9 @@ elif page == "Lessons & Quizzes":
         else:
             correct_count = sum(answer == question["answer"] for answer, question in zip(selected_answers, lesson["quiz"]))
             st.session_state.lesson_quiz_results[quiz_key] = {"score": correct_count, "answers": selected_answers}
+            st.session_state.quiz_history.append({"lesson": quiz_key, "score": correct_count, "total": len(lesson["quiz"]), "date": date.today().isoformat()})
+            st.session_state.xp += 10 + correct_count * 5
+            record_activity()
     result = st.session_state.lesson_quiz_results.get(quiz_key)
     if result:
         st.markdown("#### Your results")
@@ -205,11 +236,23 @@ elif page == "Lessons & Quizzes":
         st.success("Lesson completed — nice work!")
     elif st.button("Mark lesson as complete", use_container_width=True):
         st.session_state.completed_lessons.append(lesson_name)
+        st.session_state.xp += 50
+        record_activity()
         st.rerun()
 elif page == "My Learning":
-    heading("YOUR WORKSPACE","My Learning","Your courses and saved learning will appear here.")
-    st.info("Learning-path enrolments and saved progress will be added in a future update.")
-    st.markdown('<div class="panel"><h3>Start exploring</h3><p class="muted">Visit Discover to see the learning pathways planned for NOVA.</p></div>',unsafe_allow_html=True)
+    heading("YOUR WORKSPACE","My Learning","Your learning activity in this session.")
+    st.metric("Completed lessons", len(st.session_state.completed_lessons))
+    if st.session_state.completed_lessons:
+        for completed in st.session_state.completed_lessons:
+            st.success(f"✓ {completed}")
+    else:
+        st.info("Your completed lessons will appear here. Open Lessons & Quizzes to get started.")
+    st.subheader("Recent quiz results")
+    if st.session_state.quiz_history:
+        for item in reversed(st.session_state.quiz_history[-5:]):
+            st.write(f"**{item['lesson']}** — {item['score']}/{item['total']} · {item['date']}")
+    else:
+        st.caption("No quizzes completed yet.")
 elif page == "AI Tutor":
     heading("LEARNING SUPPORT","AI Tutor","Ask a question and get a clear starting explanation.")
     st.caption("Starter version: uses built-in educational responses. It is not connected to a live AI model.")
@@ -242,6 +285,7 @@ elif page == "Exam Centre":
                 st.session_state.exam_index=0
                 st.session_state.exam_score=0
                 st.session_state.exam_answers=[]
+                st.session_state.exam_recorded=False
                 st.session_state.exam_active=True
                 st.rerun()
     else:
@@ -267,6 +311,11 @@ elif page == "Exam Centre":
         else:
             st.markdown('<div class="hero"><div class="eyebrow">SESSION COMPLETE</div><h2>Nice work. Every question is progress.</h2></div>',unsafe_allow_html=True)
             st.metric("Your score",f'{st.session_state.exam_score} / {len(questions)}')
+            if not st.session_state.exam_recorded:
+                st.session_state.exam_history.append({"assessment": st.session_state.assessment, "score": st.session_state.exam_score, "total": len(questions), "date": date.today().isoformat()})
+                st.session_state.xp += st.session_state.exam_score * 10
+                record_activity()
+                st.session_state.exam_recorded = True
             for i,item in enumerate(st.session_state.exam_answers,1):
                 st.markdown(f'**Question {i}:** {"Correct" if item["correct"] else "Review"}')
                 if not item["correct"]: st.write(f'Correct answer: {item["expected"]}. {item["why"]}')
@@ -276,10 +325,41 @@ elif page == "Exam Centre":
             st.session_state.exam_active=False; st.rerun()
 elif page == "Achievements":
     heading("MILESTONES","Achievements","Celebrate the learning milestones you reach.")
-    st.markdown('<div class="panel"><h3>First steps</h3><p class="muted">Complete your first practice session to begin collecting achievements.</p><span class="small-note">Achievement tracking coming soon</span></div>',unsafe_allow_html=True)
+    achievements = [
+        ("First lesson", len(st.session_state.completed_lessons) >= 1, "Complete one lesson"),
+        ("Knowledge seeker", len(st.session_state.quiz_history) >= 3, "Submit three quizzes"),
+        ("Practice makes progress", len(st.session_state.exam_history) >= 1, "Finish an exam practice session"),
+        ("Century club", st.session_state.xp >= 100, "Earn 100 XP")
+    ]
+    for title, unlocked, description in achievements:
+        if unlocked:
+            st.success(f"🏆 **{title}** — {description}")
+        else:
+            st.markdown(f'<div class="panel" style="margin-bottom:10px"><b>🔒 {title}</b><div class="small-note">{description}</div></div>', unsafe_allow_html=True)
 elif page == "My Progress":
-    heading("YOUR DEVELOPMENT","My Progress","A clear view of your learning growth.")
-    st.markdown('<div class="panel"><h3>Your progress dashboard is being built</h3><p class="muted">When accounts and saved progress are added, this space will show practice history, strengths and topics to revisit.</p></div>',unsafe_allow_html=True)
+    heading("YOUR DEVELOPMENT","My Progress",f"A snapshot of {st.session_state.profile_name}'s learning activity.")
+    p1,p2,p3 = st.columns(3)
+    p1.metric("Total XP", st.session_state.xp)
+    p2.metric("Level", learner_level(st.session_state.xp))
+    p3.metric("Current streak", f"{current_streak()} days")
+    st.progress((st.session_state.xp % 100) / 100, text=f"{100 - (st.session_state.xp % 100)} XP to the next level")
+    st.subheader("Learning")
+    st.metric("Lessons completed", len(st.session_state.completed_lessons), help="Each completed lesson earns 50 XP.")
+    for lesson_title in st.session_state.completed_lessons:
+        st.write(f"✓ {lesson_title}")
+    st.subheader("Quiz history")
+    if st.session_state.quiz_history:
+        for item in reversed(st.session_state.quiz_history):
+            st.write(f"**{item['lesson']}** · {item['score']}/{item['total']} · {item['date']}")
+    else:
+        st.caption("Complete a lesson quiz to start building your history.")
+    st.subheader("Exam practice history")
+    if st.session_state.exam_history:
+        for item in reversed(st.session_state.exam_history):
+            st.write(f"**{item['assessment']}** · {item['score']}/{item['total']} · {item['date']}")
+    else:
+        st.caption("Finish an Exam Centre session to see it here.")
+    st.info("Progress, profile name, XP and streaks currently last for the active app session. Permanent accounts and cross-device syncing need a secure database connection, which will be a separate step.")
 
 st.markdown("---")
 st.markdown('<div class="small-note">NOVA · Learn without limits · Built for curious minds</div>',unsafe_allow_html=True)
