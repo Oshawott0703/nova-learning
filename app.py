@@ -59,17 +59,71 @@ QUESTIONS = {
     ]
 }
 
+
+LESSONS = {
+    "Fractions: the essentials": {
+        "subject": "Mathematics",
+        "level": "Foundations",
+        "goals": ["Understand numerator and denominator", "Recognise equivalent fractions", "Find a fraction of a quantity"],
+        "sections": [
+            ("1. What is a fraction?", "A fraction represents equal parts of a whole. The denominator (bottom number) tells you how many equal parts make the whole. The numerator (top number) tells you how many of those parts are being considered."),
+            ("2. Equivalent fractions", "Fractions can look different but represent the same value. For example, 1/2 and 2/4 are equivalent because both represent half. Multiply or divide the numerator and denominator by the same non-zero number to create an equivalent fraction."),
+            ("3. Finding a fraction of an amount", "To find 1/4 of 20, divide 20 by 4 to get 5. For 3/4 of 20, find one quarter (5) and multiply by 3: the answer is 15.")
+        ],
+        "example": "A pizza is cut into 8 equal slices. If you eat 3 slices, you have eaten 3/8 of the pizza.",
+        "quiz": [
+            {"q":"In the fraction 5/9, what does the 9 represent?","choices":["The number of parts selected","The total number of equal parts","The number of whole pizzas","The answer to a multiplication"],"answer":"The total number of equal parts","why":"The denominator is the bottom number. It tells you the total number of equal parts."},
+            {"q":"Which fraction is equivalent to 1/2?","choices":["2/3","2/4","3/5","1/4"],"answer":"2/4","why":"Multiply the numerator and denominator of 1/2 by 2 to get 2/4."},
+            {"q":"What is 1/5 of 30?","choices":["5","6","10","15"],"answer":"6","why":"Divide 30 by 5. The result is 6."}
+        ]
+    },
+    "Photosynthesis: how plants make food": {
+        "subject": "Science",
+        "level": "Foundations",
+        "goals": ["Describe photosynthesis", "Identify the materials plants use", "Explain why light matters"],
+        "sections": [
+            ("1. What is photosynthesis?", "Photosynthesis is the process plants use to make glucose, a type of sugar that stores chemical energy. It mainly takes place in the leaves, inside structures called chloroplasts."),
+            ("2. What do plants need?", "Plants use light energy, water and carbon dioxide. Water is absorbed by the roots and travels through the plant. Carbon dioxide enters the leaves from the air."),
+            ("3. What is produced?", "Photosynthesis produces glucose and oxygen. Plants use glucose for energy and growth, while oxygen is released into the air.")
+        ],
+        "example": "A useful word equation is: carbon dioxide + water —(light energy)→ glucose + oxygen.",
+        "quiz": [
+            {"q":"Which gas do plants take in for photosynthesis?","choices":["Oxygen","Carbon dioxide","Nitrogen","Hydrogen"],"answer":"Carbon dioxide","why":"Plants take in carbon dioxide from the air and use it with water and light energy."},
+            {"q":"Where does photosynthesis mainly take place?","choices":["Chloroplasts","Roots","Flowers only","Soil"],"answer":"Chloroplasts","why":"Chloroplasts contain chlorophyll and are the main structures where photosynthesis occurs."},
+            {"q":"Which substance is released during photosynthesis?","choices":["Carbon dioxide","Oxygen","Salt","Nitrogen"],"answer":"Oxygen","why":"Oxygen is produced during photosynthesis and released by the plant."}
+        ]
+    },
+    "English: building strong paragraphs": {
+        "subject": "English",
+        "level": "Foundations",
+        "goals": ["Write a clear topic sentence", "Support ideas with evidence", "Explain how evidence supports a point"],
+        "sections": [
+            ("1. Start with a clear point", "A strong paragraph usually begins with a topic sentence. This sentence tells the reader the main idea that the paragraph will develop."),
+            ("2. Add supporting evidence", "Support your point with a relevant example, fact, quotation or detail. Choose evidence that directly relates to your topic sentence."),
+            ("3. Explain the evidence", "Do not leave evidence unexplained. Add sentences showing what the evidence means and how it supports your main point. Finish with a linking sentence when it helps the flow.")
+        ],
+        "example": "Topic sentence: School gardens can support learning. Evidence: Students can observe how plants grow. Explanation: This gives students a practical way to connect science ideas with real examples.",
+        "quiz": [
+            {"q":"What is the main job of a topic sentence?","choices":["Introduce the paragraph's main idea","List every source","Finish the whole essay","Add an unrelated detail"],"answer":"Introduce the paragraph's main idea","why":"The topic sentence tells the reader what the paragraph will mainly discuss."},
+            {"q":"After including evidence, what should a writer usually do?","choices":["Change the topic","Explain how it supports the point","Repeat it without comment","Remove the topic sentence"],"answer":"Explain how it supports the point","why":"Explanation connects the evidence to the paragraph's main idea."},
+            {"q":"Which evidence is strongest for a paragraph about plant growth?","choices":["A fact about plant growth","A story about a football match","A random opinion about music","A description of a car"],"answer":"A fact about plant growth","why":"Relevant evidence directly supports the paragraph's topic."}
+        ]
+    }
+}
+
 if "page" not in st.session_state: st.session_state.page = "Dashboard"
 if "exam_index" not in st.session_state: st.session_state.exam_index = 0
 if "exam_score" not in st.session_state: st.session_state.exam_score = 0
 if "exam_answers" not in st.session_state: st.session_state.exam_answers = []
 if "exam_active" not in st.session_state: st.session_state.exam_active = False
 if "tutor_messages" not in st.session_state: st.session_state.tutor_messages = []
+if "completed_lessons" not in st.session_state: st.session_state.completed_lessons = []
+if "lesson_quiz_results" not in st.session_state: st.session_state.lesson_quiz_results = {}
 
 with st.sidebar:
     st.markdown('<div class="brand">N<span>✦</span>VA</div><div class="small-note">LEARN WITHOUT LIMITS</div>', unsafe_allow_html=True)
     st.markdown("---")
-    pages = ["Dashboard","Discover","My Learning","AI Tutor","Exam Centre","Achievements","My Progress"]
+    pages = ["Dashboard","Discover","Lessons & Quizzes","My Learning","AI Tutor","Exam Centre","Achievements","My Progress"]
     selected = st.radio("WORKSPACE", pages, index=pages.index(st.session_state.page), label_visibility="visible")
     st.session_state.page = selected
     st.markdown("---")
@@ -107,6 +161,51 @@ elif page == "Discover":
     heading("EXPLORE","Discover","Find a subject or skill you want to build.")
     for title,desc in [("Mathematics","Number, algebra, geometry and problem solving"),("Science","Biology, chemistry, physics and scientific thinking"),("English","Reading, writing, vocabulary and comprehension"),("Reasoning","Critical, verbal, numerical and abstract reasoning")]:
         st.markdown(f'<div class="panel" style="margin-bottom:12px"><h3>{title}</h3><p class="muted">{desc}</p><span class="small-note">Learning pathway · Coming soon</span></div>',unsafe_allow_html=True)
+elif page == "Lessons & Quizzes":
+    heading("LEARN BY DOING","Lessons & Quizzes","Build understanding with short lessons, worked examples and instant-feedback quizzes.")
+    st.markdown('<div class="small-note">Your lesson completion and quiz results are saved for this session on this device. Account-based syncing will come later.</div>',unsafe_allow_html=True)
+    lesson_name = st.selectbox("Choose a lesson", list(LESSONS.keys()))
+    lesson = LESSONS[lesson_name]
+    st.markdown(f'<div class="panel"><div class="eyebrow">{lesson["subject"]} · {lesson["level"]}</div><h2>{lesson_name}</h2><b>By the end, you should be able to:</b><ul>{"".join(f"<li>{goal}</li>" for goal in lesson["goals"])}</ul></div>',unsafe_allow_html=True)
+    st.write("")
+    for section_title, section_text in lesson["sections"]:
+        with st.expander(section_title, expanded=True):
+            st.write(section_text)
+    st.markdown("#### Worked example")
+    st.info(lesson["example"])
+    st.markdown("---")
+    st.subheader("Quick knowledge check")
+    st.caption("Choose an answer for each question, then submit to see your score and explanations.")
+    quiz_key = lesson_name
+    with st.form(f"lesson_quiz_{list(LESSONS.keys()).index(lesson_name)}"):
+        selected_answers = []
+        for qi, question in enumerate(lesson["quiz"]):
+            st.markdown(f"**{qi+1}. {question['q']}**")
+            selected_answers.append(st.radio("Choose one answer", question["choices"], index=None, key=f"lesson_{list(LESSONS.keys()).index(lesson_name)}_q{qi}", label_visibility="collapsed"))
+        submitted = st.form_submit_button("Submit quiz", use_container_width=True)
+    if submitted:
+        if any(answer is None for answer in selected_answers):
+            st.warning("Please answer all three questions before submitting.")
+        else:
+            correct_count = sum(answer == question["answer"] for answer, question in zip(selected_answers, lesson["quiz"]))
+            st.session_state.lesson_quiz_results[quiz_key] = {"score": correct_count, "answers": selected_answers}
+    result = st.session_state.lesson_quiz_results.get(quiz_key)
+    if result:
+        st.markdown("#### Your results")
+        st.metric("Quiz score", f"{result['score']} / {len(lesson['quiz'])}")
+        for qi, (answer, question) in enumerate(zip(result["answers"], lesson["quiz"]), 1):
+            if answer == question["answer"]:
+                st.success(f"Question {qi}: Correct")
+            else:
+                st.error(f"Question {qi}: Not quite. Correct answer: {question['answer']}")
+            st.write(question["why"])
+        if result["score"] == len(lesson["quiz"]):
+            st.success("Excellent work — you got every question right!")
+    if lesson_name in st.session_state.completed_lessons:
+        st.success("Lesson completed — nice work!")
+    elif st.button("Mark lesson as complete", use_container_width=True):
+        st.session_state.completed_lessons.append(lesson_name)
+        st.rerun()
 elif page == "My Learning":
     heading("YOUR WORKSPACE","My Learning","Your courses and saved learning will appear here.")
     st.info("Learning-path enrolments and saved progress will be added in a future update.")
