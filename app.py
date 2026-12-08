@@ -487,51 +487,129 @@ elif page == "Discover":
         st.session_state.page = "Lessons & Quizzes"
         st.rerun()
 elif page == "Lessons & Quizzes":
-    heading("LEARN BY DOING","Lessons & Quizzes","Build understanding with short lessons, worked examples and instant-feedback quizzes.")
-    st.markdown('<div class="small-note">Guest progress lasts for this app session. Sign in to sync your progress across visits and devices.</div>',unsafe_allow_html=True)
-    lesson_name = st.selectbox("Choose a lesson", list(LESSONS.keys()))
+    heading("THE LEARNING LIBRARY", "Lessons & Quizzes", "Clear explanations, useful examples and short checks for understanding.")
+    st.markdown(
+        '<div style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:0 0 1.1rem;border-bottom:1px solid var(--nova-line);margin-bottom:1.5rem">'
+        '<div><div class="eyebrow">YOUR LEARNING SPACE</div><div style="font-size:.92rem;color:var(--nova-muted)">Choose a topic and work through it at your own pace.</div></div>'
+        '<div class="small-note">Guest progress is saved for this session · Sign in to sync across visits</div></div>',
+        unsafe_allow_html=True
+    )
+
+    lesson_names = list(LESSONS.keys())
+    lesson_name = st.selectbox("SELECT A LESSON", lesson_names, label_visibility="visible")
     lesson = LESSONS[lesson_name]
-    st.markdown(f'<div class="panel"><div class="eyebrow">{lesson["subject"]} · {lesson["level"]}</div><h2>{lesson_name}</h2><b>By the end, you should be able to:</b><ul>{"".join(f"<li>{goal}</li>" for goal in lesson["goals"])}</ul></div>',unsafe_allow_html=True)
-    st.write("")
-    for section_title, section_text in lesson["sections"]:
-        with st.expander(section_title, expanded=True):
-            st.write(section_text)
-    st.markdown("#### Worked example")
-    st.info(lesson["example"])
+    lesson_index = lesson_names.index(lesson_name)
+    completed = lesson_name in st.session_state.completed_lessons
+
+    left, right = st.columns([1.55, 1], gap="large")
+    with left:
+        st.markdown(
+            f'<div class="panel" style="padding:1.65rem 1.7rem;margin-bottom:1.1rem">'
+            f'<div class="eyebrow">{lesson["subject"].upper()} <span style="color:var(--nova-muted)">/</span> {lesson["level"].upper()}</div>'
+            f'<h2 style="font-size:1.8rem;margin:.65rem 0 .45rem">{lesson_name}</h2>'
+            f'<p class="muted" style="margin:0">A focused lesson designed to help you understand the essentials and apply what you learn.</p>'
+            f'<div style="display:flex;gap:22px;flex-wrap:wrap;margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--nova-line)">'
+            f'<div><div class="eyebrow">LESSON</div><b>{lesson_index + 1:02d} <span class="muted">/ {len(lesson_names):02d}</span></b></div>'
+            f'<div><div class="eyebrow">LEARNING SECTIONS</div><b>{len(lesson["sections"])}</b></div>'
+            f'<div><div class="eyebrow">KNOWLEDGE CHECK</div><b>{len(lesson["quiz"])} questions</b></div>'
+            f'</div></div>',
+            unsafe_allow_html=True
+        )
+        st.markdown('<div class="eyebrow">WHAT YOU WILL LEARN</div>', unsafe_allow_html=True)
+        for goal in lesson["goals"]:
+            st.markdown(
+                f'<div style="display:flex;gap:12px;align-items:flex-start;padding:.55rem 0;border-bottom:1px solid var(--nova-line)">'
+                f'<span style="color:var(--nova-cyan);font-weight:700">—</span><span>{goal}</span></div>',
+                unsafe_allow_html=True
+            )
+
+    with right:
+        status_label = "COMPLETED" if completed else "IN PROGRESS"
+        status_tint = "var(--nova-cyan)" if completed else "var(--nova-violet)"
+        st.markdown(
+            f'<div class="panel" style="padding:1.4rem;height:auto">'
+            f'<div class="eyebrow">YOUR STATUS</div>'
+            f'<div style="font-size:1.2rem;font-weight:700;margin:.45rem 0;color:{status_tint}">{status_label}</div>'
+            f'<p class="small-note" style="margin:.25rem 0 1rem">Finish the lesson and knowledge check to build your learning record.</p>'
+            f'<div style="height:1px;background:var(--nova-line);margin:1rem 0"></div>'
+            f'<div class="eyebrow">REWARD</div><div style="font-size:1.55rem;font-weight:800">+50 XP</div>'
+            f'<div class="small-note">For marking this lesson complete</div></div>',
+            unsafe_allow_html=True
+        )
+        st.write("")
+        if completed:
+            st.success("You have completed this lesson.")
+        else:
+            st.caption("Take your time. You can revisit any section whenever you need.")
+
     st.markdown("---")
-    st.subheader("Quick knowledge check")
-    st.caption("Choose an answer for each question, then submit to see your score and explanations.")
+    st.markdown('<div class="eyebrow">THE LESSON</div><h2>Build your understanding</h2><p class="muted">Work through each section in order. Open a section to read the explanation.</p>', unsafe_allow_html=True)
+    for section_number, (section_title, section_text) in enumerate(lesson["sections"], 1):
+        with st.expander(f"{section_number:02d}   {section_title}", expanded=(section_number == 1)):
+            st.markdown(f'<div style="max-width:780px;line-height:1.85">{section_text}</div>', unsafe_allow_html=True)
+
+    st.markdown(
+        '<div class="panel" style="margin-top:1rem;padding:1.4rem 1.6rem">'
+        '<div class="eyebrow">PUT IT INTO PRACTICE</div><h3 style="margin:.45rem 0 .6rem">Worked example</h3>'
+        f'<p style="margin:0;line-height:1.8">{lesson["example"]}</p></div>',
+        unsafe_allow_html=True
+    )
+
+    st.markdown("---")
+    st.markdown('<div class="eyebrow">CHECK YOUR UNDERSTANDING</div><h2>Quick knowledge check</h2><p class="muted">Answer each question, then submit to see your score and explanations.</p>', unsafe_allow_html=True)
     quiz_key = lesson_name
-    with st.form(f"lesson_quiz_{list(LESSONS.keys()).index(lesson_name)}"):
+    with st.form(f"lesson_quiz_{lesson_index}"):
         selected_answers = []
         for qi, question in enumerate(lesson["quiz"]):
-            st.markdown(f"**{qi+1}. {question['q']}**")
-            selected_answers.append(st.radio("Choose one answer", question["choices"], index=None, key=f"lesson_{list(LESSONS.keys()).index(lesson_name)}_q{qi}", label_visibility="collapsed"))
-        submitted = st.form_submit_button("Submit quiz", use_container_width=True)
+            st.markdown(
+                f'<div style="padding:.8rem 0 .25rem;border-top:1px solid var(--nova-line)">'
+                f'<div class="eyebrow">QUESTION {qi + 1:02d} / {len(lesson["quiz"]):02d}</div>'
+                f'<div style="font-size:1.02rem;font-weight:600;margin:.35rem 0 .65rem">{question["q"]}</div></div>',
+                unsafe_allow_html=True
+            )
+            selected_answers.append(st.radio(
+                f"Answer to question {qi + 1}",
+                question["choices"],
+                index=None,
+                key=f"lesson_{lesson_index}_q{qi}",
+                label_visibility="collapsed"
+            ))
+        submitted = st.form_submit_button("Submit answers", use_container_width=True)
+
     if submitted:
         if any(answer is None for answer in selected_answers):
-            st.warning("Please answer all three questions before submitting.")
+            st.warning("Please answer every question before submitting.")
         else:
             correct_count = sum(answer == question["answer"] for answer, question in zip(selected_answers, lesson["quiz"]))
             st.session_state.lesson_quiz_results[quiz_key] = {"score": correct_count, "answers": selected_answers}
             st.session_state.quiz_history.append({"lesson": quiz_key, "score": correct_count, "total": len(lesson["quiz"]), "date": date.today().isoformat()})
             st.session_state.xp += 10 + correct_count * 5
             record_activity()
+
     result = st.session_state.lesson_quiz_results.get(quiz_key)
     if result:
-        st.markdown("#### Your results")
-        st.metric("Quiz score", f"{result['score']} / {len(lesson['quiz'])}")
+        st.markdown("### Your results")
+        score_percent = round(result["score"] / len(lesson["quiz"]) * 100)
+        st.markdown(
+            f'<div class="panel" style="padding:1.25rem 1.5rem;margin-bottom:1rem">'
+            f'<div class="eyebrow">QUIZ SCORE</div>'
+            f'<div style="font-family:Manrope,sans-serif;font-size:2rem;font-weight:800">{result["score"]} <span class="muted" style="font-size:1.1rem">/ {len(lesson["quiz"])}</span></div>'
+            f'<div class="small-note">{score_percent}% correct</div></div>',
+            unsafe_allow_html=True
+        )
         for qi, (answer, question) in enumerate(zip(result["answers"], lesson["quiz"]), 1):
             if answer == question["answer"]:
                 st.success(f"Question {qi}: Correct")
             else:
-                st.error(f"Question {qi}: Not quite. Correct answer: {question['answer']}")
+                st.error(f"Question {qi}: Review this one — the correct answer is {question['answer']}.")
             st.write(question["why"])
         if result["score"] == len(lesson["quiz"]):
-            st.success("Excellent work — you got every question right!")
-    if lesson_name in st.session_state.completed_lessons:
-        st.success("Lesson completed — nice work!")
-    elif st.button("Mark lesson as complete", use_container_width=True):
+            st.success("Excellent work — every answer is correct.")
+
+    st.markdown("---")
+    if completed:
+        st.success("Lesson completed — you can revisit it at any time.")
+    elif st.button("Mark lesson as complete · Earn 50 XP", use_container_width=True):
         st.session_state.completed_lessons.append(lesson_name)
         st.session_state.xp += 50
         record_activity()
