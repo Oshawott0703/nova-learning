@@ -80,6 +80,41 @@ QUESTIONS = {
 }
 
 
+DIAGNOSTIC_SUBJECTS = ["Mathematics", "Science", "English", "Reasoning", "Digital Technology"]
+YEAR_LEVELS = ["Prep"] + [f"Year {year}" for year in range(1, 13)]
+AGE_RANGES = ["Under 6", "6–7", "8–9", "10–11", "12–13", "14–15", "16–17", "18 or older", "Prefer not to say"]
+
+# Original starter questions. These establish a baseline; future question banks will be
+# calibrated to the learner's selected year level and curriculum.
+DIAGNOSTIC_QUESTIONS = {
+    "Mathematics": [
+        {"topic": "Number", "q": "What is 8 × 7?", "choices": ["48", "54", "56", "64"], "answer": "56"},
+        {"topic": "Fractions", "q": "Which fraction is equal to one half?", "choices": ["1/3", "2/4", "2/5", "3/4"], "answer": "2/4"},
+        {"topic": "Patterns and algebra", "q": "If n + 5 = 12, what is n?", "choices": ["5", "6", "7", "8"], "answer": "7"}
+    ],
+    "Science": [
+        {"topic": "Biology", "q": "Which part of a plant mainly absorbs water from the soil?", "choices": ["Flower", "Roots", "Leaves", "Fruit"], "answer": "Roots"},
+        {"topic": "Physical science", "q": "What force pulls objects towards Earth?", "choices": ["Friction", "Magnetism", "Gravity", "Electricity"], "answer": "Gravity"},
+        {"topic": "Scientific investigation", "q": "In a fair test, why should other conditions be kept the same?", "choices": ["To make the test longer", "To isolate the effect of the changed variable", "To guarantee a preferred result", "To avoid recording results"], "answer": "To isolate the effect of the changed variable"}
+    ],
+    "English": [
+        {"topic": "Reading comprehension", "q": "A character quietly closes the door and checks the empty hallway. What might this suggest?", "choices": ["They want to avoid being noticed", "They are leading a parade", "They are teaching a class", "They are outdoors"], "answer": "They want to avoid being noticed"},
+        {"topic": "Grammar", "q": "Which sentence uses the correct subject–verb agreement?", "choices": ["The students walks home.", "The student walk home.", "The students walk home.", "The students walking home."], "answer": "The students walk home."},
+        {"topic": "Writing", "q": "What is the main purpose of a topic sentence?", "choices": ["Introduce the paragraph's main idea", "List every reference", "Replace the conclusion", "Add an unrelated detail"], "answer": "Introduce the paragraph's main idea"}
+    ],
+    "Reasoning": [
+        {"topic": "Patterns", "q": "What number comes next: 3, 6, 9, 12, ...?", "choices": ["13", "14", "15", "18"], "answer": "15"},
+        {"topic": "Logic", "q": "All wugs are mammals. Which statement must be true?", "choices": ["All mammals are wugs", "Every wug is a mammal", "No wugs are mammals", "All wugs can fly"], "answer": "Every wug is a mammal"},
+        {"topic": "Problem solving", "q": "A plan has 4 steps. Each step takes 5 minutes. How long will the plan take?", "choices": ["9 minutes", "15 minutes", "20 minutes", "25 minutes"], "answer": "20 minutes"}
+    ],
+    "Digital Technology": [
+        {"topic": "Digital systems", "q": "Which component is commonly used to store files when a computer is turned off?", "choices": ["Monitor", "Storage drive", "Keyboard", "Speaker"], "answer": "Storage drive"},
+        {"topic": "Computational thinking", "q": "What is an algorithm?", "choices": ["A type of screen", "A step-by-step set of instructions", "A computer brand", "A password only"], "answer": "A step-by-step set of instructions"},
+        {"topic": "Digital safety", "q": "Which is the safest response to an unexpected message asking for your password?", "choices": ["Send it quickly", "Share it with friends", "Do not share it and check with a trusted adult or official support", "Post it publicly"], "answer": "Do not share it and check with a trusted adult or official support"}
+    ]
+}
+
+
 LESSONS = {
     "Fractions: the essentials": {
         "subject": "Mathematics",
@@ -275,6 +310,12 @@ if "activity_dates" not in st.session_state: st.session_state.activity_dates = [
 if "profile_name" not in st.session_state: st.session_state.profile_name = "Learner"
 if "exam_recorded" not in st.session_state: st.session_state.exam_recorded = False
 if "auth_screen" not in st.session_state: st.session_state.auth_screen = False
+if "learner_year" not in st.session_state: st.session_state.learner_year = ""
+if "learner_age_range" not in st.session_state: st.session_state.learner_age_range = ""
+if "learner_region" not in st.session_state: st.session_state.learner_region = "Australia"
+if "diagnostic_results" not in st.session_state: st.session_state.diagnostic_results = {}
+if "diagnostic_complete" not in st.session_state: st.session_state.diagnostic_complete = False
+
 
 def record_activity():
     today = date.today().isoformat()
@@ -356,6 +397,11 @@ def save_learner_progress():
         "exam_history": st.session_state.get("exam_history", []),
         "xp": st.session_state.get("xp", 0),
         "activity_dates": st.session_state.get("activity_dates", []),
+        "learner_year": st.session_state.get("learner_year", ""),
+        "learner_age_range": st.session_state.get("learner_age_range", ""),
+        "learner_region": st.session_state.get("learner_region", "Australia"),
+        "diagnostic_results": st.session_state.get("diagnostic_results", {}),
+        "diagnostic_complete": st.session_state.get("diagnostic_complete", False),
     }
     try:
         supabase.table("learner_progress").upsert({
@@ -385,6 +431,11 @@ def load_learner_progress():
             st.session_state.exam_history = saved.get("exam_history", [])
             st.session_state.xp = saved.get("xp", 0)
             st.session_state.activity_dates = saved.get("activity_dates", [])
+            st.session_state.learner_year = saved.get("learner_year", "")
+            st.session_state.learner_age_range = saved.get("learner_age_range", "")
+            st.session_state.learner_region = saved.get("learner_region", "Australia")
+            st.session_state.diagnostic_results = saved.get("diagnostic_results", {})
+            st.session_state.diagnostic_complete = saved.get("diagnostic_complete", False)
         st.session_state.progress_loaded_user = user_id
     except Exception as exc:
         st.error(f"Could not load saved progress: {exc}")
@@ -466,7 +517,7 @@ with st.sidebar:
             st.rerun()
     st.caption(f"⭐ {st.session_state.xp} XP · Level {learner_level(st.session_state.xp)}")
     st.markdown("---")
-    pages = ["Dashboard","Discover","Lessons & Quizzes","My Learning","AI Tutor","Exam Centre","Achievements","Tournaments","My Progress"]
+    pages = ["Dashboard","Learner Setup","Discover","Lessons & Quizzes","My Learning","AI Tutor","Exam Centre","Achievements","Tournaments","My Progress"]
     selected = st.radio("WORKSPACE", pages, index=pages.index(st.session_state.page), label_visibility="visible")
     st.session_state.page = selected
     st.markdown("---")
@@ -503,7 +554,101 @@ if page in protected_pages and not st.session_state.get("auth_user_id"):
             st.rerun()
     st.stop()
 
-if page == "Dashboard":
+if page == "Learner Setup":
+    heading("PERSONALISED LEARNING", "Set up your learning profile", "Tell NOVA where you are in your learning journey. Your year level helps us choose an appropriate starting point.")
+    st.markdown('<div class="panel"><b>Your learning context</b><p class="muted">Choose your current school year. Age is only a guide, not a test or a restriction — learners follow different paths.</p></div>', unsafe_allow_html=True)
+    with st.form("nova_learner_profile"):
+        year_options = ["Choose your year level"] + YEAR_LEVELS
+        current_year = st.session_state.learner_year
+        year_index = year_options.index(current_year) if current_year in year_options else 0
+        selected_year = st.selectbox("Current school year", year_options, index=year_index)
+        age_options = ["Choose an age range"] + AGE_RANGES
+        age_index = age_options.index(st.session_state.learner_age_range) if st.session_state.learner_age_range in age_options else 0
+        selected_age = st.selectbox("Age range (optional)", age_options, index=age_index)
+        region = st.selectbox("Region", ["Australia", "International"], index=0 if st.session_state.learner_region == "Australia" else 1)
+        profile_saved = st.form_submit_button("Save learning profile", use_container_width=True)
+    if profile_saved:
+        if selected_year == "Choose your year level":
+            st.error("Choose your current school year to continue.")
+        else:
+            st.session_state.learner_year = selected_year
+            st.session_state.learner_age_range = "" if selected_age == "Choose an age range" else selected_age
+            st.session_state.learner_region = region
+            save_learner_progress()
+            st.success(f"Profile saved for {selected_year}. Next, complete the five-subject diagnostic.")
+            st.rerun()
+
+    if st.session_state.learner_year:
+        st.markdown("---")
+        heading("STARTING-POINT CHECK", "Five-subject diagnostic", "Answer these short questions without looking anything up. This is a starting snapshot, not a graded exam.")
+        st.caption(f"Selected level: {st.session_state.learner_year} · {st.session_state.learner_region} curriculum context")
+        if not st.session_state.diagnostic_complete:
+            with st.form("nova_five_subject_diagnostic"):
+                responses = {}
+                for subject in DIAGNOSTIC_SUBJECTS:
+                    st.markdown(f"### {subject}")
+                    for q_index, question in enumerate(DIAGNOSTIC_QUESTIONS[subject]):
+                        key = f"diag_{subject}_{q_index}"
+                        responses[(subject, q_index)] = st.radio(
+                            f"{q_index + 1}. {question['q']}",
+                            question["choices"],
+                            index=None,
+                            key=key
+                        )
+                submitted = st.form_submit_button("Submit diagnostic", use_container_width=True)
+            if submitted:
+                unanswered = [subject for subject in DIAGNOSTIC_SUBJECTS for i in range(len(DIAGNOSTIC_QUESTIONS[subject])) if responses[(subject, i)] is None]
+                if unanswered:
+                    st.error("Please answer every question before submitting.")
+                else:
+                    results = {}
+                    for subject in DIAGNOSTIC_SUBJECTS:
+                        subject_answers = []
+                        for i, question in enumerate(DIAGNOSTIC_QUESTIONS[subject]):
+                            chosen = responses[(subject, i)]
+                            subject_answers.append({
+                                "topic": question["topic"],
+                                "correct": chosen == question["answer"],
+                                "chosen": chosen,
+                                "answer": question["answer"]
+                            })
+                        score = sum(1 for item in subject_answers if item["correct"])
+                        results[subject] = {
+                            "score": score,
+                            "total": len(subject_answers),
+                            "accuracy": round(score / len(subject_answers) * 100),
+                            "topics": subject_answers
+                        }
+                    st.session_state.diagnostic_results = results
+                    st.session_state.diagnostic_complete = True
+                    record_activity()
+                    save_learner_progress()
+                    st.rerun()
+        else:
+            st.markdown('<div class="eyebrow">YOUR STARTING PROFILE</div><h2>Diagnostic results</h2>', unsafe_allow_html=True)
+            result_cols = st.columns(5)
+            for col, subject in zip(result_cols, DIAGNOSTIC_SUBJECTS):
+                result = st.session_state.diagnostic_results.get(subject, {})
+                with col:
+                    st.metric(subject, f"{result.get('score', 0)}/{result.get('total', 0)}", f"{result.get('accuracy', 0)}%")
+            for subject in DIAGNOSTIC_SUBJECTS:
+                result = st.session_state.diagnostic_results.get(subject, {})
+                topics = result.get("topics", [])
+                strengths = [item["topic"] for item in topics if item["correct"]]
+                focus = [item["topic"] for item in topics if not item["correct"]]
+                with st.expander(f"{subject} · {result.get('accuracy', 0)}% starting accuracy", expanded=True):
+                    st.write("**Topics to build on:** " + (", ".join(strengths) if strengths else "Keep practising the fundamentals in this subject."))
+                    st.write("**Suggested focus:** " + (", ".join(focus) if focus else "Try more challenging questions to confirm your level."))
+            st.info("This short starter diagnostic is an initial guide, not a formal grade or a definitive measure of ability. NOVA will make it more precise with year-level question banks and follow-up checks.")
+            if st.button("Retake diagnostic", use_container_width=False):
+                st.session_state.diagnostic_complete = False
+                st.session_state.diagnostic_results = {}
+                st.rerun()
+    else:
+        st.info("Save your year level above to unlock your diagnostic.")
+    st.markdown("---")
+    st.caption("NOVA stores your selected year, optional age range and learning results with your progress when you are signed in. Guest information stays in this browser session.")
+elif page == "Dashboard":
     st.markdown(
         f'<div class="eyebrow">YOUR LEARNING SPACE</div>'
         f'<h1>Good to have you here, {st.session_state.profile_name}.</h1>'
