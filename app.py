@@ -185,7 +185,7 @@ DIAGNOSTIC_QUESTIONS_BY_BAND = {
             {"topic":"Grammar","q":"Which sentence has a correctly punctuated introductory clause?","choices":["After the match, the team reviewed its performance.","After the match the, team reviewed its performance.","After, the match the team reviewed its performance.","After the match the team, reviewed its performance."],"answer":"After the match, the team reviewed its performance."}
         ],
         "Reasoning": [
-            {"topic":"Numerical reasoning","q":"A value increases from 80 to 100. What is the percentage increase?","choices":["20%","25%","ใช้ บาท"],"answer":"25%"},
+            {"topic":"Numerical reasoning","q":"A value increases from 80 to 100. What is the percentage increase?","choices":["20%","25%","30%","40%"],"answer":"25%"},
             {"topic":"Deductive logic","q":"No reptiles are warm-blooded. All snakes are reptiles. Which conclusion follows?","choices":["No snakes are warm-blooded","All warm-blooded animals are snakes","Some snakes are mammals","No reptiles are animals"],"answer":"No snakes are warm-blooded"},
             {"topic":"Sequences","q":"What comes next: 2, 6, 12, 20, 30, ...?","choices":["36","40","42","44"],"answer":"42"},
             {"topic":"Critical thinking","q":"A survey about school lunches is answered only by students who use the canteen. What is the main limitation?","choices":["The sample may exclude students with different views","The sample is automatically random","The results prove every student agrees","The questions must be mathematical"],"answer":"The sample may exclude students with different views"}
