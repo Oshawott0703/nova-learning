@@ -604,6 +604,7 @@ if "diagnostic_complete" not in st.session_state: st.session_state.diagnostic_co
 if "diagnostic_stage" not in st.session_state: st.session_state.diagnostic_stage = 1
 if "diagnostic_initial_results" not in st.session_state: st.session_state.diagnostic_initial_results = {}
 if "diagnostic_followups" not in st.session_state: st.session_state.diagnostic_followups = {}
+if "diagnostic_attempt" not in st.session_state: st.session_state.diagnostic_attempt = 0
 
 
 def record_activity():
@@ -694,6 +695,7 @@ def save_learner_progress():
         "diagnostic_stage": st.session_state.get("diagnostic_stage", 1),
         "diagnostic_initial_results": st.session_state.get("diagnostic_initial_results", {}),
         "diagnostic_followups": st.session_state.get("diagnostic_followups", {}),
+        "diagnostic_attempt": st.session_state.get("diagnostic_attempt", 0),
     }
     try:
         supabase.table("learner_progress").upsert({
@@ -731,6 +733,7 @@ def load_learner_progress():
             st.session_state.diagnostic_stage = saved.get("diagnostic_stage", 1)
             st.session_state.diagnostic_initial_results = saved.get("diagnostic_initial_results", {})
             st.session_state.diagnostic_followups = saved.get("diagnostic_followups", {})
+            st.session_state.diagnostic_attempt = saved.get("diagnostic_attempt", 0)
         st.session_state.progress_loaded_user = user_id
     except Exception as exc:
         st.error(f"Could not load saved progress: {exc}")
@@ -866,6 +869,13 @@ if page == "Learner Setup":
         if selected_year == "Choose your year level":
             st.error("Choose your current school year to continue.")
         else:
+            if selected_year != st.session_state.learner_year:
+                st.session_state.diagnostic_complete = False
+                st.session_state.diagnostic_stage = 1
+                st.session_state.diagnostic_results = {}
+                st.session_state.diagnostic_initial_results = {}
+                st.session_state.diagnostic_followups = {}
+                st.session_state.diagnostic_attempt += 1
             st.session_state.learner_year = selected_year
             st.session_state.learner_age_range = "" if selected_age == "Choose an age range" else selected_age
             st.session_state.learner_region = region
@@ -888,7 +898,7 @@ if page == "Learner Setup":
                     for subject in DIAGNOSTIC_SUBJECTS:
                         st.markdown(f"### {subject}")
                         for q_index, question in enumerate(DIAGNOSTIC_QUESTIONS_BY_BAND[diagnostic_band][subject]):
-                            key = f"diag_stage1_{subject}_{q_index}"
+                            key = f"diag_stage1_{st.session_state.diagnostic_attempt}_{subject}_{q_index}"
                             responses[(subject, q_index)] = st.radio(
                                 f"{q_index + 1}. {question['q']}",
                                 question["choices"],
@@ -974,7 +984,7 @@ if page == "Learner Setup":
                         followup = st.session_state.diagnostic_followups[subject]
                         st.markdown(f"### {subject} · {followup['band']}")
                         for q_index, question in enumerate(followup["questions"]):
-                            key = f"diag_stage2_{subject}_{q_index}"
+                            key = f"diag_stage2_{st.session_state.diagnostic_attempt}_{subject}_{q_index}"
                             followup_responses[(subject, q_index)] = st.radio(
                                 f"{q_index + 1}. {question['q']}",
                                 question["choices"],
@@ -1079,6 +1089,7 @@ if page == "Learner Setup":
                 st.session_state.diagnostic_results = {}
                 st.session_state.diagnostic_initial_results = {}
                 st.session_state.diagnostic_followups = {}
+                st.session_state.diagnostic_attempt += 1
                 st.rerun()
     else:
         st.info("Save your year level above to unlock your diagnostic.")
