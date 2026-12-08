@@ -106,6 +106,16 @@ def diagnostic_explanation(question):
     answer = question.get("answer", "the correct option")
     return f"The correct answer is **{answer}**. This question checks your understanding of {topic}. Review the idea, then try a related practice question."
 
+
+def diagnostic_placement_note(accuracy):
+    if accuracy >= 85:
+        return "Strong result · ready to explore more challenging work in this subject."
+    if accuracy >= 65:
+        return "Developing securely · continue with this level and extend your skills."
+    if accuracy >= 40:
+        return "Building understanding · practise the focus topics before moving ahead."
+    return "Foundation focus · revisit key concepts and build confidence step by step."
+
 DIAGNOSTIC_QUESTIONS_BY_BAND = {
     "Prep–Year 2": {
         "Mathematics": [
@@ -866,15 +876,14 @@ if page == "Learner Setup":
 
                             # Strong first-stage performance triggers a harder follow-up;
                             # low performance triggers a foundation follow-up.
-                            if score >= 3:
-                                target_index = min(band_order.index(diagnostic_band) + 1, len(band_order) - 1)
-                                if target_index == band_order.index(diagnostic_band):
-                                    target_index = max(0, target_index - 1)
-                            elif score <= 1:
-                                target_index = max(band_order.index(diagnostic_band) - 1, 0)
-                                if target_index == band_order.index(diagnostic_band):
-                                    target_index = min(len(band_order) - 1, target_index + 1)
+                            current_index = band_order.index(diagnostic_band)
+                            if score >= 3 and current_index < len(band_order) - 1:
+                                target_index = current_index + 1
+                            elif score <= 1 and current_index > 0:
+                                target_index = current_index - 1
                             else:
+                                # At the edge of the available bank, keep the result provisional
+                                # rather than sending a learner in the wrong difficulty direction.
                                 continue
 
                             target_band = band_order[target_index]
@@ -894,7 +903,7 @@ if page == "Learner Setup":
                                     "total": data["total"],
                                     "accuracy": round(data["score"] / data["total"] * 100) if data["total"] else 0,
                                     "topics": data["topics"],
-                                    "placement_note": "Your first-stage result is balanced. A follow-up was not needed for this short check."
+                                    "placement_note": diagnostic_placement_note(round(data["score"] / data["total"] * 100) if data["total"] else 0)
                                 }
                                 for subject, data in initial_results.items()
                             }
@@ -952,14 +961,7 @@ if page == "Learner Setup":
                             total_score = initial["score"] + followup_score
                             total_questions = len(combined_topics)
                             accuracy = round(total_score / total_questions * 100) if total_questions else 0
-                            if accuracy >= 85:
-                                placement_note = "Strong result · ready to explore more challenging work in this subject."
-                            elif accuracy >= 65:
-                                placement_note = "Developing securely · continue with this level and extend your skills."
-                            elif accuracy >= 40:
-                                placement_note = "Building understanding · practise the focus topics before moving ahead."
-                            else:
-                                placement_note = "Foundation focus · revisit key concepts and build confidence step by step."
+                            placement_note = diagnostic_placement_note(accuracy)
                             final_results[subject] = {
                                 "score": total_score,
                                 "total": total_questions,
