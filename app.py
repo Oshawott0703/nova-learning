@@ -100,6 +100,12 @@ def diagnostic_band_for_year(year):
             return band
     return "Years 3–5"
 
+
+def diagnostic_explanation(question):
+    topic = question.get("topic", "this topic").lower()
+    answer = question.get("answer", "the correct option")
+    return f"The correct answer is **{answer}**. This question checks your understanding of {topic}. Review the idea, then try a related practice question."
+
 DIAGNOSTIC_QUESTIONS_BY_BAND = {
     "Prep–Year 2": {
         "Mathematics": [
@@ -532,6 +538,9 @@ if "learner_age_range" not in st.session_state: st.session_state.learner_age_ran
 if "learner_region" not in st.session_state: st.session_state.learner_region = "Australia"
 if "diagnostic_results" not in st.session_state: st.session_state.diagnostic_results = {}
 if "diagnostic_complete" not in st.session_state: st.session_state.diagnostic_complete = False
+if "diagnostic_stage" not in st.session_state: st.session_state.diagnostic_stage = 1
+if "diagnostic_initial_results" not in st.session_state: st.session_state.diagnostic_initial_results = {}
+if "diagnostic_followups" not in st.session_state: st.session_state.diagnostic_followups = {}
 
 
 def record_activity():
@@ -619,6 +628,9 @@ def save_learner_progress():
         "learner_region": st.session_state.get("learner_region", "Australia"),
         "diagnostic_results": st.session_state.get("diagnostic_results", {}),
         "diagnostic_complete": st.session_state.get("diagnostic_complete", False),
+        "diagnostic_stage": st.session_state.get("diagnostic_stage", 1),
+        "diagnostic_initial_results": st.session_state.get("diagnostic_initial_results", {}),
+        "diagnostic_followups": st.session_state.get("diagnostic_followups", {}),
     }
     try:
         supabase.table("learner_progress").upsert({
@@ -653,6 +665,9 @@ def load_learner_progress():
             st.session_state.learner_region = saved.get("learner_region", "Australia")
             st.session_state.diagnostic_results = saved.get("diagnostic_results", {})
             st.session_state.diagnostic_complete = saved.get("diagnostic_complete", False)
+            st.session_state.diagnostic_stage = saved.get("diagnostic_stage", 1)
+            st.session_state.diagnostic_initial_results = saved.get("diagnostic_initial_results", {})
+            st.session_state.diagnostic_followups = saved.get("diagnostic_followups", {})
         st.session_state.progress_loaded_user = user_id
     except Exception as exc:
         st.error(f"Could not load saved progress: {exc}")
@@ -800,49 +815,168 @@ if page == "Learner Setup":
         heading("STARTING-POINT CHECK", "Five-subject diagnostic", "Answer these short questions without looking anything up. This is a starting snapshot, not a graded exam.")
         st.caption(f"Selected level: {st.session_state.learner_year} · {st.session_state.learner_region} curriculum context")
         if not st.session_state.diagnostic_complete:
-            with st.form("nova_five_subject_diagnostic"):
-                responses = {}
-                diagnostic_band = diagnostic_band_for_year(st.session_state.learner_year)
-                st.caption(f"Assessment pathway: {diagnostic_band} · 4 questions per subject · 20 questions total")
-                for subject in DIAGNOSTIC_SUBJECTS:
-                    st.markdown(f"### {subject}")
-                    for q_index, question in enumerate(DIAGNOSTIC_QUESTIONS_BY_BAND[diagnostic_band][subject]):
-                        key = f"diag_{subject}_{q_index}"
-                        responses[(subject, q_index)] = st.radio(
-                            f"{q_index + 1}. {question['q']}",
-                            question["choices"],
-                            index=None,
-                            key=key
-                        )
-                submitted = st.form_submit_button("Submit diagnostic", use_container_width=True)
-            if submitted:
-                unanswered = [subject for subject in DIAGNOSTIC_SUBJECTS for i in range(len(DIAGNOSTIC_QUESTIONS[subject])) if responses[(subject, i)] is None]
-                if unanswered:
-                    st.error("Please answer every question before submitting.")
-                else:
-                    results = {}
+            diagnostic_band = diagnostic_band_for_year(st.session_state.learner_year)
+            band_order = list(DIAGNOSTIC_LEVEL_BANDS.keys())
+
+            if st.session_state.diagnostic_stage == 1:
+                st.caption(f"Stage 1 of 2 · {diagnostic_band} pathway · 4 questions per subject")
+                with st.form("nova_five_subject_diagnostic"):
+                    responses = {}
                     for subject in DIAGNOSTIC_SUBJECTS:
-                        subject_answers = []
-                        for i, question in enumerate(DIAGNOSTIC_QUESTIONS_BY_BAND[diagnostic_band_for_year(st.session_state.learner_year)][subject]):
-                            chosen = responses[(subject, i)]
-                            subject_answers.append({
-                                "topic": question["topic"],
-                                "correct": chosen == question["answer"],
-                                "chosen": chosen,
-                                "answer": question["answer"]
-                            })
-                        score = sum(1 for item in subject_answers if item["correct"])
-                        results[subject] = {
-                            "score": score,
-                            "total": len(subject_answers),
-                            "accuracy": round(score / len(subject_answers) * 100),
-                            "topics": subject_answers
-                        }
-                    st.session_state.diagnostic_results = results
-                    st.session_state.diagnostic_complete = True
-                    record_activity()
-                    save_learner_progress()
-                    st.rerun()
+                        st.markdown(f"### {subject}")
+                        for q_index, question in enumerate(DIAGNOSTIC_QUESTIONS_BY_BAND[diagnostic_band][subject]):
+                            key = f"diag_stage1_{subject}_{q_index}"
+                            responses[(subject, q_index)] = st.radio(
+                                f"{q_index + 1}. {question['q']}",
+                                question["choices"],
+                                index=None,
+                                key=key
+                            )
+                    submitted = st.form_submit_button("Submit first stage", use_container_width=True)
+
+                if submitted:
+                    unanswered = [
+                        subject for subject in DIAGNOSTIC_SUBJECTS
+                        for i in range(len(DIAGNOSTIC_QUESTIONS_BY_BAND[diagnostic_band][subject]))
+                        if responses[(subject, i)] is None
+                    ]
+                    if unanswered:
+                        st.error("Please answer every question before submitting.")
+                    else:
+                        initial_results = {}
+                        followups = {}
+                        for subject in DIAGNOSTIC_SUBJECTS:
+                            answers = []
+                            for i, question in enumerate(DIAGNOSTIC_QUESTIONS_BY_BAND[diagnostic_band][subject]):
+                                chosen = responses[(subject, i)]
+                                answers.append({
+                                    "topic": question["topic"],
+                                    "correct": chosen == question["answer"],
+                                    "chosen": chosen,
+                                    "answer": question["answer"],
+                                    "why": diagnostic_explanation(question),
+                                    "stage": 1
+                                })
+                            score = sum(1 for item in answers if item["correct"])
+                            initial_results[subject] = {
+                                "score": score,
+                                "total": len(answers),
+                                "topics": answers
+                            }
+
+                            # Strong first-stage performance triggers a harder follow-up;
+                            # low performance triggers a foundation follow-up.
+                            if score >= 3:
+                                target_index = min(band_order.index(diagnostic_band) + 1, len(band_order) - 1)
+                                if target_index == band_order.index(diagnostic_band):
+                                    target_index = max(0, target_index - 1)
+                            elif score <= 1:
+                                target_index = max(band_order.index(diagnostic_band) - 1, 0)
+                                if target_index == band_order.index(diagnostic_band):
+                                    target_index = min(len(band_order) - 1, target_index + 1)
+                            else:
+                                continue
+
+                            target_band = band_order[target_index]
+                            followups[subject] = {
+                                "band": target_band,
+                                "questions": DIAGNOSTIC_QUESTIONS_BY_BAND[target_band][subject][:2]
+                            }
+
+                        st.session_state.diagnostic_initial_results = initial_results
+                        st.session_state.diagnostic_followups = followups
+                        if followups:
+                            st.session_state.diagnostic_stage = 2
+                        else:
+                            st.session_state.diagnostic_results = {
+                                subject: {
+                                    "score": data["score"],
+                                    "total": data["total"],
+                                    "accuracy": round(data["score"] / data["total"] * 100) if data["total"] else 0,
+                                    "topics": data["topics"],
+                                    "placement_note": "Your first-stage result is balanced. A follow-up was not needed for this short check."
+                                }
+                                for subject, data in initial_results.items()
+                            }
+                            st.session_state.diagnostic_complete = True
+                        save_learner_progress()
+                        st.rerun()
+
+            else:
+                st.caption("Stage 2 of 2 · Adaptive follow-up · NOVA selected these questions from your first-stage answers")
+                with st.form("nova_adaptive_diagnostic"):
+                    followup_responses = {}
+                    for subject in DIAGNOSTIC_SUBJECTS:
+                        if subject not in st.session_state.diagnostic_followups:
+                            continue
+                        followup = st.session_state.diagnostic_followups[subject]
+                        st.markdown(f"### {subject} · {followup['band']}")
+                        for q_index, question in enumerate(followup["questions"]):
+                            key = f"diag_stage2_{subject}_{q_index}"
+                            followup_responses[(subject, q_index)] = st.radio(
+                                f"{q_index + 1}. {question['q']}",
+                                question["choices"],
+                                index=None,
+                                key=key
+                            )
+                    followup_submitted = st.form_submit_button("Submit adaptive follow-up", use_container_width=True)
+
+                if followup_submitted:
+                    unanswered = [
+                        subject for subject, followup in st.session_state.diagnostic_followups.items()
+                        for i in range(len(followup["questions"]))
+                        if followup_responses[(subject, i)] is None
+                    ]
+                    if unanswered:
+                        st.error("Please answer every follow-up question before submitting.")
+                    else:
+                        final_results = {}
+                        for subject in DIAGNOSTIC_SUBJECTS:
+                            initial = st.session_state.diagnostic_initial_results[subject]
+                            combined_topics = list(initial["topics"])
+                            followup_score = 0
+                            followup = st.session_state.diagnostic_followups.get(subject)
+                            if followup:
+                                for i, question in enumerate(followup["questions"]):
+                                    chosen = followup_responses[(subject, i)]
+                                    correct = chosen == question["answer"]
+                                    followup_score += int(correct)
+                                    combined_topics.append({
+                                        "topic": question["topic"],
+                                        "correct": correct,
+                                        "chosen": chosen,
+                                        "answer": question["answer"],
+                                        "why": diagnostic_explanation(question),
+                                        "stage": 2
+                                    })
+                            total_score = initial["score"] + followup_score
+                            total_questions = len(combined_topics)
+                            accuracy = round(total_score / total_questions * 100) if total_questions else 0
+                            if accuracy >= 85:
+                                placement_note = "Strong result · ready to explore more challenging work in this subject."
+                            elif accuracy >= 65:
+                                placement_note = "Developing securely · continue with this level and extend your skills."
+                            elif accuracy >= 40:
+                                placement_note = "Building understanding · practise the focus topics before moving ahead."
+                            else:
+                                placement_note = "Foundation focus · revisit key concepts and build confidence step by step."
+                            final_results[subject] = {
+                                "score": total_score,
+                                "total": total_questions,
+                                "accuracy": accuracy,
+                                "initial_score": initial["score"],
+                                "followup_score": followup_score,
+                                "followup_total": len(followup["questions"]) if followup else 0,
+                                "followup_band": followup["band"] if followup else "",
+                                "topics": combined_topics,
+                                "placement_note": placement_note
+                            }
+                        st.session_state.diagnostic_results = final_results
+                        st.session_state.diagnostic_complete = True
+                        save_learner_progress()
+                        record_activity()
+                        st.rerun()
+
         else:
             st.markdown('<div class="eyebrow">YOUR STARTING PROFILE</div><h2>Diagnostic results</h2>', unsafe_allow_html=True)
             result_cols = st.columns(5)
@@ -856,8 +990,19 @@ if page == "Learner Setup":
                 strengths = [item["topic"] for item in topics if item["correct"]]
                 focus = [item["topic"] for item in topics if not item["correct"]]
                 with st.expander(f"{subject} · {result.get('accuracy', 0)}% starting accuracy", expanded=True):
+                    st.write("**Placement guidance:** " + result.get("placement_note", "Use this as a starting point, not a formal grade."))
                     st.write("**Topics to build on:** " + (", ".join(strengths) if strengths else "Keep practising the fundamentals in this subject."))
                     st.write("**Suggested focus:** " + (", ".join(focus) if focus else "Try more challenging questions to confirm your level."))
+                    if result.get("followup_total", 0):
+                        st.caption(f"Adaptive follow-up: {result['followup_score']}/{result['followup_total']} questions in {result['followup_band']}.")
+                    with st.expander("Review answers and explanations"):
+                        for item in topics:
+                            status = "Correct" if item["correct"] else "Review"
+                            st.markdown(f"**{status} · {item['topic']}**")
+                            if not item["correct"]:
+                                st.write(f"Your answer: {item['chosen']}")
+                            st.write(f"Correct answer: {item['answer']}")
+                            st.write(item.get("why", "Review this concept and try a related question."))
                     if focus:
                         st.markdown("**Recommended next steps**")
                         for topic in focus:
@@ -872,12 +1017,13 @@ if page == "Learner Setup":
                                         st.rerun()
                             else:
                                 st.caption(f"{topic} · No directly matched lesson published yet — this topic remains on your learning plan.")
-                    else:
-                        st.caption("No priority gaps found in this short check. Try a more advanced follow-up assessment to confirm your level.")
-            st.info("This short starter diagnostic is an initial guide, not a formal grade or a definitive measure of ability. NOVA will make it more precise with year-level question banks and follow-up checks.")
+            st.info("These results are a learning guide, not a formal grade or definitive measure of ability. NOVA uses your first-stage answers to select a more foundational or challenging follow-up for each subject.")
             if st.button("Retake diagnostic", use_container_width=False):
                 st.session_state.diagnostic_complete = False
+                st.session_state.diagnostic_stage = 1
                 st.session_state.diagnostic_results = {}
+                st.session_state.diagnostic_initial_results = {}
+                st.session_state.diagnostic_followups = {}
                 st.rerun()
     else:
         st.info("Save your year level above to unlock your diagnostic.")
