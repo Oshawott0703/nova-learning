@@ -127,6 +127,7 @@ if "xp" not in st.session_state: st.session_state.xp = 0
 if "activity_dates" not in st.session_state: st.session_state.activity_dates = []
 if "profile_name" not in st.session_state: st.session_state.profile_name = "Learner"
 if "exam_recorded" not in st.session_state: st.session_state.exam_recorded = False
+if "auth_screen" not in st.session_state: st.session_state.auth_screen = False
 
 def record_activity():
     today = date.today().isoformat()
@@ -251,17 +252,19 @@ def show_auth_screen():
     st.title("Welcome to NOVA")
     st.write("Create an account or sign in to save your learning progress across visits and devices.")
     if not supabase:
-        st.error("NOVA cannot connect to Supabase. Check that SUPABASE_URL and SUPABASE_KEY are saved in Streamlit → App settings → Secrets.")
+        st.error("NOVA cannot connect to the account service right now.")
         if supabase_error:
             st.caption(supabase_error)
-        st.stop()
+        st.info("You can still use NOVA as a guest. Sign-in is only needed for selected features.")
     action = st.radio("Account", ["Log in", "Create account"], horizontal=True)
     with st.form("nova_auth_form"):
         email = st.text_input("Email address")
         password = st.text_input("Password", type="password")
         submitted = st.form_submit_button("Continue", use_container_width=True)
     if submitted:
-        if not email.strip() or not password:
+        if not supabase:
+            st.error("Sign-in is temporarily unavailable. You can continue using NOVA as a guest.")
+        elif not email.strip() or not password:
             st.error("Enter your email address and password.")
         elif len(password) < 8:
             st.error("Please use a password with at least 8 characters.")
@@ -285,8 +288,12 @@ def show_auth_screen():
             except Exception as exc:
                 st.error(f"Account request failed: {exc}")
     st.caption("Your password is handled by Supabase Authentication and is never stored in NOVA's progress table.")
+    if st.button("Continue as guest", use_container_width=True):
+        st.session_state.auth_screen = False
+        st.session_state.page = "Dashboard"
+        st.rerun()
 
-if not supabase or not st.session_state.get("auth_user_id"):
+if st.session_state.auth_screen:
     show_auth_screen()
     st.stop()
 
@@ -294,18 +301,25 @@ with st.sidebar:
     st.markdown('<div style="max-width:210px;margin-bottom:10px"><img src="https://raw.githubusercontent.com/Oshawott0703/nova-learning/main/nova-logo.svg" style="width:100%;height:auto" alt="NOVA — Learn without limits"></div>', unsafe_allow_html=True)
     st.markdown("---")
     st.session_state.profile_name = st.text_input("LEARNER PROFILE", value=st.session_state.profile_name, max_chars=30)
-    st.caption(st.session_state.get("auth_email", ""))
-    if st.button("Log out", use_container_width=True):
-        try:
-            supabase.auth.sign_out()
-        except Exception:
-            pass
-        for key in ["auth_access_token", "auth_refresh_token", "auth_user_id", "auth_email", "progress_loaded_user"]:
-            st.session_state[key] = None
-        st.rerun()
+    if st.session_state.get("auth_user_id"):
+        st.caption(st.session_state.get("auth_email", "Signed in"))
+        if st.button("Log out", use_container_width=True):
+            try:
+                if supabase:
+                    supabase.auth.sign_out()
+            except Exception:
+                pass
+            for key in ["auth_access_token", "auth_refresh_token", "auth_user_id", "auth_email", "progress_loaded_user"]:
+                st.session_state[key] = None
+            st.rerun()
+    else:
+        st.caption("Guest mode · progress stays in this session")
+        if st.button("Sign in / Create account", use_container_width=True):
+            st.session_state.auth_screen = True
+            st.rerun()
     st.caption(f"⭐ {st.session_state.xp} XP · Level {learner_level(st.session_state.xp)}")
     st.markdown("---")
-    pages = ["Dashboard","Discover","Lessons & Quizzes","My Learning","AI Tutor","Exam Centre","Achievements","My Progress"]
+    pages = ["Dashboard","Discover","Lessons & Quizzes","My Learning","AI Tutor","Exam Centre","Achievements","Tournaments","My Progress"]
     selected = st.radio("WORKSPACE", pages, index=pages.index(st.session_state.page), label_visibility="visible")
     st.session_state.page = selected
     st.markdown("---")
@@ -324,6 +338,24 @@ def local_tutor_reply(prompt):
     return "I can help with a range of school topics. Try asking me to explain a concept, solve a maths example step by step, or make a short revision plan. This starter tutor uses built-in responses and does not yet connect to a live AI service."
 
 page = st.session_state.page
+protected_pages = ["AI Tutor", "Exam Centre", "Achievements", "Tournaments"]
+if page in protected_pages and not st.session_state.get("auth_user_id"):
+    st.markdown('<div class="hero"><div class="eyebrow">NOVA ACCOUNT</div><h1>Sign in to continue</h1><p class="muted">You can explore NOVA without an account. Sign in is only required for AI Tutor, Exam Centre, Achievements and Tournaments.</p></div>', unsafe_allow_html=True)
+    if page == "Tournaments":
+        st.info("Tournaments are currently in progress. Sign in to be ready when they launch.")
+    else:
+        st.write(f"**{page}** is available to signed-in learners.")
+    left, right = st.columns(2)
+    with left:
+        if st.button("Sign in / Create account", use_container_width=True):
+            st.session_state.auth_screen = True
+            st.rerun()
+    with right:
+        if st.button("Back to Dashboard", use_container_width=True):
+            st.session_state.page = "Dashboard"
+            st.rerun()
+    st.stop()
+
 if page == "Dashboard":
     st.markdown(f'<div class="hero"><div class="eyebrow">YOUR LEARNING SPACE</div><h1>Welcome back, {st.session_state.profile_name}.</h1><p class="muted">Build knowledge, practise with purpose, and make progress every day.</p></div>', unsafe_allow_html=True)
     a,b,c = st.columns(3)
@@ -345,7 +377,7 @@ elif page == "Discover":
         st.markdown(f'<div class="panel" style="margin-bottom:12px"><h3>{title}</h3><p class="muted">{desc}</p><span class="small-note">Learning pathway · Coming soon</span></div>',unsafe_allow_html=True)
 elif page == "Lessons & Quizzes":
     heading("LEARN BY DOING","Lessons & Quizzes","Build understanding with short lessons, worked examples and instant-feedback quizzes.")
-    st.markdown('<div class="small-note">Your lesson completion and quiz results are saved for this session on this device. Account-based syncing will come later.</div>',unsafe_allow_html=True)
+    st.markdown('<div class="small-note">Guest progress lasts for this app session. Sign in to sync your progress across visits and devices.</div>',unsafe_allow_html=True)
     lesson_name = st.selectbox("Choose a lesson", list(LESSONS.keys()))
     lesson = LESSONS[lesson_name]
     st.markdown(f'<div class="panel"><div class="eyebrow">{lesson["subject"]} · {lesson["level"]}</div><h2>{lesson_name}</h2><b>By the end, you should be able to:</b><ul>{"".join(f"<li>{goal}</li>" for goal in lesson["goals"])}</ul></div>',unsafe_allow_html=True)
@@ -490,6 +522,9 @@ elif page == "Achievements":
             st.success(f"🏆 **{title}** — {description}")
         else:
             st.markdown(f'<div class="panel" style="margin-bottom:10px"><b>🔒 {title}</b><div class="small-note">{description}</div></div>', unsafe_allow_html=True)
+elif page == "Tournaments":
+    heading("COMING SOON","Tournaments","Friendly learning competitions are being developed.")
+    st.info("NOVA Tournaments are in progress. This area will open when the tournament experience is ready.")
 elif page == "My Progress":
     heading("YOUR DEVELOPMENT","My Progress",f"A snapshot of {st.session_state.profile_name}'s learning activity.")
     p1,p2,p3 = st.columns(3)
@@ -513,7 +548,10 @@ elif page == "My Progress":
             st.write(f"**{item['assessment']}** · {item['score']}/{item['total']} · {item['date']}")
     else:
         st.caption("Finish an Exam Centre session to see it here.")
-    st.info("Progress, profile name, XP and streaks currently last for the active app session. Permanent accounts and cross-device syncing need a secure database connection, which will be a separate step.")
+    if st.session_state.get("auth_user_id"):
+        st.success("Your progress is linked to your NOVA account and syncs through your account.")
+    else:
+        st.info("Guest progress lasts for this app session. Sign in to save progress across visits and devices.")
 
 st.markdown("---")
 save_learner_progress()
