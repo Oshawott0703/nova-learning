@@ -115,6 +115,21 @@ DIAGNOSTIC_QUESTIONS = {
 }
 
 
+CURRICULUM_TARGET_PER_SUBJECT = 200
+YEAR_LESSON_TARGETS = {
+    "Prep": 16, "Year 1": 16, "Year 2": 16, "Year 3": 16, "Year 4": 16,
+    "Year 5": 15, "Year 6": 15, "Year 7": 15, "Year 8": 15,
+    "Year 9": 15, "Year 10": 15, "Year 11": 15, "Year 12": 15
+}
+SUBJECT_STRANDS = {
+    "Mathematics": ["Number and algebra", "Measurement and geometry", "Statistics and probability", "Mathematical reasoning"],
+    "Science": ["Biological sciences", "Chemical sciences", "Physical sciences", "Earth and space sciences", "Science inquiry"],
+    "English": ["Reading and viewing", "Writing and creating", "Speaking and listening", "Language and literacy"],
+    "Reasoning": ["Verbal reasoning", "Numerical reasoning", "Abstract and spatial reasoning", "Critical thinking"],
+    "Digital Technology": ["Digital systems", "Data and information", "Algorithms and programming", "Digital citizenship"]
+}
+
+
 LESSONS = {
     "Fractions: the essentials": {
         "subject": "Mathematics",
@@ -517,7 +532,7 @@ with st.sidebar:
             st.rerun()
     st.caption(f"⭐ {st.session_state.xp} XP · Level {learner_level(st.session_state.xp)}")
     st.markdown("---")
-    pages = ["Dashboard","Learner Setup","Discover","Lessons & Quizzes","My Learning","AI Tutor","Exam Centre","Achievements","Tournaments","My Progress"]
+    pages = ["Dashboard","Learner Setup","Curriculum","Discover","Lessons & Quizzes","My Learning","AI Tutor","Exam Centre","Achievements","Tournaments","My Progress"]
     selected = st.radio("WORKSPACE", pages, index=pages.index(st.session_state.page), label_visibility="visible")
     st.session_state.page = selected
     st.markdown("---")
@@ -723,6 +738,46 @@ elif page == "Dashboard":
             if st.button(f"Open {name}", key=f"dashboard_{target}"):
                 st.session_state.page = target
                 st.rerun()
+elif page == "Curriculum":
+    heading("NOVA CURRICULUM", "The learning roadmap", "A structured pathway from Prep to Year 12 across five subject areas.")
+    available_by_subject = {subject: sum(1 for lesson in LESSONS.values() if lesson.get("subject") == subject) for subject in DIAGNOSTIC_SUBJECTS}
+    total_available = sum(available_by_subject.values())
+    total_target = CURRICULUM_TARGET_PER_SUBJECT * len(DIAGNOSTIC_SUBJECTS)
+    overview = st.columns(3)
+    overview[0].metric("Subjects", len(DIAGNOSTIC_SUBJECTS))
+    overview[1].metric("Year levels", len(YEAR_LEVELS))
+    overview[2].metric("Long-term target", f"{total_target:,} lessons")
+    st.markdown("---")
+    st.markdown('<div class="eyebrow">SUBJECT PATHWAYS</div><h2>Five connected learning journeys</h2>', unsafe_allow_html=True)
+    for subject in DIAGNOSTIC_SUBJECTS:
+        count = available_by_subject[subject]
+        progress = min(100, round(count / CURRICULUM_TARGET_PER_SUBJECT * 100))
+        with st.container(border=True):
+            top = st.columns([2, 1])
+            with top[0]:
+                st.subheader(subject)
+                st.caption(" · ".join(SUBJECT_STRANDS[subject]))
+            with top[1]:
+                st.metric("Available now", f"{count} / {CURRICULUM_TARGET_PER_SUBJECT}")
+            st.progress(progress, text=f"{progress}% of the 200-lesson target currently published")
+            st.caption("The remaining lessons are planned curriculum capacity, not published content yet.")
+    st.markdown("---")
+    st.markdown('<div class="eyebrow">YEAR-LEVEL FRAMEWORK</div><h2>Prep to Year 12</h2>', unsafe_allow_html=True)
+    chosen_subject = st.selectbox("Explore subject structure", DIAGNOSTIC_SUBJECTS, key="curriculum_subject")
+    chosen_year = st.selectbox("Choose a year level", YEAR_LEVELS, key="curriculum_year")
+    st.markdown(f"**{chosen_year} · {chosen_subject}**")
+    st.write("Core strands in this pathway:")
+    for strand in SUBJECT_STRANDS[chosen_subject]:
+        st.markdown(f"- {strand}")
+    st.caption(f"Planning allocation: approximately {YEAR_LESSON_TARGETS[chosen_year]} lessons for this year level. Actual lesson availability will grow in reviewed batches.")
+    st.markdown("---")
+    if st.session_state.learner_year:
+        st.info(f"Your selected level is {st.session_state.learner_year}. The curriculum roadmap is designed to help build an appropriate pathway as more year-specific lessons are published.")
+    else:
+        st.info("Set your school year in Learner Setup to establish your starting point.")
+    if st.button("Open Learner Setup", key="curriculum_setup"):
+        st.session_state.page = "Learner Setup"
+        st.rerun()
 elif page == "Discover":
     heading("EXPLORE","Discover","Choose a subject, explore what is available and build your next skill.")
     subject_catalog = [
