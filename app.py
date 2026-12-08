@@ -333,34 +333,6 @@ DIAGNOSTIC_QUESTIONS_BY_BAND = {
 }
 
 
-    "Mathematics": [
-        {"topic": "Number", "q": "What is 8 × 7?", "choices": ["48", "54", "56", "64"], "answer": "56"},
-        {"topic": "Fractions", "q": "Which fraction is equal to one half?", "choices": ["1/3", "2/4", "2/5", "3/4"], "answer": "2/4"},
-        {"topic": "Patterns and algebra", "q": "If n + 5 = 12, what is n?", "choices": ["5", "6", "7", "8"], "answer": "7"}
-    ],
-    "Science": [
-        {"topic": "Biology", "q": "Which part of a plant mainly absorbs water from the soil?", "choices": ["Flower", "Roots", "Leaves", "Fruit"], "answer": "Roots"},
-        {"topic": "Physical science", "q": "What force pulls objects towards Earth?", "choices": ["Friction", "Magnetism", "Gravity", "Electricity"], "answer": "Gravity"},
-        {"topic": "Scientific investigation", "q": "In a fair test, why should other conditions be kept the same?", "choices": ["To make the test longer", "To isolate the effect of the changed variable", "To guarantee a preferred result", "To avoid recording results"], "answer": "To isolate the effect of the changed variable"}
-    ],
-    "English": [
-        {"topic": "Reading comprehension", "q": "A character quietly closes the door and checks the empty hallway. What might this suggest?", "choices": ["They want to avoid being noticed", "They are leading a parade", "They are teaching a class", "They are outdoors"], "answer": "They want to avoid being noticed"},
-        {"topic": "Grammar", "q": "Which sentence uses the correct subject–verb agreement?", "choices": ["The students walks home.", "The student walk home.", "The students walk home.", "The students walking home."], "answer": "The students walk home."},
-        {"topic": "Writing", "q": "What is the main purpose of a topic sentence?", "choices": ["Introduce the paragraph's main idea", "List every reference", "Replace the conclusion", "Add an unrelated detail"], "answer": "Introduce the paragraph's main idea"}
-    ],
-    "Reasoning": [
-        {"topic": "Patterns", "q": "What number comes next: 3, 6, 9, 12, ...?", "choices": ["13", "14", "15", "18"], "answer": "15"},
-        {"topic": "Logic", "q": "All wugs are mammals. Which statement must be true?", "choices": ["All mammals are wugs", "Every wug is a mammal", "No wugs are mammals", "All wugs can fly"], "answer": "Every wug is a mammal"},
-        {"topic": "Problem solving", "q": "A plan has 4 steps. Each step takes 5 minutes. How long will the plan take?", "choices": ["9 minutes", "15 minutes", "20 minutes", "25 minutes"], "answer": "20 minutes"}
-    ],
-    "Digital Technology": [
-        {"topic": "Digital systems", "q": "Which component is commonly used to store files when a computer is turned off?", "choices": ["Monitor", "Storage drive", "Keyboard", "Speaker"], "answer": "Storage drive"},
-        {"topic": "Computational thinking", "q": "What is an algorithm?", "choices": ["A type of screen", "A step-by-step set of instructions", "A computer brand", "A password only"], "answer": "A step-by-step set of instructions"},
-        {"topic": "Digital safety", "q": "Which is the safest response to an unexpected message asking for your password?", "choices": ["Send it quickly", "Share it with friends", "Do not share it and check with a trusted adult or official support", "Post it publicly"], "answer": "Do not share it and check with a trusted adult or official support"}
-    ]
-}
-
-
 CURRICULUM_TARGET_PER_SUBJECT = 200
 YEAR_LESSON_TARGETS = {
     "Prep": 16, "Year 1": 16, "Year 2": 16, "Year 3": 16, "Year 4": 16,
