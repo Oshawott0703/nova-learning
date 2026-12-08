@@ -3,7 +3,7 @@ from supabase import create_client
 import random
 from datetime import date, timedelta
 
-st.set_page_config(page_title="NOVA | Learn without limits", page_icon="✦", layout="wide")
+st.set_page_config(page_title="NOVA | Learn without limits", page_icon="nova-icon.svg", layout="wide")
 
 st.markdown("""
 <style>
@@ -247,7 +247,7 @@ if supabase and st.session_state.auth_user_id:
     save_learner_progress()
 
 def show_auth_screen():
-    st.markdown('<div class="brand">N<span>✦</span>VA</div><div class="eyebrow">LEARN WITHOUT LIMITS</div>', unsafe_allow_html=True)
+    st.markdown('<div style="max-width:260px;margin-bottom:8px"><img src="https://raw.githubusercontent.com/Oshawott0703/nova-learning/main/nova-logo.svg" style="width:100%;height:auto" alt="NOVA — Learn without limits"></div>', unsafe_allow_html=True)
     st.title("Welcome to NOVA")
     st.write("Create an account or sign in to save your learning progress across visits and devices.")
     if not supabase:
@@ -291,7 +291,7 @@ if not supabase or not st.session_state.get("auth_user_id"):
     st.stop()
 
 with st.sidebar:
-    st.markdown('<div class="brand">N<span>✦</span>VA</div><div class="small-note">LEARN WITHOUT LIMITS</div>', unsafe_allow_html=True)
+    st.markdown('<div style="max-width:210px;margin-bottom:10px"><img src="https://raw.githubusercontent.com/Oshawott0703/nova-learning/main/nova-logo.svg" style="width:100%;height:auto" alt="NOVA — Learn without limits"></div>', unsafe_allow_html=True)
     st.markdown("---")
     st.session_state.profile_name = st.text_input("LEARNER PROFILE", value=st.session_state.profile_name, max_chars=30)
     st.caption(st.session_state.get("auth_email", ""))
