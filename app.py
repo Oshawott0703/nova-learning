@@ -966,6 +966,7 @@ if page == "Learner Setup":
                                     "total": data["total"],
                                     "accuracy": round(data["score"] / data["total"] * 100) if data["total"] else 0,
                                     "topics": data["topics"],
+                                    "recommended_band": diagnostic_band,
                                     "placement_note": diagnostic_placement_note(round(data["score"] / data["total"] * 100) if data["total"] else 0)
                                 }
                                 for subject, data in initial_results.items()
@@ -1025,6 +1026,14 @@ if page == "Learner Setup":
                             total_questions = len(combined_topics)
                             accuracy = round(total_score / total_questions * 100) if total_questions else 0
                             placement_note = diagnostic_placement_note(accuracy)
+                            recommended_band = diagnostic_band
+                            if followup:
+                                current_band_index = band_order.index(diagnostic_band)
+                                followup_band_index = band_order.index(followup["band"])
+                                if followup_band_index > current_band_index and followup_score == len(followup["questions"]):
+                                    recommended_band = followup["band"]
+                                elif followup_band_index < current_band_index and followup_score == 0:
+                                    recommended_band = followup["band"]
                             final_results[subject] = {
                                 "score": total_score,
                                 "total": total_questions,
@@ -1033,6 +1042,7 @@ if page == "Learner Setup":
                                 "followup_score": followup_score,
                                 "followup_total": len(followup["questions"]) if followup else 0,
                                 "followup_band": followup["band"] if followup else "",
+                                "recommended_band": recommended_band,
                                 "topics": combined_topics,
                                 "placement_note": placement_note
                             }
@@ -1055,6 +1065,7 @@ if page == "Learner Setup":
                 strengths = [item["topic"] for item in topics if item["correct"]]
                 focus = [item["topic"] for item in topics if not item["correct"]]
                 with st.expander(f"{subject} · {result.get('accuracy', 0)}% starting accuracy", expanded=True):
+                    st.write("**Recommended learning band:** " + result.get("recommended_band", diagnostic_band_for_year(st.session_state.learner_year)))
                     st.write("**Placement guidance:** " + result.get("placement_note", "Use this as a starting point, not a formal grade."))
                     st.write("**Topics to build on:** " + (", ".join(strengths) if strengths else "Keep practising the fundamentals in this subject."))
                     st.write("**Suggested focus:** " + (", ".join(focus) if focus else "Try more challenging questions to confirm your level."))
