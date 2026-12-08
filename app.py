@@ -785,11 +785,12 @@ elif page == "Discover":
         ("02", "Science", "Biology, chemistry, physics and scientific thinking", "Understand how the world works through core scientific concepts."),
         ("03", "English", "Reading, writing, vocabulary and comprehension", "Strengthen communication, paragraph structure and reading skills."),
         ("04", "Reasoning", "Critical, verbal, numerical and abstract reasoning", "Develop the thinking skills used in complex problems and assessments."),
+        ("05", "Digital Technology", "Digital systems, data, algorithms and programming", "Build practical digital literacy, computational thinking and responsible technology skills."),
     ]
     available_subjects = {lesson["subject"] for lesson in LESSONS.values()}
     st.markdown(
         '<div style="display:flex;gap:24px;flex-wrap:wrap;padding:1rem 0 1.4rem;border-bottom:1px solid var(--nova-line);margin-bottom:1.5rem">'
-        '<div><div class="eyebrow">SUBJECTS</div><div class="metric">04</div></div>'
+        '<div><div class="eyebrow">SUBJECTS</div><div class="metric">05</div></div>'
         '<div><div class="eyebrow">LESSONS AVAILABLE</div><div class="metric">' + str(len(LESSONS)) + '</div></div>'
         '<div style="align-self:center;max-width:360px"><p class="muted" style="margin:0">Start with a subject that interests you. New lessons and pathways will be added over time.</p></div>'
         '</div>',
@@ -805,7 +806,7 @@ elif page == "Discover":
             st.markdown(
                 f'<div class="panel" style="margin-bottom:1rem;min-height:190px">'
                 f'<div style="display:flex;justify-content:space-between;align-items:center;gap:12px">'
-                f'<span class="eyebrow">{number} / 04</span>'
+                f'<span class="eyebrow">{number} / 05</span>'
                 f'<span style="font-size:.65rem;font-weight:700;letter-spacing:.1em;color:{status_color}">{status}</span>'
                 f'</div>'
                 f'<h2 style="margin-top:1.15rem">{title}</h2>'
@@ -834,7 +835,11 @@ elif page == "Lessons & Quizzes":
         unsafe_allow_html=True
     )
 
-    lesson_names = list(LESSONS.keys())
+    subject_filter = st.selectbox("FILTER BY SUBJECT", ["All subjects"] + DIAGNOSTIC_SUBJECTS, key="lesson_subject_filter")
+    lesson_names = [name for name, item in LESSONS.items() if subject_filter == "All subjects" or item.get("subject") == subject_filter]
+    if not lesson_names:
+        st.info("There are no published lessons in this subject yet. The curriculum pathway is planned and content will be added in reviewed batches.")
+        st.stop()
     lesson_name = st.selectbox("SELECT A LESSON", lesson_names, label_visibility="visible")
     lesson = LESSONS[lesson_name]
     lesson_index = lesson_names.index(lesson_name)
