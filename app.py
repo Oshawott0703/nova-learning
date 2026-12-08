@@ -130,6 +130,31 @@ SUBJECT_STRANDS = {
 }
 
 
+def find_lessons_for_topic(subject, topic):
+    """Return published lessons that directly match a diagnostic focus area."""
+    topic_keywords = {
+        "Fractions": ["fraction"],
+        "Patterns and algebra": ["algebra"],
+        "Biology": ["photosynthesis", "cells"],
+        "Physical science": ["forces and motion"],
+        "Reading comprehension": ["reading comprehension"],
+        "Writing": ["strong paragraphs", "persuasive writing"],
+    }
+    keywords = topic_keywords.get(topic, [])
+    matches = []
+    for lesson_name, lesson in LESSONS.items():
+        if lesson.get("subject") != subject:
+            continue
+        searchable = " ".join([
+            lesson_name,
+            " ".join(lesson.get("goals", [])),
+            " ".join(text for _, text in lesson.get("sections", []))
+        ]).lower()
+        if any(keyword in searchable for keyword in keywords):
+            matches.append(lesson_name)
+    return matches[:2]
+
+
 LESSONS = {
     "Fractions: the essentials": {
         "subject": "Mathematics",
@@ -654,6 +679,22 @@ if page == "Learner Setup":
                 with st.expander(f"{subject} · {result.get('accuracy', 0)}% starting accuracy", expanded=True):
                     st.write("**Topics to build on:** " + (", ".join(strengths) if strengths else "Keep practising the fundamentals in this subject."))
                     st.write("**Suggested focus:** " + (", ".join(focus) if focus else "Try more challenging questions to confirm your level."))
+                    if focus:
+                        st.markdown("**Recommended next steps**")
+                        for topic in focus:
+                            recommendations = find_lessons_for_topic(subject, topic)
+                            if recommendations:
+                                for lesson_title in recommendations:
+                                    st.caption(f"{topic} · Published lesson")
+                                    if st.button(f"Start: {lesson_title}", key=f"diag_recommend_{subject}_{topic}_{lesson_title}", use_container_width=True):
+                                        st.session_state.lesson_subject_filter = subject
+                                        st.session_state.selected_lesson = lesson_title
+                                        st.session_state.page = "Lessons & Quizzes"
+                                        st.rerun()
+                            else:
+                                st.caption(f"{topic} · No directly matched lesson published yet — this topic remains on your learning plan.")
+                    else:
+                        st.caption("No priority gaps found in this short check. Try a more advanced follow-up assessment to confirm your level.")
             st.info("This short starter diagnostic is an initial guide, not a formal grade or a definitive measure of ability. NOVA will make it more precise with year-level question banks and follow-up checks.")
             if st.button("Retake diagnostic", use_container_width=False):
                 st.session_state.diagnostic_complete = False
@@ -840,7 +881,9 @@ elif page == "Lessons & Quizzes":
     if not lesson_names:
         st.info("There are no published lessons in this subject yet. The curriculum pathway is planned and content will be added in reviewed batches.")
         st.stop()
-    lesson_name = st.selectbox("SELECT A LESSON", lesson_names, label_visibility="visible")
+    preferred_lesson = st.session_state.get("selected_lesson")
+    preferred_index = lesson_names.index(preferred_lesson) if preferred_lesson in lesson_names else 0
+    lesson_name = st.selectbox("SELECT A LESSON", lesson_names, index=preferred_index, key="selected_lesson", label_visibility="visible")
     lesson = LESSONS[lesson_name]
     lesson_index = lesson_names.index(lesson_name)
     completed = lesson_name in st.session_state.completed_lessons
