@@ -436,7 +436,8 @@ if page == "Dashboard":
                 f'<h3>{name}</h3><p class="muted">{description}</p></div>',
                 unsafe_allow_html=True
             )
-            if st.button(f"Open {name}", key=f"dashboard_{target}"):                st.session_state.page = target
+            if st.button(f"Open {name}", key=f"dashboard_{target}"):
+                st.session_state.page = target
                 st.rerun()
 elif page == "Discover":
     heading("EXPLORE","Discover","Choose a subject, explore what is available and build your next skill.")
