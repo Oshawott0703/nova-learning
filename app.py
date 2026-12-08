@@ -1,4 +1,5 @@
 import streamlit as st
+from supabase import create_client
 import random
 from datetime import date, timedelta
 
@@ -145,10 +146,163 @@ def current_streak():
 def learner_level(xp):
     return (xp // 100) + 1
 
+
+# --- Supabase account and permanent progress connection ---
+SUPABASE_URL = st.secrets.get("SUPABASE_URL", "")
+SUPABASE_KEY = st.secrets.get("SUPABASE_KEY", "")
+supabase = None
+supabase_error = None
+
+try:
+    if SUPABASE_URL and SUPABASE_KEY:
+        supabase = create_client(SUPABASE_URL, SUPABASE_KEY)
+except Exception as exc:
+    supabase_error = str(exc)
+
+if "auth_access_token" not in st.session_state: st.session_state.auth_access_token = None
+if "auth_refresh_token" not in st.session_state: st.session_state.auth_refresh_token = None
+if "auth_user_id" not in st.session_state: st.session_state.auth_user_id = None
+if "auth_email" not in st.session_state: st.session_state.auth_email = None
+if "progress_loaded_user" not in st.session_state: st.session_state.progress_loaded_user = None
+
+def set_auth_session(auth_response):
+    session = getattr(auth_response, "session", None)
+    user = getattr(auth_response, "user", None)
+    if session and user:
+        st.session_state.auth_access_token = session.access_token
+        st.session_state.auth_refresh_token = session.refresh_token
+        st.session_state.auth_user_id = user.id
+        st.session_state.auth_email = user.email
+        return True
+    return False
+
+# Restore the signed-in Supabase session for this Streamlit browser session.
+if supabase and st.session_state.auth_access_token and st.session_state.auth_refresh_token:
+    try:
+        restored = supabase.auth.set_session(
+            st.session_state.auth_access_token,
+            st.session_state.auth_refresh_token
+        )
+        restored_session = getattr(restored, "session", None)
+        restored_user = getattr(restored, "user", None)
+        if restored_session:
+            st.session_state.auth_access_token = restored_session.access_token
+            st.session_state.auth_refresh_token = restored_session.refresh_token
+        if restored_user:
+            st.session_state.auth_user_id = restored_user.id
+            st.session_state.auth_email = restored_user.email
+    except Exception:
+        st.session_state.auth_access_token = None
+        st.session_state.auth_refresh_token = None
+        st.session_state.auth_user_id = None
+        st.session_state.auth_email = None
+        st.session_state.progress_loaded_user = None
+
+def save_learner_progress():
+    if not supabase or not st.session_state.get("auth_user_id"):
+        return
+    progress = {
+        "completed_lessons": st.session_state.get("completed_lessons", []),
+        "lesson_quiz_results": st.session_state.get("lesson_quiz_results", {}),
+        "quiz_history": st.session_state.get("quiz_history", []),
+        "exam_history": st.session_state.get("exam_history", []),
+        "xp": st.session_state.get("xp", 0),
+        "activity_dates": st.session_state.get("activity_dates", []),
+    }
+    try:
+        supabase.table("learner_progress").upsert({
+            "user_id": st.session_state.auth_user_id,
+            "profile_name": st.session_state.get("profile_name", "Learner"),
+            "progress": progress,
+            "updated_at": date.today().isoformat()
+        }, on_conflict="user_id").execute()
+    except Exception as exc:
+        st.warning(f"Progress could not be saved right now. Your current session is still available. Details: {exc}")
+
+def load_learner_progress():
+    user_id = st.session_state.get("auth_user_id")
+    if not supabase or not user_id or st.session_state.progress_loaded_user == user_id:
+        return
+    try:
+        result = supabase.table("learner_progress").select(
+            "profile_name,progress"
+        ).eq("user_id", user_id).maybe_single().execute()
+        row = result.data
+        if row:
+            saved = row.get("progress") or {}
+            st.session_state.profile_name = row.get("profile_name") or st.session_state.profile_name
+            st.session_state.completed_lessons = saved.get("completed_lessons", [])
+            st.session_state.lesson_quiz_results = saved.get("lesson_quiz_results", {})
+            st.session_state.quiz_history = saved.get("quiz_history", [])
+            st.session_state.exam_history = saved.get("exam_history", [])
+            st.session_state.xp = saved.get("xp", 0)
+            st.session_state.activity_dates = saved.get("activity_dates", [])
+        st.session_state.progress_loaded_user = user_id
+    except Exception as exc:
+        st.error(f"Could not load saved progress: {exc}")
+
+if supabase and st.session_state.auth_user_id:
+    load_learner_progress()
+    # Save the latest state on each rerun, including changes made just before a rerun.
+    save_learner_progress()
+
+def show_auth_screen():
+    st.markdown('<div class="brand">N<span>✦</span>VA</div><div class="eyebrow">LEARN WITHOUT LIMITS</div>', unsafe_allow_html=True)
+    st.title("Welcome to NOVA")
+    st.write("Create an account or sign in to save your learning progress across visits and devices.")
+    if not supabase:
+        st.error("NOVA cannot connect to Supabase. Check that SUPABASE_URL and SUPABASE_KEY are saved in Streamlit → App settings → Secrets.")
+        if supabase_error:
+            st.caption(supabase_error)
+        st.stop()
+    action = st.radio("Account", ["Log in", "Create account"], horizontal=True)
+    with st.form("nova_auth_form"):
+        email = st.text_input("Email address")
+        password = st.text_input("Password", type="password")
+        submitted = st.form_submit_button("Continue", use_container_width=True)
+    if submitted:
+        if not email.strip() or not password:
+            st.error("Enter your email address and password.")
+        elif len(password) < 8:
+            st.error("Please use a password with at least 8 characters.")
+        else:
+            try:
+                if action == "Create account":
+                    response = supabase.auth.sign_up({"email": email.strip(), "password": password})
+                    if set_auth_session(response):
+                        st.session_state.progress_loaded_user = None
+                        st.success("Account created. You're signed in!")
+                        st.rerun()
+                    else:
+                        st.success("Account created. Check your email for a confirmation link, then return here and log in.")
+                else:
+                    response = supabase.auth.sign_in_with_password({"email": email.strip(), "password": password})
+                    if set_auth_session(response):
+                        st.session_state.progress_loaded_user = None
+                        st.rerun()
+                    else:
+                        st.error("Login could not be completed. Please try again.")
+            except Exception as exc:
+                st.error(f"Account request failed: {exc}")
+    st.caption("Your password is handled by Supabase Authentication and is never stored in NOVA's progress table.")
+
+if not supabase or not st.session_state.get("auth_user_id"):
+    show_auth_screen()
+    st.stop()
+
 with st.sidebar:
     st.markdown('<div class="brand">N<span>✦</span>VA</div><div class="small-note">LEARN WITHOUT LIMITS</div>', unsafe_allow_html=True)
     st.markdown("---")
     st.session_state.profile_name = st.text_input("LEARNER PROFILE", value=st.session_state.profile_name, max_chars=30)
+    st.caption(st.session_state.get("auth_email", ""))
+    if st.button("Log out", use_container_width=True):
+        try:
+            supabase.auth.sign_out()
+        except Exception:
+            pass
+        for key in ["auth_access_token", "auth_refresh_token", "auth_user_id", "auth_email", "progress_loaded_user"]:
+            st.session_state[key] = None
+        st.rerun()
     st.caption(f"⭐ {st.session_state.xp} XP · Level {learner_level(st.session_state.xp)}")
     st.markdown("---")
     pages = ["Dashboard","Discover","Lessons & Quizzes","My Learning","AI Tutor","Exam Centre","Achievements","My Progress"]
@@ -362,4 +516,5 @@ elif page == "My Progress":
     st.info("Progress, profile name, XP and streaks currently last for the active app session. Permanent accounts and cross-device syncing need a secure database connection, which will be a separate step.")
 
 st.markdown("---")
+save_learner_progress()
 st.markdown('<div class="small-note">NOVA · Learn without limits · Built for curious minds</div>',unsafe_allow_html=True)
