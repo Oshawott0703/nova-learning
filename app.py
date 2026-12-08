@@ -670,6 +670,16 @@ elif page == "Dashboard":
             )
     st.write("")
     st.markdown('<div class="eyebrow">YOUR NEXT STEP</div>', unsafe_allow_html=True)
+    setup_label = f"{st.session_state.learner_year} profile" if st.session_state.learner_year else "Personalise your learning"
+    setup_description = "Your five-subject starting profile is ready." if st.session_state.diagnostic_complete else "Set your year level and find your starting point across all five subjects."
+    st.markdown(
+        f'<div class="panel" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:1.2rem">'
+        f'<div><div class="eyebrow">LEARNER SETUP · {setup_label.upper()}</div><div style="font-weight:650;margin:.3rem 0">{setup_description}</div></div></div>',
+        unsafe_allow_html=True
+    )
+    if st.button("Open learner setup", key="dashboard_learner_setup"):
+        st.session_state.page = "Learner Setup"
+        st.rerun()
     left, right = st.columns([1.25, 1], gap="large")
     with left:
         st.markdown(
