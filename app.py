@@ -84,9 +84,186 @@ DIAGNOSTIC_SUBJECTS = ["Mathematics", "Science", "English", "Reasoning", "Digita
 YEAR_LEVELS = ["Prep"] + [f"Year {year}" for year in range(1, 13)]
 AGE_RANGES = ["Under 6", "6–7", "8–9", "10–11", "12–13", "14–15", "16–17", "18 or older", "Prefer not to say"]
 
-# Original starter questions. These establish a baseline; future question banks will be
-# calibrated to the learner's selected year level and curriculum.
-DIAGNOSTIC_QUESTIONS = {
+# Year-banded diagnostic bank. Each learner receives questions matched to their
+# selected school stage rather than the same foundation questions.
+DIAGNOSTIC_LEVEL_BANDS = {
+    "Prep–Year 2": ["Prep", "Year 1", "Year 2"],
+    "Years 3–5": ["Year 3", "Year 4", "Year 5"],
+    "Years 6–8": ["Year 6", "Year 7", "Year 8"],
+    "Years 9–10": ["Year 9", "Year 10"],
+    "Years 11–12": ["Year 11", "Year 12"]
+}
+
+def diagnostic_band_for_year(year):
+    for band, levels in DIAGNOSTIC_LEVEL_BANDS.items():
+        if year in levels:
+            return band
+    return "Years 3–5"
+
+DIAGNOSTIC_QUESTIONS_BY_BAND = {
+    "Prep–Year 2": {
+        "Mathematics": [
+            {"topic":"Number","q":"There are 14 birds. 6 fly away and 3 more arrive. How many birds are there now?","choices":["9","11","17","23"],"answer":"11"},
+            {"topic":"Place value","q":"Which number has 4 tens and 7 ones?","choices":["407","74","47","4.7"],"answer":"47"},
+            {"topic":"Addition and subtraction","q":"A box holds 20 pencils. 8 are taken out. How many remain?","choices":["10","12","18","28"],"answer":"12"},
+            {"topic":"Measurement","q":"Which unit is most suitable for measuring the length of a classroom?","choices":["Centimetres","Metres","Litres","Kilograms"],"answer":"Metres"}
+        ],
+        "Science": [
+            {"topic":"Living things","q":"Which feature do all living things need to do at some point in their life cycle?","choices":["Make their own light","Grow and change","Have leaves","Live on land"],"answer":"Grow and change"},
+            {"topic":"Materials","q":"Which material is most suitable for a clear window?","choices":["Cardboard","Cotton","Glass","Wood"],"answer":"Glass"},
+            {"topic":"Earth and space","q":"What causes day and night on Earth?","choices":["Earth spinning on its axis","The Moon changing shape","The Sun orbiting Earth each day","Clouds covering the sky"],"answer":"Earth spinning on its axis"},
+            {"topic":"Scientific investigation","q":"A student tests which paper towel absorbs most water. What should stay the same for a fair comparison?","choices":["The brand being tested","The amount of water used","The result","The towel's absorbency"],"answer":"The amount of water used"}
+        ],
+        "English": [
+            {"topic":"Reading","q":"A story says, 'Luca zipped his coat and watched the snow fall.' Which season is most likely?","choices":["Summer","Winter","Spring","Autumn"],"answer":"Winter"},
+            {"topic":"Grammar","q":"Choose the sentence with correct punctuation.","choices":["Where are you going.","Where are you going?","Where are you going!","Where are you going,"],"answer":"Where are you going?"},
+            {"topic":"Vocabulary","q":"Which word is closest in meaning to 'enormous'?","choices":["Tiny","Huge","Quiet","Careful"],"answer":"Huge"},
+            {"topic":"Writing","q":"Which detail would best support the sentence 'The garden was full of life'?","choices":["A bird nested in the tree and bees visited the flowers","The gate was painted blue","The path was made of stone","The fence was built last year"],"answer":"A bird nested in the tree and bees visited the flowers"}
+        ],
+        "Reasoning": [
+            {"topic":"Patterns","q":"What comes next: 2, 4, 6, 8, ...?","choices":["9","10","11","12"],"answer":"10"},
+            {"topic":"Classification","q":"Which item does not belong with the others?","choices":["Apple","Pear","Carrot","Peach"],"answer":"Carrot"},
+            {"topic":"Spatial reasoning","q":"A shape has 3 straight sides and 3 corners. What is it?","choices":["Circle","Square","Triangle","Rectangle"],"answer":"Triangle"},
+            {"topic":"Logical thinking","q":"All the red blocks are in a bag. This block is red. What must be true?","choices":["It is in the bag","It is blue","It is bigger than the bag","It is made of metal"],"answer":"It is in the bag"}
+        ],
+        "Digital Technology": [
+            {"topic":"Digital systems","q":"Which device is mainly used to move a pointer and select items on a computer?","choices":["Mouse","Speaker","Printer","Microphone"],"answer":"Mouse"},
+            {"topic":"Algorithms","q":"A robot must move forward three spaces. What makes the clearest instruction?","choices":["Move a bit","Move forward 3 spaces","Go somewhere","Finish now"],"answer":"Move forward 3 spaces"},
+            {"topic":"Data","q":"Which is the best way to show how many students chose each favourite fruit?","choices":["A picture or bar graph","A random story","A password list","A blank page"],"answer":"A picture or bar graph"},
+            {"topic":"Digital safety","q":"A stranger online asks for your home address. What should you do?","choices":["Send it","Post it publicly","Do not share it and tell a trusted adult","Guess an address"],"answer":"Do not share it and tell a trusted adult"}
+        ]
+    },
+    "Years 3–5": {
+        "Mathematics": [
+            {"topic":"Fractions","q":"A ribbon is 3/4 m long. Mia uses 1/3 of the ribbon. How much does she use?","choices":["1/4 m","2/4 m","1/3 m","3/7 m"],"answer":"1/4 m"},
+            {"topic":"Multiplication and division","q":"A school orders 18 boxes with 24 pencils in each. How many pencils arrive?","choices":["342","412","432","442"],"answer":"432"},
+            {"topic":"Decimals","q":"Which decimal is greatest?","choices":["0.608","0.68","0.618","0.6081"],"answer":"0.68"},
+            {"topic":"Measurement","q":"A rectangle is 9 cm long and 4 cm wide. What is its perimeter?","choices":["13 cm","26 cm","36 cm","72 cm"],"answer":"26 cm"}
+        ],
+        "Science": [
+            {"topic":"Ecosystems","q":"In a food chain, grass → rabbit → fox, what role does the rabbit have?","choices":["Producer","Primary consumer","Decomposer","Non-living factor"],"answer":"Primary consumer"},
+            {"topic":"States of matter","q":"A puddle disappears on a warm day. Which process has occurred?","choices":["Freezing","Condensation","Evaporation","Melting"],"answer":"Evaporation"},
+            {"topic":"Forces","q":"A moving toy car slows down on carpet. Which force is mainly responsible?","choices":["Friction","Magnetism","Gravity disappearing","Light"],"answer":"Friction"},
+            {"topic":"Scientific investigation","q":"A student changes the amount of sunlight given to plants and measures growth. What is the dependent variable?","choices":["Amount of sunlight","Plant growth","Type of ruler","Length of the experiment only"],"answer":"Plant growth"}
+        ],
+        "English": [
+            {"topic":"Inference","q":"'Amir glanced at the dark clouds and hurried to bring the washing inside.' What can you infer?","choices":["He expects rain","He is going swimming","It is midnight","The washing is already dry"],"answer":"He expects rain"},
+            {"topic":"Grammar","q":"Which sentence uses an apostrophe correctly to show that the bag belongs to one girl?","choices":["The girls bag is red.","The girl's bag is red.","The girls' bag is red.","The girl,s bag is red."],"answer":"The girl's bag is red."},
+            {"topic":"Text structure","q":"Which feature is most likely to help a reader find information quickly in a non-fiction book?","choices":["A contents page","A surprise ending","Dialogue only","A character's diary"],"answer":"A contents page"},
+            {"topic":"Writing","q":"Which sentence best combines the ideas without repeating information?","choices":["The storm was loud. The storm was strong.","The powerful storm rattled the windows.","There was a storm and it stormed.","The storm was a storm outside."],"answer":"The powerful storm rattled the windows."}
+        ],
+        "Reasoning": [
+            {"topic":"Number patterns","q":"Find the next number: 5, 11, 17, 23, ...","choices":["27","28","29","30"],"answer":"29"},
+            {"topic":"Logical deduction","q":"Every member of the chess club practises weekly. Priya is a member. What follows?","choices":["Priya practises weekly","Everyone practises chess","Priya wins every game","Only Priya practises"],"answer":"Priya practises weekly"},
+            {"topic":"Problem solving","q":"A bus has 48 seats. Three quarters are occupied. How many seats are occupied?","choices":["12","24","36","40"],"answer":"36"},
+            {"topic":"Spatial reasoning","q":"A cube has how many faces?","choices":["4","6","8","12"],"answer":"6"}
+        ],
+        "Digital Technology": [
+            {"topic":"Algorithms","q":"A sequence repeats the same four instructions five times. Which programming structure is most suitable?","choices":["A loop","A comment","A variable name only","A file extension"],"answer":"A loop"},
+            {"topic":"Data","q":"A class records daily temperatures for a month. Which graph best shows change over time?","choices":["Line graph","Pie chart of names","Map key","Venn diagram"],"answer":"Line graph"},
+            {"topic":"Digital systems","q":"Which statement best describes the relationship between hardware and software?","choices":["Hardware is physical; software is instructions and programs","They are exactly the same","Software is always a cable","Hardware only means websites"],"answer":"Hardware is physical; software is instructions and programs"},
+            {"topic":"Digital citizenship","q":"You want to use an image you found online in a school project. What is the best first step?","choices":["Assume every image is free to use","Check its licence and attribution requirements","Remove the creator's name","Claim you made it"],"answer":"Check its licence and attribution requirements"}
+        ]
+    },
+    "Years 6–8": {
+        "Mathematics": [
+            {"topic":"Algebra","q":"Solve 3(2x - 5) = 21.","choices":["x = 4","x = 6","x = 8","x = 9"],"answer":"x = 6"},
+            {"topic":"Percentages","q":"A jacket costs $80 and is discounted by 15%. What is the sale price?","choices":["$12","$65","$68","$72"],"answer":"$68"},
+            {"topic":"Ratio","q":"A drink uses concentrate and water in the ratio 2:7. How much water is needed for 6 cups of concentrate?","choices":["9 cups","14 cups","18 cups","21 cups"],"answer":"21 cups"},
+            {"topic":"Statistics","q":"The scores are 4, 7, 7, 9, 13. What is the median?","choices":["7","8","9","13"],"answer":"7"}
+        ],
+        "Science": [
+            {"topic":"Cells","q":"Which cell structure controls movement of substances into and out of the cell?","choices":["Cell membrane","Nucleus","Chloroplast","Cell wall only"],"answer":"Cell membrane"},
+            {"topic":"Chemical science","q":"Which observation is strongest evidence that a new substance may have formed in a reaction?","choices":["A gas forms and a new solid appears","A solid is cut in half","Water is poured into a cup","A material changes shape only"],"answer":"A gas forms and a new solid appears"},
+            {"topic":"Physics","q":"A 3 kg object accelerates at 4 m/s². What resultant force acts on it?","choices":["0.75 N","7 N","12 N","24 N"],"answer":"12 N"},
+            {"topic":"Ecology","q":"If a predator population falls sharply, what may happen to its prey population initially?","choices":["It may increase","It must become extinct","It stops reproducing","It becomes a producer"],"answer":"It may increase"}
+        ],
+        "English": [
+            {"topic":"Inference and evidence","q":"A narrator describes a character avoiding eye contact, speaking briefly and repeatedly checking the exit. Which inference is best supported?","choices":["The character may feel uncomfortable or eager to leave","The character is certainly dishonest","The character cannot understand language","The character is enjoying a celebration"],"answer":"The character may feel uncomfortable or eager to leave"},
+            {"topic":"Language analysis","q":"In 'the wind clawed at the shutters', which technique is used?","choices":["Personification","Alliteration only","Hyperbole only","Onomatopoeia"],"answer":"Personification"},
+            {"topic":"Argument","q":"Which evidence would best support a claim that a school recycling program reduces waste?","choices":["Measured waste amounts before and after the program","A student's favourite colour","A slogan without data","An unrelated news headline"],"answer":"Measured waste amounts before and after the program"},
+            {"topic":"Grammar","q":"Which sentence has a correctly punctuated introductory clause?","choices":["After the match, the team reviewed its performance.","After the match the, team reviewed its performance.","After, the match the team reviewed its performance.","After the match the team, reviewed its performance."],"answer":"After the match, the team reviewed its performance."}
+        ],
+        "Reasoning": [
+            {"topic":"Numerical reasoning","q":"A value increases from 80 to 100. What is the percentage increase?","choices":["20%","25%","ใช้ บาท"],"answer":"25%"},
+            {"topic":"Deductive logic","q":"No reptiles are warm-blooded. All snakes are reptiles. Which conclusion follows?","choices":["No snakes are warm-blooded","All warm-blooded animals are snakes","Some snakes are mammals","No reptiles are animals"],"answer":"No snakes are warm-blooded"},
+            {"topic":"Sequences","q":"What comes next: 2, 6, 12, 20, 30, ...?","choices":["36","40","42","44"],"answer":"42"},
+            {"topic":"Critical thinking","q":"A survey about school lunches is answered only by students who use the canteen. What is the main limitation?","choices":["The sample may exclude students with different views","The sample is automatically random","The results prove every student agrees","The questions must be mathematical"],"answer":"The sample may exclude students with different views"}
+        ],
+        "Digital Technology": [
+            {"topic":"Programming","q":"What is the value of total after this pseudocode? total = 0; repeat 4 times: total = total + 3","choices":["3","7","12","16"],"answer":"12"},
+            {"topic":"Data representation","q":"Why might a computer use binary to represent data?","choices":["Digital circuits can reliably represent two states","It makes every file smaller","It removes the need for memory","It is the only way humans count"],"answer":"Digital circuits can reliably represent two states"},
+            {"topic":"Cybersecurity","q":"Which practice best reduces the risk of account compromise?","choices":["Use unique passwords and multi-factor authentication","Reuse one password everywhere","Share passwords with classmates","Disable security updates"],"answer":"Use unique passwords and multi-factor authentication"},
+            {"topic":"Systems thinking","q":"A website becomes slow when many users access it simultaneously. Which factor is most directly under pressure?","choices":["Server capacity and available resources","The colour of the logo","The users' keyboard layout","The file names on one device"],"answer":"Server capacity and available resources"}
+        ]
+    },
+    "Years 9–10": {
+        "Mathematics": [
+            {"topic":"Quadratics","q":"Solve x² - 5x + 6 = 0.","choices":["x = 2 or x = 3","x = -2 or x = -3","x = 1 or x = 6","x = -1 or x = -6"],"answer":"x = 2 or x = 3"},
+            {"topic":"Trigonometry","q":"In a right triangle, the opposite side is 6 and the hypotenuse is 10. What is sin θ?","choices":["0.4","0.6","0.8","1.6"],"answer":"0.6"},
+            {"topic":"Probability","q":"A fair six-sided die is rolled twice. What is the probability of getting two sixes?","choices":["1/6","1/12","1/18","1/36"],"answer":"1/36"},
+            {"topic":"Linear functions","q":"A line has gradient 3 and y-intercept -2. Which equation represents it?","choices":["y = 3x - 2","y = -2x + 3","y = 3x + 2","y = x - 6"],"answer":"y = 3x - 2"}
+        ],
+        "Science": [
+            {"topic":"Genetics","q":"In a simple dominant-recessive model, two heterozygous parents (Aa × Aa) have what probability of an aa offspring?","choices":["0%","25%","50%","75%"],"answer":"25%"},
+            {"topic":"Chemical reactions","q":"In a closed system, 12 g of reactants form products. What is the total mass of products?","choices":["Less than 12 g","12 g","More than 12 g","It cannot be predicted from conservation of mass"],"answer":"12 g"},
+            {"topic":"Motion","q":"A car's velocity changes from 5 m/s to 25 m/s in 4 s. What is its average acceleration?","choices":["4 m/s²","5 m/s²","6.25 m/s²","20 m/s²"],"answer":"5 m/s²"},
+            {"topic":"Earth science","q":"Which process is primarily responsible for tectonic plates moving?","choices":["Heat-driven mantle convection and related forces","Daily changes in air pressure","Ocean tides alone","The phases of the Moon"],"answer":"Heat-driven mantle convection and related forces"}
+        ],
+        "English": [
+            {"topic":"Comparative analysis","q":"Two texts describe the same event: one uses statistics and formal language; the other uses personal anecdotes and emotive language. What is the strongest comparison focus?","choices":["How each text's choices shape its audience's response","Which text has more paragraphs","Which author uses longer words only","Whether both texts have titles"],"answer":"How each text's choices shape its audience's response"},
+            {"topic":"Rhetoric","q":"A writer asks, 'How many more warnings must we ignore?' mainly to:","choices":["Prompt reflection and emphasise urgency","Request an exact numerical answer","Introduce a neutral definition","Show a character's physical movement"],"answer":"Prompt reflection and emphasise urgency"},
+            {"topic":"Argument evaluation","q":"A claim is supported by one personal anecdote but no broader evidence. What is the fairest evaluation?","choices":["The anecdote may illustrate the claim but cannot establish how common it is","The claim is automatically false","The anecdote proves the claim universally","No evidence can ever be useful"],"answer":"The anecdote may illustrate the claim but cannot establish how common it is"},
+            {"topic":"Writing craft","q":"Which revision most improves cohesion between paragraphs?","choices":["Use a linking sentence that develops the previous idea and introduces the next","Repeat the same opening sentence","Add unrelated facts","Remove all topic sentences"],"answer":"Use a linking sentence that develops the previous idea and introduces the next"}
+        ],
+        "Reasoning": [
+            {"topic":"Quantitative reasoning","q":"A solution is diluted from 40% concentration to 10% with the final volume 800 mL. Assuming the solute amount stays constant, what was the original volume?","choices":["100 mL","200 mL","400 mL","800 mL"],"answer":"200 mL"},
+            {"topic":"Conditional logic","q":"If P implies Q, and Q is false, what can be concluded about P?","choices":["P must be false","P must be true","Q must be true","No conclusion is possible"],"answer":"P must be false"},
+            {"topic":"Data interpretation","q":"A study reports correlation between screen time and sleep duration. Which conclusion is justified by correlation alone?","choices":["The variables are associated, but causation is not established","Screen time definitely causes all sleep changes","Sleep has no effect on anything","The sample must be biased"],"answer":"The variables are associated, but causation is not established"},
+            {"topic":"Problem solving","q":"A task can be completed by A in 6 hours and by B in 3 hours. Working at constant rates together, how long will they take?","choices":["1 hour","2 hours","3 hours","4.5 hours"],"answer":"2 hours"}
+        ],
+        "Digital Technology": [
+            {"topic":"Algorithms","q":"A binary search is applied to a sorted list of 1,024 items. Approximately how many comparisons are needed in the worst case?","choices":["10","32","512","1,024"],"answer":"10"},
+            {"topic":"Programming logic","q":"What does the Boolean expression (A AND B) OR NOT C return when A=True, B=False and C=False?","choices":["True","False","Undefined","An error in all languages"],"answer":"True"},
+            {"topic":"Networks","q":"What is the main role of DNS on the internet?","choices":["Translate domain names into IP addresses","Encrypt every file automatically","Store a user's passwords","Increase monitor resolution"],"answer":"Translate domain names into IP addresses"},
+            {"topic":"Data ethics","q":"An app collects location data that is not needed for its main function. Which principle is most relevant?","choices":["Data minimisation","Maximum collection","Public disclosure","Unlimited retention"],"answer":"Data minimisation"}
+        ]
+    },
+    "Years 11–12": {
+        "Mathematics": [
+            {"topic":"Differentiation","q":"For f(x) = 3x² - 4x + 7, what is f'(x)?","choices":["6x - 4","3x - 4","6x + 7","x³ - 4"],"answer":"6x - 4"},
+            {"topic":"Integration","q":"Evaluate the indefinite integral ∫(4x³ - 2x) dx.","choices":["x⁴ - x² + C","12x² - 2 + C","4x⁴ - 2x² + C","x⁴ - 2x + C"],"answer":"x⁴ - x² + C"},
+            {"topic":"Statistics","q":"A normal distribution has mean 70 and standard deviation 5. Approximately what percentage of values lie between 60 and 80?","choices":["About 68%","About 95%","About 99.7%","About 50%"],"answer":"About 95%"},
+            {"topic":"Functions","q":"If f(x) = 2x + 1 and g(x) = x², what is (g ∘ f)(x)?","choices":["(2x + 1)²","2x² + 1","2x + 1","x² + 2x + 1 only when x=0"],"answer":"(2x + 1)²"}
+        ],
+        "Science": [
+            {"topic":"Genetics","q":"A population is in Hardy–Weinberg equilibrium with recessive phenotype frequency 0.09. What is the recessive allele frequency q?","choices":["0.03","0.09","0.30","0.91"],"answer":"0.30"},
+            {"topic":"Equilibrium","q":"For an exothermic equilibrium reaction, what is the effect of increasing temperature?","choices":["The equilibrium shifts towards reactants","The equilibrium shifts towards products","The equilibrium constant always becomes zero","There is no possible effect"],"answer":"The equilibrium shifts towards reactants"},
+            {"topic":"Mechanics","q":"A 2 kg object is raised vertically by 5 m. Using g = 9.8 m/s², how much gravitational potential energy does it gain?","choices":["19.6 J","49 J","98 J","196 J"],"answer":"98 J"},
+            {"topic":"Scientific evaluation","q":"A result differs substantially from the predicted model. What is the strongest scientific response?","choices":["Check methods and uncertainty, repeat where appropriate, and revise the model if evidence persists","Discard the result automatically","Change the data to fit the prediction","Assume the model must be correct"],"answer":"Check methods and uncertainty, repeat where appropriate, and revise the model if evidence persists"}
+        ],
+        "English": [
+            {"topic":"Critical interpretation","q":"A narrator repeatedly claims to be objective while contradicting their own account. What is the most productive interpretation to investigate?","choices":["Whether the narrator is unreliable and how contradictions shape meaning","Whether the text contains enough adjectives","Whether every statement is factual","Whether the narrator uses first-person pronouns only"],"answer":"Whether the narrator is unreliable and how contradictions shape meaning"},
+            {"topic":"Context and perspective","q":"When comparing texts from different historical contexts, which approach is strongest?","choices":["Analyse how context shapes values, assumptions and representation in each text","Assume language has the same meaning in every era","Ignore the audience and purpose","Compare word counts only"],"answer":"Analyse how context shapes values, assumptions and representation in each text"},
+            {"topic":"Argument and evidence","q":"An author cites a study but omits its sample size and limitations. What should a critical reader do?","choices":["Evaluate the study's methods and whether the evidence supports the claim","Accept the claim because a study is mentioned","Reject all research automatically","Focus only on the author's tone"],"answer":"Evaluate the study's methods and whether the evidence supports the claim"},
+            {"topic":"Writing and style","q":"Which revision best strengthens an analytical paragraph?","choices":["Integrate precise textual evidence and explain how language choices construct meaning","Add more plot summary","Replace analysis with unsupported opinion","Repeat the contention without development"],"answer":"Integrate precise textual evidence and explain how language choices construct meaning"}
+        ],
+        "Reasoning": [
+            {"topic":"Bayesian reasoning","q":"A test has 90% sensitivity and 95% specificity. A condition affects 1% of people. Why can a positive result still have a relatively low probability of being a true positive?","choices":["The condition is rare, so false positives from the much larger unaffected group can be numerous","Sensitivity means 100% certainty","Specificity is irrelevant","The prevalence must equal the sensitivity"],"answer":"The condition is rare, so false positives from the much larger unaffected group can be numerous"},
+            {"topic":"Formal logic","q":"Which statement is logically equivalent to 'If P, then Q'?","choices":["If not Q, then not P","If Q, then P","If not P, then not Q","P and Q are both true"],"answer":"If not Q, then not P"},
+            {"topic":"Statistical inference","q":"A 95% confidence interval for a population mean is reported as [12, 18]. Which interpretation is most accurate?","choices":["The method used would capture the true mean in about 95% of repeated samples","95% of individual observations lie between 12 and 18","There is a 95% probability the fixed mean changes","The sample mean must be 15"],"answer":"The method used would capture the true mean in about 95% of repeated samples"},
+            {"topic":"Decision analysis","q":"A project has expected benefit of $12,000 and expected cost of $9,500. Ignoring other factors, what is its expected net value?","choices":["$2,500","$9,500","$12,000","$21,500"],"answer":"$2,500"}
+        ],
+        "Digital Technology": [
+            {"topic":"Algorithm analysis","q":"An algorithm performs approximately n² operations. If input size doubles, how does the operation count change approximately?","choices":["It doubles","It triples","It quadruples","It increases by a constant"],"answer":"It quadruples"},
+            {"topic":"Data structures","q":"Which data structure is most suitable for processing items in the order they arrive?","choices":["Queue","Stack","Tree only","Unordered set"],"answer":"Queue"},
+            {"topic":"Cybersecurity","q":"Why is salting password hashes useful?","choices":["It makes identical passwords produce different hashes and helps resist precomputed attacks","It makes passwords visible to administrators","It removes the need for hashing","It guarantees accounts cannot be compromised"],"answer":"It makes identical passwords produce different hashes and helps resist precomputed attacks"},
+            {"topic":"Systems design","q":"A service must remain available if one server fails. Which design approach most directly supports this?","choices":["Redundancy and failover","A single larger monitor","Removing all backups","Storing credentials in source code"],"answer":"Redundancy and failover"}
+        ]
+    }
+}
+
+
     "Mathematics": [
         {"topic": "Number", "q": "What is 8 × 7?", "choices": ["48", "54", "56", "64"], "answer": "56"},
         {"topic": "Fractions", "q": "Which fraction is equal to one half?", "choices": ["1/3", "2/4", "2/5", "3/4"], "answer": "2/4"},
@@ -625,9 +802,11 @@ if page == "Learner Setup":
         if not st.session_state.diagnostic_complete:
             with st.form("nova_five_subject_diagnostic"):
                 responses = {}
+                diagnostic_band = diagnostic_band_for_year(st.session_state.learner_year)
+                st.caption(f"Assessment pathway: {diagnostic_band} · 4 questions per subject · 20 questions total")
                 for subject in DIAGNOSTIC_SUBJECTS:
                     st.markdown(f"### {subject}")
-                    for q_index, question in enumerate(DIAGNOSTIC_QUESTIONS[subject]):
+                    for q_index, question in enumerate(DIAGNOSTIC_QUESTIONS_BY_BAND[diagnostic_band][subject]):
                         key = f"diag_{subject}_{q_index}"
                         responses[(subject, q_index)] = st.radio(
                             f"{q_index + 1}. {question['q']}",
@@ -644,7 +823,7 @@ if page == "Learner Setup":
                     results = {}
                     for subject in DIAGNOSTIC_SUBJECTS:
                         subject_answers = []
-                        for i, question in enumerate(DIAGNOSTIC_QUESTIONS[subject]):
+                        for i, question in enumerate(DIAGNOSTIC_QUESTIONS_BY_BAND[diagnostic_band_for_year(st.session_state.learner_year)][subject]):
                             chosen = responses[(subject, i)]
                             subject_answers.append({
                                 "topic": question["topic"],
