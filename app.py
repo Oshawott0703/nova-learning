@@ -615,19 +615,128 @@ elif page == "Lessons & Quizzes":
         record_activity()
         st.rerun()
 elif page == "My Learning":
-    heading("YOUR WORKSPACE","My Learning","Your learning activity in this session.")
-    st.metric("Completed lessons", len(st.session_state.completed_lessons))
-    if st.session_state.completed_lessons:
-        for completed in st.session_state.completed_lessons:
-            st.success(f"✓ {completed}")
+    completed_count = len(st.session_state.completed_lessons)
+    total_lessons = len(LESSONS)
+    completion_rate = round((completed_count / total_lessons) * 100) if total_lessons else 0
+    remaining_lessons = [name for name in LESSONS if name not in st.session_state.completed_lessons]
+    recent_quizzes = list(reversed(st.session_state.quiz_history[-4:]))
+    next_lesson = remaining_lessons[0] if remaining_lessons else None
+
+    heading("YOUR WORKSPACE", "My Learning", "A clear view of what you have learned, what you are working on and where to go next.")
+
+    st.markdown(
+        '<div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:0 0 1.15rem;border-bottom:1px solid var(--nova-line);margin-bottom:1.5rem">'
+        '<div><div class="eyebrow">LEARNING OVERVIEW</div><div style="font-size:.92rem;color:var(--nova-muted)">Your progress, organised in one place.</div></div>'
+        f'<div class="small-note">{"ACCOUNT SYNC ON" if st.session_state.get("auth_user_id") else "GUEST SESSION"}</div></div>',
+        unsafe_allow_html=True
+    )
+
+    metric_cols = st.columns(3)
+    metric_data = [
+        (str(completed_count), "LESSONS COMPLETED"),
+        (f"{completion_rate}%", "LIBRARY PROGRESS"),
+        (str(len(st.session_state.quiz_history)), "QUIZZES SUBMITTED")
+    ]
+    for col, (value, label) in zip(metric_cols, metric_data):
+        with col:
+            st.markdown(
+                f'<div style="padding:.35rem 0 1rem;border-bottom:1px solid var(--nova-line)">'
+                f'<div class="eyebrow">{label}</div><div class="metric">{value}</div></div>',
+                unsafe_allow_html=True
+            )
+
+    st.write("")
+    main_col, side_col = st.columns([1.45, 1], gap="large")
+    with main_col:
+        st.markdown('<div class="eyebrow">PICK UP WHERE YOU LEFT OFF</div><h2>Your next lesson</h2>', unsafe_allow_html=True)
+        if next_lesson:
+            next_data = LESSONS[next_lesson]
+            st.markdown(
+                f'<div class="panel" style="padding:1.55rem;min-height:210px">'
+                f'<div class="eyebrow">{next_data["subject"].upper()} · {next_data["level"].upper()}</div>'
+                f'<h2 style="margin:.7rem 0 .45rem">{next_lesson}</h2>'
+                f'<p class="muted">Continue building your understanding with a focused lesson, worked example and knowledge check.</p>'
+                f'<div class="small-note">{len(next_data["sections"])} learning sections · {len(next_data["quiz"])} quiz questions</div>'
+                f'</div>',
+                unsafe_allow_html=True
+            )
+            if st.button("Open lesson library", key="my_learning_continue", use_container_width=True):
+                st.session_state.page = "Lessons & Quizzes"
+                st.rerun()
+        else:
+            st.markdown(
+                '<div class="panel" style="padding:1.55rem;min-height:210px">'
+                '<div class="eyebrow">LIBRARY COMPLETE</div><h2>You have reached every lesson.</h2>'
+                '<p class="muted">Great work. Revisit a topic to strengthen your understanding or explore new content as it is added.</p></div>',
+                unsafe_allow_html=True
+            )
+            if st.button("Revisit lessons", key="my_learning_revisit", use_container_width=True):
+                st.session_state.page = "Lessons & Quizzes"
+                st.rerun()
+
+    with side_col:
+        st.markdown('<div class="eyebrow">YOUR LEARNING PATH</div><h2>Library progress</h2>', unsafe_allow_html=True)
+        st.markdown(
+            f'<div class="panel" style="padding:1.45rem">'
+            f'<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">'
+            f'<span class="muted">Overall completion</span><b style="font-size:1.35rem">{completion_rate}%</b></div>'
+            f'<div style="height:8px;background:#252c38;border-radius:20px;overflow:hidden;margin:1rem 0 .65rem">'
+            f'<div style="height:100%;width:{completion_rate}%;background:linear-gradient(90deg,#8d7af0,#75dce5);border-radius:20px"></div></div>'
+            f'<div class="small-note">{completed_count} of {total_lessons} lessons completed</div>'
+            f'<div style="border-top:1px solid var(--nova-line);margin:1.1rem 0 .9rem"></div>'
+            f'<div style="display:flex;justify-content:space-between"><span class="muted">Remaining</span><b>{max(total_lessons-completed_count,0)}</b></div>'
+            f'</div>',
+            unsafe_allow_html=True
+        )
+
+    st.markdown("---")
+    left, right = st.columns([1.2, 1], gap="large")
+    with left:
+        st.markdown('<div class="eyebrow">COMPLETED WORK</div><h2>Your lessons</h2>', unsafe_allow_html=True)
+        if st.session_state.completed_lessons:
+            for index, lesson_title in enumerate(st.session_state.completed_lessons):
+                subject = LESSONS.get(lesson_title, {}).get("subject", "Learning")
+                st.markdown(
+                    f'<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:.85rem .15rem;border-bottom:1px solid var(--nova-line)">'
+                    f'<div><div style="font-weight:600">{lesson_title}</div><div class="small-note">{subject}</div></div>'
+                    f'<div style="color:var(--nova-cyan);font-size:.76rem;font-weight:700;letter-spacing:.08em">COMPLETED</div></div>',
+                    unsafe_allow_html=True
+                )
+        else:
+            st.markdown(
+                '<div class="panel" style="padding:1.25rem"><div class="eyebrow">READY WHEN YOU ARE</div>'
+                '<h3>Start with one lesson.</h3><p class="muted">Your completed lessons will appear here, making it easy to track what you have covered.</p></div>',
+                unsafe_allow_html=True
+            )
+            if st.button("Explore available lessons", key="my_learning_empty_cta"):
+                st.session_state.page = "Lessons & Quizzes"
+                st.rerun()
+
+    with right:
+        st.markdown('<div class="eyebrow">RECENT ACTIVITY</div><h2>Quiz history</h2>', unsafe_allow_html=True)
+        if recent_quizzes:
+            for item in recent_quizzes:
+                percent = round((item["score"] / item["total"]) * 100) if item["total"] else 0
+                st.markdown(
+                    f'<div style="padding:.8rem 0;border-bottom:1px solid var(--nova-line)">'
+                    f'<div style="font-weight:600">{item["lesson"]}</div>'
+                    f'<div style="display:flex;justify-content:space-between;gap:10px;margin-top:.25rem">'
+                    f'<span class="small-note">{item["date"]}</span><span style="font-weight:700;color:var(--nova-cyan)">{item["score"]}/{item["total"]} · {percent}%</span>'
+                    f'</div></div>',
+                    unsafe_allow_html=True
+                )
+        else:
+            st.markdown(
+                '<div class="panel" style="padding:1.25rem"><div class="eyebrow">NO QUIZZES YET</div>'
+                '<p class="muted" style="margin:.5rem 0 0">Complete a lesson knowledge check and your results will show up here.</p></div>',
+                unsafe_allow_html=True
+            )
+
+    st.markdown("---")
+    if st.session_state.get("auth_user_id"):
+        st.caption("Your learning progress is connected to your NOVA account and syncs through your account.")
     else:
-        st.info("Your completed lessons will appear here. Open Lessons & Quizzes to get started.")
-    st.subheader("Recent quiz results")
-    if st.session_state.quiz_history:
-        for item in reversed(st.session_state.quiz_history[-5:]):
-            st.write(f"**{item['lesson']}** — {item['score']}/{item['total']} · {item['date']}")
-    else:
-        st.caption("No quizzes completed yet.")
+        st.caption("Guest progress is kept for this app session. Sign in to keep your learning record across visits and devices.")
 elif page == "AI Tutor":
     heading("LEARNING SUPPORT","AI Tutor","Ask a question and get a clear starting explanation.")
     st.caption("Starter version: uses built-in educational responses. It is not connected to a live AI model.")
