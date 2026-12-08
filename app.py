@@ -824,32 +824,157 @@ elif page == "Tournaments":
     heading("COMING SOON","Tournaments","Friendly learning competitions are being developed.")
     st.info("NOVA Tournaments are in progress. This area will open when the tournament experience is ready.")
 elif page == "My Progress":
-    heading("YOUR DEVELOPMENT","My Progress",f"A snapshot of {st.session_state.profile_name}'s learning activity.")
-    p1,p2,p3 = st.columns(3)
-    p1.metric("Total XP", st.session_state.xp)
-    p2.metric("Level", learner_level(st.session_state.xp))
-    p3.metric("Current streak", f"{current_streak()} days")
-    st.progress((st.session_state.xp % 100) / 100, text=f"{100 - (st.session_state.xp % 100)} XP to the next level")
-    st.subheader("Learning")
-    st.metric("Lessons completed", len(st.session_state.completed_lessons), help="Each completed lesson earns 50 XP.")
-    for lesson_title in st.session_state.completed_lessons:
-        st.write(f"✓ {lesson_title}")
-    st.subheader("Quiz history")
-    if st.session_state.quiz_history:
-        for item in reversed(st.session_state.quiz_history):
-            st.write(f"**{item['lesson']}** · {item['score']}/{item['total']} · {item['date']}")
-    else:
-        st.caption("Complete a lesson quiz to start building your history.")
-    st.subheader("Exam practice history")
-    if st.session_state.exam_history:
-        for item in reversed(st.session_state.exam_history):
-            st.write(f"**{item['assessment']}** · {item['score']}/{item['total']} · {item['date']}")
-    else:
-        st.caption("Finish an Exam Centre session to see it here.")
+    xp_total = int(st.session_state.xp)
+    level_number = learner_level(xp_total)
+    xp_into_level = xp_total % 100
+    xp_to_next = 100 - xp_into_level
+    streak_days = current_streak()
+    completed_count = len(st.session_state.completed_lessons)
+    quiz_records = st.session_state.quiz_history
+    exam_records = st.session_state.exam_history
+    all_assessments = quiz_records + exam_records
+    scored_records = [item for item in all_assessments if item.get("total", 0)]
+    total_correct = sum(item.get("score", 0) for item in scored_records)
+    total_questions = sum(item.get("total", 0) for item in scored_records)
+    overall_accuracy = round((total_correct / total_questions) * 100) if total_questions else 0
+
+    heading("YOUR DEVELOPMENT", "My Progress", "Understand your momentum, celebrate your milestones and see what to focus on next.")
+
+    st.markdown(
+        '<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:1rem;border-bottom:1px solid var(--nova-line);margin-bottom:1.35rem">'
+        '<div><div class="eyebrow">LEARNER OVERVIEW</div><div class="muted">Your progress at a glance</div></div>'
+        f'<div class="small-note">{"ACCOUNT SYNC ON" if st.session_state.get("auth_user_id") else "GUEST SESSION"}</div></div>',
+        unsafe_allow_html=True
+    )
+
+    top = st.columns(4)
+    for col, value, label in [
+        (top[0], f"{xp_total:,}", "TOTAL XP"),
+        (top[1], str(level_number), "CURRENT LEVEL"),
+        (top[2], str(streak_days), "DAY STREAK"),
+        (top[3], f"{overall_accuracy}%" if total_questions else "—", "QUIZ ACCURACY")
+    ]:
+        with col:
+            st.markdown(
+                f'<div style="padding:.65rem 0 1rem;border-bottom:1px solid var(--nova-line)">'
+                f'<div class="eyebrow">{label}</div><div class="metric">{value}</div></div>',
+                unsafe_allow_html=True
+            )
+
+    st.write("")
+    progress_col, activity_col = st.columns([1.05, 1.35], gap="large")
+    with progress_col:
+        st.markdown('<div class="eyebrow">LEVEL PROGRESSION</div><h2>Your next milestone</h2>', unsafe_allow_html=True)
+        st.markdown(
+            f'<div class="panel" style="padding:1.45rem">'
+            f'<div style="display:flex;justify-content:space-between;align-items:center;gap:12px">'
+            f'<div><div class="small-note">CURRENT LEVEL</div><div style="font-size:2rem;font-weight:750">Level {level_number}</div></div>'
+            f'<div style="font-size:1.8rem;color:var(--nova-violet)">✦</div></div>'
+            f'<div style="height:9px;background:#252c38;border-radius:20px;overflow:hidden;margin:1.1rem 0 .65rem">'
+            f'<div style="height:100%;width:{xp_into_level}%;background:linear-gradient(90deg,#8d7af0,#75dce5);border-radius:20px"></div></div>'
+            f'<div style="display:flex;justify-content:space-between;gap:10px"><span class="small-note">{xp_into_level} / 100 XP</span><span class="small-note">{xp_to_next} XP to Level {level_number+1}</span></div>'
+            f'</div>',
+            unsafe_allow_html=True
+        )
+        st.caption("Every 100 XP advances your NOVA level.")
+
+    with activity_col:
+        st.markdown('<div class="eyebrow">CONSISTENCY</div><h2>Last 7 days</h2>', unsafe_allow_html=True)
+        active_days = set(st.session_state.activity_dates)
+        today = date.today()
+        week_days = [today - timedelta(days=offset) for offset in range(6, -1, -1)]
+        day_labels = ["M", "T", "W", "T", "F", "S", "S"]
+        bars = []
+        for day in week_days:
+            active = day.isoformat() in active_days
+            height = "42px" if active else "12px"
+            fill = "linear-gradient(180deg,#9a86ff,#75dce5)" if active else "#303744"
+            bars.append(
+                f'<div style="display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:.55rem;flex:1;min-width:0">'
+                f'<div style="height:52px;display:flex;align-items:flex-end"><div style="height:{height};width:20px;max-width:100%;border-radius:6px;background:{fill}"></div></div>'
+                f'<span class="small-note">{day_labels[day.weekday()]}</span></div>'
+            )
+        active_count = sum(1 for day in week_days if day.isoformat() in active_days)
+        st.markdown(
+            f'<div class="panel" style="padding:1.35rem">'
+            f'<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:1rem">'
+            f'<span class="muted">Days active this week</span><b style="font-size:1.35rem">{active_count}/7</b></div>'
+            f'<div style="display:flex;align-items:flex-end;justify-content:space-around;gap:8px">{ "".join(bars) }</div>'
+            f'</div>',
+            unsafe_allow_html=True
+        )
+
+    st.markdown("---")
+    st.markdown('<div class="eyebrow">LEARNING ACHIEVEMENTS</div><h2>What you have accomplished</h2>', unsafe_allow_html=True)
+    achievement_cols = st.columns(3)
+    milestones = [
+        ("First steps", "Complete your first lesson", completed_count >= 1),
+        ("Knowledge builder", "Complete 5 lessons", completed_count >= 5),
+        ("Quiz explorer", "Submit 3 quizzes", len(quiz_records) >= 3)
+    ]
+    for col, (title, description, achieved) in zip(achievement_cols, milestones):
+        with col:
+            label = "UNLOCKED" if achieved else "IN PROGRESS"
+            color = "var(--nova-cyan)" if achieved else "var(--nova-muted)"
+            st.markdown(
+                f'<div class="panel" style="padding:1.1rem;min-height:132px">'
+                f'<div style="font-size:.68rem;letter-spacing:.12em;font-weight:700;color:{color}">{label}</div>'
+                f'<div style="font-weight:700;margin:.55rem 0 .25rem">{title}</div>'
+                f'<div class="small-note">{description}</div></div>',
+                unsafe_allow_html=True
+            )
+
+    st.markdown("---")
+    history_col, focus_col = st.columns([1.25, 1], gap="large")
+    with history_col:
+        st.markdown('<div class="eyebrow">ASSESSMENT RECORD</div><h2>Recent results</h2>', unsafe_allow_html=True)
+        recent_records = []
+        for item in quiz_records[-4:]:
+            recent_records.append(("QUIZ", item))
+        for item in exam_records[-4:]:
+            recent_records.append(("EXAM", item))
+        recent_records = list(reversed(recent_records))[:6]
+        if recent_records:
+            for kind, item in recent_records:
+                total = item.get("total", 0)
+                score = item.get("score", 0)
+                percent = round((score / total) * 100) if total else 0
+                st.markdown(
+                    f'<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:.8rem .1rem;border-bottom:1px solid var(--nova-line)">'
+                    f'<div><div class="small-note">{kind} · {item.get("date", "")}</div><div style="font-weight:600">{item.get("lesson", item.get("assessment", "Practice session"))}</div></div>'
+                    f'<div style="text-align:right;white-space:nowrap"><b>{score}/{total}</b><div class="small-note">{percent}%</div></div></div>',
+                    unsafe_allow_html=True
+                )
+        else:
+            st.markdown('<div class="panel" style="padding:1.2rem"><p class="muted">Your quiz and exam results will appear here when you complete a practice session.</p></div>', unsafe_allow_html=True)
+
+    with focus_col:
+        st.markdown('<div class="eyebrow">KEEP MOVING FORWARD</div><h2>Your learning focus</h2>', unsafe_allow_html=True)
+        if completed_count < len(LESSONS):
+            focus_text = "Keep building your foundation by completing another lesson."
+            focus_action = "Go to lessons"
+            focus_page = "Lessons & Quizzes"
+        elif not quiz_records:
+            focus_text = "Try a knowledge check to put your learning into practice."
+            focus_action = "Explore lessons"
+            focus_page = "Lessons & Quizzes"
+        else:
+            focus_text = "Revisit a topic, practise a new skill or try an assessment."
+            focus_action = "Explore NOVA"
+            focus_page = "Discover"
+        st.markdown(
+            f'<div class="panel" style="padding:1.25rem"><div class="eyebrow">SUGGESTED NEXT STEP</div>'
+            f'<p class="muted" style="margin:.6rem 0 1rem">{focus_text}</p></div>',
+            unsafe_allow_html=True
+        )
+        if st.button(focus_action, key="progress_next_step", use_container_width=True):
+            st.session_state.page = focus_page
+            st.rerun()
+
     if st.session_state.get("auth_user_id"):
-        st.success("Your progress is linked to your NOVA account and syncs through your account.")
+        st.caption("Your progress is linked to your NOVA account and syncs through your account.")
     else:
-        st.info("Guest progress lasts for this app session. Sign in to save progress across visits and devices.")
+        st.caption("Guest progress lasts for this app session. Sign in to save your learning record across visits and devices.")
 
 st.markdown("---")
 save_learner_progress()
