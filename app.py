@@ -174,6 +174,7 @@ def set_auth_session(auth_response):
         st.session_state.auth_refresh_token = session.refresh_token
         st.session_state.auth_user_id = user.id
         st.session_state.auth_email = user.email
+        st.session_state.auth_screen = False
         return True
     return False
 
