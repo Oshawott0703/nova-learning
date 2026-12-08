@@ -101,10 +101,63 @@ def diagnostic_band_for_year(year):
     return "Years 3–5"
 
 
-def diagnostic_explanation(question):
+def diagnostic_explanation(subject, question):
     topic = question.get("topic", "this topic").lower()
     answer = question.get("answer", "the correct option")
-    return f"The correct answer is **{answer}**. This question checks your understanding of {topic}. Review the idea, then try a related practice question."
+    concept_notes = {
+        "Mathematics": [
+            (("fraction",), "Fractions describe equal parts of a whole. Check what the numerator and denominator represent, then apply the operation to those parts."),
+            (("percentage",), "A percentage is a quantity out of 100. Work out the percentage amount first, then use it in the context of the question."),
+            (("ratio",), "A ratio compares quantities in a fixed relationship. Scale every part by the same factor to keep the relationship equivalent."),
+            (("statistics", "data interpretation"), "Read the data carefully and apply the correct statistical measure. For a median, order the values and identify the middle one."),
+            (("algebra", "linear function", "quadratic", "function"), "Use the structure of the expression and apply inverse operations while keeping both sides of an equation balanced."),
+            (("trigonometry",), "Trigonometric ratios connect angles and side lengths. Identify the known sides and angle before choosing sine, cosine or tangent."),
+            (("probability",), "For equally likely outcomes, probability is the number of favourable outcomes divided by the total number of possible outcomes."),
+            (("differentiation",), "Differentiation finds a function's rate of change. For a power of x, multiply by the exponent and reduce the exponent by one."),
+            (("integration",), "Integration reverses differentiation. For a power of x, increase the exponent by one and divide by the new exponent; include a constant of integration."),
+            (("bayesian",), "Bayesian reasoning updates an initial belief using how strongly the observed evidence supports each possible explanation."),
+            (("statistical inference",), "Statistical inference uses sample evidence to estimate or test something about a wider population."),
+            (("algorithm analysis",), "Algorithm analysis considers how the time or memory required changes as the input becomes larger.")
+        ],
+        "Science": [
+            (("cell",), "Cell structures have specialised roles. Match the structure to the job described, such as controlling what enters and leaves the cell."),
+            (("chemical", "equilibrium"), "Chemical changes involve particles rearranging to form different substances. Use the evidence in the question to distinguish a chemical change from a physical one."),
+            (("physics", "motion", "mechanics", "force"), "Use the relevant physical relationship and keep units consistent. For force, Newton's second law is F = m × a."),
+            (("genetics", "biology"), "Genetics explains how characteristics are inherited and how variation can occur within populations."),
+            (("ecosystem", "ecology"), "An ecosystem contains interacting organisms and their environment. A change in one population can affect other populations in the food web."),
+            (("earth", "space"), "Earth and space questions rely on explaining observable patterns using the motion and properties of Earth and other objects."),
+            (("scientific",), "A sound investigation changes the independent variable, measures the dependent variable and controls other relevant variables.")
+        ],
+        "English": [
+            (("inference", "critical interpretation", "comparative analysis"), "An inference must be supported by clues in the text. Combine what the author states with what those details reasonably suggest."),
+            (("grammar", "language",), "Grammar and language choices affect meaning and clarity. Check how the words and punctuation function in the sentence."),
+            (("rhetoric", "argument", "evidence"), "Evaluate the claim, the evidence supporting it and the techniques used to influence the reader."),
+            (("writing", "style", "text structure"), "Effective writing is shaped for its purpose and audience. Organisation, precise vocabulary and relevant evidence help communicate ideas clearly."),
+            (("reading", "context",), "Use details from the passage and its context. Avoid choosing an interpretation that goes beyond the available evidence.")
+        ],
+        "Reasoning": [
+            (("pattern", "sequence"), "Look for a consistent rule connecting each term or item. Test the rule against more than one step before choosing an answer."),
+            (("deductive", "formal logic", "logical"), "Deductive reasoning uses the stated premises. A conclusion must follow from those premises; it cannot rely on extra assumptions."),
+            (("numerical", "quantitative"), "Translate the information into a clear calculation, keep track of units and check whether the result fits the question."),
+            (("bayesian", "probability"), "Reason about how likely each outcome is, and distinguish what is possible from what the evidence actually supports."),
+            (("decision", "critical thinking"), "Compare the available evidence and options against the stated goal. Avoid conclusions that depend on unsupported assumptions."),
+            (("systems",), "Systems thinking considers how parts interact and how a change in one part can affect the whole system.")
+        ],
+        "Digital Technology": [
+            (("programming", "algorithm", "computational"), "An algorithm is a precise sequence of steps. Trace the instructions in order and check how repetition, conditions and stored values affect the result."),
+            (("data",), "Data needs to be represented and interpreted carefully. Choose a structure or visualisation that fits the type of information and the question being asked."),
+            (("cyber", "digital safety", "privacy"), "Digital safety involves protecting personal information, accounts and devices. Use privacy-aware choices and verify requests before sharing information."),
+            (("network",), "Networks allow devices to communicate using agreed rules and addressing systems. Identify what each part of the network is responsible for."),
+            (("system",), "A digital system combines hardware, software, data and processes to achieve a purpose."),
+            (("logic",), "Boolean logic uses true/false values and logical operations. Evaluate each condition carefully before deciding the final result.")
+        ]
+    }
+    explanation = "Use the wording and evidence in the question to identify the concept being tested, then check how the correct option fits it."
+    for keywords, note in concept_notes.get(subject, []):
+        if any(keyword in topic for keyword in keywords):
+            explanation = note
+            break
+    return f"The correct answer is **{answer}**. {explanation}"
 
 
 def diagnostic_placement_note(accuracy):
@@ -864,7 +917,7 @@ if page == "Learner Setup":
                                     "correct": chosen == question["answer"],
                                     "chosen": chosen,
                                     "answer": question["answer"],
-                                    "why": diagnostic_explanation(question),
+                                    "why": diagnostic_explanation(subject, question),
                                     "stage": 1
                                 })
                             score = sum(1 for item in answers if item["correct"])
@@ -955,7 +1008,7 @@ if page == "Learner Setup":
                                         "correct": correct,
                                         "chosen": chosen,
                                         "answer": question["answer"],
-                                        "why": diagnostic_explanation(question),
+                                        "why": diagnostic_explanation(subject, question),
                                         "stage": 2
                                     })
                             total_score = initial["score"] + followup_score
