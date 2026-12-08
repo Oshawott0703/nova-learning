@@ -377,6 +377,7 @@ LESSONS = {
     "Fractions: the essentials": {
         "subject": "Mathematics",
         "level": "Foundations",
+        "year_level": "Year 5",
         "goals": ["Understand numerator and denominator", "Recognise equivalent fractions", "Find a fraction of a quantity"],
         "sections": [
             ("1. What is a fraction?", "A fraction represents equal parts of a whole. The denominator (bottom number) tells you how many equal parts make the whole. The numerator (top number) tells you how many of those parts are being considered."),
@@ -393,6 +394,7 @@ LESSONS = {
     "Photosynthesis: how plants make food": {
         "subject": "Science",
         "level": "Foundations",
+        "year_level": "Year 6",
         "goals": ["Describe photosynthesis", "Identify the materials plants use", "Explain why light matters"],
         "sections": [
             ("1. What is photosynthesis?", "Photosynthesis is the process plants use to make glucose, a type of sugar that stores chemical energy. It mainly takes place in the leaves, inside structures called chloroplasts."),
@@ -409,6 +411,7 @@ LESSONS = {
     "English: building strong paragraphs": {
         "subject": "English",
         "level": "Foundations",
+        "year_level": "Year 5",
         "goals": ["Write a clear topic sentence", "Support ideas with evidence", "Explain how evidence supports a point"],
         "sections": [
             ("1. Start with a clear point", "A strong paragraph usually begins with a topic sentence. This sentence tells the reader the main idea that the paragraph will develop."),
@@ -424,6 +427,7 @@ LESSONS = {
     },
     "Percentages: making sense of parts": {
         "subject": "Mathematics", "level": "Foundations",
+        "year_level": "Year 6",
         "goals": ["Explain what a percentage means", "Convert between fractions and percentages", "Calculate a percentage of an amount"],
         "sections": [
             ("1. What does percent mean?", "Percent means per hundred. So 25% means 25 out of every 100, which is also the fraction 25/100. Percentages are useful for comparing parts of different-sized wholes."),
@@ -440,6 +444,7 @@ LESSONS = {
     },
     "Ratios: comparing quantities": {
         "subject": "Mathematics", "level": "Intermediate",
+        "year_level": "Year 7",
         "goals": ["Write and interpret ratios", "Simplify ratios", "Use ratios to share quantities"],
         "sections": [
             ("1. What is a ratio?", "A ratio compares quantities. If a bowl contains 2 red counters and 3 blue counters, the ratio of red to blue is 2:3. The order matters: blue to red would be 3:2."),
@@ -456,6 +461,7 @@ LESSONS = {
     },
     "Algebra: expressions and equations": {
         "subject": "Mathematics", "level": "Intermediate",
+        "year_level": "Year 8",
         "goals": ["Recognise variables and coefficients", "Simplify like terms", "Solve one-step and two-step equations"],
         "sections": [
             ("1. Variables and expressions", "A variable is a letter representing a number. In 4x + 3, x is the variable, 4 is its coefficient and 3 is a constant. An expression describes a value but does not include an equals sign."),
@@ -472,6 +478,7 @@ LESSONS = {
     },
     "Cells: the building blocks of life": {
         "subject": "Science", "level": "Foundations",
+        "year_level": "Year 7",
         "goals": ["Identify key cell structures", "Compare plant and animal cells", "Explain how cell structures support life"],
         "sections": [
             ("1. What is a cell?", "A cell is the basic structural and functional unit of living organisms. Some organisms consist of one cell, while plants and animals are made of many specialised cells working together."),
@@ -488,6 +495,7 @@ LESSONS = {
     },
     "Forces and motion": {
         "subject": "Science", "level": "Intermediate",
+        "year_level": "Year 8",
         "goals": ["Identify common forces", "Distinguish balanced and unbalanced forces", "Describe how forces affect motion"],
         "sections": [
             ("1. What is a force?", "A force is a push or pull measured in newtons (N). Forces can act through contact, such as friction, or at a distance, such as gravity and magnetic forces."),
@@ -504,6 +512,7 @@ LESSONS = {
     },
     "Ecosystems and food webs": {
         "subject": "Science", "level": "Foundations",
+        "year_level": "Year 6",
         "goals": ["Define ecosystem terms", "Trace energy through food chains", "Explain the importance of biodiversity"],
         "sections": [
             ("1. Ecosystems", "An ecosystem includes living organisms and the non-living parts of their environment, interacting in an area. Organisms may depend on one another for food, shelter, pollination and other resources."),
@@ -520,6 +529,7 @@ LESSONS = {
     },
     "Reading comprehension: inference and evidence": {
         "subject": "English", "level": "Intermediate",
+        "year_level": "Year 7",
         "goals": ["Distinguish explicit and implied meaning", "Make evidence-based inferences", "Explain how details support an interpretation"],
         "sections": [
             ("1. Reading between the lines", "An inference is a conclusion drawn from clues in a text and what the reader already knows. Authors do not always state every idea directly, so readers combine details to work out what is suggested."),
@@ -536,6 +546,7 @@ LESSONS = {
     },
     "Persuasive writing: building an argument": {
         "subject": "English", "level": "Intermediate",
+        "year_level": "Year 8",
         "goals": ["Write a clear contention", "Develop arguments with evidence", "Use persuasive techniques responsibly"],
         "sections": [
             ("1. Establish your contention", "A contention is the main position you want your reader to accept. Make it clear and specific. For example: 'Schools should provide more shaded outdoor spaces' gives a focused position that can be supported with reasons."),
@@ -1250,16 +1261,38 @@ elif page == "Lessons & Quizzes":
         unsafe_allow_html=True
     )
 
-    subject_filter = st.selectbox("FILTER BY SUBJECT", ["All subjects"] + DIAGNOSTIC_SUBJECTS, key="lesson_subject_filter")
-    lesson_names = [name for name, item in LESSONS.items() if subject_filter == "All subjects" or item.get("subject") == subject_filter]
+    year_options = ["Choose year level"] + YEAR_LEVELS
+    saved_year = st.session_state.get("learner_year", "")
+    default_year_index = year_options.index(saved_year) if saved_year in year_options else 0
+    year_col, subject_col = st.columns([1, 1])
+    with year_col:
+        selected_year = st.selectbox("YEAR LEVEL", year_options, index=default_year_index, key="lesson_year_level")
+    with subject_col:
+        subject_filter = st.selectbox("SUBJECT", ["All subjects"] + DIAGNOSTIC_SUBJECTS, key="lesson_subject_filter")
+
+    if selected_year == "Choose year level":
+        st.info("Choose your year level to see lessons written for that stage. You can also set it in Learner Setup.")
+        st.stop()
+
+    st.session_state.learner_year = selected_year
+    lesson_names = [
+        name for name, item in LESSONS.items()
+        if item.get("year_level") == selected_year
+        and (subject_filter == "All subjects" or item.get("subject") == subject_filter)
+    ]
+    published_for_year = sum(1 for item in LESSONS.values() if item.get("year_level") == selected_year)
+    st.caption(f"{published_for_year} published lesson(s) for {selected_year} · Content is shown only at its assigned year level.")
     if not lesson_names:
-        st.info("There are no published lessons in this subject yet. The curriculum pathway is planned and content will be added in reviewed batches.")
+        message = f"There are no published lessons for {selected_year}"
+        if subject_filter != "All subjects":
+            message += f" in {subject_filter}"
+        st.info(message + ". This year level is part of NOVA's curriculum plan, but its lessons still need to be written and reviewed.")
         st.stop()
     preferred_lesson = st.session_state.get("selected_lesson")
     preferred_index = lesson_names.index(preferred_lesson) if preferred_lesson in lesson_names else 0
     lesson_name = st.selectbox("SELECT A LESSON", lesson_names, index=preferred_index, key="selected_lesson", label_visibility="visible")
     lesson = LESSONS[lesson_name]
-    lesson_index = lesson_names.index(lesson_name)
+    lesson_index = list(LESSONS).index(lesson_name)
     completed = lesson_name in st.session_state.completed_lessons
 
     left, right = st.columns([1.55, 1], gap="large")
@@ -1319,7 +1352,7 @@ elif page == "Lessons & Quizzes":
     st.markdown("---")
     st.markdown('<div class="eyebrow">CHECK YOUR UNDERSTANDING</div><h2>Quick knowledge check</h2><p class="muted">Answer each question, then submit to see your score and explanations.</p>', unsafe_allow_html=True)
     quiz_key = lesson_name
-    with st.form(f"lesson_quiz_{lesson_index}"):
+    with st.form(f"lesson_quiz_{lesson_name}"):
         selected_answers = []
         for qi, question in enumerate(lesson["quiz"]):
             st.markdown(
@@ -1332,7 +1365,7 @@ elif page == "Lessons & Quizzes":
                 f"Answer to question {qi + 1}",
                 question["choices"],
                 index=None,
-                key=f"lesson_{lesson_index}_q{qi}",
+                key=f"lesson_{lesson_name}_q{qi}",
                 label_visibility="collapsed"
             ))
         submitted = st.form_submit_button("Submit answers", use_container_width=True)
