@@ -7,26 +7,44 @@ st.set_page_config(page_title="NOVA | Learn without limits", page_icon="nova-ico
 
 st.markdown("""
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
-:root{--bg:#090b14;--panel:#111522;--line:#252b3d;--muted:#929bb2;--text:#f3f5ff;--violet:#9274ff;--cyan:#57d9e8}
-html,body,[class*="css"]{font-family:'DM Sans',sans-serif;color:var(--text)}
-.stApp{background:radial-gradient(ellipse at 78% 0%,rgba(91,66,180,.16),transparent 34%),var(--bg)}
-[data-testid="stSidebar"]{background:#0d101b;border-right:1px solid var(--line)}
-h1,h2,h3,.brand{font-family:'Space Grotesk',sans-serif}
-h1{letter-spacing:-1.5px}
-.brand{font-size:25px;font-weight:700;letter-spacing:2px;color:#fff}
-.brand span{color:var(--violet)}
-.muted{color:var(--muted)}
-.eyebrow{color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
-.hero{padding:34px 36px;border:1px solid #34304f;border-radius:22px;background:linear-gradient(115deg,rgba(93,69,174,.28),rgba(17,21,34,.94) 65%);margin:8px 0 26px}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:22px;height:100%}
-.metric{font-family:'Space Grotesk';font-size:30px;font-weight:700}
-div.stButton>button{border-radius:10px;border:1px solid #51447f;background:#765be0;color:white;font-weight:700;min-height:43px}
-div.stButton>button:hover{border-color:var(--cyan);background:#654acb;color:white}
-.stSelectbox>div>div,.stTextInput>div>div,.stTextArea textarea{background:#111522!important;border-color:#30374b!important;color:#f3f5ff!important}
-hr{border-color:var(--line)}
-section[data-testid="stSidebar"] .stRadio label{padding:5px 0}
-.small-note{font-size:12px;color:var(--muted)}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{
+  --nova-bg:#0b0d12;--nova-surface:#11151c;--nova-raised:#171c25;
+  --nova-line:#262d39;--nova-text:#f2f4f8;--nova-muted:#9aa4b2;
+  --nova-violet:#9a86ff;--nova-cyan:#75dce5;
+}
+html,body,[class*="css"]{font-family:'DM Sans',sans-serif;color:var(--nova-text)}
+.stApp{background:var(--nova-bg)}
+[data-testid="stHeader"]{background:rgba(11,13,18,.92)}
+[data-testid="stSidebar"]{background:#0e1117;border-right:1px solid var(--nova-line)}
+[data-testid="stSidebar"]>div:first-child{padding-top:1.35rem}
+h1,h2,h3,h4,.brand{font-family:'Manrope',sans-serif;letter-spacing:-.035em}
+h1{font-size:2.45rem;font-weight:700;line-height:1.12;margin:.25rem 0 .65rem}
+h2{font-size:1.55rem;font-weight:700}
+h3{font-size:1.12rem;font-weight:700}
+p{line-height:1.65}
+.muted,.small-note{color:var(--nova-muted)}
+.small-note{font-size:.8rem}
+.eyebrow{color:var(--nova-cyan);font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.brand{font-size:1.35rem;font-weight:800;letter-spacing:.12em;color:#fff}
+.brand span{color:var(--nova-violet)}
+.hero{padding:2.1rem 2.25rem;border:1px solid #303746;border-radius:14px;background:linear-gradient(110deg,#171b29 0%,#11151c 72%);margin:.4rem 0 2rem}
+.panel{background:var(--nova-surface);border:1px solid var(--nova-line);border-radius:12px;padding:1.35rem;height:100%}
+.metric{font-family:'Manrope',sans-serif;font-size:1.85rem;font-weight:800;letter-spacing:-.04em}
+div.stButton>button{border-radius:8px;border:1px solid #7565c9;background:#7565c9;color:#fff;font-weight:600;min-height:2.7rem;transition:background .15s ease,border-color .15s ease}
+div.stButton>button:hover{border-color:var(--nova-violet);background:#8876e8;color:#fff}
+div.stButton>button:focus{box-shadow:0 0 0 2px rgba(154,134,255,.25)}
+.stSelectbox>div>div,.stTextInput>div>div,.stTextArea textarea{background:var(--nova-surface)!important;border-color:var(--nova-line)!important;color:var(--nova-text)!important;border-radius:8px!important}
+[data-testid="stMetric"]{background:transparent;border:0;padding:.4rem 0}
+[data-testid="stMetricValue"]{font-family:'Manrope',sans-serif;font-weight:800;letter-spacing:-.04em}
+[data-testid="stMetricLabel"]{color:var(--nova-muted)}
+[data-testid="stExpander"]{border:1px solid var(--nova-line);border-radius:10px;background:var(--nova-surface)}
+[data-testid="stChatMessage"]{background:var(--nova-surface);border:1px solid var(--nova-line);border-radius:12px}
+hr{border-color:var(--nova-line);margin:1.6rem 0}
+section[data-testid="stSidebar"] .stRadio label{padding:.42rem .55rem;border-radius:7px;font-size:.91rem}
+section[data-testid="stSidebar"] .stRadio label:hover{background:#1a202b}
+section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p{line-height:1.45}
+.stProgress>div>div>div>div{background:var(--nova-violet)}
 </style>
 """, unsafe_allow_html=True)
 
@@ -358,20 +376,70 @@ if page in protected_pages and not st.session_state.get("auth_user_id"):
     st.stop()
 
 if page == "Dashboard":
-    st.markdown(f'<div class="hero"><div class="eyebrow">YOUR LEARNING SPACE</div><h1>Welcome back, {st.session_state.profile_name}.</h1><p class="muted">Build knowledge, practise with purpose, and make progress every day.</p></div>', unsafe_allow_html=True)
-    a,b,c = st.columns(3)
-    for col,number,label in [(a,str(st.session_state.xp),"Total XP"),(b,str(len(st.session_state.completed_lessons)),"Lessons completed"),(c,str(current_streak()),"Day streak")]:
-        with col: st.markdown(f'<div class="panel"><div class="metric">{number}</div><div class="muted">{label}</div></div>',unsafe_allow_html=True)
+    st.markdown(
+        f'<div class="eyebrow">YOUR LEARNING SPACE</div>'
+        f'<h1>Good to have you here, {st.session_state.profile_name}.</h1>'
+        '<p class="muted">A focused place to build knowledge, practise skills and keep moving forward.</p>',
+        unsafe_allow_html=True
+    )
+    st.markdown("---")
+    m1, m2, m3 = st.columns(3)
+    for col, number, label in [
+        (m1, str(st.session_state.xp), "TOTAL XP"),
+        (m2, str(len(st.session_state.completed_lessons)), "LESSONS COMPLETED"),
+        (m3, str(current_streak()), "DAY STREAK"),
+    ]:
+        with col:
+            st.markdown(
+                f'<div style="padding:0 0 1rem;border-bottom:1px solid var(--nova-line)">'
+                f'<div class="eyebrow">{label}</div><div class="metric">{number}</div></div>',
+                unsafe_allow_html=True
+            )
     st.write("")
-    left,right = st.columns([1.2,1])
+    st.markdown('<div class="eyebrow">YOUR NEXT STEP</div>', unsafe_allow_html=True)
+    left, right = st.columns([1.25, 1], gap="large")
     with left:
-        st.subheader("Pick up where you left off")
-        st.markdown('<div class="panel"><div class="eyebrow">NOVA EXAM CENTRE</div><h3>Prepare with purpose</h3><p class="muted">Practise reasoning, build confidence and learn from every answer.</p></div>',unsafe_allow_html=True)
-        if st.button("Open Exam Centre",use_container_width=True): st.session_state.page="Exam Centre"; st.rerun()
+        st.markdown(
+            '<div class="panel">'
+            '<div class="eyebrow">LEARNING PATHWAYS</div>'
+            '<h2>Make progress, one lesson at a time.</h2>'
+            '<p class="muted">Explore clear explanations, practical examples and short quizzes across core subjects.</p>'
+            '</div>',
+            unsafe_allow_html=True
+        )
+        if st.button("Browse lessons", key="dashboard_lessons"):
+            st.session_state.page = "Lessons & Quizzes"
+            st.rerun()
     with right:
-        st.subheader("Your learning toolkit")
-        for name,desc in [("Discover","Explore subjects and skills"),("Lessons & Quizzes","Learn through interactive lessons"),("AI Tutor","Get help understanding concepts"),("My Progress","Review your learning journey")]:
-            st.markdown(f'<div class="panel" style="padding:14px 18px;margin-bottom:10px"><b>{name}</b><div class="small-note">{desc}</div></div>',unsafe_allow_html=True)
+        st.markdown(
+            '<div class="panel">'
+            '<div class="eyebrow">EXAM PREPARATION</div>'
+            '<h2>Prepare with purpose.</h2>'
+            '<p class="muted">Build confidence with original practice questions and learn from each answer.</p>'
+            '<p class="small-note">NOVA Exam Centre · Australia first</p>'
+            '</div>',
+            unsafe_allow_html=True
+        )
+        if st.button("Explore Exam Centre", key="dashboard_exam"):
+            st.session_state.page = "Exam Centre"
+            st.rerun()
+    st.markdown("---")
+    st.markdown('<div class="eyebrow">EXPLORE NOVA</div><h2>Choose where to go next</h2>', unsafe_allow_html=True)
+    quick = st.columns(3)
+    for col, name, description, target in [
+        (quick[0], "Discover", "Explore subjects and skills", "Discover"),
+        (quick[1], "My Learning", "Return to your learning activity", "My Learning"),
+        (quick[2], "My Progress", "Review your learning journey", "My Progress"),
+    ]:
+        with col:
+            st.markdown(
+                f'<div style="padding:1rem 0;border-top:1px solid var(--nova-line)">'
+                f'<h3>{name}</h3><p class="muted">{description}</p></div>',
+                unsafe_allow_html=True
+            )
+            if st.button(f"Open {name}", key=f"dashboard_{target}"):
+                st.session_state.page = target
+                st.rerun()
 elif page == "Discover":
     heading("EXPLORE","Discover","Find a subject or skill you want to build.")
     for title,desc in [("Mathematics","Number, algebra, geometry and problem solving"),("Science","Biology, chemistry, physics and scientific thinking"),("English","Reading, writing, vocabulary and comprehension"),("Reasoning","Critical, verbal, numerical and abstract reasoning")]:
