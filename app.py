@@ -217,7 +217,6 @@ if supabase and st.session_state.auth_access_token and st.session_state.auth_ref
         st.session_state.auth_user_id = None
         st.session_state.auth_email = None
         st.session_state.progress_loaded_user = None
-
 def save_learner_progress():
     if not supabase or not st.session_state.get("auth_user_id"):
         return
@@ -437,13 +436,55 @@ if page == "Dashboard":
                 f'<h3>{name}</h3><p class="muted">{description}</p></div>',
                 unsafe_allow_html=True
             )
-            if st.button(f"Open {name}", key=f"dashboard_{target}"):
-                st.session_state.page = target
+            if st.button(f"Open {name}", key=f"dashboard_{target}"):                st.session_state.page = target
                 st.rerun()
 elif page == "Discover":
-    heading("EXPLORE","Discover","Find a subject or skill you want to build.")
-    for title,desc in [("Mathematics","Number, algebra, geometry and problem solving"),("Science","Biology, chemistry, physics and scientific thinking"),("English","Reading, writing, vocabulary and comprehension"),("Reasoning","Critical, verbal, numerical and abstract reasoning")]:
-        st.markdown(f'<div class="panel" style="margin-bottom:12px"><h3>{title}</h3><p class="muted">{desc}</p><span class="small-note">Learning pathway · Coming soon</span></div>',unsafe_allow_html=True)
+    heading("EXPLORE","Discover","Choose a subject, explore what is available and build your next skill.")
+    subject_catalog = [
+        ("01", "Mathematics", "Number, fractions, algebra, geometry and problem solving", "Build confidence with mathematical ideas and clear worked examples."),
+        ("02", "Science", "Biology, chemistry, physics and scientific thinking", "Understand how the world works through core scientific concepts."),
+        ("03", "English", "Reading, writing, vocabulary and comprehension", "Strengthen communication, paragraph structure and reading skills."),
+        ("04", "Reasoning", "Critical, verbal, numerical and abstract reasoning", "Develop the thinking skills used in complex problems and assessments."),
+    ]
+    available_subjects = {lesson["subject"] for lesson in LESSONS.values()}
+    st.markdown(
+        '<div style="display:flex;gap:24px;flex-wrap:wrap;padding:1rem 0 1.4rem;border-bottom:1px solid var(--nova-line);margin-bottom:1.5rem">'
+        '<div><div class="eyebrow">SUBJECTS</div><div class="metric">04</div></div>'
+        '<div><div class="eyebrow">LESSONS AVAILABLE</div><div class="metric">' + str(len(LESSONS)) + '</div></div>'
+        '<div style="align-self:center;max-width:360px"><p class="muted" style="margin:0">Start with a subject that interests you. New lessons and pathways will be added over time.</p></div>'
+        '</div>',
+        unsafe_allow_html=True
+    )
+    st.markdown('<div class="eyebrow">SUBJECT LIBRARY</div><h2>Explore a field of learning</h2>', unsafe_allow_html=True)
+    subject_columns = st.columns(2, gap="large")
+    for index, (number, title, description, detail) in enumerate(subject_catalog):
+        with subject_columns[index % 2]:
+            is_available = title in available_subjects
+            status = "LESSONS AVAILABLE" if is_available else "IN DEVELOPMENT"
+            status_color = "var(--nova-cyan)" if is_available else "var(--nova-muted)"
+            st.markdown(
+                f'<div class="panel" style="margin-bottom:1rem;min-height:190px">'
+                f'<div style="display:flex;justify-content:space-between;align-items:center;gap:12px">'
+                f'<span class="eyebrow">{number} / 04</span>'
+                f'<span style="font-size:.65rem;font-weight:700;letter-spacing:.1em;color:{status_color}">{status}</span>'
+                f'</div>'
+                f'<h2 style="margin-top:1.15rem">{title}</h2>'
+                f'<p class="muted">{description}</p>'
+                f'<p class="small-note">{detail}</p>'
+                f'</div>',
+                unsafe_allow_html=True
+            )
+            if is_available:
+                if st.button("Explore " + title, key="discover_" + title, use_container_width=True):
+                    st.session_state.page = "Lessons & Quizzes"
+                    st.rerun()
+            else:
+                st.button("Content in development", key="discover_pending_" + title, disabled=True, use_container_width=True)
+    st.markdown("---")
+    st.markdown('<div class="eyebrow">KEEP LEARNING</div><h2>Continue from here</h2><p class="muted">Open the lesson library to choose a topic and work through it at your own pace.</p>', unsafe_allow_html=True)
+    if st.button("Open all lessons", key="discover_all_lessons"):
+        st.session_state.page = "Lessons & Quizzes"
+        st.rerun()
 elif page == "Lessons & Quizzes":
     heading("LEARN BY DOING","Lessons & Quizzes","Build understanding with short lessons, worked examples and instant-feedback quizzes.")
     st.markdown('<div class="small-note">Guest progress lasts for this app session. Sign in to sync your progress across visits and devices.</div>',unsafe_allow_html=True)
