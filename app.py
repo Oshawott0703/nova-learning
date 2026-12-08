@@ -128,7 +128,136 @@ LESSONS = {
             {"q":"After including evidence, what should a writer usually do?","choices":["Change the topic","Explain how it supports the point","Repeat it without comment","Remove the topic sentence"],"answer":"Explain how it supports the point","why":"Explanation connects the evidence to the paragraph's main idea."},
             {"q":"Which evidence is strongest for a paragraph about plant growth?","choices":["A fact about plant growth","A story about a football match","A random opinion about music","A description of a car"],"answer":"A fact about plant growth","why":"Relevant evidence directly supports the paragraph's topic."}
         ]
+    },
+    "Percentages: making sense of parts": {
+        "subject": "Mathematics", "level": "Foundations",
+        "goals": ["Explain what a percentage means", "Convert between fractions and percentages", "Calculate a percentage of an amount"],
+        "sections": [
+            ("1. What does percent mean?", "Percent means per hundred. So 25% means 25 out of every 100, which is also the fraction 25/100. Percentages are useful for comparing parts of different-sized wholes."),
+            ("2. Converting fractions", "To convert a fraction to a percentage, divide the numerator by the denominator and multiply by 100. For example, 3/4 = 0.75 = 75%. You can also make an equivalent fraction with a denominator of 100 when convenient."),
+            ("3. Finding a percentage of an amount", "Convert the percentage to a decimal, then multiply. To find 20% of 60, calculate 0.20 × 60 = 12. A useful check is that 10% is one tenth, so 20% is twice that amount.")
+        ],
+        "example": "A class has 30 students and 40% are learning French. Calculate 0.40 × 30 = 12 students.",
+        "quiz": [
+            {"q":"What does 35% mean?","choices":["35 out of 10","35 out of 100","100 out of 35","35 whole numbers"],"answer":"35 out of 100","why":"The word percent means per hundred."},
+            {"q":"What is 1/4 as a percentage?","choices":["4%","20%","25%","40%"],"answer":"25%","why":"1 ÷ 4 = 0.25, and 0.25 × 100 = 25%."},
+            {"q":"What is 15% of 200?","choices":["15","20","30","45"],"answer":"30","why":"0.15 × 200 = 30."},
+            {"q":"A $50 item is reduced by 10%. How much is the reduction?","choices":["$2","$5","$10","$15"],"answer":"$5","why":"10% of $50 is 0.10 × 50 = $5."}
+        ]
+    },
+    "Ratios: comparing quantities": {
+        "subject": "Mathematics", "level": "Intermediate",
+        "goals": ["Write and interpret ratios", "Simplify ratios", "Use ratios to share quantities"],
+        "sections": [
+            ("1. What is a ratio?", "A ratio compares quantities. If a bowl contains 2 red counters and 3 blue counters, the ratio of red to blue is 2:3. The order matters: blue to red would be 3:2."),
+            ("2. Simplifying ratios", "A ratio can be simplified by dividing every part by the same common factor. For example, 8:12 becomes 2:3 when both numbers are divided by 4. The comparison stays equivalent."),
+            ("3. Sharing in a ratio", "To share 25 items in the ratio 2:3, add the parts: 2 + 3 = 5. Each part is 25 ÷ 5 = 5 items. The shares are 2 × 5 = 10 and 3 × 5 = 15.")
+        ],
+        "example": "Paint is mixed in a blue-to-yellow ratio of 1:4. For 10 cups of mixture, there are 2 cups blue and 8 cups yellow.",
+        "quiz": [
+            {"q":"A group has 4 cats and 6 dogs. What is the ratio of cats to dogs?","choices":["2:3","3:2","4:10","6:4"],"answer":"2:3","why":"4:6 simplifies by dividing both parts by 2."},
+            {"q":"Which ratio is equivalent to 3:5?","choices":["5:3","6:10","9:10","3:10"],"answer":"6:10","why":"Multiplying both parts by 2 gives 6:10."},
+            {"q":"Share 30 in the ratio 1:2. What is the larger share?","choices":["10","15","20","25"],"answer":"20","why":"There are 3 parts, each worth 10. The larger share is 2 × 10 = 20."},
+            {"q":"In the ratio 2:7, how many total parts are there?","choices":["5","7","9","14"],"answer":"9","why":"Add the ratio parts: 2 + 7 = 9."}
+        ]
+    },
+    "Algebra: expressions and equations": {
+        "subject": "Mathematics", "level": "Intermediate",
+        "goals": ["Recognise variables and coefficients", "Simplify like terms", "Solve one-step and two-step equations"],
+        "sections": [
+            ("1. Variables and expressions", "A variable is a letter representing a number. In 4x + 3, x is the variable, 4 is its coefficient and 3 is a constant. An expression describes a value but does not include an equals sign."),
+            ("2. Collecting like terms", "Like terms have the same variable raised to the same power. For example, 3x + 2x = 5x. But 3x and 2y are unlike terms, so they cannot be combined."),
+            ("3. Solving equations", "An equation says two expressions are equal. Keep it balanced by doing the same operation to both sides. For 2x + 3 = 11, subtract 3 to get 2x = 8, then divide by 2 to get x = 4.")
+        ],
+        "example": "Solve 5y − 4 = 16. Add 4 to both sides: 5y = 20. Divide both sides by 5: y = 4.",
+        "quiz": [
+            {"q":"In 7a + 2, what is the coefficient of a?","choices":["2","7","a","9"],"answer":"7","why":"The coefficient is the number multiplying the variable."},
+            {"q":"Simplify 4x + 3x.","choices":["7","7x","12x","x"],"answer":"7x","why":"Add the coefficients of like terms: 4 + 3 = 7."},
+            {"q":"Solve x + 6 = 14.","choices":["6","8","14","20"],"answer":"8","why":"Subtract 6 from both sides to get x = 8."},
+            {"q":"Solve 3m = 21.","choices":["6","7","18","24"],"answer":"7","why":"Divide both sides by 3 to get m = 7."}
+        ]
+    },
+    "Cells: the building blocks of life": {
+        "subject": "Science", "level": "Foundations",
+        "goals": ["Identify key cell structures", "Compare plant and animal cells", "Explain how cell structures support life"],
+        "sections": [
+            ("1. What is a cell?", "A cell is the basic structural and functional unit of living organisms. Some organisms consist of one cell, while plants and animals are made of many specialised cells working together."),
+            ("2. Important cell structures", "The cell membrane controls what enters and leaves the cell. Cytoplasm is where many chemical reactions happen. The nucleus contains genetic material and helps control cell activities. Mitochondria release usable energy through cellular respiration."),
+            ("3. Plant and animal cells", "Plant cells usually have a cellulose cell wall, chloroplasts for photosynthesis and a large permanent vacuole. Animal cells do not have a cell wall or chloroplasts. Both types have a cell membrane, cytoplasm, a nucleus and mitochondria.")
+        ],
+        "example": "A leaf cell often contains chloroplasts because it is exposed to light and can carry out photosynthesis.",
+        "quiz": [
+            {"q":"Which structure controls what enters and leaves a cell?","choices":["Nucleus","Cell membrane","Cell wall","Vacuole"],"answer":"Cell membrane","why":"The cell membrane acts as a selective boundary around the cell."},
+            {"q":"Which structure contains most of a cell's genetic material?","choices":["Nucleus","Cytoplasm","Cell wall","Chloroplast"],"answer":"Nucleus","why":"The nucleus contains DNA and helps direct cell activities."},
+            {"q":"Which structure is found in plant cells and is used for photosynthesis?","choices":["Mitochondrion","Chloroplast","Animal cell wall","Rib cage"],"answer":"Chloroplast","why":"Chloroplasts contain chlorophyll, which absorbs light energy."},
+            {"q":"What is the basic unit of life?","choices":["Organ","Cell","Tissue","System"],"answer":"Cell","why":"Cells are the smallest units that carry out the processes of life."}
+        ]
+    },
+    "Forces and motion": {
+        "subject": "Science", "level": "Intermediate",
+        "goals": ["Identify common forces", "Distinguish balanced and unbalanced forces", "Describe how forces affect motion"],
+        "sections": [
+            ("1. What is a force?", "A force is a push or pull measured in newtons (N). Forces can act through contact, such as friction, or at a distance, such as gravity and magnetic forces."),
+            ("2. Balanced and unbalanced forces", "When forces on an object are balanced, the resultant force is zero. Its motion does not change: it may remain still or continue at constant velocity. An unbalanced resultant force causes acceleration, which means a change in velocity."),
+            ("3. Friction and air resistance", "Friction acts between surfaces in contact and usually opposes their relative motion. Air resistance is a type of drag that acts against movement through air. These forces can slow moving objects and transfer energy to the surroundings.")
+        ],
+        "example": "A book resting on a table has gravity pulling down and a support force pushing up. If these forces balance, the book stays at rest.",
+        "quiz": [
+            {"q":"What is the unit of force?","choices":["Joule","Watt","Newton","Metre"],"answer":"Newton","why":"Force is measured in newtons, symbol N."},
+            {"q":"What happens when the resultant force on an object is zero?","choices":["It must speed up","Its motion does not change","It must move in a circle","It disappears"],"answer":"Its motion does not change","why":"Zero resultant force means no acceleration."},
+            {"q":"Which force opposes motion between surfaces in contact?","choices":["Gravity","Magnetism","Friction","Upthrust"],"answer":"Friction","why":"Friction acts between surfaces and resists their relative movement."},
+            {"q":"A force causes an object to accelerate. What does this mean?","choices":["Its velocity changes","Its mass vanishes","Its temperature must fall","Its size doubles"],"answer":"Its velocity changes","why":"Acceleration is the rate of change of velocity."}
+        ]
+    },
+    "Ecosystems and food webs": {
+        "subject": "Science", "level": "Foundations",
+        "goals": ["Define ecosystem terms", "Trace energy through food chains", "Explain the importance of biodiversity"],
+        "sections": [
+            ("1. Ecosystems", "An ecosystem includes living organisms and the non-living parts of their environment, interacting in an area. Organisms may depend on one another for food, shelter, pollination and other resources."),
+            ("2. Food chains and food webs", "A food chain shows one pathway of energy transfer. Producers, such as green plants, make their own food. Consumers obtain energy by eating other organisms. A food web connects many food chains in an ecosystem."),
+            ("3. Balance and biodiversity", "Biodiversity is the variety of living things in an area. Changes to one population can affect others in a food web. Greater biodiversity can help ecosystems remain resilient when conditions change.")
+        ],
+        "example": "Grass → grasshopper → frog → snake. The arrows show the direction energy is transferred, from the food to the organism that eats it.",
+        "quiz": [
+            {"q":"Which organism is usually a producer in a land food chain?","choices":["Grass","Frog","Snake","Eagle"],"answer":"Grass","why":"Green plants make their own food using photosynthesis."},
+            {"q":"What does an arrow in a food chain show?","choices":["Where an animal lives","The direction of energy transfer","The age of an organism","The size of a population"],"answer":"The direction of energy transfer","why":"The arrow points from the organism being eaten to the organism receiving the energy."},
+            {"q":"What is biodiversity?","choices":["The amount of rainfall","The variety of living things","The speed of wind","The number of rocks"],"answer":"The variety of living things","why":"Biodiversity describes the variety of life in an area."},
+            {"q":"What is a food web?","choices":["One simple food chain","A network of connected food chains","A list of habitats","A type of plant root"],"answer":"A network of connected food chains","why":"Food webs show the many feeding relationships within an ecosystem."}
+        ]
+    },
+    "Reading comprehension: inference and evidence": {
+        "subject": "English", "level": "Intermediate",
+        "goals": ["Distinguish explicit and implied meaning", "Make evidence-based inferences", "Explain how details support an interpretation"],
+        "sections": [
+            ("1. Reading between the lines", "An inference is a conclusion drawn from clues in a text and what the reader already knows. Authors do not always state every idea directly, so readers combine details to work out what is suggested."),
+            ("2. Find precise evidence", "A strong inference is supported by specific words, actions or details. Avoid guessing based only on personal opinion. Select the smallest useful piece of evidence that supports your interpretation."),
+            ("3. Explain your reasoning", "State your inference, identify the textual clue and explain the connection. A useful structure is: 'This suggests… because the text describes…'. More than one interpretation may be reasonable if each is supported by evidence.")
+        ],
+        "example": "Text: 'Mia checked the clock for the third time and tightened her grip on the folder.' Inference: Mia may be nervous or worried about an upcoming event. The repeated clock-checking and tight grip are clues.",
+        "quiz": [
+            {"q":"What is an inference?","choices":["A direct quotation","A conclusion based on clues and knowledge","A list of characters","The title of a text"],"answer":"A conclusion based on clues and knowledge","why":"Readers combine textual evidence with what they know to infer meaning."},
+            {"q":"Which is the strongest support for an inference?","choices":["A specific detail from the text","A guess with no explanation","An unrelated personal story","The longest sentence"],"answer":"A specific detail from the text","why":"Specific evidence makes an interpretation more convincing."},
+            {"q":"A character quietly closes a book and puts it away when footsteps approach. What might this suggest?","choices":["They may be hiding what they are reading","They are definitely asleep","They have finished every book","The room is outdoors"],"answer":"They may be hiding what they are reading","why":"The character's action provides a clue, though context could support other interpretations."},
+            {"q":"What should an explanation do after presenting evidence?","choices":["Ignore the evidence","Explain how the detail supports the inference","Introduce a new unrelated topic","Repeat the question"],"answer":"Explain how the detail supports the inference","why":"Reasoning connects the clue to the conclusion."}
+        ]
+    },
+    "Persuasive writing: building an argument": {
+        "subject": "English", "level": "Intermediate",
+        "goals": ["Write a clear contention", "Develop arguments with evidence", "Use persuasive techniques responsibly"],
+        "sections": [
+            ("1. Establish your contention", "A contention is the main position you want your reader to accept. Make it clear and specific. For example: 'Schools should provide more shaded outdoor spaces' gives a focused position that can be supported with reasons."),
+            ("2. Develop strong arguments", "Each body paragraph should develop one main reason. Explain the reason, add relevant evidence or an example, and show why it matters. Addressing a counterargument fairly can make your overall case more convincing."),
+            ("3. Choose persuasive language", "Persuasive techniques include rhetorical questions, inclusive language, emotive language and carefully selected facts. Use them to clarify and strengthen sound reasoning rather than to mislead or exaggerate.")
+        ],
+        "example": "Contention: Schools should provide more shaded outdoor spaces. Reason: Shade makes outdoor areas more comfortable in hot weather. Evidence: A school could record temperatures in shaded and unshaded areas to support its proposal.",
+        "quiz": [
+            {"q":"What is a contention?","choices":["The writer's main position","A paragraph's final punctuation","A list of sources","A character description"],"answer":"The writer's main position","why":"A contention states the central argument the writer wants to support."},
+            {"q":"What should a body paragraph mainly develop?","choices":["Several unrelated ideas","One clear supporting reason","Only a rhetorical question","A new contention each sentence"],"answer":"One clear supporting reason","why":"Focused paragraphs make arguments easier to follow."},
+            {"q":"Which is an example of inclusive language?","choices":["We can improve our local environment","You are always wrong","Nobody should care","That is unrelated"],"answer":"We can improve our local environment","why":"The word 'we' invites the audience to feel included."},
+            {"q":"Why should a writer use evidence?","choices":["To make the page longer","To support and strengthen a claim","To avoid explaining ideas","To replace the contention"],"answer":"To support and strengthen a claim","why":"Relevant evidence gives readers a reason to trust the argument."}
+        ]
     }
+
 }
 
 if "page" not in st.session_state: st.session_state.page = "Dashboard"
