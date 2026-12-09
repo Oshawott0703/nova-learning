@@ -1,10 +1,20 @@
 import streamlit as st
 from supabase import create_client
+from streamlit_cookies_controller import CookieController
+from cryptography.fernet import Fernet, InvalidToken
+import json
 import random
 import time
 from datetime import date, timedelta
 
 st.set_page_config(page_title="NOVA | Learn without limits", page_icon="nova-icon.svg", layout="wide")
+
+cookie_controller = CookieController(key="nova_cookie_controller")
+COOKIE_ENCRYPTION_KEY = st.secrets.get("COOKIE_ENCRYPTION_KEY", "")
+try:
+    browser_profile_name = cookie_controller.get("nova_profile_name")
+except Exception:
+    browser_profile_name = None
 
 st.markdown("""
 <style>
@@ -577,7 +587,8 @@ if "quiz_history" not in st.session_state: st.session_state.quiz_history = []
 if "exam_history" not in st.session_state: st.session_state.exam_history = []
 if "xp" not in st.session_state: st.session_state.xp = 0
 if "activity_dates" not in st.session_state: st.session_state.activity_dates = []
-if "profile_name" not in st.session_state: st.session_state.profile_name = "Learner"
+if "profile_name" not in st.session_state: st.session_state.profile_name = browser_profile_name or "Learner"
+if "study_plans" not in st.session_state: st.session_state.study_plans = {}
 if "exam_recorded" not in st.session_state: st.session_state.exam_recorded = False
 if "auth_screen" not in st.session_state: st.session_state.auth_screen = False
 if "learner_year" not in st.session_state: st.session_state.learner_year = ""
@@ -701,6 +712,23 @@ if "auth_user_id" not in st.session_state: st.session_state.auth_user_id = None
 if "auth_email" not in st.session_state: st.session_state.auth_email = None
 if "progress_loaded_user" not in st.session_state: st.session_state.progress_loaded_user = None
 
+def persist_auth_cookie(access_token, refresh_token):
+    if not COOKIE_ENCRYPTION_KEY:
+        return
+    try:
+        cipher = Fernet(COOKIE_ENCRYPTION_KEY.encode("utf-8"))
+        payload = json.dumps({"access_token": access_token, "refresh_token": refresh_token})
+        encrypted = cipher.encrypt(payload.encode("utf-8")).decode("utf-8")
+        cookie_controller.set("nova_auth_session", encrypted, max_age=60 * 60 * 24 * 30, secure=True, sameSite="lax")
+    except Exception:
+        pass
+
+def clear_auth_cookie():
+    try:
+        cookie_controller.remove("nova_auth_session")
+    except Exception:
+        pass
+
 def set_auth_session(auth_response):
     session = getattr(auth_response, "session", None)
     user = getattr(auth_response, "user", None)
@@ -710,10 +738,30 @@ def set_auth_session(auth_response):
         st.session_state.auth_user_id = user.id
         st.session_state.auth_email = user.email
         st.session_state.auth_screen = False
+        persist_auth_cookie(session.access_token, session.refresh_token)
         return True
     return False
 
-# Restore the signed-in Supabase session for this Streamlit browser session.
+if supabase and not st.session_state.auth_access_token and COOKIE_ENCRYPTION_KEY:
+    try:
+        encrypted_cookie = cookie_controller.get("nova_auth_session")
+        if encrypted_cookie:
+            cipher = Fernet(COOKIE_ENCRYPTION_KEY.encode("utf-8"))
+            saved_tokens = json.loads(cipher.decrypt(encrypted_cookie.encode("utf-8")).decode("utf-8"))
+            restored = supabase.auth.set_session(saved_tokens["access_token"], saved_tokens["refresh_token"])
+            restored_session = getattr(restored, "session", None)
+            restored_user = getattr(restored, "user", None)
+            if restored_session and restored_user:
+                st.session_state.auth_access_token = restored_session.access_token
+                st.session_state.auth_refresh_token = restored_session.refresh_token
+                st.session_state.auth_user_id = restored_user.id
+                st.session_state.auth_email = restored_user.email
+                persist_auth_cookie(restored_session.access_token, restored_session.refresh_token)
+    except (InvalidToken, ValueError, KeyError, TypeError):
+        clear_auth_cookie()
+    except Exception:
+        clear_auth_cookie()
+
 if supabase and st.session_state.auth_access_token and st.session_state.auth_refresh_token:
     try:
         restored = supabase.auth.set_session(
@@ -725,6 +773,7 @@ if supabase and st.session_state.auth_access_token and st.session_state.auth_ref
         if restored_session:
             st.session_state.auth_access_token = restored_session.access_token
             st.session_state.auth_refresh_token = restored_session.refresh_token
+            persist_auth_cookie(restored_session.access_token, restored_session.refresh_token)
         if restored_user:
             st.session_state.auth_user_id = restored_user.id
             st.session_state.auth_email = restored_user.email
@@ -754,6 +803,7 @@ def save_learner_progress():
         "diagnostic_followups": st.session_state.get("diagnostic_followups", {}),
         "diagnostic_attempt": st.session_state.get("diagnostic_attempt", 0),
         "tournament_history": st.session_state.get("tournament_history", []),
+        "study_plans": st.session_state.get("study_plans", {}),
     }
     try:
         supabase.table("learner_progress").upsert({
@@ -793,6 +843,7 @@ def load_learner_progress():
             st.session_state.diagnostic_followups = saved.get("diagnostic_followups", {})
             st.session_state.diagnostic_attempt = saved.get("diagnostic_attempt", 0)
             st.session_state.tournament_history = saved.get("tournament_history", [])
+            st.session_state.study_plans = saved.get("study_plans", {})
         st.session_state.progress_loaded_user = user_id
     except Exception as exc:
         st.error(f"Could not load saved progress: {exc}")
@@ -856,6 +907,10 @@ with st.sidebar:
     st.markdown('<div style="max-width:210px;margin-bottom:10px"><img src="https://raw.githubusercontent.com/Oshawott0703/nova-learning/main/nova-logo.svg" style="width:100%;height:auto" alt="NOVA — Learn without limits"></div>', unsafe_allow_html=True)
     st.markdown("---")
     st.session_state.profile_name = st.text_input("LEARNER PROFILE", value=st.session_state.profile_name, max_chars=30)
+    try:
+        cookie_controller.set("nova_profile_name", st.session_state.profile_name[:30], max_age=60 * 60 * 24 * 365, secure=True, sameSite="lax")
+    except Exception:
+        pass
     if st.session_state.get("auth_user_id"):
         st.caption(st.session_state.get("auth_email", "Signed in"))
         if st.button("Log out", use_container_width=True):
@@ -864,6 +919,7 @@ with st.sidebar:
                     supabase.auth.sign_out()
             except Exception:
                 pass
+            clear_auth_cookie()
             for key in ["auth_access_token", "auth_refresh_token", "auth_user_id", "auth_email", "progress_loaded_user"]:
                 st.session_state[key] = None
             st.rerun()
@@ -912,6 +968,13 @@ if page in protected_pages and not st.session_state.get("auth_user_id"):
             st.rerun()
     st.stop()
 
+if page == "Exam Centre" and st.session_state.get("auth_user_id") and not st.session_state.get("diagnostic_complete"):
+    st.markdown('<div class="hero"><div class="eyebrow">DIAGNOSTIC REQUIRED</div><h1>Complete your starting assessment</h1><p class="muted">Complete the five-subject diagnostic before starting exam practice so NOVA can recommend the right level.</p></div>', unsafe_allow_html=True)
+    if st.button("Open Learner Setup", type="primary", key="exam_diagnostic_gate"):
+        st.session_state.page = "Learner Setup"
+        st.rerun()
+    st.stop()
+
 if page == "Learner Setup":
     heading("PERSONALISED LEARNING", "Set up your learning profile", "Tell NOVA where you are in your learning journey. Your year level helps us choose an appropriate starting point.")
     st.markdown('<div class="panel"><b>Your learning context</b><p class="muted">Choose your current school year. Age is only a guide, not a test or a restriction — learners follow different paths.</p></div>', unsafe_allow_html=True)
@@ -945,6 +1008,12 @@ if page == "Learner Setup":
 
     if st.session_state.learner_year:
         st.markdown("---")
+        if not st.session_state.get("auth_user_id"):
+            st.markdown('<div class="panel"><div class="eyebrow">ACCOUNT REQUIRED</div><h3>Create an account before your diagnostic</h3><p class="muted">Your diagnostic results and personalised learning plan need a saved learner profile.</p></div>', unsafe_allow_html=True)
+            if st.button("Create account / Sign in to begin diagnostic", type="primary", use_container_width=True, key="diagnostic_account_gate"):
+                st.session_state.auth_screen = True
+                st.rerun()
+            st.stop()
         heading("STARTING-POINT CHECK", "Five-subject diagnostic", "Answer these short questions without looking anything up. This is a starting snapshot, not a graded exam.")
         st.caption(f"Selected level: {st.session_state.learner_year} · {st.session_state.learner_region} curriculum context")
         if not st.session_state.diagnostic_complete:
@@ -1332,6 +1401,18 @@ elif page == "Discover":
         st.session_state.page = "Lessons & Quizzes"
         st.rerun()
 elif page == "Lessons & Quizzes":
+    if not st.session_state.get("auth_user_id"):
+        st.markdown('<div class="hero"><div class="eyebrow">PERSONALISED LEARNING</div><h1>Create your NOVA account</h1><p class="muted">Lessons, assessments and improvement plans are saved to your learner profile. Create an account or sign in to continue.</p></div>', unsafe_allow_html=True)
+        if st.button("Create account / Sign in", type="primary", use_container_width=True, key="lesson_account_gate"):
+            st.session_state.auth_screen = True
+            st.rerun()
+        st.stop()
+    if not st.session_state.get("diagnostic_complete"):
+        st.markdown('<div class="hero"><div class="eyebrow">STARTING-POINT CHECK REQUIRED</div><h1>Complete your diagnostic first</h1><p class="muted">NOVA needs your five-subject diagnostic results before it can personalise lessons, assessments and your improvement pathway.</p></div>', unsafe_allow_html=True)
+        if st.button("Go to Learner Setup and diagnostic", type="primary", use_container_width=True, key="lesson_diagnostic_gate"):
+            st.session_state.page = "Learner Setup"
+            st.rerun()
+        st.stop()
     heading("THE LEARNING LIBRARY", "Lessons & Quizzes", "Clear explanations, useful examples and short checks for understanding.")
     st.markdown(
         '<div style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:0 0 1.1rem;border-bottom:1px solid var(--nova-line);margin-bottom:1.5rem">'
@@ -1454,10 +1535,25 @@ elif page == "Lessons & Quizzes":
             st.warning("Please answer every question before submitting.")
         else:
             correct_count = sum(answer == question["answer"] for answer, question in zip(selected_answers, lesson["quiz"]))
-            st.session_state.lesson_quiz_results[quiz_key] = {"score": correct_count, "answers": selected_answers}
+            missed_questions = [
+                {"question": question["q"], "correct_answer": question["answer"],
+                 "explanation": question.get("why", "Review the lesson and retry this skill.")}
+                for answer, question in zip(selected_answers, lesson["quiz"])
+                if answer != question["answer"]
+            ]
+            st.session_state.lesson_quiz_results[quiz_key] = {
+                "score": correct_count, "answers": selected_answers,
+                "missed_questions": missed_questions
+            }
             st.session_state.quiz_history.append({"lesson": quiz_key, "score": correct_count, "total": len(lesson["quiz"]), "date": date.today().isoformat()})
             st.session_state.xp += 10 + correct_count * 5
             record_activity()
+            st.session_state.study_plans[lesson_name] = {
+                "subject": lesson["subject"], "score": correct_count,
+                "total": len(lesson["quiz"]), "missed_questions": missed_questions,
+                "updated": date.today().isoformat()
+            }
+            save_learner_progress()
 
     result = st.session_state.lesson_quiz_results.get(quiz_key)
     if result:
@@ -1478,6 +1574,23 @@ elif page == "Lessons & Quizzes":
             st.write(question["why"])
         if result["score"] == len(lesson["quiz"]):
             st.success("Excellent work — every answer is correct.")
+
+        plan = st.session_state.study_plans.get(lesson_name, {})
+        st.markdown("---")
+        st.markdown('<div class="eyebrow">YOUR PERSONAL IMPROVEMENT PATHWAY</div><h2>What to work on next</h2>', unsafe_allow_html=True)
+        if not plan.get("missed_questions"):
+            st.success("You answered every question correctly. Move to the extension tasks to deepen your understanding.")
+            st.markdown("1. Explain the key idea from this lesson without notes.\n2. Create and solve your own example.\n3. Try a harder question in this subject.\n4. Revisit the quiz later to check long-term recall.")
+        else:
+            st.write(f"NOVA found **{len(plan['missed_questions'])} skill area(s)** to strengthen.")
+            for task_number, missed in enumerate(plan["missed_questions"], 1):
+                with st.expander(f"Focus area {task_number}: {missed['question']}", expanded=(task_number == 1)):
+                    st.write("**Key idea to review**")
+                    st.write(missed["explanation"])
+                    st.write("**Your practice tasks**")
+                    st.markdown("- Re-read the relevant lesson section and write a short summary.\n- Rework the example, explaining each step.\n- Create a new example and solve it without notes.\n- Complete 3 extra practice questions on this skill.\n- Retry the knowledge check and aim for full marks.")
+            st.info("Mastery target: reach at least 90% on a fresh practice check before moving on. This is a learning goal, not an official grade.")
+        st.caption("Your improvement pathway is saved to your NOVA account and updates after each lesson quiz.")
 
     st.markdown("---")
     if completed:
