@@ -912,6 +912,8 @@ with st.sidebar:
     except Exception:
         pass
     if st.session_state.get("auth_user_id"):
+        save_learner_progress()
+    if st.session_state.get("auth_user_id"):
         st.caption(st.session_state.get("auth_email", "Signed in"))
         if st.button("Log out", use_container_width=True):
             try:
@@ -1314,6 +1316,35 @@ elif page == "Dashboard":
                 st.rerun()
 elif page == "Curriculum":
     heading("NOVA CURRICULUM", "The learning roadmap", "A structured pathway from Prep to Year 12 across five subject areas.")
+    st.markdown('<div class="eyebrow">YOUR PERSONAL IMPROVEMENT ROADMAP</div><h2>Build towards your best results</h2>', unsafe_allow_html=True)
+    if not st.session_state.get("auth_user_id"):
+        st.info("Create a NOVA account to save your diagnostic results, lessons and personal improvement plans.")
+        if st.button("Create account / Sign in", key="curriculum_account_prompt"):
+            st.session_state.auth_screen = True
+            st.rerun()
+    elif not st.session_state.get("diagnostic_complete"):
+        st.info("Complete the five-subject diagnostic in Learner Setup to unlock your personalised roadmap.")
+        if st.button("Start your diagnostic", key="curriculum_diagnostic_prompt"):
+            st.session_state.page = "Learner Setup"
+            st.rerun()
+    else:
+        roadmap_cols = st.columns(2)
+        for idx, subject in enumerate(DIAGNOSTIC_SUBJECTS):
+            subject_result = st.session_state.diagnostic_results.get(subject, {})
+            subject_topics = subject_result.get("topics", [])
+            focus_topics = [item.get("topic", "Core skills") for item in subject_topics if not item.get("correct")]
+            strength_topics = [item.get("topic", "Core skills") for item in subject_topics if item.get("correct")]
+            with roadmap_cols[idx % 2]:
+                with st.container(border=True):
+                    st.markdown(f"**{subject}**")
+                    st.progress(max(0, min(100, int(subject_result.get("accuracy", 0)))), text=f"{subject_result.get('accuracy', 0)}% diagnostic accuracy")
+                    if focus_topics:
+                        st.write("**Priority skills:** " + ", ".join(dict.fromkeys(focus_topics)))
+                        st.caption("Next: review the matching lesson, practise each priority skill, then complete a fresh knowledge check.")
+                    else:
+                        st.write("**Current strength:** Your diagnostic answers were correct across the sampled topics.")
+                        st.caption("Next: extend your learning with harder problems and explain your reasoning.")
+    st.markdown("---")
     available_by_subject = {subject: sum(1 for lesson in LESSONS.values() if lesson.get("subject") == subject) for subject in DIAGNOSTIC_SUBJECTS}
     total_available = sum(available_by_subject.values())
     total_target = CURRICULUM_TARGET_PER_SUBJECT * len(DIAGNOSTIC_SUBJECTS)
