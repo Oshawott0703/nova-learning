@@ -1,0 +1,1764 @@
+{
+  "year_level": "Year 5",
+  "subject": "Mathematics",
+  "lessons": [
+    {
+      "id": "year-5-mathematics-001",
+      "title": "Place Value Beyond 10,000",
+      "module": "Module 1 — Number Sense",
+      "sequence": 1,
+      "level": "Year 5",
+      "goals": [
+        "Explain the value of digits through hundred-thousands.",
+        "Use expanded form to represent whole numbers."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Digits have values based on their positions. Each place to the left is ten times the place to its right."
+        ],
+        [
+          "Apply the method",
+          "Expanded form separates a number into the value of each non-zero digit. Zeroes hold empty places so the other digits stay aligned."
+        ],
+        [
+          "Check your reasoning",
+          "Compare large numbers from the leftmost digit. At the first difference, the number with the larger digit is greater."
+        ]
+      ],
+      "example": "Write 406,072 as 400,000 + 6,000 + 70 + 2.",
+      "quiz": [
+        {
+          "q": "In 728,415, what is the value of 2?",
+          "choices": [
+            "2",
+            "2,000",
+            "20,000",
+            "200,000"
+          ],
+          "answer": "20,000",
+          "why": "The 2 is in the ten-thousands place."
+        },
+        {
+          "q": "Which is the expanded form of 305,061?",
+          "choices": [
+            "300,000 + 5,000 + 60 + 1",
+            "30,000 + 5,000 + 60 + 1",
+            "300,000 + 500 + 60 + 1",
+            "300,000 + 5,000 + 600 + 1"
+          ],
+          "answer": "300,000 + 5,000 + 60 + 1",
+          "why": "Each non-zero digit contributes its place value."
+        },
+        {
+          "q": "Which number is greatest?",
+          "choices": [
+            "498,999",
+            "489,999",
+            "499,089",
+            "490,989"
+          ],
+          "answer": "499,089",
+          "why": "Compare digits from left to right; 499,089 is largest."
+        },
+        {
+          "q": "What digit is in the hundreds place in 642,817?",
+          "choices": [
+            "2",
+            "4",
+            "8",
+            "1"
+          ],
+          "answer": "8",
+          "why": "The hundreds digit is the third digit from the right."
+        },
+        {
+          "q": "How does a digit's value change when it moves one place left?",
+          "choices": [
+            "Doubles",
+            "Halves",
+            "Multiplies by ten",
+            "Does not change"
+          ],
+          "answer": "Multiplies by ten",
+          "why": "Each place to the left is ten times as large."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about place value beyond 10,000. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-002"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-002",
+      "title": "Rounding and Estimating Whole Numbers",
+      "module": "Module 1 — Number Sense",
+      "sequence": 2,
+      "level": "Year 5",
+      "goals": [
+        "Round whole numbers to a specified place.",
+        "Estimate to check whether a result is reasonable."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Choose the place you are rounding to, then look one place to its right."
+        ],
+        [
+          "Apply the method",
+          "If the next digit is 0–4, keep the target digit. If it is 5–9, increase the target digit by one and replace later digits with zeroes."
+        ],
+        [
+          "Check your reasoning",
+          "Estimation gives a quick sense of size and can reveal arithmetic errors. It does not replace an exact answer when precision is required."
+        ]
+      ],
+      "example": "47,682 rounded to the nearest thousand is 48,000 because the hundreds digit is 6.",
+      "quiz": [
+        {
+          "q": "Round 36,451 to the nearest thousand.",
+          "choices": [
+            "36,000",
+            "36,400",
+            "37,000",
+            "40,000"
+          ],
+          "answer": "36,000",
+          "why": "The hundreds digit is 4, so the thousands digit stays 6."
+        },
+        {
+          "q": "Round 82,750 to the nearest hundred.",
+          "choices": [
+            "82,700",
+            "82,750",
+            "82,800",
+            "83,000"
+          ],
+          "answer": "82,800",
+          "why": "The tens digit is 5, so round 82,700 up."
+        },
+        {
+          "q": "Best estimate for 398 + 612?",
+          "choices": [
+            "100",
+            "500",
+            "1,000",
+            "2,000"
+          ],
+          "answer": "1,000",
+          "why": "398 is about 400 and 612 is about 600."
+        },
+        {
+          "q": "Round 19,620 to the nearest ten thousand.",
+          "choices": [
+            "10,000",
+            "20,000",
+            "19,000",
+            "30,000"
+          ],
+          "answer": "20,000",
+          "why": "The thousands digit is 9, so round up."
+        },
+        {
+          "q": "Why estimate before calculating exactly?",
+          "choices": [
+            "To avoid working",
+            "To check if the exact result is sensible",
+            "To make every answer a hundred",
+            "To change the question"
+          ],
+          "answer": "To check if the exact result is sensible",
+          "why": "An estimate is a reasonableness check."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about rounding and estimating whole numbers. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-003"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-003",
+      "title": "Factors and Multiples",
+      "module": "Module 1 — Number Sense",
+      "sequence": 3,
+      "level": "Year 5",
+      "goals": [
+        "Identify factors and multiples of whole numbers.",
+        "Use multiplication facts to test divisibility."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A factor divides a number exactly. Factor pairs multiply to make the original number."
+        ],
+        [
+          "Apply the method",
+          "A multiple is the result of multiplying a number by a whole number. Multiples continue without end."
+        ],
+        [
+          "Check your reasoning",
+          "If 4 is a factor of 28, then 28 is a multiple of 4. Listing factor pairs helps find every factor efficiently."
+        ]
+      ],
+      "example": "The factor pairs of 24 are 1×24, 2×12, 3×8 and 4×6.",
+      "quiz": [
+        {
+          "q": "Which is a factor of 36?",
+          "choices": [
+            "5",
+            "7",
+            "9",
+            "10"
+          ],
+          "answer": "9",
+          "why": "36 divided by 9 is exactly 4."
+        },
+        {
+          "q": "Which is a multiple of 8?",
+          "choices": [
+            "18",
+            "24",
+            "30",
+            "34"
+          ],
+          "answer": "24",
+          "why": "8 multiplied by 3 equals 24."
+        },
+        {
+          "q": "How many positive factors does 12 have?",
+          "choices": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "6",
+          "why": "The factors are 1, 2, 3, 4, 6 and 12."
+        },
+        {
+          "q": "Which is a factor pair of 30?",
+          "choices": [
+            "4 and 7",
+            "5 and 6",
+            "3 and 8",
+            "2 and 14"
+          ],
+          "answer": "5 and 6",
+          "why": "5 multiplied by 6 equals 30."
+        },
+        {
+          "q": "If 7 is a factor of 49, which is true?",
+          "choices": [
+            "49 is a multiple of 7",
+            "7 is a multiple of 49",
+            "49 is not divisible by 7",
+            "7 has no factors"
+          ],
+          "answer": "49 is a multiple of 7",
+          "why": "49 equals 7 multiplied by 7."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about factors and multiples. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-004"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-004",
+      "title": "Prime and Composite Numbers",
+      "module": "Module 1 — Number Sense",
+      "sequence": 4,
+      "level": "Year 5",
+      "goals": [
+        "Distinguish prime numbers from composite numbers.",
+        "Explain why 1 is neither prime nor composite."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A prime number is greater than 1 and has exactly two positive factors: 1 and itself."
+        ],
+        [
+          "Apply the method",
+          "A composite number has more than two positive factors. For example, 12 has six positive factors."
+        ],
+        [
+          "Check your reasoning",
+          "The number 1 has only one positive factor, so it does not meet either definition."
+        ]
+      ],
+      "example": "17 is prime: its only positive factors are 1 and 17.",
+      "quiz": [
+        {
+          "q": "Which number is prime?",
+          "choices": [
+            "21",
+            "27",
+            "29",
+            "33"
+          ],
+          "answer": "29",
+          "why": "29 has exactly two positive factors."
+        },
+        {
+          "q": "Why is 1 not prime?",
+          "choices": [
+            "It is odd",
+            "It has only one positive factor",
+            "It is smaller than 10",
+            "It is even"
+          ],
+          "answer": "It has only one positive factor",
+          "why": "Prime numbers must have exactly two positive factors."
+        },
+        {
+          "q": "Which number is composite?",
+          "choices": [
+            "2",
+            "3",
+            "11",
+            "15"
+          ],
+          "answer": "15",
+          "why": "15 has factors 1, 3, 5 and 15."
+        },
+        {
+          "q": "How many positive factors does a prime have?",
+          "choices": [
+            "One",
+            "Two",
+            "Three",
+            "At least four"
+          ],
+          "answer": "Two",
+          "why": "Exactly two positive factors define a prime."
+        },
+        {
+          "q": "Which statement about 2 is correct?",
+          "choices": [
+            "It is the only even prime",
+            "It is composite",
+            "It has four factors",
+            "It is neither"
+          ],
+          "answer": "It is the only even prime",
+          "why": "Every other even number has more than two factors."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about prime and composite numbers. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-005"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-005",
+      "title": "Multiplication by Partitioning",
+      "module": "Module 1 — Number Sense",
+      "sequence": 5,
+      "level": "Year 5",
+      "goals": [
+        "Multiply larger numbers by partitioning one factor.",
+        "Apply the distributive property."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Partitioning splits a factor into easier parts, such as 23 into 20 and 3."
+        ],
+        [
+          "Apply the method",
+          "The distributive property means 6×(20+3) = (6×20)+(6×3). Multiply each part, then add the partial products."
+        ],
+        [
+          "Check your reasoning",
+          "Choose partitions that create familiar facts such as tens or known multiplication facts. Check that every part has been included."
+        ]
+      ],
+      "example": "7×34 = 7×(30+4) = 210+28 = 238.",
+      "quiz": [
+        {
+          "q": "What is 8×27?",
+          "choices": [
+            "216",
+            "208",
+            "224",
+            "196"
+          ],
+          "answer": "216",
+          "why": "8×20 is 160 and 8×7 is 56; total 216."
+        },
+        {
+          "q": "Which expands 5×42 correctly?",
+          "choices": [
+            "5×4+2",
+            "5×40+5×2",
+            "5+40×2",
+            "5×40×2"
+          ],
+          "answer": "5×40+5×2",
+          "why": "42 is 40+2, and 5 multiplies both parts."
+        },
+        {
+          "q": "What is 6×19?",
+          "choices": [
+            "104",
+            "110",
+            "114",
+            "124"
+          ],
+          "answer": "114",
+          "why": "6×20 is 120; subtract 6 to get 114."
+        },
+        {
+          "q": "What is 9×36?",
+          "choices": [
+            "324",
+            "306",
+            "294",
+            "360"
+          ],
+          "answer": "324",
+          "why": "9×30 is 270 and 9×6 is 54; total 324."
+        },
+        {
+          "q": "4×(10+5) equals…",
+          "choices": [
+            "4×10+5",
+            "4×10+4×5",
+            "4+10+5",
+            "4×10×5"
+          ],
+          "answer": "4×10+4×5",
+          "why": "The 4 multiplies both terms inside the brackets."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about multiplication by partitioning. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-006"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-006",
+      "title": "Short Division with Remainders",
+      "module": "Module 1 — Number Sense",
+      "sequence": 6,
+      "level": "Year 5",
+      "goals": [
+        "Divide multi-digit whole numbers using a written method.",
+        "Interpret a remainder in context."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Division can mean sharing a total equally or finding how many equal groups fit."
+        ],
+        [
+          "Apply the method",
+          "Work from left to right. If a digit cannot be divided exactly, carry its remainder into the next place."
+        ],
+        [
+          "Check your reasoning",
+          "A remainder is what is left after complete groups are made. A real problem may require leaving it, sharing it fractionally, or rounding up groups."
+        ]
+      ],
+      "example": "156÷4: 4 goes into 15 three times with remainder 3; bring down 6 to make 36. The answer is 39.",
+      "quiz": [
+        {
+          "q": "What is 168÷4?",
+          "choices": [
+            "32",
+            "38",
+            "42",
+            "48"
+          ],
+          "answer": "42",
+          "why": "4×42 equals 168."
+        },
+        {
+          "q": "What is 157÷5?",
+          "choices": [
+            "30 remainder 7",
+            "31 remainder 2",
+            "32 remainder 3",
+            "31 remainder 1"
+          ],
+          "answer": "31 remainder 2",
+          "why": "5×31 is 155, leaving 2."
+        },
+        {
+          "q": "53 students travel in vans holding 8 each. How many vans?",
+          "choices": [
+            "6",
+            "6 remainder 5",
+            "7",
+            "8"
+          ],
+          "answer": "7",
+          "why": "Six vans hold 48; a seventh is needed."
+        },
+        {
+          "q": "What is 246÷6?",
+          "choices": [
+            "39",
+            "40",
+            "41",
+            "42"
+          ],
+          "answer": "41",
+          "why": "6×41 equals 246."
+        },
+        {
+          "q": "What does a remainder represent?",
+          "choices": [
+            "The divisor",
+            "Amount left after complete groups",
+            "The number being divided",
+            "The quotient"
+          ],
+          "answer": "Amount left after complete groups",
+          "why": "A remainder is what cannot form another complete group."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about short division with remainders. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-007"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-007",
+      "title": "Order of Operations",
+      "module": "Module 1 — Number Sense",
+      "sequence": 7,
+      "level": "Year 5",
+      "goals": [
+        "Evaluate expressions using the order of operations.",
+        "Use brackets to show which calculation happens first."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A shared order of operations ensures everyone evaluates an expression consistently."
+        ],
+        [
+          "Apply the method",
+          "Calculate brackets first, then multiplication and division from left to right, then addition and subtraction from left to right."
+        ],
+        [
+          "Check your reasoning",
+          "Multiplication and division share priority; addition and subtraction also share priority. Brackets can change which calculation happens first."
+        ]
+      ],
+      "example": "18−2×5 = 18−10 = 8 because multiplication comes before subtraction.",
+      "quiz": [
+        {
+          "q": "Evaluate 7+3×4.",
+          "choices": [
+            "40",
+            "19",
+            "28",
+            "24"
+          ],
+          "answer": "19",
+          "why": "Multiply 3×4 first, then add 7."
+        },
+        {
+          "q": "Evaluate (7+3)×4.",
+          "choices": [
+            "19",
+            "28",
+            "40",
+            "43"
+          ],
+          "answer": "40",
+          "why": "Brackets first: 10×4 = 40."
+        },
+        {
+          "q": "Evaluate 24÷6×2.",
+          "choices": [
+            "2",
+            "4",
+            "8",
+            "12"
+          ],
+          "answer": "8",
+          "why": "Work left to right: 4×2 = 8."
+        },
+        {
+          "q": "Evaluate 30−12÷3.",
+          "choices": [
+            "6",
+            "18",
+            "26",
+            "22"
+          ],
+          "answer": "26",
+          "why": "Divide first to get 4, then subtract from 30."
+        },
+        {
+          "q": "In 5+(12−4)×2, what happens first?",
+          "choices": [
+            "Addition",
+            "Subtraction in brackets",
+            "Multiplication",
+            "Final addition"
+          ],
+          "answer": "Subtraction in brackets",
+          "why": "The bracketed subtraction is first."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about order of operations. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-008"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-008",
+      "title": "Equivalent Fractions",
+      "module": "Module 1 — Fractions and Decimals",
+      "sequence": 8,
+      "level": "Year 5",
+      "goals": [
+        "Recognise fractions that represent the same quantity.",
+        "Generate equivalent fractions by scaling numerator and denominator equally."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "The numerator counts selected parts; the denominator tells how many equal parts make the whole."
+        ],
+        [
+          "Apply the method",
+          "Equivalent fractions look different but represent the same amount. Multiply numerator and denominator by the same non-zero number."
+        ],
+        [
+          "Check your reasoning",
+          "To simplify, divide numerator and denominator by a common factor. The value stays the same because both are divided equally."
+        ]
+      ],
+      "example": "3/4 with denominator 20 becomes 15/20: multiply both numerator and denominator by 5.",
+      "quiz": [
+        {
+          "q": "Which equals 2/3?",
+          "choices": [
+            "4/9",
+            "6/9",
+            "2/6",
+            "3/2"
+          ],
+          "answer": "6/9",
+          "why": "Multiply numerator and denominator by 3."
+        },
+        {
+          "q": "Simplify 12/18.",
+          "choices": [
+            "2/3",
+            "3/2",
+            "6/9",
+            "4/9"
+          ],
+          "answer": "2/3",
+          "why": "Divide numerator and denominator by 6."
+        },
+        {
+          "q": "3/5 = ?/20. What is the numerator?",
+          "choices": [
+            "9",
+            "10",
+            "12",
+            "15"
+          ],
+          "answer": "12",
+          "why": "The denominator is multiplied by 4, so multiply 3 by 4."
+        },
+        {
+          "q": "Which equals 5/8?",
+          "choices": [
+            "10/12",
+            "15/24",
+            "20/30",
+            "25/32"
+          ],
+          "answer": "15/24",
+          "why": "Multiply top and bottom by 3."
+        },
+        {
+          "q": "Why does multiplying top and bottom by 2 keep the value?",
+          "choices": [
+            "The whole doubles",
+            "Both selected parts and total parts scale equally",
+            "The denominator disappears",
+            "It becomes a whole number"
+          ],
+          "answer": "Both selected parts and total parts scale equally",
+          "why": "The ratio between numerator and denominator is unchanged."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about equivalent fractions. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-009"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-009",
+      "title": "Comparing and Ordering Fractions",
+      "module": "Module 1 — Fractions and Decimals",
+      "sequence": 9,
+      "level": "Year 5",
+      "goals": [
+        "Compare fractions using common denominators or benchmarks.",
+        "Order fractions and justify the order."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Fractions are easier to compare when they describe the same-sized parts. Convert them to equivalent fractions with a common denominator."
+        ],
+        [
+          "Apply the method",
+          "Benchmarks such as 0, 1/2 and 1 help estimate fraction size. Compare each fraction's position relative to these values."
+        ],
+        [
+          "Check your reasoning",
+          "Comparisons assume the wholes are the same size. One half of a small object is not the same physical amount as one half of a large object."
+        ]
+      ],
+      "example": "3/4 = 6/8, so 3/4 is greater than 5/8.",
+      "quiz": [
+        {
+          "q": "Which is greater: 2/3 or 3/5?",
+          "choices": [
+            "2/3",
+            "3/5",
+            "Equal",
+            "Cannot compare"
+          ],
+          "answer": "2/3",
+          "why": "In fifteenths, they are 10/15 and 9/15."
+        },
+        {
+          "q": "Order 1/4, 3/4, 1/2 from least to greatest.",
+          "choices": [
+            "3/4, 1/2, 1/4",
+            "1/2, 1/4, 3/4",
+            "1/4, 1/2, 3/4",
+            "1/4, 3/4, 1/2"
+          ],
+          "answer": "1/4, 1/2, 3/4",
+          "why": "Their values are 0.25, 0.5 and 0.75."
+        },
+        {
+          "q": "Which is closest to 1?",
+          "choices": [
+            "1/8",
+            "3/4",
+            "2/5",
+            "1/3"
+          ],
+          "answer": "3/4",
+          "why": "3/4 is only 1/4 away from one."
+        },
+        {
+          "q": "Which comparison is correct?",
+          "choices": [
+            "4/6 < 2/3",
+            "4/6 = 2/3",
+            "4/6 > 2/3",
+            "4/6 = 1/3"
+          ],
+          "answer": "4/6 = 2/3",
+          "why": "Divide top and bottom of 4/6 by 2."
+        },
+        {
+          "q": "Why must the wholes be the same size?",
+          "choices": [
+            "Denominators must be even",
+            "Fractions of different-sized wholes can be different amounts",
+            "Numerators must match",
+            "Fractions must be simplified"
+          ],
+          "answer": "Fractions of different-sized wholes can be different amounts",
+          "why": "The same fraction can describe different physical amounts if wholes differ."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about comparing and ordering fractions. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-010"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-010",
+      "title": "Adding Fractions with Related Denominators",
+      "module": "Module 1 — Fractions and Decimals",
+      "sequence": 10,
+      "level": "Year 5",
+      "goals": [
+        "Add fractions by creating a common denominator.",
+        "Explain why denominators are not added."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A denominator tells the size of fractional parts. To add, rewrite fractions so the parts have the same size."
+        ],
+        [
+          "Apply the method",
+          "When denominators are related, convert the fraction with the smaller denominator. Halves can be rewritten as quarters, for example."
+        ],
+        [
+          "Check your reasoning",
+          "Once parts match, add numerators and keep the denominator. Simplify the result if possible."
+        ]
+      ],
+      "example": "1/2 + 1/4 = 2/4 + 1/4 = 3/4.",
+      "quiz": [
+        {
+          "q": "What is 1/3+1/6?",
+          "choices": [
+            "2/9",
+            "1/2",
+            "2/6",
+            "1/9"
+          ],
+          "answer": "1/2",
+          "why": "1/3 is 2/6; total 3/6 simplifies to 1/2."
+        },
+        {
+          "q": "What is 3/4+1/8?",
+          "choices": [
+            "4/12",
+            "7/8",
+            "5/8",
+            "1"
+          ],
+          "answer": "7/8",
+          "why": "3/4 is 6/8; adding 1/8 gives 7/8."
+        },
+        {
+          "q": "Why use a common denominator?",
+          "choices": [
+            "Make numerators equal",
+            "Make fractional parts the same size",
+            "Make answer larger",
+            "Remove the fraction"
+          ],
+          "answer": "Make fractional parts the same size",
+          "why": "Only same-sized parts can be counted together."
+        },
+        {
+          "q": "Calculate 2/5+1/10.",
+          "choices": [
+            "3/15",
+            "1/2",
+            "3/10",
+            "2/10"
+          ],
+          "answer": "1/2",
+          "why": "2/5 is 4/10; 5/10 simplifies to 1/2."
+        },
+        {
+          "q": "Simplify 3/6+1/3.",
+          "choices": [
+            "5/6",
+            "2/3",
+            "1/2",
+            "4/6"
+          ],
+          "answer": "5/6",
+          "why": "1/3 is 2/6; 3/6+2/6 = 5/6."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about adding fractions with related denominators. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-011"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-011",
+      "title": "Subtracting Fractions from a Whole",
+      "module": "Module 1 — Fractions and Decimals",
+      "sequence": 11,
+      "level": "Year 5",
+      "goals": [
+        "Subtract fractions using equivalent fractions.",
+        "Represent the remainder after part of a whole is removed."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A whole can be written with equal numerator and denominator, such as 8/8. Choose a denominator matching the fraction being subtracted."
+        ],
+        [
+          "Apply the method",
+          "After rewriting the whole, subtract numerators and keep the denominator because the part size has not changed."
+        ],
+        [
+          "Check your reasoning",
+          "Simplify the result and interpret it in context: it represents what remains, not what was used."
+        ]
+      ],
+      "example": "1−3/8 = 8/8−3/8 = 5/8.",
+      "quiz": [
+        {
+          "q": "What is 1−2/7?",
+          "choices": [
+            "2/7",
+            "5/7",
+            "6/7",
+            "1/7"
+          ],
+          "answer": "5/7",
+          "why": "One is 7/7; subtracting 2/7 leaves 5/7."
+        },
+        {
+          "q": "Calculate 5/6−1/3.",
+          "choices": [
+            "4/3",
+            "1/2",
+            "2/6",
+            "1/3"
+          ],
+          "answer": "1/2",
+          "why": "1/3 is 2/6; 5/6−2/6 = 3/6 = 1/2."
+        },
+        {
+          "q": "A tank is 3/10 used. What fraction remains?",
+          "choices": [
+            "3/10",
+            "7/10",
+            "10/3",
+            "1/10"
+          ],
+          "answer": "7/10",
+          "why": "10/10−3/10 = 7/10."
+        },
+        {
+          "q": "Calculate 7/8−1/4.",
+          "choices": [
+            "6/4",
+            "5/8",
+            "3/8",
+            "1/2"
+          ],
+          "answer": "5/8",
+          "why": "1/4 is 2/8, leaving 5/8."
+        },
+        {
+          "q": "How can 1 be written with denominator 12?",
+          "choices": [
+            "1/12",
+            "2/12",
+            "12/12",
+            "12/1"
+          ],
+          "answer": "12/12",
+          "why": "Twelve twelfths make one whole."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about subtracting fractions from a whole. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-012"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-012",
+      "title": "Tenths and Hundredths as Decimals",
+      "module": "Module 1 — Fractions and Decimals",
+      "sequence": 12,
+      "level": "Year 5",
+      "goals": [
+        "Connect tenths and hundredths to decimal notation.",
+        "Identify digit values after the decimal point."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "The first place after the decimal point is tenths; the second is hundredths. In 4.27, 2 means two tenths and 7 means seven hundredths."
+        ],
+        [
+          "Apply the method",
+          "One tenth is 0.1 and one hundredth is 0.01. Ten hundredths make one tenth."
+        ],
+        [
+          "Check your reasoning",
+          "Zeroes are important placeholders. In 0.06, the 6 is in the hundredths place; 0.6 is ten times as large."
+        ]
+      ],
+      "example": "37/100 is 0.37: three tenths and seven hundredths.",
+      "quiz": [
+        {
+          "q": "In 2.53, what is the value of 5?",
+          "choices": [
+            "5",
+            "0.5",
+            "0.05",
+            "0.005"
+          ],
+          "answer": "0.5",
+          "why": "The 5 is in the tenths place."
+        },
+        {
+          "q": "Which decimal is eight hundredths?",
+          "choices": [
+            "0.8",
+            "0.08",
+            "0.008",
+            "8.00"
+          ],
+          "answer": "0.08",
+          "why": "Eight hundredths is 8/100."
+        },
+        {
+          "q": "Write 46/100 as a decimal.",
+          "choices": [
+            "4.6",
+            "0.046",
+            "0.46",
+            "46.0"
+          ],
+          "answer": "0.46",
+          "why": "Forty-six hundredths is 0.46."
+        },
+        {
+          "q": "How many hundredths equal one tenth?",
+          "choices": [
+            "2",
+            "5",
+            "10",
+            "100"
+          ],
+          "answer": "10",
+          "why": "One tenth is ten hundredths."
+        },
+        {
+          "q": "Which is greater?",
+          "choices": [
+            "0.09",
+            "0.1",
+            "Equal",
+            "Cannot tell"
+          ],
+          "answer": "0.1",
+          "why": "0.1 equals 0.10, which is greater than 0.09."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about tenths and hundredths as decimals. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-013"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-013",
+      "title": "Comparing and Ordering Decimals",
+      "module": "Module 1 — Fractions and Decimals",
+      "sequence": 13,
+      "level": "Year 5",
+      "goals": [
+        "Compare decimals by place value.",
+        "Order decimals with different numbers of decimal digits."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Compare whole-number parts first, then tenths, hundredths and thousandths. Stop at the first different digit."
+        ],
+        [
+          "Apply the method",
+          "Adding zeroes at the end does not change a decimal's value. Writing 0.7 as 0.70 can make comparison easier."
+        ],
+        [
+          "Check your reasoning",
+          "Do not assume more digits means a larger number. Compare place values rather than counting digits."
+        ]
+      ],
+      "example": "3.8 = 3.80, which is greater than 3.08.",
+      "quiz": [
+        {
+          "q": "Which is greatest?",
+          "choices": [
+            "0.56",
+            "0.506",
+            "0.65",
+            "0.605"
+          ],
+          "answer": "0.65",
+          "why": "0.65 is 0.650, greater than the other options."
+        },
+        {
+          "q": "Which is true?",
+          "choices": [
+            "0.4 < 0.35",
+            "0.4 = 0.35",
+            "0.4 > 0.35",
+            "0.4 = 0.30"
+          ],
+          "answer": "0.4 > 0.35",
+          "why": "0.40 is greater than 0.35."
+        },
+        {
+          "q": "Order 1.2, 1.02, 1.22.",
+          "choices": [
+            "1.02, 1.2, 1.22",
+            "1.2, 1.02, 1.22",
+            "1.22, 1.2, 1.02",
+            "1.02, 1.22, 1.2"
+          ],
+          "answer": "1.02, 1.2, 1.22",
+          "why": "Write 1.2 as 1.20 to compare."
+        },
+        {
+          "q": "Which equals 0.70?",
+          "choices": [
+            "0.07",
+            "0.7",
+            "0.007",
+            "7.0"
+          ],
+          "answer": "0.7",
+          "why": "A trailing zero does not change decimal value."
+        },
+        {
+          "q": "Compare 2.305 and 2.35.",
+          "choices": [
+            "2.305 is greater",
+            "2.35 is greater",
+            "Equal",
+            "Both less than 2"
+          ],
+          "answer": "2.35 is greater",
+          "why": "2.35 is 2.350, which exceeds 2.305."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about comparing and ordering decimals. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-014"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-014",
+      "title": "Rounding Decimals",
+      "module": "Module 1 — Fractions and Decimals",
+      "sequence": 14,
+      "level": "Year 5",
+      "goals": [
+        "Round decimals to tenths and hundredths.",
+        "Identify the digit that controls rounding."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Choose the target place. To round to tenths, inspect hundredths; to round to hundredths, inspect thousandths."
+        ],
+        [
+          "Apply the method",
+          "If the next digit is 0–4, keep the target digit. If it is 5–9, increase the target digit by one."
+        ],
+        [
+          "Check your reasoning",
+          "Check that the rounded answer is nearby. Rounding to different places gives different levels of precision."
+        ]
+      ],
+      "example": "8.376 to the nearest hundredth is 8.38 because the thousandths digit is 6.",
+      "quiz": [
+        {
+          "q": "Round 4.67 to tenths.",
+          "choices": [
+            "4.6",
+            "4.7",
+            "4.67",
+            "5.0"
+          ],
+          "answer": "4.7",
+          "why": "The hundredths digit is 7, so round up."
+        },
+        {
+          "q": "Round 2.344 to hundredths.",
+          "choices": [
+            "2.3",
+            "2.34",
+            "2.35",
+            "2.4"
+          ],
+          "answer": "2.34",
+          "why": "The thousandths digit is 4, so keep the hundredths digit."
+        },
+        {
+          "q": "Round 9.985 to hundredths.",
+          "choices": [
+            "9.98",
+            "9.99",
+            "10.00",
+            "9.9"
+          ],
+          "answer": "9.99",
+          "why": "The thousandths digit is 5, so round 9.98 up."
+        },
+        {
+          "q": "Which digit decides rounding 5.263 to tenths?",
+          "choices": [
+            "5",
+            "2",
+            "6",
+            "3"
+          ],
+          "answer": "6",
+          "why": "The hundredths digit 6 controls the rounding."
+        },
+        {
+          "q": "Round 7.46 to the nearest whole number.",
+          "choices": [
+            "7",
+            "7.4",
+            "7.5",
+            "8"
+          ],
+          "answer": "7",
+          "why": "The tenths digit is 4, so keep 7."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about rounding decimals. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-015"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-015",
+      "title": "Perimeter of Rectangles",
+      "module": "Module 1 — Measurement and Geometry",
+      "sequence": 15,
+      "level": "Year 5",
+      "goals": [
+        "Calculate rectangle perimeter.",
+        "Use length units consistently."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Perimeter is the total distance around the outside boundary of a two-dimensional shape. It is measured in length units."
+        ],
+        [
+          "Apply the method",
+          "Opposite sides of a rectangle are equal. Add all four sides or use P = 2×length + 2×width."
+        ],
+        [
+          "Check your reasoning",
+          "For a composite shape, trace only the outside edge. Shared internal edges are not part of the perimeter."
+        ]
+      ],
+      "example": "A 9 cm by 4 cm rectangle has perimeter 9+4+9+4 = 26 cm.",
+      "quiz": [
+        {
+          "q": "Perimeter of an 8 cm by 3 cm rectangle?",
+          "choices": [
+            "11 cm",
+            "22 cm",
+            "24 cm",
+            "48 cm"
+          ],
+          "answer": "22 cm",
+          "why": "2×(8+3) = 22 cm."
+        },
+        {
+          "q": "A square has sides 6 m. Perimeter?",
+          "choices": [
+            "12 m",
+            "18 m",
+            "24 m",
+            "36 m"
+          ],
+          "answer": "24 m",
+          "why": "Four sides of 6 m total 24 m."
+        },
+        {
+          "q": "Which unit suits perimeter?",
+          "choices": [
+            "cm²",
+            "cm³",
+            "cm",
+            "litres"
+          ],
+          "answer": "cm",
+          "why": "Perimeter measures length."
+        },
+        {
+          "q": "A rectangle has perimeter 30 cm and length 9 cm. Width?",
+          "choices": [
+            "5 cm",
+            "6 cm",
+            "12 cm",
+            "21 cm"
+          ],
+          "answer": "6 cm",
+          "why": "Two lengths total 18 cm, leaving 12 cm for two widths."
+        },
+        {
+          "q": "Which edges count in a composite shape's perimeter?",
+          "choices": [
+            "All internal and external lines",
+            "Only the outside boundary",
+            "Only shortest edges",
+            "Only horizontal edges"
+          ],
+          "answer": "Only the outside boundary",
+          "why": "Perimeter traces the outside boundary."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about perimeter of rectangles. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-016"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-016",
+      "title": "Area of Rectangles and Squares",
+      "module": "Module 1 — Measurement and Geometry",
+      "sequence": 16,
+      "level": "Year 5",
+      "goals": [
+        "Calculate rectangle and square area.",
+        "Explain square units."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Area measures how much flat surface a shape covers. Imagine covering it with equal squares without gaps or overlaps."
+        ],
+        [
+          "Apply the method",
+          "A rectangle with 7 squares in each row and 4 rows contains 7×4 = 28 unit squares. Area is length multiplied by width."
+        ],
+        [
+          "Check your reasoning",
+          "Area uses square units such as cm² or m². Perimeter is boundary length, so it uses units such as cm or m."
+        ]
+      ],
+      "example": "An 8 cm by 5 cm rectangle has area 8×5 = 40 cm².",
+      "quiz": [
+        {
+          "q": "Area of a 9 cm by 4 cm rectangle?",
+          "choices": [
+            "13 cm²",
+            "26 cm²",
+            "36 cm²",
+            "36 cm"
+          ],
+          "answer": "36 cm²",
+          "why": "9×4 = 36 square centimetres."
+        },
+        {
+          "q": "A square has side 7 m. Area?",
+          "choices": [
+            "14 m²",
+            "28 m²",
+            "49 m²",
+            "49 m"
+          ],
+          "answer": "49 m²",
+          "why": "7×7 = 49 square metres."
+        },
+        {
+          "q": "Why use square units for area?",
+          "choices": [
+            "It measures boundary length",
+            "It counts unit squares covering a surface",
+            "It measures mass",
+            "It counts corners"
+          ],
+          "answer": "It counts unit squares covering a surface",
+          "why": "Area counts unit squares covering a two-dimensional region."
+        },
+        {
+          "q": "Area is 48 cm² and width is 6 cm. Length?",
+          "choices": [
+            "6 cm",
+            "8 cm",
+            "42 cm",
+            "54 cm"
+          ],
+          "answer": "8 cm",
+          "why": "48 divided by 6 equals 8."
+        },
+        {
+          "q": "Which distinguishes area and perimeter?",
+          "choices": [
+            "Both measure boundary distance",
+            "Area measures surface; perimeter measures boundary length",
+            "Area measures volume",
+            "They are always equal"
+          ],
+          "answer": "Area measures surface; perimeter measures boundary length",
+          "why": "They describe different properties and use different units."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about area of rectangles and squares. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-017"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-017",
+      "title": "Classifying Angles",
+      "module": "Module 1 — Measurement and Geometry",
+      "sequence": 17,
+      "level": "Year 5",
+      "goals": [
+        "Classify acute, right, obtuse and straight angles.",
+        "Estimate angles using benchmarks."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "An angle measures the turn between two rays meeting at a vertex. Its size does not depend on the length of its arms."
+        ],
+        [
+          "Apply the method",
+          "Acute is less than 90°. Right is exactly 90°. Obtuse is between 90° and 180°. Straight is exactly 180°."
+        ],
+        [
+          "Check your reasoning",
+          "Compare unknown angles with a square corner or a straight line to estimate their category."
+        ]
+      ],
+      "example": "125° is obtuse because it is greater than 90° but less than 180°.",
+      "quiz": [
+        {
+          "q": "An angle is 42°. Type?",
+          "choices": [
+            "Acute",
+            "Right",
+            "Obtuse",
+            "Straight"
+          ],
+          "answer": "Acute",
+          "why": "42° is less than 90°."
+        },
+        {
+          "q": "Which is a right angle?",
+          "choices": [
+            "45°",
+            "90°",
+            "120°",
+            "180°"
+          ],
+          "answer": "90°",
+          "why": "A right angle is exactly 90°."
+        },
+        {
+          "q": "An angle of 150° is…",
+          "choices": [
+            "Acute",
+            "Right",
+            "Obtuse",
+            "Straight"
+          ],
+          "answer": "Obtuse",
+          "why": "150° lies between 90° and 180°."
+        },
+        {
+          "q": "Size of a straight angle?",
+          "choices": [
+            "90°",
+            "120°",
+            "180°",
+            "360°"
+          ],
+          "answer": "180°",
+          "why": "A straight angle forms a straight line."
+        },
+        {
+          "q": "Which describes 90°?",
+          "choices": [
+            "Acute",
+            "Obtuse",
+            "Right",
+            "Straight"
+          ],
+          "answer": "Right",
+          "why": "Exactly 90 degrees defines a right angle."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about classifying angles. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-018"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-018",
+      "title": "Coordinates in the First Quadrant",
+      "module": "Module 1 — Measurement and Geometry",
+      "sequence": 18,
+      "level": "Year 5",
+      "goals": [
+        "Read and plot ordered pairs.",
+        "Explain the order of x and y coordinates."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A coordinate grid has a horizontal x-axis and vertical y-axis. In the first quadrant, both coordinates are positive."
+        ],
+        [
+          "Apply the method",
+          "Coordinates are written (x,y). Move horizontally using x first, then vertically using y. Reversing the order usually changes the point."
+        ],
+        [
+          "Check your reasoning",
+          "To plot (4,2), move four units right and two units up from the origin. The origin is (0,0)."
+        ]
+      ],
+      "example": "Plot (3,5) by moving 3 units right and 5 units up from (0,0).",
+      "quiz": [
+        {
+          "q": "In (6,2), what is x?",
+          "choices": [
+            "2",
+            "6",
+            "8",
+            "12"
+          ],
+          "answer": "6",
+          "why": "The first number is the x-coordinate."
+        },
+        {
+          "q": "Where is (0,4)?",
+          "choices": [
+            "Four right",
+            "Four up on y-axis",
+            "At origin",
+            "Four left"
+          ],
+          "answer": "Four up on y-axis",
+          "why": "An x-coordinate of zero places the point on the y-axis."
+        },
+        {
+          "q": "Which point is 2 right and 5 up?",
+          "choices": [
+            "(5,2)",
+            "(2,5)",
+            "(2,0)",
+            "(0,5)"
+          ],
+          "answer": "(2,5)",
+          "why": "Coordinates are (horizontal, vertical)."
+        },
+        {
+          "q": "Coordinates of the origin?",
+          "choices": [
+            "(1,1)",
+            "(0,1)",
+            "(0,0)",
+            "(1,0)"
+          ],
+          "answer": "(0,0)",
+          "why": "The axes meet at the origin."
+        },
+        {
+          "q": "Which movement changes only y?",
+          "choices": [
+            "Left",
+            "Right",
+            "Up or down",
+            "Diagonal"
+          ],
+          "answer": "Up or down",
+          "why": "Vertical movement changes y while x stays fixed."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about coordinates in the first quadrant. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-019"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-019",
+      "title": "Reading and Creating Data Tables",
+      "module": "Module 1 — Statistics and Data",
+      "sequence": 19,
+      "level": "Year 5",
+      "goals": [
+        "Organise data in tables.",
+        "Interpret totals and comparisons from frequencies."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Tables organise information into rows and columns. Clear headings explain what each value represents."
+        ],
+        [
+          "Apply the method",
+          "A frequency table records how often each category occurs. Adding all frequencies gives the total number of observations."
+        ],
+        [
+          "Check your reasoning",
+          "Check that categories are clear, each item is counted once, and the total matches the original data set."
+        ]
+      ],
+      "example": "A class records soccer 9, basketball 6, swimming 5. Total responses: 20.",
+      "quiz": [
+        {
+          "q": "What does frequency mean?",
+          "choices": [
+            "Largest value",
+            "How often a category occurs",
+            "Average",
+            "Heading"
+          ],
+          "answer": "How often a category occurs",
+          "why": "Frequency is the count of observations in a category."
+        },
+        {
+          "q": "A table shows 8, 7 and 5 votes. Total?",
+          "choices": [
+            "15",
+            "18",
+            "20",
+            "25"
+          ],
+          "answer": "20",
+          "why": "8+7+5 = 20."
+        },
+        {
+          "q": "Why use clear headings?",
+          "choices": [
+            "Decorate",
+            "Explain categories and counts",
+            "Hide data",
+            "Change sample size"
+          ],
+          "answer": "Explain categories and counts",
+          "why": "Headings make each row and column understandable."
+        },
+        {
+          "q": "What check can reveal a counting error?",
+          "choices": [
+            "Larger font",
+            "Compare frequency sum with observations recorded",
+            "Remove smallest category",
+            "Sort alphabetically"
+          ],
+          "answer": "Compare frequency sum with observations recorded",
+          "why": "The frequencies should add to the number of observations."
+        },
+        {
+          "q": "A category has frequency zero. Meaning?",
+          "choices": [
+            "Survey failed",
+            "No observations in that category",
+            "Most popular",
+            "Total is zero"
+          ],
+          "answer": "No observations in that category",
+          "why": "No data items were recorded in that category."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about reading and creating data tables. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-020"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-020",
+      "title": "Mean as a Fair Share",
+      "module": "Module 1 — Statistics and Data",
+      "sequence": 20,
+      "level": "Year 5",
+      "goals": [
+        "Calculate the mean of a data set.",
+        "Explain the mean as an equal-share value."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "The mean is the value each item would have if the total were shared equally."
+        ],
+        [
+          "Apply the method",
+          "Add all values and divide by the number of values. Count every observation, including repeated values."
+        ],
+        [
+          "Check your reasoning",
+          "An unusually high or low value can pull the mean away from most observations. The mean may not appear in the original data."
+        ]
+      ],
+      "example": "For 4,6,8,10 the total is 28; divide by 4 to get a mean of 7.",
+      "quiz": [
+        {
+          "q": "Mean of 3,5,7,9?",
+          "choices": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": "6",
+          "why": "The total is 24; 24 divided by 4 is 6."
+        },
+        {
+          "q": "Mean of 10,10,16?",
+          "choices": [
+            "10",
+            "12",
+            "13",
+            "16"
+          ],
+          "answer": "12",
+          "why": "The total is 36; divide by 3."
+        },
+        {
+          "q": "Which calculation finds the mean?",
+          "choices": [
+            "Largest minus smallest",
+            "Total divided by number of values",
+            "Count divided by total",
+            "Add middle values"
+          ],
+          "answer": "Total divided by number of values",
+          "why": "The mean is the equal-share total."
+        },
+        {
+          "q": "Which value pulls the mean up in 2,3,4,5,26?",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "26"
+          ],
+          "answer": "26",
+          "why": "The unusually large 26 raises the total and mean."
+        },
+        {
+          "q": "Can the mean be absent from the data set?",
+          "choices": [
+            "Never",
+            "Yes",
+            "Only with two values",
+            "Only if all equal"
+          ],
+          "answer": "Yes",
+          "why": "The mean of 1 and 2 is 1.5, which is not in the set."
+        }
+      ],
+      "extension": "Challenge: Write and solve a new real-world problem about mean as a fair share. Show your working and explain why your method is valid.",
+      "prerequisites": [],
+      "next_lessons": []
+    }
+  ]
+}
