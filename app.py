@@ -1,6 +1,7 @@
 import streamlit as st
 from supabase import create_client
 import random
+import time
 from datetime import date, timedelta
 
 st.set_page_config(page_title="NOVA | Learn without limits", page_icon="nova-icon.svg", layout="wide")
@@ -588,6 +589,13 @@ if "diagnostic_stage" not in st.session_state: st.session_state.diagnostic_stage
 if "diagnostic_initial_results" not in st.session_state: st.session_state.diagnostic_initial_results = {}
 if "diagnostic_followups" not in st.session_state: st.session_state.diagnostic_followups = {}
 if "diagnostic_attempt" not in st.session_state: st.session_state.diagnostic_attempt = 0
+if "tournament_active" not in st.session_state: st.session_state.tournament_active = False
+if "tournament_questions" not in st.session_state: st.session_state.tournament_questions = []
+if "tournament_subject" not in st.session_state: st.session_state.tournament_subject = "Mixed subjects"
+if "tournament_started_at" not in st.session_state: st.session_state.tournament_started_at = 0.0
+if "tournament_attempt" not in st.session_state: st.session_state.tournament_attempt = 0
+if "tournament_history" not in st.session_state: st.session_state.tournament_history = []
+if "tournament_last_result" not in st.session_state: st.session_state.tournament_last_result = None
 
 
 def record_activity():
@@ -679,6 +687,7 @@ def save_learner_progress():
         "diagnostic_initial_results": st.session_state.get("diagnostic_initial_results", {}),
         "diagnostic_followups": st.session_state.get("diagnostic_followups", {}),
         "diagnostic_attempt": st.session_state.get("diagnostic_attempt", 0),
+        "tournament_history": st.session_state.get("tournament_history", []),
     }
     try:
         supabase.table("learner_progress").upsert({
@@ -717,6 +726,7 @@ def load_learner_progress():
             st.session_state.diagnostic_initial_results = saved.get("diagnostic_initial_results", {})
             st.session_state.diagnostic_followups = saved.get("diagnostic_followups", {})
             st.session_state.diagnostic_attempt = saved.get("diagnostic_attempt", 0)
+            st.session_state.tournament_history = saved.get("tournament_history", [])
         st.session_state.progress_loaded_user = user_id
     except Exception as exc:
         st.error(f"Could not load saved progress: {exc}")
@@ -1615,8 +1625,160 @@ elif page == "Achievements":
         else:
             st.markdown(f'<div class="panel" style="margin-bottom:10px"><b>🔒 {title}</b><div class="small-note">{description}</div></div>', unsafe_allow_html=True)
 elif page == "Tournaments":
-    heading("COMING SOON","Tournaments","Friendly learning competitions are being developed.")
-    st.info("NOVA Tournaments are in progress. This area will open when the tournament experience is ready.")
+    heading("NOVA COMPETITIVE LEARNING", "Tournament Arena", "Short, timed knowledge challenges. Compete against your own best and build your skills.")
+    st.markdown(
+        '<div class="panel" style="padding:1.25rem 1.45rem;margin-bottom:1.2rem">'
+        '<div class="eyebrow">SEASON 0 · SOLO QUALIFIERS</div>'
+        '<div style="font-size:1.15rem;font-weight:700;margin:.35rem 0">Prove what you know.</div>'
+        '<div class="muted">This first release is a solo tournament prototype. Live multiplayer brackets and verified global rankings are not enabled yet.</div>'
+        '</div>', unsafe_allow_html=True
+    )
+
+    tournament_year = st.session_state.get("learner_year", "")
+    if tournament_year not in YEAR_LEVELS:
+        st.warning("Set your year level in Learner Setup before entering a tournament.")
+        if st.button("Open Learner Setup", key="tournament_setup"):
+            st.session_state.page = "Learner Setup"
+            st.rerun()
+    else:
+        available_subjects = sorted({
+            item.get("subject") for item in LESSONS.values()
+            if item.get("year_level") == tournament_year and item.get("quiz")
+        })
+        tournament_options = ["Mixed subjects"] + available_subjects
+        if not available_subjects:
+            st.info(f"There are no tournament questions published for {tournament_year} yet. New events will appear as the year-level lesson library grows.")
+        else:
+            if st.session_state.tournament_subject not in tournament_options:
+                st.session_state.tournament_subject = "Mixed subjects"
+            if not st.session_state.tournament_active:
+                stat_cols = st.columns(3)
+                personal_records = st.session_state.tournament_history
+                best_score = max([r.get("score", 0) for r in personal_records], default=0)
+                stat_cols[0].metric("PERSONAL BEST", f"{best_score}/5")
+                stat_cols[1].metric("ROUNDS PLAYED", len(personal_records))
+                stat_cols[2].metric("CURRENT LEVEL", tournament_year)
+                st.markdown("### Enter an event")
+                selected_event = st.selectbox("EVENT", tournament_options, key="tournament_event_choice")
+                st.markdown(
+                    '<div class="panel" style="padding:1.1rem 1.3rem;margin:.6rem 0 1rem">'
+                    '<div class="eyebrow">QUALIFIER FORMAT</div>'
+                    '<b>5 questions · 5 minutes · One round</b>'
+                    '<div class="small-note" style="margin-top:.35rem">Questions are drawn from lessons published for your selected year level. Your score is saved to your personal tournament record.</div>'
+                    '</div>', unsafe_allow_html=True
+                )
+                if st.button("Enter tournament", type="primary", use_container_width=True, key="start_nova_tournament"):
+                    pool = []
+                    for lesson_title, lesson_data in LESSONS.items():
+                        if lesson_data.get("year_level") != tournament_year:
+                            continue
+                        if selected_event != "Mixed subjects" and lesson_data.get("subject") != selected_event:
+                            continue
+                        for question in lesson_data.get("quiz", []):
+                            pool.append({
+                                "lesson": lesson_title,
+                                "subject": lesson_data.get("subject", "General"),
+                                "q": question["q"],
+                                "choices": question["choices"],
+                                "answer": question["answer"],
+                                "why": question.get("why", "Review the lesson explanation and try again.")
+                            })
+                    if len(pool) < 3:
+                        st.warning("This event needs at least 3 published questions. Try Mixed subjects or return when more lessons are available.")
+                    else:
+                        round_size = min(5, len(pool))
+                        st.session_state.tournament_questions = random.sample(pool, round_size)
+                        st.session_state.tournament_subject = selected_event
+                        st.session_state.tournament_started_at = time.time()
+                        st.session_state.tournament_attempt += 1
+                        st.session_state.tournament_active = True
+                        st.session_state.tournament_last_result = None
+                        st.rerun()
+            else:
+                elapsed = max(0, int(time.time() - st.session_state.tournament_started_at))
+                remaining = max(0, 300 - elapsed)
+                st.markdown(
+                    f'<div class="panel" style="padding:1rem 1.25rem;margin-bottom:1rem">'
+                    f'<div class="eyebrow">LIVE ROUND · {st.session_state.tournament_subject.upper()}</div>'
+                    f'<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">'
+                    f'<b>{len(st.session_state.tournament_questions)} questions</b>'
+                    f'<b style="font-variant-numeric:tabular-nums">Time remaining: {remaining//60:02d}:{remaining%60:02d}</b>'
+                    f'</div></div>', unsafe_allow_html=True
+                )
+                with st.form(f"nova_tournament_round_{st.session_state.tournament_attempt}"):
+                    tournament_answers = []
+                    for qi, question in enumerate(st.session_state.tournament_questions):
+                        st.markdown(f"**Question {qi+1} of {len(st.session_state.tournament_questions)}**")
+                        st.write(question["q"])
+                        tournament_answers.append(st.radio(
+                            f"Tournament answer {qi+1}", question["choices"],
+                            index=None,
+                            key=f"tournament_{st.session_state.tournament_attempt}_q{qi}",
+                            label_visibility="collapsed"
+                        ))
+                    submitted_round = st.form_submit_button("Submit tournament round", use_container_width=True)
+                if submitted_round:
+                    if any(answer is None for answer in tournament_answers):
+                        st.warning("Answer every question before submitting your round.")
+                    else:
+                        correct = sum(
+                            answer == question["answer"]
+                            for answer, question in zip(tournament_answers, st.session_state.tournament_questions)
+                        )
+                        duration = max(0, int(time.time() - st.session_state.tournament_started_at))
+                        result_record = {
+                            "year": tournament_year,
+                            "event": st.session_state.tournament_subject,
+                            "score": correct,
+                            "total": len(st.session_state.tournament_questions),
+                            "seconds": duration,
+                            "date": date.today().isoformat()
+                        }
+                        st.session_state.tournament_history.append(result_record)
+                        st.session_state.tournament_last_result = {
+                            "record": result_record,
+                            "answers": tournament_answers,
+                            "questions": st.session_state.tournament_questions
+                        }
+                        st.session_state.tournament_active = False
+                        st.session_state.tournament_questions = []
+                        save_learner_progress()
+                        st.rerun()
+
+            if st.session_state.tournament_last_result and not st.session_state.tournament_active:
+                result = st.session_state.tournament_last_result
+                record = result["record"]
+                st.markdown("---")
+                st.markdown("### Round result")
+                result_cols = st.columns(3)
+                result_cols[0].metric("SCORE", f'{record["score"]}/{record["total"]}')
+                result_cols[1].metric("TIME", f'{record["seconds"]//60:02d}:{record["seconds"]%60:02d}')
+                result_cols[2].metric("RESULT", "On time" if record["seconds"] <= 300 else "Over time")
+                if record["seconds"] <= 300:
+                    st.success("Round completed within the time limit.")
+                else:
+                    st.warning("Your answers were recorded, but this round exceeded the five-minute limit.")
+                with st.expander("Review answers and explanations"):
+                    for qi, question in enumerate(result["questions"]):
+                        chosen = result["answers"][qi]
+                        correct_answer = question["answer"]
+                        st.markdown(f"**{qi+1}. {question['q']}**")
+                        st.write(f"Your answer: {chosen}")
+                        st.write(f"Correct answer: {correct_answer}")
+                        st.caption(question["why"])
+                if st.button("Play another round", key="tournament_play_again"):
+                    st.session_state.tournament_last_result = None
+                    st.rerun()
+
+    if st.session_state.tournament_history:
+        st.markdown("---")
+        st.markdown("### Your recent tournament results")
+        for record in reversed(st.session_state.tournament_history[-5:]):
+            st.markdown(
+                f'<div style="display:flex;justify-content:space-between;gap:12px;padding:.7rem 0;border-bottom:1px solid var(--nova-line)">'
+                f'<span><b>{record.get("event","Mixed subjects")}</b><br><span class="small-note">{record.get("year","")} · {record.get("date","")}</span></span>'
+                f'<b>{record.get("score",0)}/{record.get("total",5)}</b></div>', unsafe_allow_html=True
+            )
 elif page == "My Progress":
     xp_total = int(st.session_state.xp)
     level_number = learner_level(xp_total)
