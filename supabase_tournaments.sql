@@ -45,21 +45,39 @@ security definer
 set search_path = public, pg_temp
 as $$
     select
-        t.display_name,
-        t.year_level,
-        t.event_name,
-        t.score,
-        t.total,
-        t.elapsed_seconds,
-        t.completed_at
-    from public.tournament_leaderboard as t
-    where t.year_level = p_year_level
-      and (p_event_name is null or t.event_name = p_event_name)
+        best.display_name,
+        best.year_level,
+        best.event_name,
+        best.score,
+        best.total,
+        best.elapsed_seconds,
+        best.completed_at
+    from (
+        select distinct on (t.user_id, t.event_name)
+            t.user_id,
+            t.display_name,
+            t.year_level,
+            t.event_name,
+            t.score,
+            t.total,
+            t.elapsed_seconds,
+            t.completed_at
+        from public.tournament_leaderboard as t
+        where t.year_level = p_year_level
+          and (p_event_name is null or t.event_name = p_event_name)
+        order by
+            t.user_id,
+            t.event_name,
+            (t.score::numeric / nullif(t.total, 0)) desc,
+            t.score desc,
+            t.elapsed_seconds asc,
+            t.completed_at asc
+    ) as best
     order by
-        (t.score::numeric / nullif(t.total, 0)) desc,
-        t.score desc,
-        t.elapsed_seconds asc,
-        t.completed_at asc
+        (best.score::numeric / nullif(best.total, 0)) desc,
+        best.score desc,
+        best.elapsed_seconds asc,
+        best.completed_at asc
     limit 100;
 $$;
 
