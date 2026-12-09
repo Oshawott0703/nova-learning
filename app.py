@@ -720,7 +720,7 @@ def persist_auth_cookie(access_token, refresh_token):
         cipher = Fernet(COOKIE_ENCRYPTION_KEY.encode("utf-8"))
         payload = json.dumps({"access_token": access_token, "refresh_token": refresh_token})
         encrypted = cipher.encrypt(payload.encode("utf-8")).decode("utf-8")
-        cookie_controller.set("nova_auth_session", encrypted, max_age=60 * 60 * 24 * 30, secure=COOKIE_SECURE, sameSite="lax")
+        cookie_controller.set("nova_auth_session", encrypted, max_age=60 * 60 * 24 * 30, secure=COOKIE_SECURE, same_site="lax")
     except Exception:
         pass
 
