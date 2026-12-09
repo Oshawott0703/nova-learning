@@ -14,7 +14,7 @@ This is a production target, not a claim that all lessons already exist.
 
 ## Curriculum architecture
 
-Organise content by year level and learning area rather than placing thousands of lesson records in `app.py`.
+Organise content by year level, learning area, and module. Publish one JSON file per 20-lesson module so each batch can be reviewed and released independently.
 
 Recommended content layout:
 
@@ -23,11 +23,12 @@ curriculum/
   README.md
   schema.json
   prep/
-    mathematics.json
-    science.json
-    english.json
-    reasoning.json
-    digital_technology.json
+    mathematics/
+      module_01.json
+      ...
+      module_10.json
+    science/
+      ...
   year_1/
     ...
   ...
@@ -35,7 +36,7 @@ curriculum/
     ...
 ```
 
-That is 65 content files. Each file contains exactly 200 lessons when that track is complete. The app should load these files into the existing `LESSONS` interface so the lesson library, completion tracking, XP, and dashboards continue to work.
+There are 65 year-level/learning-area tracks and 10 modules per track: **650 module files**, each containing 20 lessons. Each completed track therefore contains 200 lessons. The loader combines these files into the existing `LESSONS` interface so lesson browsing, completion tracking, XP, and dashboards continue to work.
 
 ## Lesson structure
 
@@ -51,7 +52,7 @@ Every published lesson should include:
 - An extension or challenge task
 - Links to prerequisite and follow-on lessons where appropriate
 
-Keep the lesson fields compatible with the current app's lesson renderer during migration: `subject`, `level`, `year_level`, `goals`, `sections`, `example`, and `quiz`. New fields can be added without removing these until the renderer is updated.
+Keep lesson fields compatible with the current app's lesson renderer: `subject`, `level`, `year_level`, `goals`, `sections`, `example`, and `quiz`. New fields can be added without removing these until the renderer is updated.
 
 ## Learning areas
 
@@ -66,10 +67,12 @@ Keep the lesson fields compatible with the current app's lesson renderer during 
 Each year-level/learning-area track is divided into **10 modules of 20 lessons**. Module names and exact content must be designed for that year level; do not reuse one generic module list across all years.
 
 For each track:
-- Lessons 1–20: Module 1
-- Lessons 21–40: Module 2
+- Module 1: lessons 1–20
+- Module 2: lessons 21–40
 - ...
-- Lessons 181–200: Module 10
+- Module 10: lessons 181–200
+
+Each module JSON file contains the track's `year_level`, `subject`, and exactly 20 lesson records. Lesson sequence numbers are 1–20 within that module; lesson IDs remain unique across the entire track.
 
 ## Quality and release rules
 
@@ -77,15 +80,15 @@ For each track:
 2. Progress concepts from foundational understanding to application, reasoning, and transfer.
 3. Make the content genuinely age-appropriate. Prep lessons should use simple language and concrete examples; Years 11–12 should have appropriately advanced concepts and depth.
 4. Avoid superficial duplication. Changing names, numbers, or year labels does not make a new lesson.
-5. Every quiz answer must be checked against its explanation. Distractors should be plausible but unambiguous.
-6. Validate IDs, required fields, question counts, answer indexes, year levels, and duplicate titles before publishing a batch.
-7. Release in reviewed batches. A track is not complete until all 200 lessons are present and validated.
+5. Every quiz answer must exactly match one of its four choices and be checked against its explanation. Distractors should be plausible but unambiguous.
+6. Validate IDs, required fields, 20-lesson module count, question counts, year levels, and duplicate titles before publishing a batch.
+7. Release in reviewed batches. A track is not complete until all 10 modules (200 lessons) are present and validated.
 8. Keep the diagnostic and placement system separate from lesson completion: diagnostic results should guide recommended starting points, not silently mark lessons complete.
 
 ## Build sequence
 
 1. Establish the external curriculum data format and loader.
-2. Preserve and migrate the existing published lessons.
+2. Preserve existing published lessons.
 3. Build and validate one complete 20-lesson module as the quality benchmark.
 4. Review the benchmark in the NOVA interface.
 5. Expand module-by-module across year levels and learning areas.
