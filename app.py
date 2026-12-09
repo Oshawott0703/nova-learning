@@ -1761,17 +1761,25 @@ elif page == "Tournaments":
             if not st.session_state.tournament_active:
                 stat_cols = st.columns(3)
                 personal_records = st.session_state.tournament_history
-                best_score = max([r.get("score", 0) for r in personal_records], default=0)
-                stat_cols[0].metric("PERSONAL BEST", f"{best_score}/5")
+                best_record = max(
+                    personal_records,
+                    key=lambda r: (r.get("score", 0) / max(1, r.get("total", 1)), r.get("score", 0)),
+                    default=None
+                )
+                best_score_text = (
+                    f"{best_record.get('score', 0)}/{best_record.get('total', 0)}"
+                    if best_record else "—"
+                )
+                stat_cols[0].metric("PERSONAL BEST", best_score_text)
                 stat_cols[1].metric("ROUNDS PLAYED", len(personal_records))
                 stat_cols[2].metric("CURRENT LEVEL", tournament_year)
                 st.markdown("### Enter an event")
                 selected_event = st.selectbox("EVENT", tournament_options, key="tournament_event_choice")
                 st.markdown(
                     '<div class="panel" style="padding:1.1rem 1.3rem;margin:.6rem 0 1rem">'
-                    '<div class="eyebrow">QUALIFIER FORMAT</div>'
-                    '<b>5 questions · 5 minutes · One round</b>'
-                    '<div class="small-note" style="margin-top:.35rem">Questions are drawn from lessons published for your selected year level. Your score is saved to your personal tournament record.</div>'
+                    '<div class="eyebrow">CHALLENGE FORMAT</div>'
+                    '<b>20–30 questions · 1 minute per question</b>'
+                    '<div class="small-note" style="margin-top:.35rem">A longer, year-level challenge. Each round draws a fresh set of questions from the published lesson bank. Your score is saved to your personal tournament record.</div>'
                     '</div>', unsafe_allow_html=True
                 )
                 if st.button("Enter tournament", type="primary", use_container_width=True, key="start_nova_tournament"):
@@ -1790,10 +1798,14 @@ elif page == "Tournaments":
                                 "answer": question["answer"],
                                 "why": question.get("why", "Review the lesson explanation and try again.")
                             })
-                    if len(pool) < 3:
-                        st.warning("This event needs at least 3 published questions. Try Mixed subjects or return when more lessons are available.")
+                    if len(pool) < 20:
+                        st.warning(
+                            f"This event currently has {len(pool)} unique published questions. "
+                            "A tournament needs at least 20. Choose Mixed subjects or add more "
+                            "year-level lesson quizzes before entering this event."
+                        )
                     else:
-                        round_size = min(5, len(pool))
+                        round_size = random.randint(20, min(30, len(pool)))
                         st.session_state.tournament_questions = random.sample(pool, round_size)
                         st.session_state.tournament_subject = selected_event
                         st.session_state.tournament_started_at = time.time()
@@ -1802,13 +1814,14 @@ elif page == "Tournaments":
                         st.session_state.tournament_last_result = None
                         st.rerun()
             else:
+                tournament_time_limit = len(st.session_state.tournament_questions) * 60
                 st.markdown(
                     f'<div class="panel" style="padding:1rem 1.25rem;margin-bottom:1rem">'
-                    f'<div class="eyebrow">LIVE ROUND · {st.session_state.tournament_subject.upper()}</div>'
+                    f'<div class="eyebrow">CHALLENGE ROUND · {st.session_state.tournament_subject.upper()}</div>'
                     f'<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">'
                     f'<b>{len(st.session_state.tournament_questions)} questions</b>'
-                    f'<b>5-minute time limit</b>'
-                    f'</div><div class="small-note" style="margin-top:.35rem">The clock starts when you enter. Your elapsed time is checked when you submit.</div></div>',
+                    f'<b>{len(st.session_state.tournament_questions)}-minute time limit</b>'
+                    f'</div><div class="small-note" style="margin-top:.35rem">The clock starts when you enter. Aim for accuracy under pressure; the time limit scales with the number of questions.</div></div>',
                     unsafe_allow_html=True
                 )
                 with st.form(f"nova_tournament_round_{st.session_state.tournament_attempt}"):
@@ -1838,6 +1851,7 @@ elif page == "Tournaments":
                             "score": correct,
                             "total": len(st.session_state.tournament_questions),
                             "seconds": duration,
+                            "time_limit_seconds": len(st.session_state.tournament_questions) * 60,
                             "date": date.today().isoformat()
                         }
                         result_record["xp_awarded"] = 200
@@ -1878,12 +1892,13 @@ elif page == "Tournaments":
                 result_cols = st.columns(3)
                 result_cols[0].metric("SCORE", f'{record["score"]}/{record["total"]}')
                 result_cols[1].metric("TIME", f'{record["seconds"]//60:02d}:{record["seconds"]%60:02d}')
-                result_cols[2].metric("RESULT", "On time" if record["seconds"] <= 300 else "Over time")
+                time_limit_seconds = record.get("time_limit_seconds", record.get("total", 20) * 60)
+                result_cols[2].metric("RESULT", "On time" if record["seconds"] <= time_limit_seconds else "Over time")
                 st.success("Tournament completed — +200 XP awarded!")
-                if record["seconds"] <= 300:
+                if record["seconds"] <= time_limit_seconds:
                     st.success("Round completed within the time limit.")
                 else:
-                    st.warning("Your answers were recorded, but this round exceeded the five-minute limit.")
+                    st.warning("Your answers were recorded, but this round exceeded the time limit.")
                 with st.expander("Review answers and explanations"):
                     for qi, question in enumerate(result["questions"]):
                         chosen = result["answers"][qi]
