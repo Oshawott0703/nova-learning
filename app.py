@@ -1733,7 +1733,10 @@ elif page == "Tournaments":
                             "seconds": duration,
                             "date": date.today().isoformat()
                         }
+                        result_record["xp_awarded"] = 200
                         st.session_state.tournament_history.append(result_record)
+                        st.session_state.xp += 200
+                        record_activity()
                         st.session_state.tournament_last_result = {
                             "record": result_record,
                             "answers": tournament_answers,
@@ -1753,6 +1756,7 @@ elif page == "Tournaments":
                 result_cols[0].metric("SCORE", f'{record["score"]}/{record["total"]}')
                 result_cols[1].metric("TIME", f'{record["seconds"]//60:02d}:{record["seconds"]%60:02d}')
                 result_cols[2].metric("RESULT", "On time" if record["seconds"] <= 300 else "Over time")
+                st.success("Tournament completed — +200 XP awarded!")
                 if record["seconds"] <= 300:
                     st.success("Round completed within the time limit.")
                 else:
