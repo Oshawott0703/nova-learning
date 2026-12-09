@@ -1646,6 +1646,44 @@ elif page == "Tournaments":
             if item.get("year_level") == tournament_year and item.get("quiz")
         })
         tournament_options = ["Mixed subjects"] + available_subjects
+
+        st.markdown("---")
+        st.markdown("### 🏆 Tournament leaderboard")
+        leaderboard_filter = st.selectbox(
+            "YEAR-LEVEL DIVISION · EVENT",
+            ["All events"] + tournament_options,
+            key="tournament_leaderboard_filter"
+        )
+        if not supabase or not st.session_state.get("auth_user_id"):
+            st.info("Sign in to view the shared NOVA leaderboard.")
+        else:
+            try:
+                leaderboard_response = supabase.rpc(
+                    "get_tournament_leaderboard",
+                    {
+                        "p_year_level": tournament_year,
+                        "p_event_name": None if leaderboard_filter == "All events" else leaderboard_filter
+                    }
+                ).execute()
+                leaderboard_data = leaderboard_response.data or []
+                if leaderboard_data:
+                    leaderboard_rows = []
+                    for rank, entry in enumerate(leaderboard_data, start=1):
+                        seconds = int(entry.get("elapsed_seconds", 0))
+                        leaderboard_rows.append({
+                            "Rank": rank,
+                            "Learner": entry.get("display_name", "NOVA Learner"),
+                            "Event": entry.get("event_name", "Mixed subjects"),
+                            "Score": f'{entry.get("score", 0)}/{entry.get("total", 0)}',
+                            "Time": f"{seconds // 60:02d}:{seconds % 60:02d}"
+                        })
+                    st.dataframe(leaderboard_rows, hide_index=True, use_container_width=True)
+                    st.caption("Ranked by percentage score, then total correct answers, then fastest time. Display names only.")
+                else:
+                    st.info("No completed tournament results in this division yet. Be the first to post a score!")
+            except Exception:
+                st.warning("The shared leaderboard is not set up yet. Run the tournament SQL setup in your Supabase project.")
+
         if not available_subjects:
             st.info(f"There are no tournament questions published for {tournament_year} yet. New events will appear as the year-level lesson library grows.")
         else:
@@ -1735,6 +1773,22 @@ elif page == "Tournaments":
                         }
                         result_record["xp_awarded"] = 200
                         st.session_state.tournament_history.append(result_record)
+                        if supabase and st.session_state.get("auth_user_id"):
+                            display_name = str(st.session_state.get("profile_name", "NOVA Learner")).strip()[:24]
+                            if not display_name or "@" in display_name:
+                                display_name = "NOVA Learner"
+                            try:
+                                supabase.table("tournament_leaderboard").insert({
+                                    "user_id": st.session_state.auth_user_id,
+                                    "display_name": display_name,
+                                    "year_level": tournament_year,
+                                    "event_name": st.session_state.tournament_subject,
+                                    "score": correct,
+                                    "total": len(st.session_state.tournament_questions),
+                                    "elapsed_seconds": duration
+                                }).execute()
+                            except Exception:
+                                st.warning("Your tournament result was saved locally, but it could not be posted to the shared leaderboard.")
                         st.session_state.xp += 200
                         record_activity()
                         st.session_state.tournament_last_result = {
