@@ -1695,15 +1695,14 @@ elif page == "Tournaments":
                         st.session_state.tournament_last_result = None
                         st.rerun()
             else:
-                elapsed = max(0, int(time.time() - st.session_state.tournament_started_at))
-                remaining = max(0, 300 - elapsed)
                 st.markdown(
                     f'<div class="panel" style="padding:1rem 1.25rem;margin-bottom:1rem">'
                     f'<div class="eyebrow">LIVE ROUND · {st.session_state.tournament_subject.upper()}</div>'
                     f'<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">'
                     f'<b>{len(st.session_state.tournament_questions)} questions</b>'
-                    f'<b style="font-variant-numeric:tabular-nums">Time remaining: {remaining//60:02d}:{remaining%60:02d}</b>'
-                    f'</div></div>', unsafe_allow_html=True
+                    f'<b>5-minute time limit</b>'
+                    f'</div><div class="small-note" style="margin-top:.35rem">The clock starts when you enter. Your elapsed time is checked when you submit.</div></div>',
+                    unsafe_allow_html=True
                 )
                 with st.form(f"nova_tournament_round_{st.session_state.tournament_attempt}"):
                     tournament_answers = []
