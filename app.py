@@ -3,6 +3,7 @@ from supabase import create_client
 from streamlit_cookies_controller import CookieController
 from cryptography.fernet import Fernet, InvalidToken
 import json
+from curriculum_loader import load_curriculum
 import random
 import time
 from datetime import date, timedelta
@@ -575,6 +576,9 @@ LESSONS = {
     }
 
 }
+
+# Keep the existing lesson dictionary interface while loading reviewed external tracks.
+LESSONS = load_curriculum(LESSONS)
 
 if "page" not in st.session_state: st.session_state.page = "Dashboard"
 if "exam_index" not in st.session_state: st.session_state.exam_index = 0
