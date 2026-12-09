@@ -617,6 +617,72 @@ def learner_level(xp):
     return (xp // 100) + 1
 
 
+NOVA_RANKS = [
+    (100, "Bronze III"),
+    (500, "Bronze II"),
+    (1000, "Bronze I"),
+    (2000, "Silver III"),
+    (5000, "Silver II"),
+    (10000, "Silver I"),
+    (20000, "Gold III"),
+    (50000, "Gold II"),
+    (100000, "Gold I"),
+    (200000, "Platinum III"),
+    (500000, "Platinum II"),
+    (1000000, "Platinum I"),
+    (2000000, "Diamond III"),
+    (5000000, "Diamond II"),
+    (10000000, "Diamond I"),
+    (20000000, "Elite III"),
+    (50000000, "Elite II"),
+    (100000000, "Elite I"),
+    (2000000000, "Champion III"),
+    (5000000000, "Champion II"),
+    (10000000000, "Champion I"),
+    (1000000000000, "Unreal III"),
+    (2000000000000, "Unreal II"),
+    (5000000000000, "Unreal I"),
+    (100000000000000, "Infinite"),
+]
+
+
+def rank_details(xp):
+    xp = max(0, int(xp))
+    current_index = -1
+    for index, (threshold, _rank_name) in enumerate(NOVA_RANKS):
+        if xp >= threshold:
+            current_index = index
+        else:
+            break
+
+    if current_index < 0:
+        next_threshold, next_name = NOVA_RANKS[0]
+        return {
+            "name": "Unranked",
+            "next_name": next_name,
+            "next_xp": next_threshold,
+            "progress": min(100, (xp / next_threshold) * 100),
+        }
+
+    current_threshold, current_name = NOVA_RANKS[current_index]
+    if current_index == len(NOVA_RANKS) - 1:
+        return {
+            "name": current_name,
+            "next_name": None,
+            "next_xp": None,
+            "progress": 100,
+        }
+
+    next_threshold, next_name = NOVA_RANKS[current_index + 1]
+    progress = ((xp - current_threshold) / (next_threshold - current_threshold)) * 100
+    return {
+        "name": current_name,
+        "next_name": next_name,
+        "next_xp": next_threshold,
+        "progress": max(0, min(100, progress)),
+    }
+
+
 # --- Supabase account and permanent progress connection ---
 SUPABASE_URL = st.secrets.get("SUPABASE_URL", "")
 SUPABASE_KEY = st.secrets.get("SUPABASE_KEY", "")
@@ -806,7 +872,8 @@ with st.sidebar:
         if st.button("Sign in / Create account", use_container_width=True):
             st.session_state.auth_screen = True
             st.rerun()
-    st.caption(f"⭐ {st.session_state.xp} XP · Level {learner_level(st.session_state.xp)}")
+    current_rank = rank_details(st.session_state.xp)
+    st.caption(f"🏆 {st.session_state.xp:,} XP · {current_rank['name']}")
     st.markdown("---")
     pages = ["Dashboard","Learner Setup","Curriculum","Discover","Lessons & Quizzes","My Learning","AI Tutor","Exam Centre","Achievements","Tournaments","My Progress"]
     selected = st.radio("WORKSPACE", pages, index=pages.index(st.session_state.page), label_visibility="visible")
@@ -1107,11 +1174,13 @@ elif page == "Dashboard":
         unsafe_allow_html=True
     )
     st.markdown("---")
-    m1, m2, m3 = st.columns(3)
+    m1, m2, m3, m4 = st.columns(4)
+    dashboard_rank = rank_details(st.session_state.xp)
     for col, number, label in [
-        (m1, str(st.session_state.xp), "TOTAL XP"),
-        (m2, str(len(st.session_state.completed_lessons)), "LESSONS COMPLETED"),
-        (m3, str(current_streak()), "DAY STREAK"),
+        (m1, dashboard_rank["name"], "CURRENT RANK"),
+        (m2, f"{st.session_state.xp:,}", "TOTAL XP"),
+        (m3, str(len(st.session_state.completed_lessons)), "LESSONS COMPLETED"),
+        (m4, str(current_streak()), "DAY STREAK"),
     ]:
         with col:
             st.markdown(
@@ -1838,9 +1907,9 @@ elif page == "Tournaments":
             )
 elif page == "My Progress":
     xp_total = int(st.session_state.xp)
-    level_number = learner_level(xp_total)
-    xp_into_level = xp_total % 100
-    xp_to_next = 100 - xp_into_level
+    rank = rank_details(xp_total)
+    rank_progress = rank["progress"]
+    xp_to_next = max(0, rank["next_xp"] - xp_total) if rank["next_xp"] is not None else 0
     streak_days = current_streak()
     completed_count = len(st.session_state.completed_lessons)
     quiz_records = st.session_state.quiz_history
@@ -1863,7 +1932,7 @@ elif page == "My Progress":
     top = st.columns(4)
     for col, value, label in [
         (top[0], f"{xp_total:,}", "TOTAL XP"),
-        (top[1], str(level_number), "CURRENT LEVEL"),
+        (top[1], rank["name"], "CURRENT RANK"),
         (top[2], str(streak_days), "DAY STREAK"),
         (top[3], f"{overall_accuracy}%" if total_questions else "—", "QUIZ ACCURACY")
     ]:
@@ -1877,19 +1946,23 @@ elif page == "My Progress":
     st.write("")
     progress_col, activity_col = st.columns([1.05, 1.35], gap="large")
     with progress_col:
-        st.markdown('<div class="eyebrow">LEVEL PROGRESSION</div><h2>Your next milestone</h2>', unsafe_allow_html=True)
+        st.markdown('<div class="eyebrow">RANK PROGRESSION</div><h2>Your next milestone</h2>', unsafe_allow_html=True)
+        next_rank_line = (
+            f'{xp_to_next:,} XP to {rank["next_name"]}'
+            if rank["next_name"] else "You have reached the highest NOVA rank."
+        )
         st.markdown(
             f'<div class="panel" style="padding:1.45rem">'
             f'<div style="display:flex;justify-content:space-between;align-items:center;gap:12px">'
-            f'<div><div class="small-note">CURRENT LEVEL</div><div style="font-size:2rem;font-weight:750">Level {level_number}</div></div>'
+            f'<div><div class="small-note">CURRENT RANK</div><div style="font-size:2rem;font-weight:750">{rank["name"]}</div></div>'
             f'<div style="font-size:1.8rem;color:var(--nova-violet)">✦</div></div>'
             f'<div style="height:9px;background:#252c38;border-radius:20px;overflow:hidden;margin:1.1rem 0 .65rem">'
-            f'<div style="height:100%;width:{xp_into_level}%;background:linear-gradient(90deg,#8d7af0,#75dce5);border-radius:20px"></div></div>'
-            f'<div style="display:flex;justify-content:space-between;gap:10px"><span class="small-note">{xp_into_level} / 100 XP</span><span class="small-note">{xp_to_next} XP to Level {level_number+1}</span></div>'
+            f'<div style="height:100%;width:{rank_progress:.2f}%;background:linear-gradient(90deg,#8d7af0,#75dce5);border-radius:20px"></div></div>'
+            f'<div style="display:flex;justify-content:space-between;gap:10px"><span class="small-note">{xp_total:,} XP</span><span class="small-note">{next_rank_line}</span></div>'
             f'</div>',
             unsafe_allow_html=True
         )
-        st.caption("Every 100 XP advances your NOVA level.")
+        st.caption("Earn XP through lessons, quizzes, exams and tournament rounds to climb the NOVA ranks.")
 
     with activity_col:
         st.markdown('<div class="eyebrow">CONSISTENCY</div><h2>Last 7 days</h2>', unsafe_allow_html=True)
