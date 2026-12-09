@@ -11,6 +11,7 @@ st.set_page_config(page_title="NOVA | Learn without limits", page_icon="nova-ico
 
 cookie_controller = CookieController(key="nova_cookie_controller")
 COOKIE_ENCRYPTION_KEY = st.secrets.get("COOKIE_ENCRYPTION_KEY", "")
+COOKIE_SECURE = str(st.context.url).startswith("https://")
 try:
     browser_profile_name = cookie_controller.get("nova_profile_name")
 except Exception:
@@ -719,7 +720,7 @@ def persist_auth_cookie(access_token, refresh_token):
         cipher = Fernet(COOKIE_ENCRYPTION_KEY.encode("utf-8"))
         payload = json.dumps({"access_token": access_token, "refresh_token": refresh_token})
         encrypted = cipher.encrypt(payload.encode("utf-8")).decode("utf-8")
-        cookie_controller.set("nova_auth_session", encrypted, max_age=60 * 60 * 24 * 30, secure=True, sameSite="lax")
+        cookie_controller.set("nova_auth_session", encrypted, max_age=60 * 60 * 24 * 30, secure=COOKIE_SECURE, sameSite="lax")
     except Exception:
         pass
 
@@ -908,7 +909,7 @@ with st.sidebar:
     st.markdown("---")
     st.session_state.profile_name = st.text_input("LEARNER PROFILE", value=st.session_state.profile_name, max_chars=30)
     try:
-        cookie_controller.set("nova_profile_name", st.session_state.profile_name[:30], max_age=60 * 60 * 24 * 365, secure=True, sameSite="lax")
+        cookie_controller.set("nova_profile_name", st.session_state.profile_name[:30], max_age=60 * 60 * 24 * 365, secure=COOKIE_SECURE, sameSite="lax")
     except Exception:
         pass
     if st.session_state.get("auth_user_id"):
