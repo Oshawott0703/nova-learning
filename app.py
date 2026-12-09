@@ -1798,6 +1798,27 @@ elif page == "Tournaments":
                                 "answer": question["answer"],
                                 "why": question.get("why", "Review the lesson explanation and try again.")
                             })
+
+                    # Add year-band diagnostic questions so mixed tournaments have
+                    # a substantial question pool even while the lesson library grows.
+                    diagnostic_bank = DIAGNOSTIC_QUESTIONS_BY_BAND.get(
+                        diagnostic_band_for_year(tournament_year), {}
+                    )
+                    for subject, subject_questions in diagnostic_bank.items():
+                        if selected_event != "Mixed subjects" and subject != selected_event:
+                            continue
+                        for question in subject_questions:
+                            if any(item["q"] == question["q"] for item in pool):
+                                continue
+                            pool.append({
+                                "lesson": f"{subject} · Advanced challenge",
+                                "subject": subject,
+                                "q": question["q"],
+                                "choices": question["choices"],
+                                "answer": question["answer"],
+                                "why": diagnostic_explanation(subject, question)
+                            })
+
                     if len(pool) < 20:
                         st.warning(
                             f"This event currently has {len(pool)} unique published questions. "
