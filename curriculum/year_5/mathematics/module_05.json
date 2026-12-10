@@ -1,0 +1,1764 @@
+{
+  "year_level": "Year 5",
+  "subject": "Mathematics",
+  "lessons": [
+    {
+      "id": "year-5-mathematics-081",
+      "title": "Converting Between Metric Units of Length",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 1,
+      "level": "Year 5",
+      "goals": [
+        "Convert between millimetres, centimetres, metres and kilometres by using place-value relationships.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Convert between millimetres, centimetres, metres and kilometres by using place-value relationships."
+        ],
+        [
+          "Worked example",
+          "10 mm = 1 cm, 100 cm = 1 m and 1,000 m = 1 km. Choose a unit that suits the size being measured."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "10 mm = 1 cm, 100 cm = 1 m and 1,000 m = 1 km. Choose a unit that suits the size being measured.",
+      "quiz": [
+        {
+          "q": "2.4 m in centimetres?",
+          "choices": [
+            "24 cm",
+            "240 cm",
+            "2,400 cm",
+            "0.24 cm"
+          ],
+          "answer": "240 cm",
+          "why": "Each metre contains 100 centimetres, so 2.4 × 100 = 240."
+        },
+        {
+          "q": "350 cm in metres?",
+          "choices": [
+            "0.35 m",
+            "3.5 m",
+            "35 m",
+            "350,000 m"
+          ],
+          "answer": "3.5 m",
+          "why": "350 ÷ 100 = 3.5 metres."
+        },
+        {
+          "q": "How many millimetres are in 6 cm?",
+          "choices": [
+            "6 mm",
+            "60 mm",
+            "600 mm",
+            "6,000 mm"
+          ],
+          "answer": "60 mm",
+          "why": "Each centimetre contains 10 millimetres."
+        },
+        {
+          "q": "1.2 km in metres?",
+          "choices": [
+            "12 m",
+            "120 m",
+            "1,200 m",
+            "12,000 m"
+          ],
+          "answer": "1,200 m",
+          "why": "1.2 × 1,000 = 1,200 metres."
+        },
+        {
+          "q": "Which length is greatest?",
+          "choices": [
+            "950 mm",
+            "95 cm",
+            "0.9 m",
+            "1.05 m"
+          ],
+          "answer": "1.05 m",
+          "why": "1.05 m is 1,050 mm, greater than the other lengths."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about converting between metric units of length. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-082"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-082",
+      "title": "Converting Between Grams and Kilograms",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 2,
+      "level": "Year 5",
+      "goals": [
+        "Convert mass measurements between grams and kilograms and select suitable units.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Convert mass measurements between grams and kilograms and select suitable units."
+        ],
+        [
+          "Worked example",
+          "1 kg = 1,000 g. Multiply by 1,000 to change kilograms to grams; divide by 1,000 to change grams to kilograms."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "1 kg = 1,000 g. Multiply by 1,000 to change kilograms to grams; divide by 1,000 to change grams to kilograms.",
+      "quiz": [
+        {
+          "q": "3.25 kg in grams?",
+          "choices": [
+            "32.5 g",
+            "325 g",
+            "3,250 g",
+            "32,500 g"
+          ],
+          "answer": "3,250 g",
+          "why": "Multiply kilograms by 1,000."
+        },
+        {
+          "q": "4,500 g in kilograms?",
+          "choices": [
+            "0.45 kg",
+            "4.5 kg",
+            "45 kg",
+            "450 kg"
+          ],
+          "answer": "4.5 kg",
+          "why": "4,500 ÷ 1,000 = 4.5."
+        },
+        {
+          "q": "Which is heavier?",
+          "choices": [
+            "0.8 kg",
+            "750 g",
+            "Both equal",
+            "Cannot compare"
+          ],
+          "answer": "0.8 kg",
+          "why": "0.8 kg is 800 g, which is heavier than 750 g."
+        },
+        {
+          "q": "How many grams are in 2 kg and 75 g?",
+          "choices": [
+            "275 g",
+            "2,075 g",
+            "2,750 g",
+            "20,075 g"
+          ],
+          "answer": "2,075 g",
+          "why": "2 kg is 2,000 g; add 75 g."
+        },
+        {
+          "q": "A parcel has mass 1.6 kg. What is its mass in grams?",
+          "choices": [
+            "160 g",
+            "600 g",
+            "1,060 g",
+            "1,600 g"
+          ],
+          "answer": "1,600 g",
+          "why": "1.6 × 1,000 = 1,600 g."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about converting between grams and kilograms. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-083"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-083",
+      "title": "Converting Litres and Millilitres",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 3,
+      "level": "Year 5",
+      "goals": [
+        "Convert capacity measurements between litres and millilitres.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Convert capacity measurements between litres and millilitres."
+        ],
+        [
+          "Worked example",
+          "1 L = 1,000 mL. A decimal number of litres can be expressed as an equivalent number of millilitres."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "1 L = 1,000 mL. A decimal number of litres can be expressed as an equivalent number of millilitres.",
+      "quiz": [
+        {
+          "q": "1.75 L in millilitres?",
+          "choices": [
+            "175 mL",
+            "750 mL",
+            "1,075 mL",
+            "1,750 mL"
+          ],
+          "answer": "1,750 mL",
+          "why": "1.75 × 1,000 = 1,750 mL."
+        },
+        {
+          "q": "2,400 mL in litres?",
+          "choices": [
+            "0.24 L",
+            "2.4 L",
+            "24 L",
+            "240 L"
+          ],
+          "answer": "2.4 L",
+          "why": "2,400 ÷ 1,000 = 2.4 L."
+        },
+        {
+          "q": "Which is the same capacity as 0.6 L?",
+          "choices": [
+            "60 mL",
+            "600 mL",
+            "6,000 mL",
+            "0.06 mL"
+          ],
+          "answer": "600 mL",
+          "why": "0.6 L is 600 mL."
+        },
+        {
+          "q": "A jug contains 1 L 250 mL. How many millilitres?",
+          "choices": [
+            "1,025 mL",
+            "1,205 mL",
+            "1,250 mL",
+            "1,500 mL"
+          ],
+          "answer": "1,250 mL",
+          "why": "1,000 + 250 = 1,250 mL."
+        },
+        {
+          "q": "Which is the greatest capacity?",
+          "choices": [
+            "850 mL",
+            "0.8 L",
+            "1.05 L",
+            "950 mL"
+          ],
+          "answer": "1.05 L",
+          "why": "1.05 L is 1,050 mL."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about converting litres and millilitres. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-084"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-084",
+      "title": "Choosing Appropriate Metric Units",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 4,
+      "level": "Year 5",
+      "goals": [
+        "Choose sensible metric units for measuring length, mass and capacity.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Choose sensible metric units for measuring length, mass and capacity."
+        ],
+        [
+          "Worked example",
+          "Use millimetres for tiny lengths, metres for room dimensions, grams for light objects and litres for larger liquid quantities."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "Use millimetres for tiny lengths, metres for room dimensions, grams for light objects and litres for larger liquid quantities.",
+      "quiz": [
+        {
+          "q": "Best unit for the thickness of a coin?",
+          "choices": [
+            "Kilometres",
+            "Metres",
+            "Centimetres",
+            "Millimetres"
+          ],
+          "answer": "Millimetres",
+          "why": "A coin is thin, so millimetres are suitable."
+        },
+        {
+          "q": "Best unit for the mass of an apple?",
+          "choices": [
+            "Milligrams",
+            "Grams",
+            "Kilograms",
+            "Tonnes"
+          ],
+          "answer": "Grams",
+          "why": "An apple's mass is usually measured in grams."
+        },
+        {
+          "q": "Best unit for water in a bathtub?",
+          "choices": [
+            "Millilitres",
+            "Litres",
+            "Millimetres",
+            "Kilometres"
+          ],
+          "answer": "Litres",
+          "why": "Litres are suitable for a large liquid capacity."
+        },
+        {
+          "q": "Best unit for distance between two cities?",
+          "choices": [
+            "Millimetres",
+            "Centimetres",
+            "Metres",
+            "Kilometres"
+          ],
+          "answer": "Kilometres",
+          "why": "City-to-city distances are large, so kilometres are suitable."
+        },
+        {
+          "q": "A classroom door is about 2 units tall. Which unit is sensible?",
+          "choices": [
+            "2 mm",
+            "2 cm",
+            "2 m",
+            "2 km"
+          ],
+          "answer": "2 m",
+          "why": "A door is around two metres tall."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about choosing appropriate metric units. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-085"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-085",
+      "title": "Perimeter of Compound Rectilinear Shapes",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 5,
+      "level": "Year 5",
+      "goals": [
+        "Find the perimeter of a shape made from joined horizontal and vertical sides.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Find the perimeter of a shape made from joined horizontal and vertical sides."
+        ],
+        [
+          "Worked example",
+          "Perimeter is the total distance around the outside boundary. Add each outside edge once; do not count internal joining lines."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "Perimeter is the total distance around the outside boundary. Add each outside edge once; do not count internal joining lines.",
+      "quiz": [
+        {
+          "q": "A rectilinear boundary has sides 5, 3, 2, 2, 3 and 5 cm. Perimeter?",
+          "choices": [
+            "15 cm",
+            "18 cm",
+            "20 cm",
+            "22 cm"
+          ],
+          "answer": "20 cm",
+          "why": "Add all outside sides: 5 + 3 + 2 + 2 + 3 + 5 = 20."
+        },
+        {
+          "q": "A shape has outside edges 4, 4, 3, 2, 1 and 2 cm. Perimeter?",
+          "choices": [
+            "14 cm",
+            "16 cm",
+            "18 cm",
+            "20 cm"
+          ],
+          "answer": "16 cm",
+          "why": "The outside edge total is 16 cm."
+        },
+        {
+          "q": "Which measurement describes the distance around a shape?",
+          "choices": [
+            "Area",
+            "Volume",
+            "Perimeter",
+            "Mass"
+          ],
+          "answer": "Perimeter",
+          "why": "Perimeter is the total boundary length."
+        },
+        {
+          "q": "A rectangle is 7 cm by 4 cm. Perimeter?",
+          "choices": [
+            "11 cm",
+            "22 cm",
+            "28 cm",
+            "44 cm"
+          ],
+          "answer": "22 cm",
+          "why": "7 + 4 + 7 + 4 = 22 cm."
+        },
+        {
+          "q": "Why should an internal joining line not be added to perimeter?",
+          "choices": [
+            "It is counted twice",
+            "It is not on the outside boundary",
+            "It has no length",
+            "It is always curved"
+          ],
+          "answer": "It is not on the outside boundary",
+          "why": "Perimeter measures only the outside boundary."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about perimeter of compound rectilinear shapes. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-086"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-086",
+      "title": "Area of Rectangles with Missing Side Lengths",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 6,
+      "level": "Year 5",
+      "goals": [
+        "Use a known area and one side length to calculate the missing side of a rectangle.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use a known area and one side length to calculate the missing side of a rectangle."
+        ],
+        [
+          "Worked example",
+          "Rectangle area is length × width. If area and one side are known, divide the area by that side to find the other dimension."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "Rectangle area is length × width. If area and one side are known, divide the area by that side to find the other dimension.",
+      "quiz": [
+        {
+          "q": "A rectangle has area 48 cm² and length 8 cm. Width?",
+          "choices": [
+            "4 cm",
+            "5 cm",
+            "6 cm",
+            "8 cm"
+          ],
+          "answer": "6 cm",
+          "why": "48 ÷ 8 = 6 cm."
+        },
+        {
+          "q": "Area is 63 m² and width is 7 m. Length?",
+          "choices": [
+            "7 m",
+            "8 m",
+            "9 m",
+            "10 m"
+          ],
+          "answer": "9 m",
+          "why": "63 ÷ 7 = 9 m."
+        },
+        {
+          "q": "A rectangle has area 36 cm² and one side 4 cm. Other side?",
+          "choices": [
+            "6 cm",
+            "8 cm",
+            "9 cm",
+            "12 cm"
+          ],
+          "answer": "9 cm",
+          "why": "36 ÷ 4 = 9 cm."
+        },
+        {
+          "q": "Which equation finds a missing width?",
+          "choices": [
+            "Area + length",
+            "Area ÷ length",
+            "Area × length",
+            "Length − area"
+          ],
+          "answer": "Area ÷ length",
+          "why": "Width = area divided by length."
+        },
+        {
+          "q": "A rectangular garden has area 72 m² and width 8 m. Length?",
+          "choices": [
+            "8 m",
+            "9 m",
+            "10 m",
+            "12 m"
+          ],
+          "answer": "9 m",
+          "why": "72 ÷ 8 = 9 m."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about area of rectangles with missing side lengths. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-087"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-087",
+      "title": "Comparing Area and Perimeter",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 7,
+      "level": "Year 5",
+      "goals": [
+        "Explain why shapes can have the same perimeter but different areas, or the same area but different perimeters.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Explain why shapes can have the same perimeter but different areas, or the same area but different perimeters."
+        ],
+        [
+          "Worked example",
+          "Area measures the surface covered; perimeter measures the boundary length. They describe different properties and use different square or linear units."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "Area measures the surface covered; perimeter measures the boundary length. They describe different properties and use different square or linear units.",
+      "quiz": [
+        {
+          "q": "What does area measure?",
+          "choices": [
+            "Distance around",
+            "Surface covered",
+            "Space inside a 3D object",
+            "Mass"
+          ],
+          "answer": "Surface covered",
+          "why": "Area measures a two-dimensional surface."
+        },
+        {
+          "q": "What unit is suitable for area?",
+          "choices": [
+            "cm",
+            "cm²",
+            "cm³",
+            "kg"
+          ],
+          "answer": "cm²",
+          "why": "Area uses square units."
+        },
+        {
+          "q": "Can two shapes have equal area but different perimeters?",
+          "choices": [
+            "Yes",
+            "No",
+            "Only circles",
+            "Only squares"
+          ],
+          "answer": "Yes",
+          "why": "Different shapes can cover equal area while having different boundary lengths."
+        },
+        {
+          "q": "A 2 cm by 6 cm rectangle and a 3 cm by 4 cm rectangle have areas...",
+          "choices": [
+            "12 cm² and 12 cm²",
+            "8 cm² and 12 cm²",
+            "12 cm² and 7 cm²",
+            "Equal perimeter only"
+          ],
+          "answer": "12 cm² and 12 cm²",
+          "why": "Both products equal 12 square centimetres."
+        },
+        {
+          "q": "Which statement is correct?",
+          "choices": [
+            "Area and perimeter mean the same thing",
+            "Perimeter uses cubic units",
+            "Area measures surface; perimeter measures boundary",
+            "Area is always larger"
+          ],
+          "answer": "Area measures surface; perimeter measures boundary",
+          "why": "They measure different properties."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about comparing area and perimeter. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-088"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-088",
+      "title": "Volume as Counting Cubic Units",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 8,
+      "level": "Year 5",
+      "goals": [
+        "Understand volume by counting unit cubes in a rectangular arrangement.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Understand volume by counting unit cubes in a rectangular arrangement."
+        ],
+        [
+          "Worked example",
+          "Volume measures the space occupied by a solid. Count cubes in layers, or multiply the number along each dimension for a rectangular prism."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "Volume measures the space occupied by a solid. Count cubes in layers, or multiply the number along each dimension for a rectangular prism.",
+      "quiz": [
+        {
+          "q": "A box is 3 cubes long, 2 wide and 4 high. Number of unit cubes?",
+          "choices": [
+            "9",
+            "12",
+            "18",
+            "24"
+          ],
+          "answer": "24",
+          "why": "3 × 2 × 4 = 24."
+        },
+        {
+          "q": "What does volume measure?",
+          "choices": [
+            "Boundary length",
+            "Surface area only",
+            "Space occupied by a solid",
+            "Temperature"
+          ],
+          "answer": "Space occupied by a solid",
+          "why": "Volume measures three-dimensional space."
+        },
+        {
+          "q": "A layer contains 12 cubes. There are 3 identical layers. Total cubes?",
+          "choices": [
+            "15",
+            "24",
+            "36",
+            "48"
+          ],
+          "answer": "36",
+          "why": "12 × 3 = 36."
+        },
+        {
+          "q": "Which unit describes volume?",
+          "choices": [
+            "cm",
+            "cm²",
+            "cm³",
+            "mL per second"
+          ],
+          "answer": "cm³",
+          "why": "Cubic centimetres are volume units."
+        },
+        {
+          "q": "A solid has 2 layers of 10 cubes each. Volume in unit cubes?",
+          "choices": [
+            "12",
+            "20",
+            "22",
+            "100"
+          ],
+          "answer": "20",
+          "why": "Two layers of ten cubes make 20."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about volume as counting cubic units. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-089"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-089",
+      "title": "Finding Volume of Rectangular Prisms",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 9,
+      "level": "Year 5",
+      "goals": [
+        "Calculate the volume of a rectangular prism using length, width and height.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Calculate the volume of a rectangular prism using length, width and height."
+        ],
+        [
+          "Worked example",
+          "Multiply the three dimensions when they are measured in the same unit. Write cubic units because volume is three-dimensional."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "Multiply the three dimensions when they are measured in the same unit. Write cubic units because volume is three-dimensional.",
+      "quiz": [
+        {
+          "q": "A prism is 5 cm × 3 cm × 2 cm. Volume?",
+          "choices": [
+            "10 cm³",
+            "15 cm³",
+            "30 cm³",
+            "60 cm³"
+          ],
+          "answer": "30 cm³",
+          "why": "5 × 3 × 2 = 30."
+        },
+        {
+          "q": "A box is 4 m long, 2 m wide and 3 m high. Volume?",
+          "choices": [
+            "9 m³",
+            "12 m³",
+            "18 m³",
+            "24 m³"
+          ],
+          "answer": "24 m³",
+          "why": "4 × 2 × 3 = 24."
+        },
+        {
+          "q": "A rectangular prism has base area 18 cm² and height 4 cm. Volume?",
+          "choices": [
+            "22 cm³",
+            "36 cm³",
+            "72 cm³",
+            "144 cm³"
+          ],
+          "answer": "72 cm³",
+          "why": "18 × 4 = 72 cubic centimetres."
+        },
+        {
+          "q": "Which formula finds rectangular prism volume?",
+          "choices": [
+            "length + width + height",
+            "length × width × height",
+            "2 × length + width",
+            "length × width"
+          ],
+          "answer": "length × width × height",
+          "why": "Multiply all three dimensions."
+        },
+        {
+          "q": "If each dimension of a box is measured in centimetres, volume is in...",
+          "choices": [
+            "cm",
+            "cm²",
+            "cm³",
+            "grams"
+          ],
+          "answer": "cm³",
+          "why": "Three dimensions produce cubic centimetres."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about finding volume of rectangular prisms. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-090"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-090",
+      "title": "Interpreting Remainders in Measurement Problems",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 10,
+      "level": "Year 5",
+      "goals": [
+        "Decide what a remainder means when measuring, packing or grouping objects.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Decide what a remainder means when measuring, packing or grouping objects."
+        ],
+        [
+          "Worked example",
+          "A remainder may mean an incomplete group, an extra container, or a leftover length. The context determines whether to round up, keep the remainder or express it as a fraction."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "A remainder may mean an incomplete group, an extra container, or a leftover length. The context determines whether to round up, keep the remainder or express it as a fraction.",
+      "quiz": [
+        {
+          "q": "23 students travel in cars that seat 5. Minimum cars needed?",
+          "choices": [
+            "4",
+            "4.5",
+            "5",
+            "6"
+          ],
+          "answer": "5",
+          "why": "Four cars seat 20, so a fifth is needed for the remaining 3."
+        },
+        {
+          "q": "37 muffins are packed in boxes of 6. How many full boxes and muffins left?",
+          "choices": [
+            "5 boxes, 7 left",
+            "6 boxes, 1 left",
+            "6 boxes, 2 left",
+            "7 boxes, 1 left"
+          ],
+          "answer": "6 boxes, 1 left",
+          "why": "37 ÷ 6 = 6 remainder 1."
+        },
+        {
+          "q": "A 19 m ribbon is cut into 4 m lengths. How many full lengths?",
+          "choices": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "4",
+          "why": "Four full lengths use 16 m, leaving 3 m."
+        },
+        {
+          "q": "A bus holds 40 people. 85 people need transport. Buses needed?",
+          "choices": [
+            "2",
+            "2.1",
+            "3",
+            "4"
+          ],
+          "answer": "3",
+          "why": "Two buses hold 80, so a third is required."
+        },
+        {
+          "q": "Why might a remainder require rounding up?",
+          "choices": [
+            "Because partial people or containers cannot be used",
+            "To make the answer smaller",
+            "Because division is inaccurate",
+            "Always round every remainder up"
+          ],
+          "answer": "Because partial people or containers cannot be used",
+          "why": "If every person needs a seat, the final partial group still needs capacity."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about interpreting remainders in measurement problems. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-091"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-091",
+      "title": "Reading and Interpreting Line Graphs",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 11,
+      "level": "Year 5",
+      "goals": [
+        "Read values and describe change over time in a line graph.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Read values and describe change over time in a line graph."
+        ],
+        [
+          "Worked example",
+          "Read the axis scales before interpreting points. A line graph is useful for showing how a quantity changes across ordered times."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "Read the axis scales before interpreting points. A line graph is useful for showing how a quantity changes across ordered times.",
+      "quiz": [
+        {
+          "q": "A line graph rises from 12°C to 18°C. Increase?",
+          "choices": [
+            "4°C",
+            "5°C",
+            "6°C",
+            "7°C"
+          ],
+          "answer": "6°C",
+          "why": "18 − 12 = 6."
+        },
+        {
+          "q": "What is usually shown on the horizontal axis in a daily temperature graph?",
+          "choices": [
+            "Temperature",
+            "Days",
+            "Graph title",
+            "Legend only"
+          ],
+          "answer": "Days",
+          "why": "Days are the ordered time categories."
+        },
+        {
+          "q": "A graph shows sales of 4, 7, 7, 10 across four weeks. In which week are sales highest?",
+          "choices": [
+            "Week 1",
+            "Week 2",
+            "Week 3",
+            "Week 4"
+          ],
+          "answer": "Week 4",
+          "why": "The highest plotted value is 10 in week 4."
+        },
+        {
+          "q": "What does a flat line segment indicate?",
+          "choices": [
+            "No change in the measured value",
+            "The value doubled",
+            "The graph is incorrect",
+            "The axes switched"
+          ],
+          "answer": "No change in the measured value",
+          "why": "A horizontal segment represents an unchanged value."
+        },
+        {
+          "q": "Why inspect axis intervals before reading a graph?",
+          "choices": [
+            "The scale determines the value represented by each step",
+            "Axes are decoration",
+            "All graphs use steps of one",
+            "It changes the data"
+          ],
+          "answer": "The scale determines the value represented by each step",
+          "why": "The labelled scale tells you how to interpret each position."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about reading and interpreting line graphs. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-092"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-092",
+      "title": "Creating a Line Graph from Data",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 12,
+      "level": "Year 5",
+      "goals": [
+        "Organise ordered data and construct a clear line graph with labelled axes and an appropriate scale.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Organise ordered data and construct a clear line graph with labelled axes and an appropriate scale."
+        ],
+        [
+          "Worked example",
+          "Put the independent variable, such as time, on the horizontal axis. Label both axes, choose even intervals and plot each pair accurately."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "Put the independent variable, such as time, on the horizontal axis. Label both axes, choose even intervals and plot each pair accurately.",
+      "quiz": [
+        {
+          "q": "Which axis usually shows time in a graph of temperature over a week?",
+          "choices": [
+            "Horizontal axis",
+            "Vertical axis",
+            "Neither",
+            "Both always"
+          ],
+          "answer": "Horizontal axis",
+          "why": "Time is commonly placed on the horizontal axis."
+        },
+        {
+          "q": "What should a clear graph include?",
+          "choices": [
+            "Unlabelled axes",
+            "A title and labelled axes",
+            "Random spacing",
+            "No scale"
+          ],
+          "answer": "A title and labelled axes",
+          "why": "Titles and labelled axes make the data interpretable."
+        },
+        {
+          "q": "Data are 10, 12, 14, 13 for four days. How many points should be plotted?",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": "4",
+          "why": "Each day's value is one point."
+        },
+        {
+          "q": "Why use equal intervals on an axis?",
+          "choices": [
+            "To keep the scale consistent",
+            "To hide small changes",
+            "To make values larger",
+            "To remove labels"
+          ],
+          "answer": "To keep the scale consistent",
+          "why": "Equal spacing must represent equal numerical changes."
+        },
+        {
+          "q": "Which graph is suitable for showing daily rainfall over a month?",
+          "choices": [
+            "Line graph",
+            "Unlabelled sketch",
+            "Pie chart with no categories",
+            "A map"
+          ],
+          "answer": "Line graph",
+          "why": "A line graph can show how rainfall changes over time."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about creating a line graph from data. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-093"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-093",
+      "title": "Comparing Data Displays",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 13,
+      "level": "Year 5",
+      "goals": [
+        "Choose between tables, column graphs and line graphs based on the question being asked.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Choose between tables, column graphs and line graphs based on the question being asked."
+        ],
+        [
+          "Worked example",
+          "Tables give exact values, column graphs compare categories, and line graphs show change over an ordered sequence such as time."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "Tables give exact values, column graphs compare categories, and line graphs show change over an ordered sequence such as time.",
+      "quiz": [
+        {
+          "q": "Best display for comparing favourite sports categories?",
+          "choices": [
+            "Line graph",
+            "Column graph",
+            "Timeline",
+            "Coordinate plane"
+          ],
+          "answer": "Column graph",
+          "why": "A column graph compares separate categories."
+        },
+        {
+          "q": "Best display for daily temperature changes over a month?",
+          "choices": [
+            "Line graph",
+            "Single number",
+            "Unordered list only",
+            "Shape net"
+          ],
+          "answer": "Line graph",
+          "why": "A line graph shows change over ordered time."
+        },
+        {
+          "q": "Which display is useful for looking up exact recorded values?",
+          "choices": [
+            "Data table",
+            "Unlabelled drawing",
+            "Random pattern",
+            "Compass"
+          ],
+          "answer": "Data table",
+          "why": "A table lists values directly."
+        },
+        {
+          "q": "A class wants to compare the number of books read by each student. Suitable display?",
+          "choices": [
+            "Column graph",
+            "Map",
+            "Timeline only",
+            "3D net"
+          ],
+          "answer": "Column graph",
+          "why": "A column graph compares students or categories."
+        },
+        {
+          "q": "What is a key difference between a line graph and a column graph?",
+          "choices": [
+            "A line graph often shows trends across ordered data",
+            "A column graph cannot show numbers",
+            "A line graph has no axes",
+            "They always show identical information"
+          ],
+          "answer": "A line graph often shows trends across ordered data",
+          "why": "Line graphs highlight change and trends across an ordered sequence."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about comparing data displays. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-094"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-094",
+      "title": "Interpreting Data with Range",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 14,
+      "level": "Year 5",
+      "goals": [
+        "Calculate and explain the range of a data set.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Calculate and explain the range of a data set."
+        ],
+        [
+          "Worked example",
+          "The range is the greatest value minus the least value. It describes the spread from the smallest to largest observation, not the typical value."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "The range is the greatest value minus the least value. It describes the spread from the smallest to largest observation, not the typical value.",
+      "quiz": [
+        {
+          "q": "Range of 4, 7, 9, 12, 15?",
+          "choices": [
+            "9",
+            "10",
+            "11",
+            "15"
+          ],
+          "answer": "11",
+          "why": "15 − 4 = 11."
+        },
+        {
+          "q": "Range of 8, 8, 8, 8?",
+          "choices": [
+            "0",
+            "1",
+            "8",
+            "32"
+          ],
+          "answer": "0",
+          "why": "Greatest and least are both 8, so range is zero."
+        },
+        {
+          "q": "A data set has minimum 6 and maximum 23. Range?",
+          "choices": [
+            "17",
+            "18",
+            "23",
+            "29"
+          ],
+          "answer": "17",
+          "why": "23 − 6 = 17."
+        },
+        {
+          "q": "What does range describe?",
+          "choices": [
+            "Middle value",
+            "Spread from least to greatest",
+            "Total of values",
+            "Most common value"
+          ],
+          "answer": "Spread from least to greatest",
+          "why": "Range is the difference between maximum and minimum."
+        },
+        {
+          "q": "Values are 12, 19, 14, 25. Range?",
+          "choices": [
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "answer": "13",
+          "why": "25 − 12 = 13."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about interpreting data with range. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-095"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-095",
+      "title": "Using the Median to Describe Data",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 15,
+      "level": "Year 5",
+      "goals": [
+        "Find the median of an ordered data set and explain what it represents.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Find the median of an ordered data set and explain what it represents."
+        ],
+        [
+          "Worked example",
+          "Arrange values from least to greatest. The median is the middle value for an odd number of observations; for an even number, average the two middle values."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "Arrange values from least to greatest. The median is the middle value for an odd number of observations; for an even number, average the two middle values.",
+      "quiz": [
+        {
+          "q": "Median of 3, 5, 8, 10, 14?",
+          "choices": [
+            "5",
+            "8",
+            "9",
+            "10"
+          ],
+          "answer": "8",
+          "why": "The middle of five ordered values is 8."
+        },
+        {
+          "q": "Median of 2, 4, 7, 9?",
+          "choices": [
+            "4",
+            "5.5",
+            "7",
+            "6"
+          ],
+          "answer": "5.5",
+          "why": "Average the two middle values: (4 + 7) ÷ 2 = 5.5."
+        },
+        {
+          "q": "What must you do before finding the median?",
+          "choices": [
+            "Multiply values",
+            "Order values",
+            "Find the range",
+            "Remove the largest value"
+          ],
+          "answer": "Order values",
+          "why": "The values must be arranged from least to greatest."
+        },
+        {
+          "q": "Median of 1, 3, 6, 8, 11, 15?",
+          "choices": [
+            "6",
+            "7",
+            "7.5",
+            "8"
+          ],
+          "answer": "7",
+          "why": "The middle two are 6 and 8; their average is 7."
+        },
+        {
+          "q": "Which measure is the middle of ordered data?",
+          "choices": [
+            "Range",
+            "Median",
+            "Total",
+            "Mode"
+          ],
+          "answer": "Median",
+          "why": "The median is the central value or central pair's average."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about using the median to describe data. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-096"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-096",
+      "title": "Identifying Outliers in Data",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 16,
+      "level": "Year 5",
+      "goals": [
+        "Recognise an unusual value and explain how it can affect a summary of data.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Recognise an unusual value and explain how it can affect a summary of data."
+        ],
+        [
+          "Worked example",
+          "An outlier is a value far from most observations. It can strongly affect the mean, while the median is often less affected."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "An outlier is a value far from most observations. It can strongly affect the mean, while the median is often less affected.",
+      "quiz": [
+        {
+          "q": "In 4, 5, 5, 6, 30, which value is an outlier?",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "30"
+          ],
+          "answer": "30",
+          "why": "30 is far above the cluster of values."
+        },
+        {
+          "q": "Which summary is usually less affected by one very large outlier?",
+          "choices": [
+            "Median",
+            "Mean",
+            "Sum",
+            "Maximum"
+          ],
+          "answer": "Median",
+          "why": "The median depends on the middle position, not the size of every value."
+        },
+        {
+          "q": "An outlier is best described as...",
+          "choices": [
+            "The smallest value always",
+            "A value unusually far from most others",
+            "The middle value",
+            "A repeated value"
+          ],
+          "answer": "A value unusually far from most others",
+          "why": "An outlier is unusually distant from the main group."
+        },
+        {
+          "q": "Which data set clearly contains a high outlier?",
+          "choices": [
+            "2, 3, 4, 4, 5",
+            "10, 11, 12, 13, 40",
+            "5, 6, 7, 8, 9",
+            "20, 21, 22, 23, 24"
+          ],
+          "answer": "10, 11, 12, 13, 40",
+          "why": "40 is much larger than the other values."
+        },
+        {
+          "q": "Why should an unusual data point be checked?",
+          "choices": [
+            "It may be an error or a genuine unusual result",
+            "It must always be deleted",
+            "It changes every value",
+            "It proves the data are false"
+          ],
+          "answer": "It may be an error or a genuine unusual result",
+          "why": "Investigate its source before deciding how to interpret it."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about identifying outliers in data. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-097"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-097",
+      "title": "Using Coordinates in All Four Quadrants",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 17,
+      "level": "Year 5",
+      "goals": [
+        "Locate and describe points with positive and negative coordinates in a four-quadrant plane.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Locate and describe points with positive and negative coordinates in a four-quadrant plane."
+        ],
+        [
+          "Worked example",
+          "Coordinates are written (x, y). Move horizontally first, then vertically; the signs indicate the direction from the origin."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "Coordinates are written (x, y). Move horizontally first, then vertically; the signs indicate the direction from the origin.",
+      "quiz": [
+        {
+          "q": "Point (−3, 2) is located...",
+          "choices": [
+            "3 right, 2 up",
+            "3 left, 2 up",
+            "3 left, 2 down",
+            "3 right, 2 down"
+          ],
+          "answer": "3 left, 2 up",
+          "why": "Negative x means left; positive y means up."
+        },
+        {
+          "q": "Which point is in quadrant IV?",
+          "choices": [
+            "(2, 3)",
+            "(−2, 3)",
+            "(−2, −3)",
+            "(2, −3)"
+          ],
+          "answer": "(2, −3)",
+          "why": "Quadrant IV has positive x and negative y."
+        },
+        {
+          "q": "What is the coordinate of the origin?",
+          "choices": [
+            "(1, 1)",
+            "(0, 0)",
+            "(−1, 0)",
+            "(0, 1)"
+          ],
+          "answer": "(0, 0)",
+          "why": "The axes meet at (0, 0)."
+        },
+        {
+          "q": "Point (4, −1): which direction from origin?",
+          "choices": [
+            "4 left, 1 up",
+            "4 right, 1 down",
+            "4 left, 1 down",
+            "4 right, 1 up"
+          ],
+          "answer": "4 right, 1 down",
+          "why": "Positive x is right; negative y is down."
+        },
+        {
+          "q": "In (−5, −2), which coordinate gives horizontal position?",
+          "choices": [
+            "−5",
+            "−2",
+            "Both equally",
+            "Neither"
+          ],
+          "answer": "−5",
+          "why": "The first coordinate is x, the horizontal position."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about using coordinates in all four quadrants. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-098"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-098",
+      "title": "Reflecting Shapes Across Grid Lines",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 18,
+      "level": "Year 5",
+      "goals": [
+        "Describe reflections of simple shapes across horizontal or vertical mirror lines.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Describe reflections of simple shapes across horizontal or vertical mirror lines."
+        ],
+        [
+          "Worked example",
+          "A reflection flips a shape across a mirror line. Each point and its image are the same perpendicular distance from the line on opposite sides."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "A reflection flips a shape across a mirror line. Each point and its image are the same perpendicular distance from the line on opposite sides.",
+      "quiz": [
+        {
+          "q": "Reflect (2, 3) across the y-axis.",
+          "choices": [
+            "(2, −3)",
+            "(−2, 3)",
+            "(−2, −3)",
+            "(3, 2)"
+          ],
+          "answer": "(−2, 3)",
+          "why": "A y-axis reflection changes the sign of x only."
+        },
+        {
+          "q": "Reflect (−4, 1) across the x-axis.",
+          "choices": [
+            "(4, 1)",
+            "(−4, −1)",
+            "(4, −1)",
+            "(−1, 4)"
+          ],
+          "answer": "(−4, −1)",
+          "why": "An x-axis reflection changes the sign of y only."
+        },
+        {
+          "q": "A point is 3 units above a horizontal mirror line. Its image is...",
+          "choices": [
+            "3 units above",
+            "3 units below",
+            "6 units above",
+            "On the line"
+          ],
+          "answer": "3 units below",
+          "why": "The image is the same perpendicular distance on the opposite side."
+        },
+        {
+          "q": "Which property stays the same after reflection?",
+          "choices": [
+            "Shape and size",
+            "Orientation only",
+            "Coordinates always",
+            "Position"
+          ],
+          "answer": "Shape and size",
+          "why": "A reflection preserves distances and angles."
+        },
+        {
+          "q": "Reflect (5, −2) across the y-axis.",
+          "choices": [
+            "(−5, −2)",
+            "(5, 2)",
+            "(−5, 2)",
+            "(2, −5)"
+          ],
+          "answer": "(−5, −2)",
+          "why": "Only the x-coordinate changes sign."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about reflecting shapes across grid lines. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-099"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-099",
+      "title": "Translating Shapes on a Coordinate Grid",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 19,
+      "level": "Year 5",
+      "goals": [
+        "Describe a translation as a movement that slides every point the same distance and direction.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Describe a translation as a movement that slides every point the same distance and direction."
+        ],
+        [
+          "Worked example",
+          "A translation does not turn or flip a shape. Add the same horizontal and vertical changes to every vertex coordinate."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "A translation does not turn or flip a shape. Add the same horizontal and vertical changes to every vertex coordinate.",
+      "quiz": [
+        {
+          "q": "Translate (1, 5) four right and two down.",
+          "choices": [
+            "(5, 3)",
+            "(−3, 7)",
+            "(5, 7)",
+            "(−3, 3)"
+          ],
+          "answer": "(5, 3)",
+          "why": "Add 4 to x and subtract 2 from y."
+        },
+        {
+          "q": "Move (−2, 4) three left and one up.",
+          "choices": [
+            "(1, 5)",
+            "(−5, 5)",
+            "(−5, 3)",
+            "(−1, 4)"
+          ],
+          "answer": "(−5, 5)",
+          "why": "Subtract 3 from x and add 1 to y."
+        },
+        {
+          "q": "What happens to a shape during a translation?",
+          "choices": [
+            "It slides without turning or flipping",
+            "It changes size",
+            "It rotates",
+            "It reflects"
+          ],
+          "answer": "It slides without turning or flipping",
+          "why": "Every point moves the same distance and direction."
+        },
+        {
+          "q": "A point (3, 2) moves down 5 units. New coordinate?",
+          "choices": [
+            "(3, 7)",
+            "(−2, 2)",
+            "(3, −3)",
+            "(8, 2)"
+          ],
+          "answer": "(3, −3)",
+          "why": "Subtract 5 from the y-coordinate."
+        },
+        {
+          "q": "Which movement is a translation?",
+          "choices": [
+            "Turn 90 degrees",
+            "Flip over a line",
+            "Move every point 2 left and 3 up",
+            "Enlarge by scale factor 2"
+          ],
+          "answer": "Move every point 2 left and 3 up",
+          "why": "A translation slides all points by the same vector."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about translating shapes on a coordinate grid. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-100"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-100",
+      "title": "Designing and Checking Geometric Patterns",
+      "module": "Module 5 — Metric Measurement, Volume, Data and Transformations",
+      "sequence": 20,
+      "level": "Year 5",
+      "goals": [
+        "Create and explain a repeating or growing pattern using shapes, transformations and rules.",
+        "Select appropriate units or representations and justify the method used."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Create and explain a repeating or growing pattern using shapes, transformations and rules."
+        ],
+        [
+          "Worked example",
+          "A repeating pattern has a unit that repeats; a growing pattern changes according to a rule. Check that the rule predicts later terms, not just the next one."
+        ],
+        [
+          "Check your result",
+          "Check units, scale intervals and calculations. Where possible, use an inverse operation or a second representation to confirm the answer."
+        ]
+      ],
+      "example": "A repeating pattern has a unit that repeats; a growing pattern changes according to a rule. Check that the rule predicts later terms, not just the next one.",
+      "quiz": [
+        {
+          "q": "A repeating unit is red, blue, blue. What comes after red, blue, blue, red, blue, blue?",
+          "choices": [
+            "Red",
+            "Blue",
+            "Green",
+            "Yellow"
+          ],
+          "answer": "Red",
+          "why": "The three-shape unit repeats."
+        },
+        {
+          "q": "A growing pattern has 3, 5, 7, 9 tiles. How many next?",
+          "choices": [
+            "10",
+            "11",
+            "12",
+            "13"
+          ],
+          "answer": "11",
+          "why": "The rule adds two tiles each stage."
+        },
+        {
+          "q": "Which rule describes 4, 8, 12, 16?",
+          "choices": [
+            "Add 2",
+            "Add 3",
+            "Add 4",
+            "Multiply by 4"
+          ],
+          "answer": "Add 4",
+          "why": "Each term increases by four."
+        },
+        {
+          "q": "Why test a pattern rule on later terms?",
+          "choices": [
+            "To check it works beyond the first change",
+            "To make the pattern colourful",
+            "To remove the first term",
+            "To avoid counting"
+          ],
+          "answer": "To check it works beyond the first change",
+          "why": "A good rule predicts every later term."
+        },
+        {
+          "q": "A shape pattern adds one triangle each stage, starting with 2. How many at stage 5?",
+          "choices": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": "6",
+          "why": "The sequence is 2, 3, 4, 5, 6."
+        }
+      ],
+      "extension": "Create a more challenging Year 5 task about designing and checking geometric patterns. Include all working, units where appropriate, and an explanation of why your answer is reasonable.",
+      "prerequisites": [],
+      "next_lessons": []
+    }
+  ]
+}
