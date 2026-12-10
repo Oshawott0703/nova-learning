@@ -1,0 +1,1764 @@
+{
+  "year_level": "Year 5",
+  "subject": "Mathematics",
+  "lessons": [
+    {
+      "id": "year-5-mathematics-021",
+      "title": "Converting Metric Length",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 1,
+      "level": "Year 5",
+      "goals": [
+        "Convert between millimetres, centimetres, metres and kilometres.",
+        "Choose an efficient unit for a measurement."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "The metric units of length are related by powers of ten: 10 mm = 1 cm, 100 cm = 1 m and 1,000 m = 1 km."
+        ],
+        [
+          "Apply the method",
+          "To convert to a smaller unit, multiply; to convert to a larger unit, divide. Write the units beside each number so the scale stays clear."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate first. A classroom is measured in metres, while the thickness of a coin is measured in millimetres."
+        ]
+      ],
+      "example": "A 2.4 m ribbon is 240 cm because 2.4 × 100 = 240.",
+      "quiz": [
+        {
+          "q": "How many centimetres are in 3.5 m?",
+          "choices": [
+            "35 cm",
+            "350 cm",
+            "3,500 cm",
+            "0.35 cm"
+          ],
+          "answer": "350 cm",
+          "why": "Multiply metres by 100 to convert to centimetres."
+        },
+        {
+          "q": "Convert 480 cm to metres.",
+          "choices": [
+            "48 m",
+            "4.8 m",
+            "0.48 m",
+            "4,800 m"
+          ],
+          "answer": "4.8 m",
+          "why": "Divide centimetres by 100 to convert to metres."
+        },
+        {
+          "q": "Which unit is most suitable for the length of a pencil?",
+          "choices": [
+            "Kilometres",
+            "Metres",
+            "Centimetres",
+            "Millimetres only"
+          ],
+          "answer": "Centimetres",
+          "why": "A pencil is usually several centimetres long."
+        },
+        {
+          "q": "How many millimetres are in 6 cm?",
+          "choices": [
+            "6 mm",
+            "60 mm",
+            "600 mm",
+            "0.6 mm"
+          ],
+          "answer": "60 mm",
+          "why": "Each centimetre contains 10 millimetres."
+        },
+        {
+          "q": "A path is 1.2 km long. How many metres is that?",
+          "choices": [
+            "12 m",
+            "120 m",
+            "1,200 m",
+            "12,000 m"
+          ],
+          "answer": "1,200 m",
+          "why": "Multiply kilometres by 1,000."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about converting metric length. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-022"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-022",
+      "title": "Converting Metric Mass",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 2,
+      "level": "Year 5",
+      "goals": [
+        "Convert between grams and kilograms.",
+        "Estimate and compare masses using suitable units."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Mass describes how much matter an object contains. In the metric system, 1 kilogram equals 1,000 grams."
+        ],
+        [
+          "Apply the method",
+          "Convert kilograms to grams by multiplying by 1,000. Convert grams to kilograms by dividing by 1,000."
+        ],
+        [
+          "Check your reasoning",
+          "Check whether the result is sensible: a school bag may be measured in kilograms, while a small snack may be measured in grams."
+        ]
+      ],
+      "example": "1.75 kg = 1,750 g because 1.75 × 1,000 = 1,750.",
+      "quiz": [
+        {
+          "q": "How many grams are in 2.6 kg?",
+          "choices": [
+            "26 g",
+            "260 g",
+            "2,600 g",
+            "26,000 g"
+          ],
+          "answer": "2,600 g",
+          "why": "One kilogram is 1,000 grams."
+        },
+        {
+          "q": "Convert 850 g to kilograms.",
+          "choices": [
+            "8.5 kg",
+            "0.85 kg",
+            "85 kg",
+            "0.085 kg"
+          ],
+          "answer": "0.85 kg",
+          "why": "Divide grams by 1,000."
+        },
+        {
+          "q": "Which is the most reasonable mass for an apple?",
+          "choices": [
+            "2 g",
+            "180 g",
+            "18 kg",
+            "180 kg"
+          ],
+          "answer": "180 g",
+          "why": "An apple commonly has a mass measured in hundreds of grams."
+        },
+        {
+          "q": "Which is heavier?",
+          "choices": [
+            "0.9 kg",
+            "850 g",
+            "They are equal",
+            "Cannot compare"
+          ],
+          "answer": "0.9 kg",
+          "why": "0.9 kg is 900 g, which is more than 850 g."
+        },
+        {
+          "q": "A bag contains 3 kg of rice. How many 500 g portions can be made?",
+          "choices": [
+            "3",
+            "5",
+            "6",
+            "8"
+          ],
+          "answer": "6",
+          "why": "3 kg is 3,000 g; 3,000 ÷ 500 = 6."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about converting metric mass. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-023"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-023",
+      "title": "Converting Metric Capacity",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 3,
+      "level": "Year 5",
+      "goals": [
+        "Convert between millilitres and litres.",
+        "Solve everyday problems involving capacity."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Capacity measures how much liquid a container can hold. One litre is equal to 1,000 millilitres."
+        ],
+        [
+          "Apply the method",
+          "Multiply litres by 1,000 to find millilitres. Divide millilitres by 1,000 to find litres."
+        ],
+        [
+          "Check your reasoning",
+          "Use the unit that makes the quantity easy to understand. A drink bottle may be labelled in millilitres; a large container may be labelled in litres."
+        ]
+      ],
+      "example": "2.35 L = 2,350 mL. A 750 mL bottle contains 0.75 L.",
+      "quiz": [
+        {
+          "q": "How many millilitres are in 4 L?",
+          "choices": [
+            "40 mL",
+            "400 mL",
+            "4,000 mL",
+            "40,000 mL"
+          ],
+          "answer": "4,000 mL",
+          "why": "Each litre contains 1,000 millilitres."
+        },
+        {
+          "q": "Convert 625 mL to litres.",
+          "choices": [
+            "6.25 L",
+            "0.625 L",
+            "62.5 L",
+            "0.0625 L"
+          ],
+          "answer": "0.625 L",
+          "why": "Divide 625 by 1,000."
+        },
+        {
+          "q": "Which unit suits a swimming pool's capacity?",
+          "choices": [
+            "Millilitres",
+            "Litres",
+            "Centimetres",
+            "Grams"
+          ],
+          "answer": "Litres",
+          "why": "A pool holds a very large amount of water."
+        },
+        {
+          "q": "A jug has 1.5 L of juice. How many mL is this?",
+          "choices": [
+            "150 mL",
+            "1,050 mL",
+            "1,500 mL",
+            "15,000 mL"
+          ],
+          "answer": "1,500 mL",
+          "why": "1.5 multiplied by 1,000 is 1,500."
+        },
+        {
+          "q": "Three 600 mL bottles hold how much altogether?",
+          "choices": [
+            "1.2 L",
+            "1.8 L",
+            "2.4 L",
+            "18 L"
+          ],
+          "answer": "1.8 L",
+          "why": "Three times 600 mL is 1,800 mL, or 1.8 L."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about converting metric capacity. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-024"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-024",
+      "title": "Calculating Elapsed Time",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 4,
+      "level": "Year 5",
+      "goals": [
+        "Find the duration between two clock times.",
+        "Solve elapsed-time problems that cross an hour or midnight."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Elapsed time is the amount of time between a start and finish. It can be found by counting forwards in manageable jumps."
+        ],
+        [
+          "Apply the method",
+          "Move first to the next hour, then count whole hours, then count the remaining minutes. Add the jumps carefully."
+        ],
+        [
+          "Check your reasoning",
+          "For durations crossing midnight, remember that the clock restarts at 12:00 am but the elapsed time continues."
+        ]
+      ],
+      "example": "From 9:45 am to 11:20 am is 15 minutes + 1 hour + 20 minutes = 1 hour 35 minutes.",
+      "quiz": [
+        {
+          "q": "How long is it from 2:35 pm to 3:10 pm?",
+          "choices": [
+            "25 min",
+            "35 min",
+            "45 min",
+            "1 h 35 min"
+          ],
+          "answer": "35 min",
+          "why": "From 2:35 to 3:00 is 25 minutes, then 10 more."
+        },
+        {
+          "q": "A film starts at 6:50 pm and ends at 8:15 pm. Duration?",
+          "choices": [
+            "1 h 15 min",
+            "1 h 25 min",
+            "1 h 35 min",
+            "2 h 25 min"
+          ],
+          "answer": "1 h 25 min",
+          "why": "10 minutes to 7:00, then 1 hour 15 minutes."
+        },
+        {
+          "q": "How many minutes are in 2 hours 12 minutes?",
+          "choices": [
+            "112",
+            "122",
+            "132",
+            "212"
+          ],
+          "answer": "132",
+          "why": "Two hours is 120 minutes; 120 + 12 = 132."
+        },
+        {
+          "q": "From 11:40 pm to 12:25 am is how long?",
+          "choices": [
+            "35 min",
+            "45 min",
+            "55 min",
+            "1 h 45 min"
+          ],
+          "answer": "45 min",
+          "why": "20 minutes to midnight and 25 minutes after."
+        },
+        {
+          "q": "A lesson lasts 55 minutes and begins at 10:18 am. When does it finish?",
+          "choices": [
+            "11:03 am",
+            "11:13 am",
+            "11:23 am",
+            "12:13 pm"
+          ],
+          "answer": "11:13 am",
+          "why": "Add 42 minutes to reach 11:00, then 13 minutes more."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about calculating elapsed time. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-025"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-025",
+      "title": "Reading and Comparing Timetables",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 5,
+      "level": "Year 5",
+      "goals": [
+        "Read departure and arrival information in a timetable.",
+        "Compare journey options using departure, arrival and duration."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A timetable organises events by time. Read the row and column headings before selecting a time so you do not mix up destinations or days."
+        ],
+        [
+          "Apply the method",
+          "Journey duration is the difference between arrival and departure. A later departure may still arrive earlier if the journey is shorter."
+        ],
+        [
+          "Check your reasoning",
+          "Check whether times are am or pm and whether the timetable applies on weekdays, weekends or a particular date."
+        ]
+      ],
+      "example": "A bus leaves at 9:25 am and arrives at 10:05 am. The journey takes 40 minutes.",
+      "quiz": [
+        {
+          "q": "A train leaves 8:42 am and arrives 9:17 am. Duration?",
+          "choices": [
+            "25 min",
+            "35 min",
+            "45 min",
+            "1 h 35 min"
+          ],
+          "answer": "35 min",
+          "why": "The difference between 8:42 and 9:17 is 35 minutes."
+        },
+        {
+          "q": "Which information should you check first in a timetable?",
+          "choices": [
+            "The page colour",
+            "The row and column headings",
+            "The smallest number",
+            "The final entry only"
+          ],
+          "answer": "The row and column headings",
+          "why": "Headings identify the service, destination and day."
+        },
+        {
+          "q": "A bus departs at 2:48 pm. What is 25 minutes later?",
+          "choices": [
+            "3:03 pm",
+            "3:13 pm",
+            "3:23 pm",
+            "2:73 pm"
+          ],
+          "answer": "3:13 pm",
+          "why": "12 minutes reach 3:00, then 13 more."
+        },
+        {
+          "q": "Service A takes 52 min; Service B takes 39 min. Which is faster?",
+          "choices": [
+            "A",
+            "B",
+            "Same duration",
+            "Not enough information"
+          ],
+          "answer": "B",
+          "why": "39 minutes is less than 52 minutes."
+        },
+        {
+          "q": "A timetable says 'Mon–Fri'. When does it apply?",
+          "choices": [
+            "Every day",
+            "Weekdays",
+            "Weekends only",
+            "Public holidays only"
+          ],
+          "answer": "Weekdays",
+          "why": "Monday to Friday are weekdays."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about reading and comparing timetables. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-026"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-026",
+      "title": "Perimeter of Compound Shapes",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 6,
+      "level": "Year 5",
+      "goals": [
+        "Find the perimeter of a shape made from joined rectangles.",
+        "Use known side lengths to calculate missing boundary lengths."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Perimeter is the total distance around the outside boundary. For a compound shape, trace the outside edge and add each boundary segment once."
+        ],
+        [
+          "Apply the method",
+          "Some side lengths may be missing. Use the fact that opposite sides of a rectangle are equal, or combine aligned shorter lengths to find a longer side."
+        ],
+        [
+          "Check your reasoning",
+          "Do not include internal joining lines: they are not part of the outside perimeter."
+        ]
+      ],
+      "example": "An L-shape has outside edges 8 cm, 3 cm, 4 cm, 5 cm, 4 cm and 8 cm. Its perimeter is 32 cm.",
+      "quiz": [
+        {
+          "q": "A rectangle is 9 cm by 4 cm. What is its perimeter?",
+          "choices": [
+            "13 cm",
+            "26 cm",
+            "36 cm",
+            "72 cm"
+          ],
+          "answer": "26 cm",
+          "why": "Add all sides: 9 + 4 + 9 + 4 = 26."
+        },
+        {
+          "q": "A compound shape has outside edges 6, 2, 4, 4, 2 and 6 cm. Perimeter?",
+          "choices": [
+            "20 cm",
+            "22 cm",
+            "24 cm",
+            "26 cm"
+          ],
+          "answer": "24 cm",
+          "why": "Add each outside edge once: 6+2+4+4+2+6 = 24."
+        },
+        {
+          "q": "Which line should not be included in perimeter?",
+          "choices": [
+            "An outside edge",
+            "A boundary segment",
+            "An internal joining line",
+            "A side on the outline"
+          ],
+          "answer": "An internal joining line",
+          "why": "Perimeter follows only the outside boundary."
+        },
+        {
+          "q": "A missing horizontal edge equals two aligned edges of 3 cm and 5 cm. Its length?",
+          "choices": [
+            "2 cm",
+            "5 cm",
+            "8 cm",
+            "15 cm"
+          ],
+          "answer": "8 cm",
+          "why": "The full aligned length is 3 + 5 = 8 cm."
+        },
+        {
+          "q": "A square has side length 7 cm. Perimeter?",
+          "choices": [
+            "14 cm",
+            "21 cm",
+            "28 cm",
+            "49 cm"
+          ],
+          "answer": "28 cm",
+          "why": "A square has four equal sides: 4 × 7 = 28."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about perimeter of compound shapes. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-027"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-027",
+      "title": "Area of Compound Rectangles",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 7,
+      "level": "Year 5",
+      "goals": [
+        "Calculate the area of a shape that can be split into rectangles.",
+        "Use square units and avoid counting overlapping regions twice."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Area measures the surface inside a boundary. Rectangle area is length multiplied by width, measured in square units."
+        ],
+        [
+          "Apply the method",
+          "Split a compound shape into non-overlapping rectangles. Find each rectangle's area, then add the areas."
+        ],
+        [
+          "Check your reasoning",
+          "A different split may also work. Check that every part of the shape is included exactly once and that no outside region is counted."
+        ]
+      ],
+      "example": "An L-shape can be split into rectangles of 6 × 2 and 3 × 4. Its area is 12 + 12 = 24 cm².",
+      "quiz": [
+        {
+          "q": "A rectangle is 8 cm long and 5 cm wide. Area?",
+          "choices": [
+            "13 cm²",
+            "26 cm²",
+            "40 cm²",
+            "80 cm²"
+          ],
+          "answer": "40 cm²",
+          "why": "Area equals length multiplied by width: 8 × 5."
+        },
+        {
+          "q": "A shape is split into rectangles of 4×3 and 2×3 cm. Total area?",
+          "choices": [
+            "12 cm²",
+            "18 cm²",
+            "24 cm²",
+            "36 cm²"
+          ],
+          "answer": "18 cm²",
+          "why": "The areas are 12 and 6 square centimetres; add them."
+        },
+        {
+          "q": "Which unit is appropriate for floor area?",
+          "choices": [
+            "cm",
+            "cm²",
+            "cm³",
+            "kg"
+          ],
+          "answer": "cm²",
+          "why": "Area is measured in square units."
+        },
+        {
+          "q": "Why must the rectangles not overlap when splitting a shape?",
+          "choices": [
+            "To make the perimeter larger",
+            "To avoid counting the same area twice",
+            "To change the dimensions",
+            "To remove square units"
+          ],
+          "answer": "To avoid counting the same area twice",
+          "why": "Overlapping parts would be included more than once."
+        },
+        {
+          "q": "A compound shape has two non-overlapping parts with areas 15 cm² and 9 cm². Total?",
+          "choices": [
+            "6 cm²",
+            "15 cm²",
+            "24 cm²",
+            "135 cm²"
+          ],
+          "answer": "24 cm²",
+          "why": "Add the two areas: 15 + 9 = 24."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about area of compound rectangles. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-028"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-028",
+      "title": "Volume by Counting Cubes",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 8,
+      "level": "Year 5",
+      "goals": [
+        "Describe volume as the space occupied by a solid.",
+        "Find the volume of simple prisms by counting unit cubes."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Volume measures the space inside a three-dimensional object. A unit cube is a cube with side length one unit."
+        ],
+        [
+          "Apply the method",
+          "For a rectangular prism, count cubes in one layer, then multiply by the number of equal layers. This is the same as length × width × height."
+        ],
+        [
+          "Check your reasoning",
+          "Volume is measured in cubic units, such as cm³. Keep the three dimensions separate from area, which uses square units."
+        ]
+      ],
+      "example": "A box 4 cubes long, 3 cubes wide and 2 cubes high contains 4 × 3 × 2 = 24 unit cubes.",
+      "quiz": [
+        {
+          "q": "A prism is 3 cubes long, 2 wide and 4 high. Volume?",
+          "choices": [
+            "9 cubic units",
+            "12 cubic units",
+            "18 cubic units",
+            "24 cubic units"
+          ],
+          "answer": "24 cubic units",
+          "why": "Multiply the dimensions: 3 × 2 × 4 = 24."
+        },
+        {
+          "q": "How many cubes are in one layer of a 5 by 3 base?",
+          "choices": [
+            "8",
+            "15",
+            "16",
+            "30"
+          ],
+          "answer": "15",
+          "why": "One layer contains 5 × 3 = 15 cubes."
+        },
+        {
+          "q": "Which unit measures volume?",
+          "choices": [
+            "cm",
+            "cm²",
+            "cm³",
+            "mL only"
+          ],
+          "answer": "cm³",
+          "why": "Cubic centimetres are units of volume."
+        },
+        {
+          "q": "A prism has 18 cubes in each layer and 3 layers. Total cubes?",
+          "choices": [
+            "6",
+            "21",
+            "54",
+            "63"
+          ],
+          "answer": "54",
+          "why": "18 cubes per layer multiplied by 3 layers is 54."
+        },
+        {
+          "q": "What happens to volume if the height doubles and other dimensions stay the same?",
+          "choices": [
+            "It halves",
+            "It doubles",
+            "It triples",
+            "It stays the same"
+          ],
+          "answer": "It doubles",
+          "why": "Twice as many equal layers means twice the volume."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about volume by counting cubes. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-029"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-029",
+      "title": "Classifying Triangles by Side Length",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 9,
+      "level": "Year 5",
+      "goals": [
+        "Classify triangles as equilateral, isosceles or scalene.",
+        "Use side-length properties to justify a classification."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "An equilateral triangle has three equal sides. An isosceles triangle has at least two equal sides."
+        ],
+        [
+          "Apply the method",
+          "A scalene triangle has three different side lengths. Measure or compare all three sides before classifying."
+        ],
+        [
+          "Check your reasoning",
+          "A triangle's side classification is separate from its angle classification. A triangle can have both a side type and an angle type."
+        ]
+      ],
+      "example": "A triangle with sides 5 cm, 5 cm and 8 cm is isosceles because two sides are equal.",
+      "quiz": [
+        {
+          "q": "A triangle has sides 6, 6 and 6 cm. Type?",
+          "choices": [
+            "Scalene",
+            "Isosceles only",
+            "Equilateral",
+            "Right-angled only"
+          ],
+          "answer": "Equilateral",
+          "why": "All three sides are equal."
+        },
+        {
+          "q": "Sides are 4 cm, 4 cm and 7 cm. Type?",
+          "choices": [
+            "Equilateral",
+            "Isosceles",
+            "Scalene",
+            "No triangle"
+          ],
+          "answer": "Isosceles",
+          "why": "Exactly two sides are equal."
+        },
+        {
+          "q": "Which side lengths describe a scalene triangle?",
+          "choices": [
+            "3, 3, 5",
+            "4, 5, 6",
+            "7, 7, 7",
+            "2, 2, 4"
+          ],
+          "answer": "4, 5, 6",
+          "why": "All three side lengths are different."
+        },
+        {
+          "q": "Can a triangle be both isosceles and right-angled?",
+          "choices": [
+            "Yes",
+            "No",
+            "Only if equilateral",
+            "Only if scalene"
+          ],
+          "answer": "Yes",
+          "why": "Side and angle classifications describe different properties."
+        },
+        {
+          "q": "How many equal sides does an equilateral triangle have?",
+          "choices": [
+            "One",
+            "Two",
+            "Three",
+            "None"
+          ],
+          "answer": "Three",
+          "why": "Equilateral means all three sides are equal."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about classifying triangles by side length. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-030"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-030",
+      "title": "Properties of Quadrilaterals",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 10,
+      "level": "Year 5",
+      "goals": [
+        "Identify common quadrilaterals from their side and angle properties.",
+        "Compare rectangles, squares, parallelograms and trapeziums."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A quadrilateral is a polygon with four straight sides and four angles. Its interior angles add to 360 degrees."
+        ],
+        [
+          "Apply the method",
+          "A rectangle has four right angles and opposite sides equal. A square has four equal sides and four right angles."
+        ],
+        [
+          "Check your reasoning",
+          "A parallelogram has two pairs of parallel opposite sides. A trapezium has at least one pair of parallel sides in the Australian curriculum definition used here."
+        ]
+      ],
+      "example": "A 6 cm by 6 cm rectangle is also a square because all four sides are equal and all angles are right angles.",
+      "quiz": [
+        {
+          "q": "How many sides does a quadrilateral have?",
+          "choices": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "4",
+          "why": "The prefix 'quad' refers to four."
+        },
+        {
+          "q": "Which property must a rectangle have?",
+          "choices": [
+            "Four equal sides",
+            "Four right angles",
+            "Three parallel sides",
+            "No parallel sides"
+          ],
+          "answer": "Four right angles",
+          "why": "All rectangles have four right angles."
+        },
+        {
+          "q": "A square is also which shape?",
+          "choices": [
+            "A rectangle",
+            "A triangle",
+            "A pentagon",
+            "A circle"
+          ],
+          "answer": "A rectangle",
+          "why": "A square meets the definition of a rectangle and has extra equal-side properties."
+        },
+        {
+          "q": "What is the sum of a quadrilateral's interior angles?",
+          "choices": [
+            "180°",
+            "270°",
+            "360°",
+            "540°"
+          ],
+          "answer": "360°",
+          "why": "Every quadrilateral's interior angles total 360 degrees."
+        },
+        {
+          "q": "Which shape has two pairs of parallel opposite sides?",
+          "choices": [
+            "Parallelogram",
+            "Triangle",
+            "Pentagon",
+            "Kite always"
+          ],
+          "answer": "Parallelogram",
+          "why": "Parallel opposite sides are a defining property of a parallelogram."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about properties of quadrilaterals. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-031"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-031",
+      "title": "Line and Rotational Symmetry",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 11,
+      "level": "Year 5",
+      "goals": [
+        "Identify lines of symmetry in two-dimensional shapes.",
+        "Describe rotational symmetry using turns and matching positions."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A line of symmetry divides a shape into two matching halves. If folded along the line, the halves would fit exactly."
+        ],
+        [
+          "Apply the method",
+          "Rotational symmetry occurs when a shape looks unchanged after a turn smaller than a full turn. The order tells how many matching positions occur in 360 degrees."
+        ],
+        [
+          "Check your reasoning",
+          "A shape may have line symmetry, rotational symmetry, both or neither. Check the actual shape rather than assuming."
+        ]
+      ],
+      "example": "A square has four lines of symmetry and rotational symmetry of order 4 because it matches after each 90-degree turn.",
+      "quiz": [
+        {
+          "q": "How many lines of symmetry does a non-square rectangle have?",
+          "choices": [
+            "0",
+            "1",
+            "2",
+            "4"
+          ],
+          "answer": "2",
+          "why": "The two lines pass through the midpoints of opposite sides."
+        },
+        {
+          "q": "A square has rotational symmetry of what order?",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": "4",
+          "why": "It matches four times during a full 360-degree turn."
+        },
+        {
+          "q": "What does a line of symmetry create?",
+          "choices": [
+            "Two matching halves",
+            "Two different shapes",
+            "A larger perimeter",
+            "A 3D solid"
+          ],
+          "answer": "Two matching halves",
+          "why": "The halves are mirror images of each other."
+        },
+        {
+          "q": "At what smallest positive turn does a square match itself?",
+          "choices": [
+            "45°",
+            "90°",
+            "180°",
+            "270°"
+          ],
+          "answer": "90°",
+          "why": "A quarter-turn maps the square onto itself."
+        },
+        {
+          "q": "Which shape has no line of symmetry?",
+          "choices": [
+            "A typical scalene triangle",
+            "A square",
+            "A circle",
+            "An equilateral triangle"
+          ],
+          "answer": "A typical scalene triangle",
+          "why": "A scalene triangle has no equal sides or mirror line."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about line and rotational symmetry. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-032"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-032",
+      "title": "Translations on a Coordinate Grid",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 12,
+      "level": "Year 5",
+      "goals": [
+        "Describe a translation using horizontal and vertical movement.",
+        "Find image coordinates after a translation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A translation slides every point the same distance in the same direction. It does not turn, flip or resize the shape."
+        ],
+        [
+          "Apply the method",
+          "On a coordinate grid, moving right increases x and moving left decreases x. Moving up increases y and moving down decreases y."
+        ],
+        [
+          "Check your reasoning",
+          "Apply the same change to every vertex. The side lengths, angles and orientation remain unchanged."
+        ]
+      ],
+      "example": "Translating point (2, 3) four units right and two units down gives (6, 1).",
+      "quiz": [
+        {
+          "q": "Move (3, 2) five units right. New point?",
+          "choices": [
+            "(8, 2)",
+            "(3, 7)",
+            "(-2, 2)",
+            "(8, 7)"
+          ],
+          "answer": "(8, 2)",
+          "why": "Add 5 to the x-coordinate and keep y unchanged."
+        },
+        {
+          "q": "Move (4, 6) three units down. New point?",
+          "choices": [
+            "(7, 6)",
+            "(4, 3)",
+            "(1, 6)",
+            "(4, 9)"
+          ],
+          "answer": "(4, 3)",
+          "why": "Subtract 3 from the y-coordinate."
+        },
+        {
+          "q": "Which coordinate changes when moving left or right?",
+          "choices": [
+            "x",
+            "y",
+            "Both always",
+            "Neither"
+          ],
+          "answer": "x",
+          "why": "Horizontal movement changes the x-coordinate."
+        },
+        {
+          "q": "A translation changes a shape's...",
+          "choices": [
+            "size",
+            "side lengths",
+            "position",
+            "angle measures"
+          ],
+          "answer": "position",
+          "why": "Translations move shapes without changing their size or shape."
+        },
+        {
+          "q": "Point (-1, 2) moves 2 right and 4 up. Result?",
+          "choices": [
+            "(1, 6)",
+            "(-3, 6)",
+            "(1, -2)",
+            "(3, 4)"
+          ],
+          "answer": "(1, 6)",
+          "why": "Add 2 to x and 4 to y."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about translations on a coordinate grid. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-033"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-033",
+      "title": "Interpreting Line Graphs",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 13,
+      "level": "Year 5",
+      "goals": [
+        "Read values and trends from a line graph.",
+        "Describe increases, decreases and periods of no change."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A line graph shows how a quantity changes, often over time. Read the axis labels, units and scale before interpreting the line."
+        ],
+        [
+          "Apply the method",
+          "A rising line shows an increase; a falling line shows a decrease; a horizontal section shows no change during that interval."
+        ],
+        [
+          "Check your reasoning",
+          "The steepness gives a visual clue about the rate of change, but exact comparisons should use the scale and values."
+        ]
+      ],
+      "example": "If a plant is 8 cm on Monday and 14 cm on Friday, its measured height increased by 6 cm.",
+      "quiz": [
+        {
+          "q": "A line rises from 12 to 19. What happened?",
+          "choices": [
+            "Decreased by 7",
+            "Increased by 7",
+            "Stayed constant",
+            "Doubled"
+          ],
+          "answer": "Increased by 7",
+          "why": "19 minus 12 equals 7."
+        },
+        {
+          "q": "What does a horizontal line segment show?",
+          "choices": [
+            "A constant value",
+            "A sudden increase",
+            "A decrease",
+            "Missing units"
+          ],
+          "answer": "A constant value",
+          "why": "The value does not change across that interval."
+        },
+        {
+          "q": "What should you inspect before reading graph values?",
+          "choices": [
+            "Axis labels and scale",
+            "The title font",
+            "The page border",
+            "The line colour only"
+          ],
+          "answer": "Axis labels and scale",
+          "why": "Labels and scale explain what the values represent."
+        },
+        {
+          "q": "A temperature falls from 18°C to 11°C. Change?",
+          "choices": [
+            "Rise of 7°C",
+            "Fall of 7°C",
+            "Fall of 29°C",
+            "No change"
+          ],
+          "answer": "Fall of 7°C",
+          "why": "18 − 11 = 7, and the direction is downward."
+        },
+        {
+          "q": "Which graph feature represents time in a daily temperature graph?",
+          "choices": [
+            "Usually the horizontal axis",
+            "Usually the vertical axis",
+            "The legend only",
+            "The graph border"
+          ],
+          "answer": "Usually the horizontal axis",
+          "why": "Time is commonly placed along the horizontal axis."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about interpreting line graphs. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-034"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-034",
+      "title": "Choosing Appropriate Data Displays",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 14,
+      "level": "Year 5",
+      "goals": [
+        "Select a suitable graph or chart for a data question.",
+        "Explain how the type of data affects the display choice."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Different displays answer different questions. Bar graphs compare categories; line graphs show change over time; tables preserve exact values."
+        ],
+        [
+          "Apply the method",
+          "A column or bar graph is useful when comparing separate groups. A line graph is useful when the order of time matters and trends are important."
+        ],
+        [
+          "Check your reasoning",
+          "Choose a scale that fits the data and label the display clearly. A misleading scale can exaggerate or hide differences."
+        ]
+      ],
+      "example": "To compare the favourite sports of four classes, use a bar graph; to show daily temperature over a month, use a line graph.",
+      "quiz": [
+        {
+          "q": "Best display for daily temperatures over 30 days?",
+          "choices": [
+            "Line graph",
+            "Picture of a pie",
+            "Unlabelled table",
+            "Number line"
+          ],
+          "answer": "Line graph",
+          "why": "A line graph makes change over time easy to see."
+        },
+        {
+          "q": "Best display to compare favourite fruits by category?",
+          "choices": [
+            "Line graph",
+            "Bar graph",
+            "Timeline",
+            "Coordinate plane"
+          ],
+          "answer": "Bar graph",
+          "why": "Bars compare amounts across separate categories."
+        },
+        {
+          "q": "Why label graph axes?",
+          "choices": [
+            "To decorate the graph",
+            "To explain the values and units",
+            "To make bars taller",
+            "To remove data"
+          ],
+          "answer": "To explain the values and units",
+          "why": "Labels tell readers what each axis measures."
+        },
+        {
+          "q": "Which display is best for looking up exact values in a small data set?",
+          "choices": [
+            "Table",
+            "Unscaled sketch",
+            "Random picture",
+            "Symmetry diagram"
+          ],
+          "answer": "Table",
+          "why": "A table presents exact values clearly."
+        },
+        {
+          "q": "What can an unsuitable vertical scale do?",
+          "choices": [
+            "Make data more accurate",
+            "Distort the visual impression",
+            "Change the original measurements",
+            "Add more participants"
+          ],
+          "answer": "Distort the visual impression",
+          "why": "A poor scale can exaggerate or hide differences."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about choosing appropriate data displays. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-035"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-035",
+      "title": "Mode and Range in Data Sets",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 15,
+      "level": "Year 5",
+      "goals": [
+        "Find the mode and range of a numerical data set.",
+        "Use mode and range to describe a simple distribution."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "The mode is the value that appears most often. A data set can have one mode, more than one mode or no mode if all values occur equally often."
+        ],
+        [
+          "Apply the method",
+          "The range measures spread: subtract the smallest value from the largest value."
+        ],
+        [
+          "Check your reasoning",
+          "Mode describes the most frequent value, while range describes the distance between extremes. Neither tells the whole story by itself."
+        ]
+      ],
+      "example": "For 3, 4, 4, 6, 8, the mode is 4 and the range is 8 − 3 = 5.",
+      "quiz": [
+        {
+          "q": "Find the mode of 2, 5, 5, 7, 9.",
+          "choices": [
+            "2",
+            "5",
+            "7",
+            "9"
+          ],
+          "answer": "5",
+          "why": "Five appears more often than any other value."
+        },
+        {
+          "q": "Find the range of 4, 8, 11, 15.",
+          "choices": [
+            "4",
+            "7",
+            "11",
+            "19"
+          ],
+          "answer": "11",
+          "why": "The range is 15 − 4 = 11."
+        },
+        {
+          "q": "What does the mode describe?",
+          "choices": [
+            "The largest value",
+            "The most frequent value",
+            "The difference between extremes",
+            "The total"
+          ],
+          "answer": "The most frequent value",
+          "why": "Mode is the value occurring most often."
+        },
+        {
+          "q": "Data: 3, 3, 6, 6, 9. How many modes?",
+          "choices": [
+            "None",
+            "One",
+            "Two",
+            "Three"
+          ],
+          "answer": "Two",
+          "why": "Both 3 and 6 occur twice, more than 9."
+        },
+        {
+          "q": "If the smallest value is 12 and range is 7, largest value?",
+          "choices": [
+            "5",
+            "7",
+            "19",
+            "84"
+          ],
+          "answer": "19",
+          "why": "Largest minus 12 equals 7, so largest is 19."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about mode and range in data sets. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-036"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-036",
+      "title": "Measuring and Drawing Angles with a Protractor",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 16,
+      "level": "Year 5",
+      "goals": [
+        "Measure angles using a protractor scale correctly.",
+        "Draw an angle to a stated number of degrees."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "An angle measures the turn between two rays that meet at a vertex. A protractor measures this turn in degrees."
+        ],
+        [
+          "Apply the method",
+          "Place the protractor centre on the vertex and align the baseline with one arm. Read the scale that begins at zero on the aligned arm."
+        ],
+        [
+          "Check your reasoning",
+          "For drawing, mark the required degree on the correct scale, then draw the second arm from the vertex through the mark. Check whether the result is acute, right or obtuse."
+        ]
+      ],
+      "example": "An angle measuring 125° is obtuse because it is greater than 90° and less than 180°.",
+      "quiz": [
+        {
+          "q": "An angle of 38° is...",
+          "choices": [
+            "acute",
+            "right",
+            "obtuse",
+            "reflex"
+          ],
+          "answer": "acute",
+          "why": "An acute angle is less than 90 degrees."
+        },
+        {
+          "q": "What is the measure of a right angle?",
+          "choices": [
+            "45°",
+            "90°",
+            "180°",
+            "360°"
+          ],
+          "answer": "90°",
+          "why": "A right angle is exactly one quarter-turn."
+        },
+        {
+          "q": "An angle measures 146°. It is...",
+          "choices": [
+            "acute",
+            "right",
+            "obtuse",
+            "zero"
+          ],
+          "answer": "obtuse",
+          "why": "Obtuse angles are greater than 90° and less than 180°."
+        },
+        {
+          "q": "Where should the protractor's centre sit?",
+          "choices": [
+            "At the vertex",
+            "At the end of the page",
+            "Halfway along one arm",
+            "Anywhere"
+          ],
+          "answer": "At the vertex",
+          "why": "The centre must align with the point where the arms meet."
+        },
+        {
+          "q": "A straight angle measures...",
+          "choices": [
+            "90°",
+            "120°",
+            "180°",
+            "270°"
+          ],
+          "answer": "180°",
+          "why": "A straight line represents a half-turn of 180 degrees."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about measuring and drawing angles with a protractor. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-037"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-037",
+      "title": "Adding and Subtracting Decimals",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 17,
+      "level": "Year 5",
+      "goals": [
+        "Add and subtract decimals by aligning place values.",
+        "Estimate decimal calculations to check answers."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Line up decimal points so tenths sit under tenths, hundredths under hundredths and so on. Add zeroes as placeholders when helpful."
+        ],
+        [
+          "Apply the method",
+          "Calculate from right to left, regrouping when needed. In subtraction, exchange one whole or one tenth when the top digit is too small."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate using nearby whole numbers or tenths. The estimate helps identify misplaced decimal points or arithmetic slips."
+        ]
+      ],
+      "example": "12.50 − 3.78 = 8.72. Align the decimal points and use the zero in 12.50 as a placeholder.",
+      "quiz": [
+        {
+          "q": "Calculate 4.6 + 2.35.",
+          "choices": [
+            "6.41",
+            "6.95",
+            "7.05",
+            "6.305"
+          ],
+          "answer": "6.95",
+          "why": "Write 4.60 + 2.35 = 6.95."
+        },
+        {
+          "q": "Calculate 9.2 − 3.75.",
+          "choices": [
+            "5.35",
+            "5.45",
+            "6.55",
+            "12.95"
+          ],
+          "answer": "5.45",
+          "why": "Write 9.20 − 3.75 = 5.45."
+        },
+        {
+          "q": "Why align decimal points?",
+          "choices": [
+            "To line up equal place values",
+            "To make numbers longer",
+            "To remove tenths",
+            "To change the operation"
+          ],
+          "answer": "To line up equal place values",
+          "why": "Tenths must be added or subtracted from tenths, and hundredths from hundredths."
+        },
+        {
+          "q": "Calculate 0.48 + 0.7.",
+          "choices": [
+            "0.55",
+            "1.18",
+            "1.40",
+            "0.118"
+          ],
+          "answer": "1.18",
+          "why": "0.70 + 0.48 = 1.18."
+        },
+        {
+          "q": "A $10 item is discounted by $2.65. New price?",
+          "choices": [
+            "$7.25",
+            "$7.35",
+            "$8.35",
+            "$12.65"
+          ],
+          "answer": "$7.35",
+          "why": "10.00 − 2.65 = 7.35."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about adding and subtracting decimals. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-038"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-038",
+      "title": "Finding Fractions of Quantities",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 18,
+      "level": "Year 5",
+      "goals": [
+        "Find a unit fraction of a quantity using division.",
+        "Find a non-unit fraction by dividing then multiplying."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "To find one part out of a number of equal parts, divide the whole quantity by the denominator."
+        ],
+        [
+          "Apply the method",
+          "To find a fraction such as three-fifths, first find one-fifth, then multiply that result by three."
+        ],
+        [
+          "Check your reasoning",
+          "Check that the answer is reasonable: a proper fraction of a positive quantity should be smaller than the whole quantity."
+        ]
+      ],
+      "example": "Three-quarters of 28 is 28 ÷ 4 × 3 = 7 × 3 = 21.",
+      "quiz": [
+        {
+          "q": "Find one-quarter of 36.",
+          "choices": [
+            "6",
+            "8",
+            "9",
+            "12"
+          ],
+          "answer": "9",
+          "why": "Divide 36 by 4."
+        },
+        {
+          "q": "Find two-thirds of 24.",
+          "choices": [
+            "8",
+            "12",
+            "16",
+            "18"
+          ],
+          "answer": "16",
+          "why": "One-third is 8; multiply by 2 to get 16."
+        },
+        {
+          "q": "Find three-fifths of 40.",
+          "choices": [
+            "8",
+            "15",
+            "20",
+            "24"
+          ],
+          "answer": "24",
+          "why": "One-fifth is 8, and 3 × 8 = 24."
+        },
+        {
+          "q": "A class has 30 students. One-sixth are absent. How many are absent?",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "6.5"
+          ],
+          "answer": "5",
+          "why": "30 divided by 6 equals 5."
+        },
+        {
+          "q": "Which method finds four-sevenths of 56?",
+          "choices": [
+            "56 ÷ 7 × 4",
+            "56 × 7 ÷ 4",
+            "56 − 7 − 4",
+            "56 ÷ 4 × 7"
+          ],
+          "answer": "56 ÷ 7 × 4",
+          "why": "Find one-seventh first, then take four of those parts."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about finding fractions of quantities. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-039"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-039",
+      "title": "Selecting the Best Metric Unit",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 19,
+      "level": "Year 5",
+      "goals": [
+        "Choose appropriate metric units for length, mass and capacity.",
+        "Justify a unit choice using the size of the quantity."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A measurement is easier to interpret when its unit matches the scale. Tiny lengths may use millimetres; room lengths use metres; long distances use kilometres."
+        ],
+        [
+          "Apply the method",
+          "Mass is often measured in grams for light objects and kilograms for heavier objects. Capacity uses millilitres for small containers and litres for larger ones."
+        ],
+        [
+          "Check your reasoning",
+          "Before calculating, ask what is being measured and roughly how large it is. A sensible estimate helps catch unit mistakes."
+        ]
+      ],
+      "example": "The distance between two towns is best recorded in kilometres, not millimetres or grams.",
+      "quiz": [
+        {
+          "q": "Best unit for the thickness of a book cover?",
+          "choices": [
+            "km",
+            "m",
+            "mm",
+            "kg"
+          ],
+          "answer": "mm",
+          "why": "The thickness is a small length."
+        },
+        {
+          "q": "Best unit for the mass of a person?",
+          "choices": [
+            "mg",
+            "g",
+            "kg",
+            "L"
+          ],
+          "answer": "kg",
+          "why": "A person's mass is commonly measured in kilograms."
+        },
+        {
+          "q": "Best unit for medicine in a small measuring cup?",
+          "choices": [
+            "mL",
+            "km",
+            "kg",
+            "m²"
+          ],
+          "answer": "mL",
+          "why": "A small liquid volume is conveniently measured in millilitres."
+        },
+        {
+          "q": "A 2 L bottle contains how many mL?",
+          "choices": [
+            "20",
+            "200",
+            "2,000",
+            "20,000"
+          ],
+          "answer": "2,000",
+          "why": "One litre is 1,000 millilitres."
+        },
+        {
+          "q": "Which is a sensible unit for a 400 m running track?",
+          "choices": [
+            "mm",
+            "cm",
+            "m",
+            "kg"
+          ],
+          "answer": "m",
+          "why": "The track's length is measured in metres."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about selecting the best metric unit. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-040"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-040",
+      "title": "Multi-Step Measurement Problems",
+      "module": "Module 2 — Measurement, Geometry and Data",
+      "sequence": 20,
+      "level": "Year 5",
+      "goals": [
+        "Solve problems requiring more than one measurement operation.",
+        "Record units and explain each step in a solution."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A multi-step problem may require converting units before adding, subtracting or comparing measurements. Identify what the question asks before choosing operations."
+        ],
+        [
+          "Apply the method",
+          "Keep all quantities in compatible units before combining them. For example, convert metres to centimetres if the final answer is required in centimetres."
+        ],
+        [
+          "Check your reasoning",
+          "Write each step and include units. Estimate the final result to check whether its size makes sense."
+        ]
+      ],
+      "example": "A 2.4 m board is cut by 75 cm. Convert 2.4 m to 240 cm, then 240 − 75 = 165 cm remains.",
+      "quiz": [
+        {
+          "q": "A 3 m rope is cut into 50 cm pieces. How many full pieces?",
+          "choices": [
+            "5",
+            "6",
+            "7",
+            "60"
+          ],
+          "answer": "6",
+          "why": "3 m is 300 cm; 300 ÷ 50 = 6."
+        },
+        {
+          "q": "A tank has 2.5 L. Another 750 mL is added. Total in mL?",
+          "choices": [
+            "1,000",
+            "2,575",
+            "3,000",
+            "3,250"
+          ],
+          "answer": "3,250",
+          "why": "2.5 L is 2,500 mL; add 750 mL."
+        },
+        {
+          "q": "A 5 kg bag loses 1,250 g. How much remains in kg?",
+          "choices": [
+            "3.25 kg",
+            "3.5 kg",
+            "3.75 kg",
+            "4.25 kg"
+          ],
+          "answer": "3.75 kg",
+          "why": "5 kg is 5,000 g; 5,000 − 1,250 = 3,750 g."
+        },
+        {
+          "q": "A walk is 1.2 km then 850 m. Total in metres?",
+          "choices": [
+            "970 m",
+            "1,250 m",
+            "2,050 m",
+            "2,850 m"
+          ],
+          "answer": "2,050 m",
+          "why": "1.2 km is 1,200 m; add 850 m."
+        },
+        {
+          "q": "A 4.8 L jug fills 600 mL cups. How many full cups?",
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": "8",
+          "why": "4.8 L is 4,800 mL; 4,800 ÷ 600 = 8."
+        }
+      ],
+      "extension": "Challenge: Create a real-world Year 5 problem about multi-step measurement problems. Solve it using a different set of values, show every step, and explain how you checked the answer.",
+      "prerequisites": [],
+      "next_lessons": []
+    }
+  ]
+}
