@@ -1,0 +1,1764 @@
+{
+  "year_level": "Year 5",
+  "subject": "Mathematics",
+  "lessons": [
+    {
+      "id": "year-5-mathematics-061",
+      "title": "Multiplying Decimals by 10 and 100",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 1,
+      "level": "Year 5",
+      "goals": [
+        "Place-value shifts make each digit ten or one hundred times greater.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Place-value shifts make each digit ten or one hundred times greater."
+        ],
+        [
+          "Apply the method",
+          "3.46 × 10 = 34.6; 3.46 × 100 = 346."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "3.46 × 10 = 34.6; 3.46 × 100 = 346.",
+      "quiz": [
+        {
+          "q": "4.7 × 10?",
+          "choices": [
+            "0.47",
+            "4.07",
+            "47",
+            "470"
+          ],
+          "answer": "47",
+          "why": "Each digit moves one place to a greater value."
+        },
+        {
+          "q": "0.38 × 100?",
+          "choices": [
+            "0.038",
+            "0.38",
+            "3.8",
+            "38"
+          ],
+          "answer": "38",
+          "why": "Multiplying by 100 makes the number one hundred times as large."
+        },
+        {
+          "q": "6.25 × 10?",
+          "choices": [
+            "0.625",
+            "6.35",
+            "62.5",
+            "625"
+          ],
+          "answer": "62.5",
+          "why": "The digits shift one place to greater values."
+        },
+        {
+          "q": "2.09 × 100?",
+          "choices": [
+            "20.9",
+            "209",
+            "2,090",
+            "0.209"
+          ],
+          "answer": "209",
+          "why": "Two place shifts give 209."
+        },
+        {
+          "q": "1.25 L × 10?",
+          "choices": [
+            "1.25 L",
+            "2.5 L",
+            "12.5 L",
+            "125 L"
+          ],
+          "answer": "12.5 L",
+          "why": "1.25 × 10 = 12.5."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about multiplying decimals by 10 and 100. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-062"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-062",
+      "title": "Dividing Decimals by 10 and 100",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 2,
+      "level": "Year 5",
+      "goals": [
+        "Dividing shifts digits to smaller place values; use zero placeholders when needed.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Dividing shifts digits to smaller place values; use zero placeholders when needed."
+        ],
+        [
+          "Apply the method",
+          "48.6 ÷ 10 = 4.86; 48.6 ÷ 100 = 0.486."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "48.6 ÷ 10 = 4.86; 48.6 ÷ 100 = 0.486.",
+      "quiz": [
+        {
+          "q": "7.2 ÷ 10?",
+          "choices": [
+            "72",
+            "7.02",
+            "0.72",
+            "0.072"
+          ],
+          "answer": "0.72",
+          "why": "Each digit has one-tenth its previous value."
+        },
+        {
+          "q": "36 ÷ 100?",
+          "choices": [
+            "3.6",
+            "0.36",
+            "0.036",
+            "360"
+          ],
+          "answer": "0.36",
+          "why": "Dividing by 100 shifts digits two places."
+        },
+        {
+          "q": "5.08 ÷ 10?",
+          "choices": [
+            "50.8",
+            "5.008",
+            "0.508",
+            "0.0508"
+          ],
+          "answer": "0.508",
+          "why": "The 5 moves to the tenths place."
+        },
+        {
+          "q": "4.5 ÷ 100?",
+          "choices": [
+            "0.45",
+            "0.045",
+            "0.0045",
+            "45"
+          ],
+          "answer": "0.045",
+          "why": "Two place shifts make 0.045."
+        },
+        {
+          "q": "2.4 kg ÷ 100?",
+          "choices": [
+            "0.24 kg",
+            "0.024 kg",
+            "2.4 kg",
+            "24 kg"
+          ],
+          "answer": "0.024 kg",
+          "why": "2.4 ÷ 100 = 0.024."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about dividing decimals by 10 and 100. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-063"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-063",
+      "title": "Multiplying Decimals by Whole Numbers",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 3,
+      "level": "Year 5",
+      "goals": [
+        "Multiply tenths or hundredths and preserve their place value in the product.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Multiply tenths or hundredths and preserve their place value in the product."
+        ],
+        [
+          "Apply the method",
+          "2.4 × 3 = 7.2 because 24 tenths × 3 = 72 tenths."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "2.4 × 3 = 7.2 because 24 tenths × 3 = 72 tenths.",
+      "quiz": [
+        {
+          "q": "1.6 × 4?",
+          "choices": [
+            "5.4",
+            "6.4",
+            "6.8",
+            "7.4"
+          ],
+          "answer": "6.4",
+          "why": "16 tenths × 4 = 64 tenths."
+        },
+        {
+          "q": "2.35 × 2?",
+          "choices": [
+            "4.05",
+            "4.5",
+            "4.7",
+            "4.70"
+          ],
+          "answer": "4.70",
+          "why": "Double 2.35 to get 4.70."
+        },
+        {
+          "q": "0.8 × 7?",
+          "choices": [
+            "0.56",
+            "5.6",
+            "56",
+            "0.15"
+          ],
+          "answer": "5.6",
+          "why": "Eight tenths multiplied by 7 is 56 tenths."
+        },
+        {
+          "q": "1.25 m × 4?",
+          "choices": [
+            "4 m",
+            "4.5 m",
+            "5 m",
+            "5.25 m"
+          ],
+          "answer": "5 m",
+          "why": "1.25 × 4 = 5."
+        },
+        {
+          "q": "Estimate 3.9 × 5.",
+          "choices": [
+            "10",
+            "15",
+            "20",
+            "25"
+          ],
+          "answer": "20",
+          "why": "3.9 is close to 4; 4 × 5 = 20."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about multiplying decimals by whole numbers. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-064"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-064",
+      "title": "Dividing Decimal Amounts into Equal Groups",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 4,
+      "level": "Year 5",
+      "goals": [
+        "Share decimal quantities equally and check by multiplying the quotient by the group count.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Share decimal quantities equally and check by multiplying the quotient by the group count."
+        ],
+        [
+          "Apply the method",
+          "3.6 L shared among 4 containers gives 0.9 L each."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "3.6 L shared among 4 containers gives 0.9 L each.",
+      "quiz": [
+        {
+          "q": "4.8 ÷ 2?",
+          "choices": [
+            "2.2",
+            "2.4",
+            "2.6",
+            "3.4"
+          ],
+          "answer": "2.4",
+          "why": "48 tenths divided by 2 is 24 tenths."
+        },
+        {
+          "q": "6.3 ÷ 3?",
+          "choices": [
+            "2.1",
+            "2.3",
+            "3.1",
+            "3.3"
+          ],
+          "answer": "2.1",
+          "why": "63 tenths divided by 3 is 21 tenths."
+        },
+        {
+          "q": "$8.40 shared by 4?",
+          "choices": [
+            "$1.10",
+            "$2.00",
+            "$2.10",
+            "$2.40"
+          ],
+          "answer": "$2.10",
+          "why": "840 cents divided by 4 is 210 cents."
+        },
+        {
+          "q": "5.5 ÷ 5?",
+          "choices": [
+            "0.11",
+            "1.1",
+            "1.5",
+            "2.5"
+          ],
+          "answer": "1.1",
+          "why": "55 tenths divided by 5 is 11 tenths."
+        },
+        {
+          "q": "7.2 m cut into 6 equal pieces?",
+          "choices": [
+            "0.12 m",
+            "1.2 m",
+            "2.2 m",
+            "4.2 m"
+          ],
+          "answer": "1.2 m",
+          "why": "7.2 ÷ 6 = 1.2."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about dividing decimal amounts into equal groups. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-065"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-065",
+      "title": "Adding and Subtracting Money Amounts",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 5,
+      "level": "Year 5",
+      "goals": [
+        "Align decimal points so dollars and cents remain in the correct columns.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Align decimal points so dollars and cents remain in the correct columns."
+        ],
+        [
+          "Apply the method",
+          "$12.75 + $8.60 = $21.35."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "$12.75 + $8.60 = $21.35.",
+      "quiz": [
+        {
+          "q": "$6.45 + $2.30?",
+          "choices": [
+            "$8.65",
+            "$8.75",
+            "$8.85",
+            "$9.75"
+          ],
+          "answer": "$8.75",
+          "why": "45 cents plus 30 cents is 75 cents."
+        },
+        {
+          "q": "$20.00 − $7.85?",
+          "choices": [
+            "$12.05",
+            "$12.15",
+            "$13.15",
+            "$13.25"
+          ],
+          "answer": "$12.15",
+          "why": "20.00 − 7.85 = 12.15."
+        },
+        {
+          "q": "$8.95 + $2.40?",
+          "choices": [
+            "$10.35",
+            "$11.25",
+            "$11.35",
+            "$11.45"
+          ],
+          "answer": "$11.35",
+          "why": "8.95 + 2.40 = 11.35."
+        },
+        {
+          "q": "$15 − $9.65?",
+          "choices": [
+            "$4.35",
+            "$5.25",
+            "$5.35",
+            "$6.35"
+          ],
+          "answer": "$5.35",
+          "why": "15.00 − 9.65 = 5.35."
+        },
+        {
+          "q": "Which totals exactly $10?",
+          "choices": [
+            "$4.25 + $5.50",
+            "$6.80 + $3.20",
+            "$7.45 + $2.40",
+            "$8.10 + $1.80"
+          ],
+          "answer": "$6.80 + $3.20",
+          "why": "680 cents plus 320 cents is 1,000 cents."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about adding and subtracting money amounts. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-066"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-066",
+      "title": "Planning a Simple Budget",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 6,
+      "level": "Year 5",
+      "goals": [
+        "Compare available money with planned expenses and savings.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Compare available money with planned expenses and savings."
+        ],
+        [
+          "Apply the method",
+          "With $30, spending $12 and $8 leaves $10."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "With $30, spending $12 and $8 leaves $10.",
+      "quiz": [
+        {
+          "q": "$25 less $8 and $6?",
+          "choices": [
+            "$9",
+            "$10",
+            "$11",
+            "$12"
+          ],
+          "answer": "$11",
+          "why": "25 − 8 − 6 = 11."
+        },
+        {
+          "q": "Which plan stays within $20?",
+          "choices": [
+            "$8+$7+$6",
+            "$5+$5+$5",
+            "$12+$9",
+            "$14+$8"
+          ],
+          "answer": "$5+$5+$5",
+          "why": "The total is $15, below $20."
+        },
+        {
+          "q": "A budget is used to...",
+          "choices": [
+            "Guarantee free items",
+            "Plan income and spending",
+            "Make every purchase necessary",
+            "Avoid comparing prices"
+          ],
+          "answer": "Plan income and spending",
+          "why": "A budget helps organise money choices."
+        },
+        {
+          "q": "You have $40 and save $10. Maximum spending?",
+          "choices": [
+            "$10",
+            "$20",
+            "$30",
+            "$40"
+          ],
+          "answer": "$30",
+          "why": "40 − 10 = 30."
+        },
+        {
+          "q": "Which is usually a school need?",
+          "choices": [
+            "Basic notebook",
+            "Novelty toy",
+            "Game skin",
+            "Decorative keyring"
+          ],
+          "answer": "Basic notebook",
+          "why": "A notebook may be needed for schoolwork."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about planning a simple budget. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-067"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-067",
+      "title": "Comparing Prices and Unit Costs",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 7,
+      "level": "Year 5",
+      "goals": [
+        "Compare products fairly by calculating the cost for one common unit.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Compare products fairly by calculating the cost for one common unit."
+        ],
+        [
+          "Apply the method",
+          "A 6-pack for $9 costs $1.50 each; a 4-pack for $7 costs $1.75 each."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "A 6-pack for $9 costs $1.50 each; a 4-pack for $7 costs $1.75 each.",
+      "quiz": [
+        {
+          "q": "5 pencils for $5 or 8 for $7.20?",
+          "choices": [
+            "5 for $5",
+            "8 for $7.20",
+            "Same cost",
+            "Cannot compare"
+          ],
+          "answer": "8 for $7.20",
+          "why": "The unit costs are $1 and $0.90."
+        },
+        {
+          "q": "2 kg costs $6. Cost per kg?",
+          "choices": [
+            "$2",
+            "$3",
+            "$4",
+            "$12"
+          ],
+          "answer": "$3",
+          "why": "6 ÷ 2 = 3 dollars per kilogram."
+        },
+        {
+          "q": "3 notebooks for $6 or 5 for $12?",
+          "choices": [
+            "3 for $6",
+            "5 for $12",
+            "Same unit cost",
+            "Not enough information"
+          ],
+          "answer": "3 for $6",
+          "why": "The first costs $2 each; the second $2.40."
+        },
+        {
+          "q": "12 items cost $18. Cost per item?",
+          "choices": [
+            "$1.20",
+            "$1.50",
+            "$1.80",
+            "$2.00"
+          ],
+          "answer": "$1.50",
+          "why": "18 ÷ 12 = 1.50."
+        },
+        {
+          "q": "Why compare unit prices?",
+          "choices": [
+            "Compare pack sizes fairly",
+            "Choose biggest packet",
+            "Ignore quantity",
+            "Make prices equal"
+          ],
+          "answer": "Compare pack sizes fairly",
+          "why": "Unit prices express cost for one common unit."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about comparing prices and unit costs. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-068"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-068",
+      "title": "Calculating Change Efficiently",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 8,
+      "level": "Year 5",
+      "goals": [
+        "Find change by subtraction or counting on, then check cost plus change.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Find change by subtraction or counting on, then check cost plus change."
+        ],
+        [
+          "Apply the method",
+          "For a $6.70 purchase paid with $10, the change is $3.30."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "For a $6.70 purchase paid with $10, the change is $3.30.",
+      "quiz": [
+        {
+          "q": "Change from $10 for $6.75?",
+          "choices": [
+            "$2.25",
+            "$3.15",
+            "$3.25",
+            "$3.35"
+          ],
+          "answer": "$3.25",
+          "why": "10.00 − 6.75 = 3.25."
+        },
+        {
+          "q": "Change from $20 for $13.40?",
+          "choices": [
+            "$6.40",
+            "$6.50",
+            "$6.60",
+            "$7.60"
+          ],
+          "answer": "$6.60",
+          "why": "20.00 − 13.40 = 6.60."
+        },
+        {
+          "q": "Change from $5 for $4.85?",
+          "choices": [
+            "5 cents",
+            "10 cents",
+            "15 cents",
+            "25 cents"
+          ],
+          "answer": "15 cents",
+          "why": "500 cents − 485 cents = 15 cents."
+        },
+        {
+          "q": "Which check confirms $2.70 change from $10 after a $7.30 purchase?",
+          "choices": [
+            "2.70 − 7.30 = 10",
+            "7.30 + 2.70 = 10",
+            "10 + 7.30 = 2.70",
+            "10 − 2.70 = 7.30"
+          ],
+          "answer": "7.30 + 2.70 = 10",
+          "why": "Cost plus change equals amount paid."
+        },
+        {
+          "q": "Items cost $3.80 and $2.65; pay $10. Change?",
+          "choices": [
+            "$2.45",
+            "$3.45",
+            "$3.55",
+            "$4.55"
+          ],
+          "answer": "$3.55",
+          "why": "Total is $6.45; change is $3.55."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about calculating change efficiently. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-069"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-069",
+      "title": "Understanding Simple Discounts",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 9,
+      "level": "Year 5",
+      "goals": [
+        "Subtract a discount from the original price to find the sale price.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Subtract a discount from the original price to find the sale price."
+        ],
+        [
+          "Apply the method",
+          "A $25 item with $5 off costs $20."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "A $25 item with $5 off costs $20.",
+      "quiz": [
+        {
+          "q": "$30 with $7 off?",
+          "choices": [
+            "$21",
+            "$22",
+            "$23",
+            "$24"
+          ],
+          "answer": "$23",
+          "why": "30 − 7 = 23."
+        },
+        {
+          "q": "$16 reduced by $4: fraction saved?",
+          "choices": [
+            "1/2",
+            "1/3",
+            "1/4",
+            "1/5"
+          ],
+          "answer": "1/4",
+          "why": "4 is one quarter of 16."
+        },
+        {
+          "q": "$9 item with $2 off?",
+          "choices": [
+            "$6",
+            "$7",
+            "$8",
+            "$11"
+          ],
+          "answer": "$7",
+          "why": "9 − 2 = 7."
+        },
+        {
+          "q": "$45 bag with $10 off?",
+          "choices": [
+            "$25",
+            "$30",
+            "$35",
+            "$55"
+          ],
+          "answer": "$35",
+          "why": "45 − 10 = 35."
+        },
+        {
+          "q": "Best discount on a $20 item?",
+          "choices": [
+            "$3 off",
+            "$5 off",
+            "$2 off",
+            "$1 off"
+          ],
+          "answer": "$5 off",
+          "why": "The largest discount gives the lowest sale price."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about understanding simple discounts. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-070"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-070",
+      "title": "Understanding Percentages as Parts of 100",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 10,
+      "level": "Year 5",
+      "goals": [
+        "Percent means per hundred and connects fractions, decimals and percentages.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Percent means per hundred and connects fractions, decimals and percentages."
+        ],
+        [
+          "Apply the method",
+          "75% = 75/100 = 3/4 = 0.75."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "75% = 75/100 = 3/4 = 0.75.",
+      "quiz": [
+        {
+          "q": "What does 40% mean?",
+          "choices": [
+            "40 out of 10",
+            "40 out of 100",
+            "4 out of 1,000",
+            "100 out of 40"
+          ],
+          "answer": "40 out of 100",
+          "why": "Percent means per hundred."
+        },
+        {
+          "q": "Which fraction equals 50%?",
+          "choices": [
+            "1/4",
+            "1/3",
+            "1/2",
+            "3/4"
+          ],
+          "answer": "1/2",
+          "why": "50/100 simplifies to one half."
+        },
+        {
+          "q": "0.25 as a percentage?",
+          "choices": [
+            "2.5%",
+            "25%",
+            "250%",
+            "0.25%"
+          ],
+          "answer": "25%",
+          "why": "0.25 is 25 hundredths."
+        },
+        {
+          "q": "Which is greatest?",
+          "choices": [
+            "10%",
+            "0.2",
+            "1/4",
+            "15%"
+          ],
+          "answer": "1/4",
+          "why": "One quarter is 25%, greater than the others."
+        },
+        {
+          "q": "20 students; 50% wear hats. How many?",
+          "choices": [
+            "5",
+            "8",
+            "10",
+            "15"
+          ],
+          "answer": "10",
+          "why": "Half of 20 is 10."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about understanding percentages as parts of 100. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-071"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-071",
+      "title": "Finding 10%, 25% and 50% of Amounts",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 11,
+      "level": "Year 5",
+      "goals": [
+        "Use one tenth, one quarter and one half to calculate common percentages.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Use one tenth, one quarter and one half to calculate common percentages."
+        ],
+        [
+          "Apply the method",
+          "25% of 80 is 80 ÷ 4 = 20."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "25% of 80 is 80 ÷ 4 = 20.",
+      "quiz": [
+        {
+          "q": "10% of 90?",
+          "choices": [
+            "9",
+            "10",
+            "18",
+            "45"
+          ],
+          "answer": "9",
+          "why": "One tenth of 90 is 9."
+        },
+        {
+          "q": "50% of 46?",
+          "choices": [
+            "13",
+            "23",
+            "26",
+            "36"
+          ],
+          "answer": "23",
+          "why": "Half of 46 is 23."
+        },
+        {
+          "q": "25% of 120?",
+          "choices": [
+            "20",
+            "25",
+            "30",
+            "40"
+          ],
+          "answer": "30",
+          "why": "One quarter of 120 is 30."
+        },
+        {
+          "q": "10% of 350?",
+          "choices": [
+            "3.5",
+            "15",
+            "35",
+            "350"
+          ],
+          "answer": "35",
+          "why": "350 ÷ 10 = 35."
+        },
+        {
+          "q": "50% discount on $60?",
+          "choices": [
+            "$10",
+            "$20",
+            "$30",
+            "$40"
+          ],
+          "answer": "$30",
+          "why": "Half of $60 is $30."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about finding 10%, 25% and 50% of amounts. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-072"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-072",
+      "title": "Connecting Fractions, Decimals and Percentages",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 12,
+      "level": "Year 5",
+      "goals": [
+        "Convert familiar fractions into equivalent decimal and percentage forms.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Convert familiar fractions into equivalent decimal and percentage forms."
+        ],
+        [
+          "Apply the method",
+          "3/4 = 0.75 = 75%."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "3/4 = 0.75 = 75%.",
+      "quiz": [
+        {
+          "q": "Which equals 1/2?",
+          "choices": [
+            "0.2 and 20%",
+            "0.5 and 50%",
+            "0.25 and 25%",
+            "0.75 and 75%"
+          ],
+          "answer": "0.5 and 50%",
+          "why": "One half is five tenths or fifty hundredths."
+        },
+        {
+          "q": "0.25 as a percentage?",
+          "choices": [
+            "2.5%",
+            "25%",
+            "250%",
+            "0.25%"
+          ],
+          "answer": "25%",
+          "why": "0.25 is 25 hundredths."
+        },
+        {
+          "q": "Which fraction equals 0.75?",
+          "choices": [
+            "1/4",
+            "1/2",
+            "2/3",
+            "3/4"
+          ],
+          "answer": "3/4",
+          "why": "Three quarters is 75 hundredths."
+        },
+        {
+          "q": "60% as a fraction out of 10?",
+          "choices": [
+            "3/10",
+            "6/10",
+            "6/100",
+            "10/6"
+          ],
+          "answer": "6/10",
+          "why": "60/100 simplifies to 6/10."
+        },
+        {
+          "q": "Which set is equivalent?",
+          "choices": [
+            "1/5, 0.2, 20%",
+            "1/5, 0.5, 50%",
+            "1/4, 0.4, 40%",
+            "3/4, 0.25, 25%"
+          ],
+          "answer": "1/5, 0.2, 20%",
+          "why": "One fifth is two tenths or twenty per cent."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about connecting fractions, decimals and percentages. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-073"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-073",
+      "title": "Comparing Fractions with Different Denominators",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 13,
+      "level": "Year 5",
+      "goals": [
+        "Use equivalent fractions, common denominators or benchmarks to compare values.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Use equivalent fractions, common denominators or benchmarks to compare values."
+        ],
+        [
+          "Apply the method",
+          "3/4 is greater than 2/3 because 9/12 is greater than 8/12."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "3/4 is greater than 2/3 because 9/12 is greater than 8/12.",
+      "quiz": [
+        {
+          "q": "Larger: 2/3 or 3/5?",
+          "choices": [
+            "2/3",
+            "3/5",
+            "Equal",
+            "Cannot tell"
+          ],
+          "answer": "2/3",
+          "why": "In fifteenths these are 10/15 and 9/15."
+        },
+        {
+          "q": "Smaller: 3/4 or 5/8?",
+          "choices": [
+            "3/4",
+            "5/8",
+            "Equal",
+            "Cannot tell"
+          ],
+          "answer": "5/8",
+          "why": "3/4 = 6/8, greater than 5/8."
+        },
+        {
+          "q": "Closest to one half?",
+          "choices": [
+            "1/8",
+            "4/9",
+            "3/4",
+            "7/8"
+          ],
+          "answer": "4/9",
+          "why": "4/9 is only 1/18 below one half."
+        },
+        {
+          "q": "Order least to greatest.",
+          "choices": [
+            "3/4, 2/3, 1/2",
+            "1/2, 2/3, 3/4",
+            "2/3, 1/2, 3/4",
+            "1/2, 3/4, 2/3"
+          ],
+          "answer": "1/2, 2/3, 3/4",
+          "why": "Their values are 0.5, about 0.67 and 0.75."
+        },
+        {
+          "q": "Which is greater than 3/5?",
+          "choices": [
+            "1/2",
+            "5/8",
+            "3/8",
+            "2/5"
+          ],
+          "answer": "5/8",
+          "why": "5/8 is 0.625, greater than 0.6."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about comparing fractions with different denominators. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-074"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-074",
+      "title": "Adding Fractions with Unlike Denominators",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 14,
+      "level": "Year 5",
+      "goals": [
+        "Rename fractions with a common denominator before adding numerators.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Rename fractions with a common denominator before adding numerators."
+        ],
+        [
+          "Apply the method",
+          "1/2 + 1/4 = 2/4 + 1/4 = 3/4."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "1/2 + 1/4 = 2/4 + 1/4 = 3/4.",
+      "quiz": [
+        {
+          "q": "1/2 + 1/3?",
+          "choices": [
+            "2/5",
+            "5/6",
+            "2/6",
+            "1/6"
+          ],
+          "answer": "5/6",
+          "why": "1/2 = 3/6 and 1/3 = 2/6."
+        },
+        {
+          "q": "1/4 + 1/2?",
+          "choices": [
+            "2/6",
+            "2/4",
+            "3/4",
+            "1/8"
+          ],
+          "answer": "3/4",
+          "why": "1/2 = 2/4; total is 3/4."
+        },
+        {
+          "q": "1/3 + 1/6?",
+          "choices": [
+            "1/9",
+            "2/9",
+            "1/2",
+            "2/3"
+          ],
+          "answer": "1/2",
+          "why": "1/3 = 2/6, so total is 3/6."
+        },
+        {
+          "q": "2/3 + 1/6?",
+          "choices": [
+            "3/9",
+            "4/6",
+            "5/6",
+            "1"
+          ],
+          "answer": "5/6",
+          "why": "2/3 = 4/6; total is 5/6."
+        },
+        {
+          "q": "1/4 + 1/8?",
+          "choices": [
+            "2/12",
+            "3/8",
+            "1/2",
+            "5/12"
+          ],
+          "answer": "3/8",
+          "why": "1/4 = 2/8; total is 3/8."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about adding fractions with unlike denominators. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-075"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-075",
+      "title": "Subtracting Fractions with Unlike Denominators",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 15,
+      "level": "Year 5",
+      "goals": [
+        "Rename fractions with a common denominator before subtracting numerators.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Rename fractions with a common denominator before subtracting numerators."
+        ],
+        [
+          "Apply the method",
+          "3/4 − 1/2 = 3/4 − 2/4 = 1/4."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "3/4 − 1/2 = 3/4 − 2/4 = 1/4.",
+      "quiz": [
+        {
+          "q": "3/4 − 1/2?",
+          "choices": [
+            "1/4",
+            "1/2",
+            "2/4",
+            "3/2"
+          ],
+          "answer": "1/4",
+          "why": "1/2 = 2/4, leaving 1/4."
+        },
+        {
+          "q": "5/6 − 1/3?",
+          "choices": [
+            "1/6",
+            "1/2",
+            "2/3",
+            "4/3"
+          ],
+          "answer": "1/2",
+          "why": "1/3 = 2/6, leaving 3/6."
+        },
+        {
+          "q": "2/3 − 1/4?",
+          "choices": [
+            "1/12",
+            "3/12",
+            "5/12",
+            "7/12"
+          ],
+          "answer": "5/12",
+          "why": "8/12 − 3/12 = 5/12."
+        },
+        {
+          "q": "7/8 − 1/4?",
+          "choices": [
+            "3/8",
+            "4/8",
+            "5/8",
+            "6/8"
+          ],
+          "answer": "5/8",
+          "why": "1/4 = 2/8; 7/8 − 2/8 = 5/8."
+        },
+        {
+          "q": "1 − 2/5?",
+          "choices": [
+            "2/5",
+            "3/5",
+            "4/5",
+            "1/5"
+          ],
+          "answer": "3/5",
+          "why": "5/5 − 2/5 = 3/5."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about subtracting fractions with unlike denominators. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-076"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-076",
+      "title": "Understanding Mixed Numbers",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 16,
+      "level": "Year 5",
+      "goals": [
+        "Convert between mixed numbers and improper fractions using multiplication and addition.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Convert between mixed numbers and improper fractions using multiplication and addition."
+        ],
+        [
+          "Apply the method",
+          "2 1/3 = (2 × 3 + 1)/3 = 7/3."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "2 1/3 = (2 × 3 + 1)/3 = 7/3.",
+      "quiz": [
+        {
+          "q": "Convert 1 3/4.",
+          "choices": [
+            "4/7",
+            "5/4",
+            "7/4",
+            "8/4"
+          ],
+          "answer": "7/4",
+          "why": "1 × 4 + 3 = 7."
+        },
+        {
+          "q": "What mixed number is 9/4?",
+          "choices": [
+            "1 1/4",
+            "2 1/4",
+            "2 1/2",
+            "3 1/4"
+          ],
+          "answer": "2 1/4",
+          "why": "9/4 is 8/4 plus 1/4."
+        },
+        {
+          "q": "Convert 2 2/5.",
+          "choices": [
+            "7/5",
+            "10/5",
+            "12/5",
+            "14/5"
+          ],
+          "answer": "12/5",
+          "why": "2 × 5 + 2 = 12."
+        },
+        {
+          "q": "Greater: 1 1/2 or 7/5?",
+          "choices": [
+            "1 1/2",
+            "7/5",
+            "Equal",
+            "Cannot compare"
+          ],
+          "answer": "1 1/2",
+          "why": "1.5 is greater than 1.4."
+        },
+        {
+          "q": "How many quarters in 3 wholes?",
+          "choices": [
+            "4",
+            "8",
+            "12",
+            "16"
+          ],
+          "answer": "12",
+          "why": "Each whole has 4 quarters."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about understanding mixed numbers. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-077"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-077",
+      "title": "Interpreting Negative Numbers in Context",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 17,
+      "level": "Year 5",
+      "goals": [
+        "Compare negative values in contexts such as temperature and elevation.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Compare negative values in contexts such as temperature and elevation."
+        ],
+        [
+          "Apply the method",
+          "−2°C is 3 degrees warmer than −5°C."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "−2°C is 3 degrees warmer than −5°C.",
+      "quiz": [
+        {
+          "q": "Colder temperature?",
+          "choices": [
+            "−2°C",
+            "−7°C",
+            "0°C",
+            "3°C"
+          ],
+          "answer": "−7°C",
+          "why": "−7 is further below zero."
+        },
+        {
+          "q": "Greater: −4 or −1?",
+          "choices": [
+            "−4",
+            "−1",
+            "Equal",
+            "Cannot tell"
+          ],
+          "answer": "−1",
+          "why": "−1 is to the right of −4."
+        },
+        {
+          "q": "Temperature rises from −3°C to 2°C. Change?",
+          "choices": [
+            "1°",
+            "3°",
+            "5°",
+            "6°"
+          ],
+          "answer": "5°",
+          "why": "2 − (−3) = 5 degrees."
+        },
+        {
+          "q": "6 m below sea level is...",
+          "choices": [
+            "6",
+            "0",
+            "−6",
+            "−12"
+          ],
+          "answer": "−6",
+          "why": "Below sea level is negative."
+        },
+        {
+          "q": "Order least to greatest: −2, 4, −5, 0.",
+          "choices": [
+            "4, 0, −2, −5",
+            "−5, −2, 0, 4",
+            "−2, −5, 0, 4",
+            "0, −2, 4, −5"
+          ],
+          "answer": "−5, −2, 0, 4",
+          "why": "More negative values are smaller."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about interpreting negative numbers in context. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-078"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-078",
+      "title": "Reading and Using Timelines",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 18,
+      "level": "Year 5",
+      "goals": [
+        "Read chronological timelines and calculate durations between events.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Read chronological timelines and calculate durations between events."
+        ],
+        [
+          "Apply the method",
+          "An event from 9:40 am to 10:25 am lasts 45 minutes."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "An event from 9:40 am to 10:25 am lasts 45 minutes.",
+      "quiz": [
+        {
+          "q": "Film 1:20 pm to 2:55 pm. Duration?",
+          "choices": [
+            "1 h 25 min",
+            "1 h 35 min",
+            "1 h 45 min",
+            "2 h 5 min"
+          ],
+          "answer": "1 h 35 min",
+          "why": "40 minutes to 2:00, then 55 minutes."
+        },
+        {
+          "q": "Walk 10:15 to 11:05. Duration?",
+          "choices": [
+            "40 min",
+            "45 min",
+            "50 min",
+            "55 min"
+          ],
+          "answer": "50 min",
+          "why": "45 minutes to 11:00 plus 5 minutes."
+        },
+        {
+          "q": "Wednesday is how many days after Monday?",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": "2",
+          "why": "Wednesday is two days after Monday."
+        },
+        {
+          "q": "Bus 8:47 to 9:32. Travel time?",
+          "choices": [
+            "35 min",
+            "40 min",
+            "45 min",
+            "55 min"
+          ],
+          "answer": "45 min",
+          "why": "13 minutes to 9:00 and 32 more."
+        },
+        {
+          "q": "75-minute lesson starts 10:30 am. Finish?",
+          "choices": [
+            "11:35 am",
+            "11:40 am",
+            "11:45 am",
+            "12:00 pm"
+          ],
+          "answer": "11:45 am",
+          "why": "75 minutes is 1 hour 15 minutes."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about reading and using timelines. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-079"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-079",
+      "title": "Reading Scales and Measuring Intervals",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 19,
+      "level": "Year 5",
+      "goals": [
+        "Determine the value represented by each equal interval on a scale.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Determine the value represented by each equal interval on a scale."
+        ],
+        [
+          "Apply the method",
+          "If 0 to 10 spans five equal intervals, each interval is 2."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "If 0 to 10 spans five equal intervals, each interval is 2.",
+      "quiz": [
+        {
+          "q": "Scale 0 to 20 has 4 equal intervals. Step?",
+          "choices": [
+            "2",
+            "4",
+            "5",
+            "10"
+          ],
+          "answer": "5",
+          "why": "20 divided by 4 is 5."
+        },
+        {
+          "q": "100 mL to 300 mL across 4 intervals. Each?",
+          "choices": [
+            "25 mL",
+            "50 mL",
+            "75 mL",
+            "100 mL"
+          ],
+          "answer": "50 mL",
+          "why": "200 mL divided by 4 is 50 mL."
+        },
+        {
+          "q": "Number line 2 to 12 across 5 intervals. Step?",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "5"
+          ],
+          "answer": "2",
+          "why": "10 divided by 5 is 2."
+        },
+        {
+          "q": "Three marks after 1.0 if step is 0.5?",
+          "choices": [
+            "1.5",
+            "2.0",
+            "2.5",
+            "3.0"
+          ],
+          "answer": "2.5",
+          "why": "1.0 + 3 × 0.5 = 2.5."
+        },
+        {
+          "q": "Why count intervals?",
+          "choices": [
+            "Intervals show steps between values",
+            "Ticks are always zero",
+            "Every scale has 10 ticks",
+            "Labels are not useful"
+          ],
+          "answer": "Intervals show steps between values",
+          "why": "The spaces determine the scale step."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about reading scales and measuring intervals. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-080"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-080",
+      "title": "Constructing and Interpreting 3D Nets",
+      "module": "Module 4 — Decimals, Financial Mathematics, Fractions and Spatial Reasoning",
+      "sequence": 20,
+      "level": "Year 5",
+      "goals": [
+        "Recognise how flat arrangements of faces fold into three-dimensional objects.",
+        "Choose an efficient strategy and explain how the result can be checked."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Recognise how flat arrangements of faces fold into three-dimensional objects."
+        ],
+        [
+          "Apply the method",
+          "A cube net contains six equal squares that fold into its faces."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate or use an inverse operation where possible. Keep units clear, and check that the answer makes sense in the original situation."
+        ]
+      ],
+      "example": "A cube net contains six equal squares that fold into its faces.",
+      "quiz": [
+        {
+          "q": "How many faces on a cube?",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "answer": "6",
+          "why": "A cube has six congruent square faces."
+        },
+        {
+          "q": "Square base and four triangular faces form a...",
+          "choices": [
+            "Cube",
+            "Square-based pyramid",
+            "Triangular prism",
+            "Cylinder"
+          ],
+          "answer": "Square-based pyramid",
+          "why": "Four triangles meet above the square base."
+        },
+        {
+          "q": "How many faces on a rectangular prism?",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "answer": "6",
+          "why": "A rectangular prism has six faces."
+        },
+        {
+          "q": "What is a net?",
+          "choices": [
+            "A 3D solid",
+            "A flat pattern that folds into a solid",
+            "A measuring tool",
+            "An angle"
+          ],
+          "answer": "A flat pattern that folds into a solid",
+          "why": "A net shows faces before folding."
+        },
+        {
+          "q": "Which is not a face of a triangular prism?",
+          "choices": [
+            "Triangle",
+            "Rectangle",
+            "Circle",
+            "None"
+          ],
+          "answer": "Circle",
+          "why": "It has triangular and rectangular faces."
+        }
+      ],
+      "extension": "Create a new Year 5 problem about constructing and interpreting 3d nets. Show a complete solution, explain your strategy, and include a check.",
+      "prerequisites": [],
+      "next_lessons": []
+    }
+  ]
+}
