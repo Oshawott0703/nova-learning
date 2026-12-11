@@ -1,0 +1,1806 @@
+{
+  "year_level": "Year 5",
+  "subject": "Mathematics",
+  "lessons": [
+    {
+      "id": "year-5-mathematics-121",
+      "title": "Classifying Triangles by Sides and Angles",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 1,
+      "level": "Year 5",
+      "goals": [
+        "Classify triangles using side lengths and angle types, and recognise that classifications can overlap.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Classify triangles using side lengths and angle types, and recognise that classifications can overlap."
+        ],
+        [
+          "Worked example",
+          "A triangle with three equal sides is equilateral and also has three equal acute angles."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A triangle with three equal sides is equilateral and also has three equal acute angles.",
+      "quiz": [
+        {
+          "q": "How many right angles does a rectangle have?",
+          "choices": [
+            "5",
+            "6",
+            "3",
+            "4"
+          ],
+          "answer": "4",
+          "why": "Every rectangle has four interior right angles."
+        },
+        {
+          "q": "How many right angles does a rectangle have?",
+          "choices": [
+            "6",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": "4",
+          "why": "Every rectangle has four interior right angles."
+        },
+        {
+          "q": "How many right angles does a rectangle have?",
+          "choices": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "4",
+          "why": "Every rectangle has four interior right angles."
+        },
+        {
+          "q": "How many right angles does a rectangle have?",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "3"
+          ],
+          "answer": "4",
+          "why": "Every rectangle has four interior right angles."
+        },
+        {
+          "q": "How many right angles does a rectangle have?",
+          "choices": [
+            "5",
+            "6",
+            "3",
+            "4"
+          ],
+          "answer": "4",
+          "why": "Every rectangle has four interior right angles."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about classifying triangles by sides and angles. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-120"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-122"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-122",
+      "title": "Classifying Quadrilaterals by Properties",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 2,
+      "level": "Year 5",
+      "goals": [
+        "Sort quadrilaterals by parallel sides, equal sides, right angles and symmetry rather than appearance alone.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Sort quadrilaterals by parallel sides, equal sides, right angles and symmetry rather than appearance alone."
+        ],
+        [
+          "Worked example",
+          "A square has two pairs of parallel sides, four equal sides and four right angles."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A square has two pairs of parallel sides, four equal sides and four right angles.",
+      "quiz": [
+        {
+          "q": "How many right angles does a rectangle have?",
+          "choices": [
+            "6",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": "4",
+          "why": "Every rectangle has four interior right angles."
+        },
+        {
+          "q": "How many right angles does a rectangle have?",
+          "choices": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "4",
+          "why": "Every rectangle has four interior right angles."
+        },
+        {
+          "q": "How many right angles does a rectangle have?",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "3"
+          ],
+          "answer": "4",
+          "why": "Every rectangle has four interior right angles."
+        },
+        {
+          "q": "How many right angles does a rectangle have?",
+          "choices": [
+            "5",
+            "6",
+            "3",
+            "4"
+          ],
+          "answer": "4",
+          "why": "Every rectangle has four interior right angles."
+        },
+        {
+          "q": "How many right angles does a rectangle have?",
+          "choices": [
+            "6",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": "4",
+          "why": "Every rectangle has four interior right angles."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about classifying quadrilaterals by properties. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-121"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-123"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-123",
+      "title": "Understanding Angle Relationships on a Straight Line",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 3,
+      "level": "Year 5",
+      "goals": [
+        "Use the fact that adjacent angles on a straight line add to 180 degrees.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use the fact that adjacent angles on a straight line add to 180 degrees."
+        ],
+        [
+          "Worked example",
+          "If one angle is 125°, the adjacent angle on the straight line is 55°."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "If one angle is 125°, the adjacent angle on the straight line is 55°.",
+      "quiz": [
+        {
+          "q": "An angle on a straight line is 110°. What is the adjacent angle?",
+          "choices": [
+            "69",
+            "70",
+            "71",
+            "72"
+          ],
+          "answer": "70",
+          "why": "Angles on a straight line total 180°: 180 − 110 = 70°."
+        },
+        {
+          "q": "An angle on a straight line is 115°. What is the adjacent angle?",
+          "choices": [
+            "65",
+            "66",
+            "67",
+            "64"
+          ],
+          "answer": "65",
+          "why": "Angles on a straight line total 180°: 180 − 115 = 65°."
+        },
+        {
+          "q": "An angle on a straight line is 120°. What is the adjacent angle?",
+          "choices": [
+            "61",
+            "62",
+            "59",
+            "60"
+          ],
+          "answer": "60",
+          "why": "Angles on a straight line total 180°: 180 − 120 = 60°."
+        },
+        {
+          "q": "An angle on a straight line is 125°. What is the adjacent angle?",
+          "choices": [
+            "57",
+            "54",
+            "55",
+            "56"
+          ],
+          "answer": "55",
+          "why": "Angles on a straight line total 180°: 180 − 125 = 55°."
+        },
+        {
+          "q": "An angle on a straight line is 130°. What is the adjacent angle?",
+          "choices": [
+            "49",
+            "50",
+            "51",
+            "52"
+          ],
+          "answer": "50",
+          "why": "Angles on a straight line total 180°: 180 − 130 = 50°."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about understanding angle relationships on a straight line. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-122"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-124"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-124",
+      "title": "Angles Around a Point",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 4,
+      "level": "Year 5",
+      "goals": [
+        "Use the fact that angles around a point total 360 degrees to find missing angles.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use the fact that angles around a point total 360 degrees to find missing angles."
+        ],
+        [
+          "Worked example",
+          "If three angles are 90°, 110° and 80°, the fourth is 80° because 360 − 280 = 80°."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "If three angles are 90°, 110° and 80°, the fourth is 80° because 360 − 280 = 80°.",
+      "quiz": [
+        {
+          "q": "Angles around a point total 360°. If the known angles total 210°, what remains?",
+          "choices": [
+            "150",
+            "151",
+            "152",
+            "149"
+          ],
+          "answer": "150",
+          "why": "Subtract the known total from 360°: 360 − 210 = 150°."
+        },
+        {
+          "q": "Angles around a point total 360°. If the known angles total 240°, what remains?",
+          "choices": [
+            "121",
+            "122",
+            "119",
+            "120"
+          ],
+          "answer": "120",
+          "why": "Subtract the known total from 360°: 360 − 240 = 120°."
+        },
+        {
+          "q": "Angles around a point total 360°. If the known angles total 270°, what remains?",
+          "choices": [
+            "92",
+            "89",
+            "90",
+            "91"
+          ],
+          "answer": "90",
+          "why": "Subtract the known total from 360°: 360 − 270 = 90°."
+        },
+        {
+          "q": "Angles around a point total 360°. If the known angles total 300°, what remains?",
+          "choices": [
+            "59",
+            "60",
+            "61",
+            "62"
+          ],
+          "answer": "60",
+          "why": "Subtract the known total from 360°: 360 − 300 = 60°."
+        },
+        {
+          "q": "Angles around a point total 360°. If the known angles total 330°, what remains?",
+          "choices": [
+            "30",
+            "31",
+            "32",
+            "29"
+          ],
+          "answer": "30",
+          "why": "Subtract the known total from 360°: 360 − 330 = 30°."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about angles around a point. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-123"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-125"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-125",
+      "title": "Estimating and Measuring Angles Accurately",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 5,
+      "level": "Year 5",
+      "goals": [
+        "Estimate an angle first, then measure from the correct zero line and scale on a protractor.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Estimate an angle first, then measure from the correct zero line and scale on a protractor."
+        ],
+        [
+          "Worked example",
+          "An angle slightly larger than a right angle might measure 105°; check the correct protractor scale."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "An angle slightly larger than a right angle might measure 105°; check the correct protractor scale.",
+      "quiz": [
+        {
+          "q": "An angle on a straight line is 110°. What is the adjacent angle?",
+          "choices": [
+            "71",
+            "72",
+            "69",
+            "70"
+          ],
+          "answer": "70",
+          "why": "Angles on a straight line total 180°: 180 − 110 = 70°."
+        },
+        {
+          "q": "An angle on a straight line is 115°. What is the adjacent angle?",
+          "choices": [
+            "67",
+            "64",
+            "65",
+            "66"
+          ],
+          "answer": "65",
+          "why": "Angles on a straight line total 180°: 180 − 115 = 65°."
+        },
+        {
+          "q": "An angle on a straight line is 120°. What is the adjacent angle?",
+          "choices": [
+            "59",
+            "60",
+            "61",
+            "62"
+          ],
+          "answer": "60",
+          "why": "Angles on a straight line total 180°: 180 − 120 = 60°."
+        },
+        {
+          "q": "An angle on a straight line is 125°. What is the adjacent angle?",
+          "choices": [
+            "55",
+            "56",
+            "57",
+            "54"
+          ],
+          "answer": "55",
+          "why": "Angles on a straight line total 180°: 180 − 125 = 55°."
+        },
+        {
+          "q": "An angle on a straight line is 130°. What is the adjacent angle?",
+          "choices": [
+            "51",
+            "52",
+            "49",
+            "50"
+          ],
+          "answer": "50",
+          "why": "Angles on a straight line total 180°: 180 − 130 = 50°."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about estimating and measuring angles accurately. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-124"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-126"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-126",
+      "title": "Constructing and Comparing 2D Shapes",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 6,
+      "level": "Year 5",
+      "goals": [
+        "Use side lengths, angle information and simple construction tools to make and compare shapes.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use side lengths, angle information and simple construction tools to make and compare shapes."
+        ],
+        [
+          "Worked example",
+          "A rectangle can be described by opposite sides equal and four right angles."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A rectangle can be described by opposite sides equal and four right angles.",
+      "quiz": [
+        {
+          "q": "How many right angles does a rectangle have?",
+          "choices": [
+            "6",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": "4",
+          "why": "Every rectangle has four interior right angles."
+        },
+        {
+          "q": "How many right angles does a rectangle have?",
+          "choices": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "4",
+          "why": "Every rectangle has four interior right angles."
+        },
+        {
+          "q": "How many right angles does a rectangle have?",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "3"
+          ],
+          "answer": "4",
+          "why": "Every rectangle has four interior right angles."
+        },
+        {
+          "q": "How many right angles does a rectangle have?",
+          "choices": [
+            "5",
+            "6",
+            "3",
+            "4"
+          ],
+          "answer": "4",
+          "why": "Every rectangle has four interior right angles."
+        },
+        {
+          "q": "How many right angles does a rectangle have?",
+          "choices": [
+            "6",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": "4",
+          "why": "Every rectangle has four interior right angles."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about constructing and comparing 2d shapes. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-125"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-127"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-127",
+      "title": "Line and Rotational Symmetry",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 7,
+      "level": "Year 5",
+      "goals": [
+        "Identify lines of symmetry and describe rotations that map a shape onto itself.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Identify lines of symmetry and describe rotations that map a shape onto itself."
+        ],
+        [
+          "Worked example",
+          "A square has four lines of symmetry and rotational symmetry of order 4."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A square has four lines of symmetry and rotational symmetry of order 4.",
+      "quiz": [
+        {
+          "q": "How many lines of symmetry does a square have?",
+          "choices": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "4",
+          "why": "A square has one vertical, one horizontal and two diagonal lines of symmetry."
+        },
+        {
+          "q": "How many lines of symmetry does a square have?",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "3"
+          ],
+          "answer": "4",
+          "why": "A square has one vertical, one horizontal and two diagonal lines of symmetry."
+        },
+        {
+          "q": "How many lines of symmetry does a square have?",
+          "choices": [
+            "5",
+            "6",
+            "3",
+            "4"
+          ],
+          "answer": "4",
+          "why": "A square has one vertical, one horizontal and two diagonal lines of symmetry."
+        },
+        {
+          "q": "How many lines of symmetry does a square have?",
+          "choices": [
+            "6",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": "4",
+          "why": "A square has one vertical, one horizontal and two diagonal lines of symmetry."
+        },
+        {
+          "q": "How many lines of symmetry does a square have?",
+          "choices": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "4",
+          "why": "A square has one vertical, one horizontal and two diagonal lines of symmetry."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about line and rotational symmetry. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-126"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-128"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-128",
+      "title": "Exploring Tessellations",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 8,
+      "level": "Year 5",
+      "goals": [
+        "Explain why shapes tessellate by checking whether their angles fit around a point to make 360 degrees.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Explain why shapes tessellate by checking whether their angles fit around a point to make 360 degrees."
+        ],
+        [
+          "Worked example",
+          "Three regular hexagons meet at a point because 3 × 120° = 360°."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "Three regular hexagons meet at a point because 3 × 120° = 360°.",
+      "quiz": [
+        {
+          "q": "Three equal angles meet around a point. If each is 120°, what is their total?",
+          "choices": [
+            "360",
+            "361",
+            "362",
+            "359"
+          ],
+          "answer": "360",
+          "why": "3 × 120° = 360°, exactly one full turn."
+        },
+        {
+          "q": "Three equal angles meet around a point. If each is 120°, what is their total?",
+          "choices": [
+            "361",
+            "362",
+            "359",
+            "360"
+          ],
+          "answer": "360",
+          "why": "3 × 120° = 360°, exactly one full turn."
+        },
+        {
+          "q": "Three equal angles meet around a point. If each is 120°, what is their total?",
+          "choices": [
+            "362",
+            "359",
+            "360",
+            "361"
+          ],
+          "answer": "360",
+          "why": "3 × 120° = 360°, exactly one full turn."
+        },
+        {
+          "q": "Three equal angles meet around a point. If each is 120°, what is their total?",
+          "choices": [
+            "359",
+            "360",
+            "361",
+            "362"
+          ],
+          "answer": "360",
+          "why": "3 × 120° = 360°, exactly one full turn."
+        },
+        {
+          "q": "Three equal angles meet around a point. If each is 120°, what is their total?",
+          "choices": [
+            "360",
+            "361",
+            "362",
+            "359"
+          ],
+          "answer": "360",
+          "why": "3 × 120° = 360°, exactly one full turn."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about exploring tessellations. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-127"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-129"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-129",
+      "title": "Interpreting 3D Objects from Different Views",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 9,
+      "level": "Year 5",
+      "goals": [
+        "Connect top, front and side views to the arrangement of faces and cubes in a three-dimensional object.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Connect top, front and side views to the arrangement of faces and cubes in a three-dimensional object."
+        ],
+        [
+          "Worked example",
+          "A stack of cubes may look different from above than from the front; each view shows a different dimension."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A stack of cubes may look different from above than from the front; each view shows a different dimension.",
+      "quiz": [
+        {
+          "q": "What is the key idea in views?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Use evidence and check"
+          ],
+          "answer": "Use evidence and check",
+          "why": "A mathematical result should be supported by a clear method and a check."
+        },
+        {
+          "q": "What is the key idea in views?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "Use evidence and check",
+            "Not enough information"
+          ],
+          "answer": "Use evidence and check",
+          "why": "A mathematical result should be supported by a clear method and a check."
+        },
+        {
+          "q": "What is the key idea in views?",
+          "choices": [
+            "None of these",
+            "Use evidence and check",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Use evidence and check",
+          "why": "A mathematical result should be supported by a clear method and a check."
+        },
+        {
+          "q": "What is the key idea in views?",
+          "choices": [
+            "Use evidence and check",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Use evidence and check",
+          "why": "A mathematical result should be supported by a clear method and a check."
+        },
+        {
+          "q": "What is the key idea in views?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Use evidence and check"
+          ],
+          "answer": "Use evidence and check",
+          "why": "A mathematical result should be supported by a clear method and a check."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about interpreting 3d objects from different views. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-128"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-130"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-130",
+      "title": "Building and Analysing 3D Models",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 10,
+      "level": "Year 5",
+      "goals": [
+        "Describe prisms and pyramids using faces, edges and vertices, and connect models to their nets.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Describe prisms and pyramids using faces, edges and vertices, and connect models to their nets."
+        ],
+        [
+          "Worked example",
+          "A triangular prism has 5 faces, 9 edges and 6 vertices."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A triangular prism has 5 faces, 9 edges and 6 vertices.",
+      "quiz": [
+        {
+          "q": "How many faces does a triangular prism have?",
+          "choices": [
+            "7",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "5",
+          "why": "A triangular prism has two triangular faces and three rectangular faces."
+        },
+        {
+          "q": "How many faces does a triangular prism have?",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "answer": "5",
+          "why": "A triangular prism has two triangular faces and three rectangular faces."
+        },
+        {
+          "q": "How many faces does a triangular prism have?",
+          "choices": [
+            "5",
+            "6",
+            "7",
+            "4"
+          ],
+          "answer": "5",
+          "why": "A triangular prism has two triangular faces and three rectangular faces."
+        },
+        {
+          "q": "How many faces does a triangular prism have?",
+          "choices": [
+            "6",
+            "7",
+            "4",
+            "5"
+          ],
+          "answer": "5",
+          "why": "A triangular prism has two triangular faces and three rectangular faces."
+        },
+        {
+          "q": "How many faces does a triangular prism have?",
+          "choices": [
+            "7",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "5",
+          "why": "A triangular prism has two triangular faces and three rectangular faces."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about building and analysing 3d models. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-129"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-131"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-131",
+      "title": "Reading Scales with Non-zero Starting Points",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 11,
+      "level": "Year 5",
+      "goals": [
+        "Determine the value of each interval and account for a scale that begins above zero.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Determine the value of each interval and account for a scale that begins above zero."
+        ],
+        [
+          "Worked example",
+          "If a scale starts at 20 and each mark adds 5, the fourth mark is 40."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "If a scale starts at 20 and each mark adds 5, the fourth mark is 40.",
+      "quiz": [
+        {
+          "q": "A scale starts at 15 and increases by 5 each mark. What is the fifth mark?",
+          "choices": [
+            "34",
+            "35",
+            "36",
+            "37"
+          ],
+          "answer": "35",
+          "why": "Count five intervals from the starting value: 15 + 5 × 4 = 35."
+        },
+        {
+          "q": "A scale starts at 15 and increases by 5 each mark. What is the fifth mark?",
+          "choices": [
+            "35",
+            "36",
+            "37",
+            "34"
+          ],
+          "answer": "35",
+          "why": "Count five intervals from the starting value: 15 + 5 × 4 = 35."
+        },
+        {
+          "q": "A scale starts at 15 and increases by 5 each mark. What is the fifth mark?",
+          "choices": [
+            "36",
+            "37",
+            "34",
+            "35"
+          ],
+          "answer": "35",
+          "why": "Count five intervals from the starting value: 15 + 5 × 4 = 35."
+        },
+        {
+          "q": "A scale starts at 15 and increases by 5 each mark. What is the fifth mark?",
+          "choices": [
+            "37",
+            "34",
+            "35",
+            "36"
+          ],
+          "answer": "35",
+          "why": "Count five intervals from the starting value: 15 + 5 × 4 = 35."
+        },
+        {
+          "q": "A scale starts at 15 and increases by 5 each mark. What is the fifth mark?",
+          "choices": [
+            "34",
+            "35",
+            "36",
+            "37"
+          ],
+          "answer": "35",
+          "why": "Count five intervals from the starting value: 15 + 5 × 4 = 35."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about reading scales with non-zero starting points. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-130"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-132"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-132",
+      "title": "Converting Between 12-hour and 24-hour Time",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 12,
+      "level": "Year 5",
+      "goals": [
+        "Convert times between am/pm notation and 24-hour time while preserving minutes.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Convert times between am/pm notation and 24-hour time while preserving minutes."
+        ],
+        [
+          "Worked example",
+          "7:35 pm is 19:35 in 24-hour time."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "7:35 pm is 19:35 in 24-hour time.",
+      "quiz": [
+        {
+          "q": "What is 6:25 pm in 24-hour time?",
+          "choices": [
+            "18:25",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "18:25",
+          "why": "For pm times after midday, add 12 to the hour: 6 + 12 = 18."
+        },
+        {
+          "q": "What is 7:25 pm in 24-hour time?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "19:25"
+          ],
+          "answer": "19:25",
+          "why": "For pm times after midday, add 12 to the hour: 7 + 12 = 19."
+        },
+        {
+          "q": "What is 8:25 pm in 24-hour time?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "20:25",
+            "Not enough information"
+          ],
+          "answer": "20:25",
+          "why": "For pm times after midday, add 12 to the hour: 8 + 12 = 20."
+        },
+        {
+          "q": "What is 9:25 pm in 24-hour time?",
+          "choices": [
+            "None of these",
+            "21:25",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "21:25",
+          "why": "For pm times after midday, add 12 to the hour: 9 + 12 = 21."
+        },
+        {
+          "q": "What is 10:25 pm in 24-hour time?",
+          "choices": [
+            "22:25",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "22:25",
+          "why": "For pm times after midday, add 12 to the hour: 10 + 12 = 22."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about converting between 12-hour and 24-hour time. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-131"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-133"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-133",
+      "title": "Calculating Elapsed Time Across an Hour",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 13,
+      "level": "Year 5",
+      "goals": [
+        "Find durations by counting to the next hour and then adding the remaining minutes.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Find durations by counting to the next hour and then adding the remaining minutes."
+        ],
+        [
+          "Worked example",
+          "From 2:45 to 4:10 is 15 minutes to 3:00, then 70 minutes: 1 hour 25 minutes."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "From 2:45 to 4:10 is 15 minutes to 3:00, then 70 minutes: 1 hour 25 minutes.",
+      "quiz": [
+        {
+          "q": "How long is it from 1:15 to 2:05?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "50 minutes"
+          ],
+          "answer": "50 minutes",
+          "why": "From :15 to the next hour is 45 minutes, then 5 more minutes: 50 minutes."
+        },
+        {
+          "q": "How long is it from 2:15 to 3:05?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "50 minutes",
+            "Not enough information"
+          ],
+          "answer": "50 minutes",
+          "why": "From :15 to the next hour is 45 minutes, then 5 more minutes: 50 minutes."
+        },
+        {
+          "q": "How long is it from 3:15 to 4:05?",
+          "choices": [
+            "None of these",
+            "50 minutes",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "50 minutes",
+          "why": "From :15 to the next hour is 45 minutes, then 5 more minutes: 50 minutes."
+        },
+        {
+          "q": "How long is it from 4:15 to 5:05?",
+          "choices": [
+            "50 minutes",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "50 minutes",
+          "why": "From :15 to the next hour is 45 minutes, then 5 more minutes: 50 minutes."
+        },
+        {
+          "q": "How long is it from 5:15 to 6:05?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "50 minutes"
+          ],
+          "answer": "50 minutes",
+          "why": "From :15 to the next hour is 45 minutes, then 5 more minutes: 50 minutes."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about calculating elapsed time across an hour. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-132"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-134"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-134",
+      "title": "Reading Timetables and Comparing Journeys",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 14,
+      "level": "Year 5",
+      "goals": [
+        "Use timetable rows, departure times and arrival times to compare journey durations and connections.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use timetable rows, departure times and arrival times to compare journey durations and connections."
+        ],
+        [
+          "Worked example",
+          "A service leaving at 09:18 and arriving at 10:02 takes 44 minutes."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A service leaving at 09:18 and arriving at 10:02 takes 44 minutes.",
+      "quiz": [
+        {
+          "q": "How long is it from 1:15 to 2:05?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "50 minutes",
+            "Not enough information"
+          ],
+          "answer": "50 minutes",
+          "why": "From :15 to the next hour is 45 minutes, then 5 more minutes: 50 minutes."
+        },
+        {
+          "q": "How long is it from 2:15 to 3:05?",
+          "choices": [
+            "None of these",
+            "50 minutes",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "50 minutes",
+          "why": "From :15 to the next hour is 45 minutes, then 5 more minutes: 50 minutes."
+        },
+        {
+          "q": "How long is it from 3:15 to 4:05?",
+          "choices": [
+            "50 minutes",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "50 minutes",
+          "why": "From :15 to the next hour is 45 minutes, then 5 more minutes: 50 minutes."
+        },
+        {
+          "q": "How long is it from 4:15 to 5:05?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "50 minutes"
+          ],
+          "answer": "50 minutes",
+          "why": "From :15 to the next hour is 45 minutes, then 5 more minutes: 50 minutes."
+        },
+        {
+          "q": "How long is it from 5:15 to 6:05?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "50 minutes",
+            "Not enough information"
+          ],
+          "answer": "50 minutes",
+          "why": "From :15 to the next hour is 45 minutes, then 5 more minutes: 50 minutes."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about reading timetables and comparing journeys. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-133"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-135"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-135",
+      "title": "Using Calendar Patterns and Date Intervals",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 15,
+      "level": "Year 5",
+      "goals": [
+        "Use weeks, months and leap-year knowledge to interpret dates and plan intervals.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use weeks, months and leap-year knowledge to interpret dates and plan intervals."
+        ],
+        [
+          "Worked example",
+          "Four weeks after 3 May is 31 May because four weeks is 28 days."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "Four weeks after 3 May is 31 May because four weeks is 28 days.",
+      "quiz": [
+        {
+          "q": "How many days are in 3 complete weeks?",
+          "choices": [
+            "20",
+            "21",
+            "22",
+            "23"
+          ],
+          "answer": "21",
+          "why": "A week has 7 days, so 3 × 7 = 21 days."
+        },
+        {
+          "q": "How many days are in 3 complete weeks?",
+          "choices": [
+            "21",
+            "22",
+            "23",
+            "20"
+          ],
+          "answer": "21",
+          "why": "A week has 7 days, so 3 × 7 = 21 days."
+        },
+        {
+          "q": "How many days are in 3 complete weeks?",
+          "choices": [
+            "22",
+            "23",
+            "20",
+            "21"
+          ],
+          "answer": "21",
+          "why": "A week has 7 days, so 3 × 7 = 21 days."
+        },
+        {
+          "q": "How many days are in 3 complete weeks?",
+          "choices": [
+            "23",
+            "20",
+            "21",
+            "22"
+          ],
+          "answer": "21",
+          "why": "A week has 7 days, so 3 × 7 = 21 days."
+        },
+        {
+          "q": "How many days are in 3 complete weeks?",
+          "choices": [
+            "20",
+            "21",
+            "22",
+            "23"
+          ],
+          "answer": "21",
+          "why": "A week has 7 days, so 3 × 7 = 21 days."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about using calendar patterns and date intervals. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-134"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-136"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-136",
+      "title": "Interpreting Maps with Grid References",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 16,
+      "level": "Year 5",
+      "goals": [
+        "Use grid references and direction language to locate places and describe routes on a map.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use grid references and direction language to locate places and describe routes on a map."
+        ],
+        [
+          "Worked example",
+          "A location at C4 is found by matching column C with row 4."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A location at C4 is found by matching column C with row 4.",
+      "quiz": [
+        {
+          "q": "On a grid, what does the reference B4 identify?",
+          "choices": [
+            "Column B, row 4",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Column B, row 4",
+          "why": "Read the lettered column first, then the numbered row."
+        },
+        {
+          "q": "On a grid, what does the reference B4 identify?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Column B, row 4"
+          ],
+          "answer": "Column B, row 4",
+          "why": "Read the lettered column first, then the numbered row."
+        },
+        {
+          "q": "On a grid, what does the reference B4 identify?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "Column B, row 4",
+            "Not enough information"
+          ],
+          "answer": "Column B, row 4",
+          "why": "Read the lettered column first, then the numbered row."
+        },
+        {
+          "q": "On a grid, what does the reference B4 identify?",
+          "choices": [
+            "None of these",
+            "Column B, row 4",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Column B, row 4",
+          "why": "Read the lettered column first, then the numbered row."
+        },
+        {
+          "q": "On a grid, what does the reference B4 identify?",
+          "choices": [
+            "Column B, row 4",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Column B, row 4",
+          "why": "Read the lettered column first, then the numbered row."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about interpreting maps with grid references. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-135"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-137"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-137",
+      "title": "Using Scale to Estimate Real Distances",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 17,
+      "level": "Year 5",
+      "goals": [
+        "Interpret a map scale and multiply map distances by the scale factor, keeping units consistent.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Interpret a map scale and multiply map distances by the scale factor, keeping units consistent."
+        ],
+        [
+          "Worked example",
+          "If 1 cm represents 2 km, a 3.5 cm route represents 7 km."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "If 1 cm represents 2 km, a 3.5 cm route represents 7 km.",
+      "quiz": [
+        {
+          "q": "A map scale is 1 cm = 3 km. What real distance is shown by 4 cm?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "12 km"
+          ],
+          "answer": "12 km",
+          "why": "Multiply the map distance by 3: 4 × 3 = 12 km."
+        },
+        {
+          "q": "A map scale is 1 cm = 3 km. What real distance is shown by 4 cm?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "12 km",
+            "Not enough information"
+          ],
+          "answer": "12 km",
+          "why": "Multiply the map distance by 3: 4 × 3 = 12 km."
+        },
+        {
+          "q": "A map scale is 1 cm = 3 km. What real distance is shown by 4 cm?",
+          "choices": [
+            "None of these",
+            "12 km",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "12 km",
+          "why": "Multiply the map distance by 3: 4 × 3 = 12 km."
+        },
+        {
+          "q": "A map scale is 1 cm = 3 km. What real distance is shown by 4 cm?",
+          "choices": [
+            "12 km",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "12 km",
+          "why": "Multiply the map distance by 3: 4 × 3 = 12 km."
+        },
+        {
+          "q": "A map scale is 1 cm = 3 km. What real distance is shown by 4 cm?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "12 km"
+          ],
+          "answer": "12 km",
+          "why": "Multiply the map distance by 3: 4 × 3 = 12 km."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about using scale to estimate real distances. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-136"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-138"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-138",
+      "title": "Describing Position and Movement Precisely",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 18,
+      "level": "Year 5",
+      "goals": [
+        "Describe translations and turns using direction, distance and angle language.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Describe translations and turns using direction, distance and angle language."
+        ],
+        [
+          "Worked example",
+          "Move a point 4 squares east and 2 squares south to describe its new position."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "Move a point 4 squares east and 2 squares south to describe its new position.",
+      "quiz": [
+        {
+          "q": "What is the key idea in movement?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "Use evidence and check",
+            "Not enough information"
+          ],
+          "answer": "Use evidence and check",
+          "why": "A mathematical result should be supported by a clear method and a check."
+        },
+        {
+          "q": "What is the key idea in movement?",
+          "choices": [
+            "None of these",
+            "Use evidence and check",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Use evidence and check",
+          "why": "A mathematical result should be supported by a clear method and a check."
+        },
+        {
+          "q": "What is the key idea in movement?",
+          "choices": [
+            "Use evidence and check",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Use evidence and check",
+          "why": "A mathematical result should be supported by a clear method and a check."
+        },
+        {
+          "q": "What is the key idea in movement?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Use evidence and check"
+          ],
+          "answer": "Use evidence and check",
+          "why": "A mathematical result should be supported by a clear method and a check."
+        },
+        {
+          "q": "What is the key idea in movement?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "Use evidence and check",
+            "Not enough information"
+          ],
+          "answer": "Use evidence and check",
+          "why": "A mathematical result should be supported by a clear method and a check."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about describing position and movement precisely. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-137"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-139"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-139",
+      "title": "Comparing Perimeter and Area in Design Problems",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 19,
+      "level": "Year 5",
+      "goals": [
+        "Choose dimensions to meet a perimeter or area condition and explain why the measures are different.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Choose dimensions to meet a perimeter or area condition and explain why the measures are different."
+        ],
+        [
+          "Worked example",
+          "A 2 by 6 rectangle and a 3 by 4 rectangle both have area 12 square units but different perimeters."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A 2 by 6 rectangle and a 3 by 4 rectangle both have area 12 square units but different perimeters.",
+      "quiz": [
+        {
+          "q": "A rectangle is 5 units by 3 units. What is its area?",
+          "choices": [
+            "14",
+            "15",
+            "16",
+            "17"
+          ],
+          "answer": "15",
+          "why": "Area = length × width = 5 × 3 = 15 square units."
+        },
+        {
+          "q": "A rectangle is 5 units by 3 units. What is its area?",
+          "choices": [
+            "15",
+            "16",
+            "17",
+            "14"
+          ],
+          "answer": "15",
+          "why": "Area = length × width = 5 × 3 = 15 square units."
+        },
+        {
+          "q": "A rectangle is 5 units by 3 units. What is its area?",
+          "choices": [
+            "16",
+            "17",
+            "14",
+            "15"
+          ],
+          "answer": "15",
+          "why": "Area = length × width = 5 × 3 = 15 square units."
+        },
+        {
+          "q": "A rectangle is 5 units by 3 units. What is its area?",
+          "choices": [
+            "17",
+            "14",
+            "15",
+            "16"
+          ],
+          "answer": "15",
+          "why": "Area = length × width = 5 × 3 = 15 square units."
+        },
+        {
+          "q": "A rectangle is 5 units by 3 units. What is its area?",
+          "choices": [
+            "14",
+            "15",
+            "16",
+            "17"
+          ],
+          "answer": "15",
+          "why": "Area = length × width = 5 × 3 = 15 square units."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about comparing perimeter and area in design problems. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-138"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-140"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-140",
+      "title": "Choosing Units and Tools for Measurement",
+      "module": "Module 7 — Geometry, Measurement, Time and Spatial Reasoning",
+      "sequence": 20,
+      "level": "Year 5",
+      "goals": [
+        "Select suitable units and measuring tools for length, mass, capacity, temperature and time.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Select suitable units and measuring tools for length, mass, capacity, temperature and time."
+        ],
+        [
+          "Worked example",
+          "A classroom length is better measured in metres with a tape measure than in millimetres with a ruler."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A classroom length is better measured in metres with a tape measure than in millimetres with a ruler.",
+      "quiz": [
+        {
+          "q": "Which unit is most suitable for the mass of a watermelon?",
+          "choices": [
+            "Kilograms",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Kilograms",
+          "why": "A watermelon is much heavier than objects usually measured in grams, so kilograms are suitable."
+        },
+        {
+          "q": "Which unit is most suitable for the mass of a watermelon?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Kilograms"
+          ],
+          "answer": "Kilograms",
+          "why": "A watermelon is much heavier than objects usually measured in grams, so kilograms are suitable."
+        },
+        {
+          "q": "Which unit is most suitable for the mass of a watermelon?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "Kilograms",
+            "Not enough information"
+          ],
+          "answer": "Kilograms",
+          "why": "A watermelon is much heavier than objects usually measured in grams, so kilograms are suitable."
+        },
+        {
+          "q": "Which unit is most suitable for the mass of a watermelon?",
+          "choices": [
+            "None of these",
+            "Kilograms",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Kilograms",
+          "why": "A watermelon is much heavier than objects usually measured in grams, so kilograms are suitable."
+        },
+        {
+          "q": "Which unit is most suitable for the mass of a watermelon?",
+          "choices": [
+            "Kilograms",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Kilograms",
+          "why": "A watermelon is much heavier than objects usually measured in grams, so kilograms are suitable."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about choosing units and tools for measurement. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-139"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-141"
+      ]
+    }
+  ]
+}
