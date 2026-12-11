@@ -604,7 +604,8 @@
           "choices": [
             "2/5",
             "3/8",
-            "1/4"
+            "1/4",
+            "0/8"
           ],
           "answer": "3/8",
           "why": "The denominators match, so add the numerators: 1 + 2 = 3."
