@@ -1,0 +1,1804 @@
+{
+  "year_level": "Year 5",
+  "subject": "Mathematics",
+  "lessons": [
+    {
+      "id": "year-5-mathematics-141",
+      "title": "Planning a Statistical Investigation",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 1,
+      "level": "Year 5",
+      "goals": [
+        "Create a focused question, identify the population and decide what data should be collected.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Create a focused question, identify the population and decide what data should be collected."
+        ],
+        [
+          "Worked example",
+          "A useful question is: How many minutes do Year 5 students read each evening?"
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A useful question is: How many minutes do Year 5 students read each evening?",
+      "quiz": [
+        {
+          "q": "A statistical investigation should begin with what?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "A clear question"
+          ],
+          "answer": "A clear question",
+          "why": "A focused question determines what data needs to be collected."
+        },
+        {
+          "q": "A statistical investigation should begin with what?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "A clear question",
+            "Not enough information"
+          ],
+          "answer": "A clear question",
+          "why": "A focused question determines what data needs to be collected."
+        },
+        {
+          "q": "A statistical investigation should begin with what?",
+          "choices": [
+            "None of these",
+            "A clear question",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "A clear question",
+          "why": "A focused question determines what data needs to be collected."
+        },
+        {
+          "q": "A statistical investigation should begin with what?",
+          "choices": [
+            "A clear question",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "A clear question",
+          "why": "A focused question determines what data needs to be collected."
+        },
+        {
+          "q": "A statistical investigation should begin with what?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "A clear question"
+          ],
+          "answer": "A clear question",
+          "why": "A focused question determines what data needs to be collected."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about planning a statistical investigation. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-140"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-142"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-142",
+      "title": "Choosing Categorical or Numerical Data",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 2,
+      "level": "Year 5",
+      "goals": [
+        "Distinguish categories from numerical measurements and select a suitable way to record each type.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Distinguish categories from numerical measurements and select a suitable way to record each type."
+        ],
+        [
+          "Worked example",
+          "Favourite sport is categorical; daily reading time in minutes is numerical."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "Favourite sport is categorical; daily reading time in minutes is numerical.",
+      "quiz": [
+        {
+          "q": "Favourite music genre is which type of data?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "Categorical",
+            "Not enough information"
+          ],
+          "answer": "Categorical",
+          "why": "Music genres are labels or groups, not numerical measurements."
+        },
+        {
+          "q": "Favourite music genre is which type of data?",
+          "choices": [
+            "None of these",
+            "Categorical",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Categorical",
+          "why": "Music genres are labels or groups, not numerical measurements."
+        },
+        {
+          "q": "Favourite music genre is which type of data?",
+          "choices": [
+            "Categorical",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Categorical",
+          "why": "Music genres are labels or groups, not numerical measurements."
+        },
+        {
+          "q": "Favourite music genre is which type of data?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Categorical"
+          ],
+          "answer": "Categorical",
+          "why": "Music genres are labels or groups, not numerical measurements."
+        },
+        {
+          "q": "Favourite music genre is which type of data?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "Categorical",
+            "Not enough information"
+          ],
+          "answer": "Categorical",
+          "why": "Music genres are labels or groups, not numerical measurements."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about choosing categorical or numerical data. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-141"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-143"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-143",
+      "title": "Designing Fair Data Collection",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 3,
+      "level": "Year 5",
+      "goals": [
+        "Use consistent questions, clear units and an unbiased method so collected data can answer the investigation question.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use consistent questions, clear units and an unbiased method so collected data can answer the investigation question."
+        ],
+        [
+          "Worked example",
+          "Ask every participant the same neutral question and record answers using the same unit."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "Ask every participant the same neutral question and record answers using the same unit.",
+      "quiz": [
+        {
+          "q": "What makes a survey question less biased?",
+          "choices": [
+            "None of these",
+            "Neutral wording",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Neutral wording",
+          "why": "Neutral wording does not push respondents towards a particular answer."
+        },
+        {
+          "q": "What makes a survey question less biased?",
+          "choices": [
+            "Neutral wording",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Neutral wording",
+          "why": "Neutral wording does not push respondents towards a particular answer."
+        },
+        {
+          "q": "What makes a survey question less biased?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Neutral wording"
+          ],
+          "answer": "Neutral wording",
+          "why": "Neutral wording does not push respondents towards a particular answer."
+        },
+        {
+          "q": "What makes a survey question less biased?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "Neutral wording",
+            "Not enough information"
+          ],
+          "answer": "Neutral wording",
+          "why": "Neutral wording does not push respondents towards a particular answer."
+        },
+        {
+          "q": "What makes a survey question less biased?",
+          "choices": [
+            "None of these",
+            "Neutral wording",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Neutral wording",
+          "why": "Neutral wording does not push respondents towards a particular answer."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about designing fair data collection. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-142"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-144"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-144",
+      "title": "Creating Frequency Tables",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 4,
+      "level": "Year 5",
+      "goals": [
+        "Tally observations and convert tallies into frequencies, checking that the total matches the number of observations.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Tally observations and convert tallies into frequencies, checking that the total matches the number of observations."
+        ],
+        [
+          "Worked example",
+          "Frequencies 4, 7 and 5 represent 16 observations altogether."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "Frequencies 4, 7 and 5 represent 16 observations altogether.",
+      "quiz": [
+        {
+          "q": "Frequencies are 3, 5 and 7. How many observations are there?",
+          "choices": [
+            "15",
+            "16",
+            "17",
+            "14"
+          ],
+          "answer": "15",
+          "why": "Add the frequencies: 3 + 5 + 7 = 15."
+        },
+        {
+          "q": "Frequencies are 3, 5 and 7. How many observations are there?",
+          "choices": [
+            "16",
+            "17",
+            "14",
+            "15"
+          ],
+          "answer": "15",
+          "why": "Add the frequencies: 3 + 5 + 7 = 15."
+        },
+        {
+          "q": "Frequencies are 3, 5 and 7. How many observations are there?",
+          "choices": [
+            "17",
+            "14",
+            "15",
+            "16"
+          ],
+          "answer": "15",
+          "why": "Add the frequencies: 3 + 5 + 7 = 15."
+        },
+        {
+          "q": "Frequencies are 3, 5 and 7. How many observations are there?",
+          "choices": [
+            "14",
+            "15",
+            "16",
+            "17"
+          ],
+          "answer": "15",
+          "why": "Add the frequencies: 3 + 5 + 7 = 15."
+        },
+        {
+          "q": "Frequencies are 3, 5 and 7. How many observations are there?",
+          "choices": [
+            "15",
+            "16",
+            "17",
+            "14"
+          ],
+          "answer": "15",
+          "why": "Add the frequencies: 3 + 5 + 7 = 15."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about creating frequency tables. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-143"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-145"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-145",
+      "title": "Selecting Suitable Graphs for Data",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 5,
+      "level": "Year 5",
+      "goals": [
+        "Choose a display that matches the data type and purpose, and explain why it is suitable.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Choose a display that matches the data type and purpose, and explain why it is suitable."
+        ],
+        [
+          "Worked example",
+          "A column graph is useful for comparing counts across categories."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A column graph is useful for comparing counts across categories.",
+      "quiz": [
+        {
+          "q": "Which graph is useful for comparing counts in categories?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Column graph"
+          ],
+          "answer": "Column graph",
+          "why": "Column graphs make category counts easy to compare."
+        },
+        {
+          "q": "Which graph is useful for comparing counts in categories?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "Column graph",
+            "Not enough information"
+          ],
+          "answer": "Column graph",
+          "why": "Column graphs make category counts easy to compare."
+        },
+        {
+          "q": "Which graph is useful for comparing counts in categories?",
+          "choices": [
+            "None of these",
+            "Column graph",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Column graph",
+          "why": "Column graphs make category counts easy to compare."
+        },
+        {
+          "q": "Which graph is useful for comparing counts in categories?",
+          "choices": [
+            "Column graph",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Column graph",
+          "why": "Column graphs make category counts easy to compare."
+        },
+        {
+          "q": "Which graph is useful for comparing counts in categories?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Column graph"
+          ],
+          "answer": "Column graph",
+          "why": "Column graphs make category counts easy to compare."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about selecting suitable graphs for data. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-144"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-146"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-146",
+      "title": "Reading Two-way Tables",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 6,
+      "level": "Year 5",
+      "goals": [
+        "Use row and column headings to find values and compare groups within a two-way table.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use row and column headings to find values and compare groups within a two-way table."
+        ],
+        [
+          "Worked example",
+          "A table can show how many students in each class prefer different sports."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A table can show how many students in each class prefer different sports.",
+      "quiz": [
+        {
+          "q": "What two features identify a cell in a two-way table?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "A row and a column",
+            "Not enough information"
+          ],
+          "answer": "A row and a column",
+          "why": "The row and column headings together identify the information in a cell."
+        },
+        {
+          "q": "What two features identify a cell in a two-way table?",
+          "choices": [
+            "None of these",
+            "A row and a column",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "A row and a column",
+          "why": "The row and column headings together identify the information in a cell."
+        },
+        {
+          "q": "What two features identify a cell in a two-way table?",
+          "choices": [
+            "A row and a column",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "A row and a column",
+          "why": "The row and column headings together identify the information in a cell."
+        },
+        {
+          "q": "What two features identify a cell in a two-way table?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "A row and a column"
+          ],
+          "answer": "A row and a column",
+          "why": "The row and column headings together identify the information in a cell."
+        },
+        {
+          "q": "What two features identify a cell in a two-way table?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "A row and a column",
+            "Not enough information"
+          ],
+          "answer": "A row and a column",
+          "why": "The row and column headings together identify the information in a cell."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about reading two-way tables. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-145"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-147"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-147",
+      "title": "Comparing Data Sets with the Mean",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 7,
+      "level": "Year 5",
+      "goals": [
+        "Calculate and compare means while recognising that the mean is one summary and may not describe every value.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Calculate and compare means while recognising that the mean is one summary and may not describe every value."
+        ],
+        [
+          "Worked example",
+          "For 4, 6, 8 and 10, the mean is (4 + 6 + 8 + 10) ÷ 4 = 7."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "For 4, 6, 8 and 10, the mean is (4 + 6 + 8 + 10) ÷ 4 = 7.",
+      "quiz": [
+        {
+          "q": "Find the mean of 4, 6, 8.",
+          "choices": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": "6",
+          "why": "Add the values and divide by 3: 18 ÷ 3 = 6."
+        },
+        {
+          "q": "Find the mean of 5, 7, 9.",
+          "choices": [
+            "7",
+            "8",
+            "9",
+            "6"
+          ],
+          "answer": "7",
+          "why": "Add the values and divide by 3: 21 ÷ 3 = 7."
+        },
+        {
+          "q": "Find the mean of 6, 8, 10.",
+          "choices": [
+            "9",
+            "10",
+            "7",
+            "8"
+          ],
+          "answer": "8",
+          "why": "Add the values and divide by 3: 24 ÷ 3 = 8."
+        },
+        {
+          "q": "Find the mean of 7, 9, 11.",
+          "choices": [
+            "11",
+            "8",
+            "9",
+            "10"
+          ],
+          "answer": "9",
+          "why": "Add the values and divide by 3: 27 ÷ 3 = 9."
+        },
+        {
+          "q": "Find the mean of 8, 10, 12.",
+          "choices": [
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "answer": "10",
+          "why": "Add the values and divide by 3: 30 ÷ 3 = 10."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about comparing data sets with the mean. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-146"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-148"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-148",
+      "title": "Choosing Mean, Median or Mode",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 8,
+      "level": "Year 5",
+      "goals": [
+        "Select a measure of centre that suits the data and explain how unusual values affect the choice.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Select a measure of centre that suits the data and explain how unusual values affect the choice."
+        ],
+        [
+          "Worked example",
+          "For 2, 3, 3, 4 and 18, the median is 3 and is less affected by the high value than the mean."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "For 2, 3, 3, 4 and 18, the median is 3 and is less affected by the high value than the mean.",
+      "quiz": [
+        {
+          "q": "Which measure of centre is the middle value after ordering data?",
+          "choices": [
+            "Median",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Median",
+          "why": "The median is the middle value in an ordered data set."
+        },
+        {
+          "q": "Which measure of centre is the middle value after ordering data?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Median"
+          ],
+          "answer": "Median",
+          "why": "The median is the middle value in an ordered data set."
+        },
+        {
+          "q": "Which measure of centre is the middle value after ordering data?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "Median",
+            "Not enough information"
+          ],
+          "answer": "Median",
+          "why": "The median is the middle value in an ordered data set."
+        },
+        {
+          "q": "Which measure of centre is the middle value after ordering data?",
+          "choices": [
+            "None of these",
+            "Median",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Median",
+          "why": "The median is the middle value in an ordered data set."
+        },
+        {
+          "q": "Which measure of centre is the middle value after ordering data?",
+          "choices": [
+            "Median",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Median",
+          "why": "The median is the middle value in an ordered data set."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about choosing mean, median or mode. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-147"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-149"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-149",
+      "title": "Understanding Range and Spread",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 9,
+      "level": "Year 5",
+      "goals": [
+        "Calculate the range and use it to describe the spread between the smallest and largest values.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Calculate the range and use it to describe the spread between the smallest and largest values."
+        ],
+        [
+          "Worked example",
+          "For 12, 15, 17 and 23, the range is 23 − 12 = 11."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "For 12, 15, 17 and 23, the range is 23 − 12 = 11.",
+      "quiz": [
+        {
+          "q": "Find the range of 4, 7, 17.",
+          "choices": [
+            "14",
+            "15",
+            "12",
+            "13"
+          ],
+          "answer": "13",
+          "why": "Range = largest − smallest = 17 − 4 = 13."
+        },
+        {
+          "q": "Find the range of 5, 8, 18.",
+          "choices": [
+            "15",
+            "12",
+            "13",
+            "14"
+          ],
+          "answer": "13",
+          "why": "Range = largest − smallest = 18 − 5 = 13."
+        },
+        {
+          "q": "Find the range of 6, 9, 19.",
+          "choices": [
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
+          "answer": "13",
+          "why": "Range = largest − smallest = 19 − 6 = 13."
+        },
+        {
+          "q": "Find the range of 7, 10, 20.",
+          "choices": [
+            "13",
+            "14",
+            "15",
+            "12"
+          ],
+          "answer": "13",
+          "why": "Range = largest − smallest = 20 − 7 = 13."
+        },
+        {
+          "q": "Find the range of 8, 11, 21.",
+          "choices": [
+            "14",
+            "15",
+            "12",
+            "13"
+          ],
+          "answer": "13",
+          "why": "Range = largest − smallest = 21 − 8 = 13."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about understanding range and spread. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-148"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-150"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-150",
+      "title": "Identifying Misleading Graphs",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 10,
+      "level": "Year 5",
+      "goals": [
+        "Check axis starts, interval sizes, labels and omitted categories before accepting a graph's message.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Check axis starts, interval sizes, labels and omitted categories before accepting a graph's message."
+        ],
+        [
+          "Worked example",
+          "A vertical axis starting at 90 can exaggerate small differences between values near 100."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A vertical axis starting at 90 can exaggerate small differences between values near 100.",
+      "quiz": [
+        {
+          "q": "What should you check first when a graph may exaggerate differences?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "The axis scale",
+            "Not enough information"
+          ],
+          "answer": "The axis scale",
+          "why": "A shortened or uneven axis can make small differences appear much larger."
+        },
+        {
+          "q": "What should you check first when a graph may exaggerate differences?",
+          "choices": [
+            "None of these",
+            "The axis scale",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "The axis scale",
+          "why": "A shortened or uneven axis can make small differences appear much larger."
+        },
+        {
+          "q": "What should you check first when a graph may exaggerate differences?",
+          "choices": [
+            "The axis scale",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "The axis scale",
+          "why": "A shortened or uneven axis can make small differences appear much larger."
+        },
+        {
+          "q": "What should you check first when a graph may exaggerate differences?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "The axis scale"
+          ],
+          "answer": "The axis scale",
+          "why": "A shortened or uneven axis can make small differences appear much larger."
+        },
+        {
+          "q": "What should you check first when a graph may exaggerate differences?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "The axis scale",
+            "Not enough information"
+          ],
+          "answer": "The axis scale",
+          "why": "A shortened or uneven axis can make small differences appear much larger."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about identifying misleading graphs. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-149"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-151"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-151",
+      "title": "Interpreting Data in Context",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 11,
+      "level": "Year 5",
+      "goals": [
+        "Combine graph features and summary statistics to make a conclusion that answers the original question.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Combine graph features and summary statistics to make a conclusion that answers the original question."
+        ],
+        [
+          "Worked example",
+          "A higher mean reading time suggests a group reads longer on average, but does not prove every student does."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A higher mean reading time suggests a group reads longer on average, but does not prove every student does.",
+      "quiz": [
+        {
+          "q": "A group has a higher mean than another group. What does this tell you?",
+          "choices": [
+            "None of these",
+            "Its average is higher",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Its average is higher",
+          "why": "The mean describes the arithmetic average, not every individual's result."
+        },
+        {
+          "q": "A group has a higher mean than another group. What does this tell you?",
+          "choices": [
+            "Its average is higher",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Its average is higher",
+          "why": "The mean describes the arithmetic average, not every individual's result."
+        },
+        {
+          "q": "A group has a higher mean than another group. What does this tell you?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Its average is higher"
+          ],
+          "answer": "Its average is higher",
+          "why": "The mean describes the arithmetic average, not every individual's result."
+        },
+        {
+          "q": "A group has a higher mean than another group. What does this tell you?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "Its average is higher",
+            "Not enough information"
+          ],
+          "answer": "Its average is higher",
+          "why": "The mean describes the arithmetic average, not every individual's result."
+        },
+        {
+          "q": "A group has a higher mean than another group. What does this tell you?",
+          "choices": [
+            "None of these",
+            "Its average is higher",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Its average is higher",
+          "why": "The mean describes the arithmetic average, not every individual's result."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about interpreting data in context. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-150"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-152"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-152",
+      "title": "Making Predictions from Repeated Data",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 12,
+      "level": "Year 5",
+      "goals": [
+        "Use patterns in repeated observations to make cautious predictions and explain uncertainty.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use patterns in repeated observations to make cautious predictions and explain uncertainty."
+        ],
+        [
+          "Worked example",
+          "If a spinner lands on blue often in a short trial, that does not guarantee blue on the next spin."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "If a spinner lands on blue often in a short trial, that does not guarantee blue on the next spin.",
+      "quiz": [
+        {
+          "q": "Does a random trial guarantee the same result next time?",
+          "choices": [
+            "No",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "No",
+          "why": "Random outcomes can vary; earlier results do not guarantee the next outcome."
+        },
+        {
+          "q": "Does a random trial guarantee the same result next time?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "No"
+          ],
+          "answer": "No",
+          "why": "Random outcomes can vary; earlier results do not guarantee the next outcome."
+        },
+        {
+          "q": "Does a random trial guarantee the same result next time?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "No",
+            "Not enough information"
+          ],
+          "answer": "No",
+          "why": "Random outcomes can vary; earlier results do not guarantee the next outcome."
+        },
+        {
+          "q": "Does a random trial guarantee the same result next time?",
+          "choices": [
+            "None of these",
+            "No",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "No",
+          "why": "Random outcomes can vary; earlier results do not guarantee the next outcome."
+        },
+        {
+          "q": "Does a random trial guarantee the same result next time?",
+          "choices": [
+            "No",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "No",
+          "why": "Random outcomes can vary; earlier results do not guarantee the next outcome."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about making predictions from repeated data. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-151"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-153"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-153",
+      "title": "Describing Chance with Fractions",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 13,
+      "level": "Year 5",
+      "goals": [
+        "Represent equally likely outcomes using fractions and compare their likelihoods.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Represent equally likely outcomes using fractions and compare their likelihoods."
+        ],
+        [
+          "Worked example",
+          "A fair six-sided die has a 1/6 chance of landing on any one specified number."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A fair six-sided die has a 1/6 chance of landing on any one specified number.",
+      "quiz": [
+        {
+          "q": "A fair die has six equally likely faces. What is the chance of rolling a 2?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "1/6"
+          ],
+          "answer": "1/6",
+          "why": "One of the six equally likely outcomes is a 2."
+        },
+        {
+          "q": "A fair die has six equally likely faces. What is the chance of rolling a 2?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "1/6",
+            "Not enough information"
+          ],
+          "answer": "1/6",
+          "why": "One of the six equally likely outcomes is a 2."
+        },
+        {
+          "q": "A fair die has six equally likely faces. What is the chance of rolling a 2?",
+          "choices": [
+            "None of these",
+            "1/6",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "1/6",
+          "why": "One of the six equally likely outcomes is a 2."
+        },
+        {
+          "q": "A fair die has six equally likely faces. What is the chance of rolling a 2?",
+          "choices": [
+            "1/6",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "1/6",
+          "why": "One of the six equally likely outcomes is a 2."
+        },
+        {
+          "q": "A fair die has six equally likely faces. What is the chance of rolling a 2?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "1/6"
+          ],
+          "answer": "1/6",
+          "why": "One of the six equally likely outcomes is a 2."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about describing chance with fractions. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-152"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-154"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-154",
+      "title": "Comparing Theoretical and Experimental Results",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 14,
+      "level": "Year 5",
+      "goals": [
+        "Compare expected probabilities with trial results and explain why small samples can vary.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Compare expected probabilities with trial results and explain why small samples can vary."
+        ],
+        [
+          "Worked example",
+          "A fair coin has a theoretical 1/2 chance of heads, but 6 flips may not give exactly 3 heads."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A fair coin has a theoretical 1/2 chance of heads, but 6 flips may not give exactly 3 heads.",
+      "quiz": [
+        {
+          "q": "Why can experimental results differ from theoretical probability?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "Random variation",
+            "Not enough information"
+          ],
+          "answer": "Random variation",
+          "why": "A limited number of trials may not match the expected proportion exactly."
+        },
+        {
+          "q": "Why can experimental results differ from theoretical probability?",
+          "choices": [
+            "None of these",
+            "Random variation",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Random variation",
+          "why": "A limited number of trials may not match the expected proportion exactly."
+        },
+        {
+          "q": "Why can experimental results differ from theoretical probability?",
+          "choices": [
+            "Random variation",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Random variation",
+          "why": "A limited number of trials may not match the expected proportion exactly."
+        },
+        {
+          "q": "Why can experimental results differ from theoretical probability?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Random variation"
+          ],
+          "answer": "Random variation",
+          "why": "A limited number of trials may not match the expected proportion exactly."
+        },
+        {
+          "q": "Why can experimental results differ from theoretical probability?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "Random variation",
+            "Not enough information"
+          ],
+          "answer": "Random variation",
+          "why": "A limited number of trials may not match the expected proportion exactly."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about comparing theoretical and experimental results. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-153"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-155"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-155",
+      "title": "Designing a Fair Random Game",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 15,
+      "level": "Year 5",
+      "goals": [
+        "Check whether players have equal chances and revise rules that give one player an advantage.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Check whether players have equal chances and revise rules that give one player an advantage."
+        ],
+        [
+          "Worked example",
+          "If one player wins on 1 outcome and another on 5 equally likely outcomes, the game is not fair."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "If one player wins on 1 outcome and another on 5 equally likely outcomes, the game is not fair.",
+      "quiz": [
+        {
+          "q": "A fair game should give players what?",
+          "choices": [
+            "None of these",
+            "Equal chances of winning",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Equal chances of winning",
+          "why": "If the game is fair, the rules should not give one player a probability advantage."
+        },
+        {
+          "q": "A fair game should give players what?",
+          "choices": [
+            "Equal chances of winning",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Equal chances of winning",
+          "why": "If the game is fair, the rules should not give one player a probability advantage."
+        },
+        {
+          "q": "A fair game should give players what?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Equal chances of winning"
+          ],
+          "answer": "Equal chances of winning",
+          "why": "If the game is fair, the rules should not give one player a probability advantage."
+        },
+        {
+          "q": "A fair game should give players what?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "Equal chances of winning",
+            "Not enough information"
+          ],
+          "answer": "Equal chances of winning",
+          "why": "If the game is fair, the rules should not give one player a probability advantage."
+        },
+        {
+          "q": "A fair game should give players what?",
+          "choices": [
+            "None of these",
+            "Equal chances of winning",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Equal chances of winning",
+          "why": "If the game is fair, the rules should not give one player a probability advantage."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about designing a fair random game. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-154"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-156"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-156",
+      "title": "Using Venn Diagrams to Sort Information",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 16,
+      "level": "Year 5",
+      "goals": [
+        "Place items in sets based on stated properties and use intersections for items that belong to both sets.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Place items in sets based on stated properties and use intersections for items that belong to both sets."
+        ],
+        [
+          "Worked example",
+          "A number divisible by 2 and 3 belongs in the overlap of both sets."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A number divisible by 2 and 3 belongs in the overlap of both sets.",
+      "quiz": [
+        {
+          "q": "In a Venn diagram, where do items belonging to both sets go?",
+          "choices": [
+            "The intersection",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "The intersection",
+          "why": "The overlapping region represents membership of both sets."
+        },
+        {
+          "q": "In a Venn diagram, where do items belonging to both sets go?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "The intersection"
+          ],
+          "answer": "The intersection",
+          "why": "The overlapping region represents membership of both sets."
+        },
+        {
+          "q": "In a Venn diagram, where do items belonging to both sets go?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "The intersection",
+            "Not enough information"
+          ],
+          "answer": "The intersection",
+          "why": "The overlapping region represents membership of both sets."
+        },
+        {
+          "q": "In a Venn diagram, where do items belonging to both sets go?",
+          "choices": [
+            "None of these",
+            "The intersection",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "The intersection",
+          "why": "The overlapping region represents membership of both sets."
+        },
+        {
+          "q": "In a Venn diagram, where do items belonging to both sets go?",
+          "choices": [
+            "The intersection",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "The intersection",
+          "why": "The overlapping region represents membership of both sets."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about using venn diagrams to sort information. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-155"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-157"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-157",
+      "title": "Solving Problems with Multiple Data Sources",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 17,
+      "level": "Year 5",
+      "goals": [
+        "Combine information from tables, graphs and written conditions while checking units and time periods.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Combine information from tables, graphs and written conditions while checking units and time periods."
+        ],
+        [
+          "Worked example",
+          "Compare weekly totals only after confirming both tables cover the same number of days."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "Compare weekly totals only after confirming both tables cover the same number of days.",
+      "quiz": [
+        {
+          "q": "Before comparing two data sources, what should you check?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Their units and time periods"
+          ],
+          "answer": "Their units and time periods",
+          "why": "Different units or time periods can make a comparison misleading."
+        },
+        {
+          "q": "Before comparing two data sources, what should you check?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "Their units and time periods",
+            "Not enough information"
+          ],
+          "answer": "Their units and time periods",
+          "why": "Different units or time periods can make a comparison misleading."
+        },
+        {
+          "q": "Before comparing two data sources, what should you check?",
+          "choices": [
+            "None of these",
+            "Their units and time periods",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Their units and time periods",
+          "why": "Different units or time periods can make a comparison misleading."
+        },
+        {
+          "q": "Before comparing two data sources, what should you check?",
+          "choices": [
+            "Their units and time periods",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Their units and time periods",
+          "why": "Different units or time periods can make a comparison misleading."
+        },
+        {
+          "q": "Before comparing two data sources, what should you check?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Their units and time periods"
+          ],
+          "answer": "Their units and time periods",
+          "why": "Different units or time periods can make a comparison misleading."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about solving problems with multiple data sources. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-156"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-158"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-158",
+      "title": "Using Mathematics to Evaluate Claims",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 18,
+      "level": "Year 5",
+      "goals": [
+        "Check numerical claims by recalculating totals, comparing proportions and identifying missing context.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Check numerical claims by recalculating totals, comparing proportions and identifying missing context."
+        ],
+        [
+          "Worked example",
+          "A claim that 8 out of 10 is 80% can be checked by 8 ÷ 10 × 100."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A claim that 8 out of 10 is 80% can be checked by 8 ÷ 10 × 100.",
+      "quiz": [
+        {
+          "q": "What percentage is 8 out of 10?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "80%",
+            "Not enough information"
+          ],
+          "answer": "80%",
+          "why": "8 ÷ 10 × 100 = 80%."
+        },
+        {
+          "q": "What percentage is 8 out of 10?",
+          "choices": [
+            "None of these",
+            "80%",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "80%",
+          "why": "8 ÷ 10 × 100 = 80%."
+        },
+        {
+          "q": "What percentage is 8 out of 10?",
+          "choices": [
+            "80%",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "80%",
+          "why": "8 ÷ 10 × 100 = 80%."
+        },
+        {
+          "q": "What percentage is 8 out of 10?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "80%"
+          ],
+          "answer": "80%",
+          "why": "8 ÷ 10 × 100 = 80%."
+        },
+        {
+          "q": "What percentage is 8 out of 10?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "80%",
+            "Not enough information"
+          ],
+          "answer": "80%",
+          "why": "8 ÷ 10 × 100 = 80%."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about using mathematics to evaluate claims. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-157"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-159"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-159",
+      "title": "Presenting a Data-based Conclusion",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 19,
+      "level": "Year 5",
+      "goals": [
+        "Write a conclusion that includes evidence, a comparison and a limitation of the investigation.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Write a conclusion that includes evidence, a comparison and a limitation of the investigation."
+        ],
+        [
+          "Worked example",
+          "State the main pattern, quote relevant values and mention if the sample was small."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "State the main pattern, quote relevant values and mention if the sample was small.",
+      "quiz": [
+        {
+          "q": "A strong data conclusion should include what?",
+          "choices": [
+            "None of these",
+            "Evidence from the data",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Evidence from the data",
+          "why": "Use specific values or patterns to support the conclusion."
+        },
+        {
+          "q": "A strong data conclusion should include what?",
+          "choices": [
+            "Evidence from the data",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Evidence from the data",
+          "why": "Use specific values or patterns to support the conclusion."
+        },
+        {
+          "q": "A strong data conclusion should include what?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Evidence from the data"
+          ],
+          "answer": "Evidence from the data",
+          "why": "Use specific values or patterns to support the conclusion."
+        },
+        {
+          "q": "A strong data conclusion should include what?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "Evidence from the data",
+            "Not enough information"
+          ],
+          "answer": "Evidence from the data",
+          "why": "Use specific values or patterns to support the conclusion."
+        },
+        {
+          "q": "A strong data conclusion should include what?",
+          "choices": [
+            "None of these",
+            "Evidence from the data",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Evidence from the data",
+          "why": "Use specific values or patterns to support the conclusion."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about presenting a data-based conclusion. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-158"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-160"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-160",
+      "title": "Designing a Complete Mini-investigation",
+      "module": "Module 8 — Data Investigation, Chance and Mathematical Applications",
+      "sequence": 20,
+      "level": "Year 5",
+      "goals": [
+        "Bring together a question, collection plan, display, summary and evidence-based conclusion.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Bring together a question, collection plan, display, summary and evidence-based conclusion."
+        ],
+        [
+          "Worked example",
+          "Investigate travel methods to school, tally responses, graph categories and explain the most common result."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "Investigate travel methods to school, tally responses, graph categories and explain the most common result.",
+      "quiz": [
+        {
+          "q": "Which sequence best describes a data investigation?",
+          "choices": [
+            "Question, collect, display, interpret",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Question, collect, display, interpret",
+          "why": "A clear question guides collection, display and interpretation."
+        },
+        {
+          "q": "Which sequence best describes a data investigation?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Question, collect, display, interpret"
+          ],
+          "answer": "Question, collect, display, interpret",
+          "why": "A clear question guides collection, display and interpretation."
+        },
+        {
+          "q": "Which sequence best describes a data investigation?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "Question, collect, display, interpret",
+            "Not enough information"
+          ],
+          "answer": "Question, collect, display, interpret",
+          "why": "A clear question guides collection, display and interpretation."
+        },
+        {
+          "q": "Which sequence best describes a data investigation?",
+          "choices": [
+            "None of these",
+            "Question, collect, display, interpret",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "Question, collect, display, interpret",
+          "why": "A clear question guides collection, display and interpretation."
+        },
+        {
+          "q": "Which sequence best describes a data investigation?",
+          "choices": [
+            "Question, collect, display, interpret",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Question, collect, display, interpret",
+          "why": "A clear question guides collection, display and interpretation."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about designing a complete mini-investigation. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-159"
+      ],
+      "next_lessons": []
+    }
+  ]
+}
