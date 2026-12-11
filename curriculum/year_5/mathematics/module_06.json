@@ -1,0 +1,1803 @@
+{
+  "year_level": "Year 5",
+  "subject": "Mathematics",
+  "lessons": [
+    {
+      "id": "year-5-mathematics-101",
+      "title": "Solving Multi-step Number Problems",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 1,
+      "level": "Year 5",
+      "goals": [
+        "Plan a sequence of operations, record intermediate results and check whether the final answer fits the context.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Plan a sequence of operations, record intermediate results and check whether the final answer fits the context."
+        ],
+        [
+          "Worked example",
+          "A club buys 4 packs of 18 pencils and shares them equally among 6 tables: (4 × 18) ÷ 6 = 12 pencils per table."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A club buys 4 packs of 18 pencils and shares them equally among 6 tables: (4 × 18) ÷ 6 = 12 pencils per table.",
+      "quiz": [
+        {
+          "q": "A group has 103 rows with 2 objects in each row. How many objects are there?",
+          "choices": [
+            "207",
+            "208",
+            "205",
+            "206"
+          ],
+          "answer": "206",
+          "why": "Multiply the equal groups: 103 × 2 = 206."
+        },
+        {
+          "q": "A group has 104 rows with 3 objects in each row. How many objects are there?",
+          "choices": [
+            "314",
+            "311",
+            "312",
+            "313"
+          ],
+          "answer": "312",
+          "why": "Multiply the equal groups: 104 × 3 = 312."
+        },
+        {
+          "q": "A group has 105 rows with 4 objects in each row. How many objects are there?",
+          "choices": [
+            "419",
+            "420",
+            "421",
+            "422"
+          ],
+          "answer": "420",
+          "why": "Multiply the equal groups: 105 × 4 = 420."
+        },
+        {
+          "q": "A group has 106 rows with 5 objects in each row. How many objects are there?",
+          "choices": [
+            "530",
+            "531",
+            "532",
+            "529"
+          ],
+          "answer": "530",
+          "why": "Multiply the equal groups: 106 × 5 = 530."
+        },
+        {
+          "q": "A group has 107 rows with 6 objects in each row. How many objects are there?",
+          "choices": [
+            "643",
+            "644",
+            "641",
+            "642"
+          ],
+          "answer": "642",
+          "why": "Multiply the equal groups: 107 × 6 = 642."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about solving multi-step number problems. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-mathematics-102"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-102",
+      "title": "Choosing Efficient Written Strategies",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 2,
+      "level": "Year 5",
+      "goals": [
+        "Compare partitioning, compensation and written algorithms to choose an efficient method for larger calculations.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Compare partitioning, compensation and written algorithms to choose an efficient method for larger calculations."
+        ],
+        [
+          "Worked example",
+          "For 398 + 257, calculate 400 + 257 − 2 = 655."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "For 398 + 257, calculate 400 + 257 − 2 = 655.",
+      "quiz": [
+        {
+          "q": "Calculate 3848 + 38.",
+          "choices": [
+            "3888",
+            "3885",
+            "3886",
+            "3887"
+          ],
+          "answer": "3886",
+          "why": "Add the two amounts carefully: 3848 + 38 = 3886."
+        },
+        {
+          "q": "Calculate 3885 + 57.",
+          "choices": [
+            "3941",
+            "3942",
+            "3943",
+            "3944"
+          ],
+          "answer": "3942",
+          "why": "Add the two amounts carefully: 3885 + 57 = 3942."
+        },
+        {
+          "q": "Calculate 3922 + 76.",
+          "choices": [
+            "3998",
+            "3999",
+            "4000",
+            "3997"
+          ],
+          "answer": "3998",
+          "why": "Add the two amounts carefully: 3922 + 76 = 3998."
+        },
+        {
+          "q": "Calculate 3959 + 95.",
+          "choices": [
+            "4055",
+            "4056",
+            "4053",
+            "4054"
+          ],
+          "answer": "4054",
+          "why": "Add the two amounts carefully: 3959 + 95 = 4054."
+        },
+        {
+          "q": "Calculate 3996 + 114.",
+          "choices": [
+            "4112",
+            "4109",
+            "4110",
+            "4111"
+          ],
+          "answer": "4110",
+          "why": "Add the two amounts carefully: 3996 + 114 = 4110."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about choosing efficient written strategies. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-101"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-103"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-103",
+      "title": "Estimating Before Calculating",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 3,
+      "level": "Year 5",
+      "goals": [
+        "Round values to useful numbers to predict a reasonable answer before completing an exact calculation.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Round values to useful numbers to predict a reasonable answer before completing an exact calculation."
+        ],
+        [
+          "Worked example",
+          "For 49 × 21, estimate 50 × 20 = 1,000; the exact answer is close to this."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "For 49 × 21, estimate 50 × 20 = 1,000; the exact answer is close to this.",
+      "quiz": [
+        {
+          "q": "Which is the best estimate for 1995 × 18?",
+          "choices": [
+            "39999",
+            "40000",
+            "40001",
+            "40002"
+          ],
+          "answer": "40000",
+          "why": "Round each factor to a nearby ten to estimate: about 2000 × 20 = 40000."
+        },
+        {
+          "q": "Which is the best estimate for 2014 × 27?",
+          "choices": [
+            "60300",
+            "60301",
+            "60302",
+            "60299"
+          ],
+          "answer": "60300",
+          "why": "Round each factor to a nearby ten to estimate: about 2010 × 30 = 60300."
+        },
+        {
+          "q": "Which is the best estimate for 2033 × 36?",
+          "choices": [
+            "81201",
+            "81202",
+            "81199",
+            "81200"
+          ],
+          "answer": "81200",
+          "why": "Round each factor to a nearby ten to estimate: about 2030 × 40 = 81200."
+        },
+        {
+          "q": "Which is the best estimate for 2052 × 45?",
+          "choices": [
+            "102502",
+            "102499",
+            "102500",
+            "102501"
+          ],
+          "answer": "102500",
+          "why": "Round each factor to a nearby ten to estimate: about 2050 × 50 = 102500."
+        },
+        {
+          "q": "Which is the best estimate for 2071 × 54?",
+          "choices": [
+            "103499",
+            "103500",
+            "103501",
+            "103502"
+          ],
+          "answer": "103500",
+          "why": "Round each factor to a nearby ten to estimate: about 2070 × 50 = 103500."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about estimating before calculating. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-102"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-104"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-104",
+      "title": "Checking Calculations with Inverse Operations",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 4,
+      "level": "Year 5",
+      "goals": [
+        "Use addition and subtraction, or multiplication and division, as inverse pairs to test a result.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use addition and subtraction, or multiplication and division, as inverse pairs to test a result."
+        ],
+        [
+          "Worked example",
+          "If 864 ÷ 12 = 72, check with 72 × 12 = 864."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "If 864 ÷ 12 = 72, check with 72 × 12 = 864.",
+      "quiz": [
+        {
+          "q": "A multiplication fact is 212 ÷ 106 = ?",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "1"
+          ],
+          "answer": "2",
+          "why": "Use the inverse multiplication fact: 106 × 2 = 212."
+        },
+        {
+          "q": "A multiplication fact is 321 ÷ 107 = ?",
+          "choices": [
+            "4",
+            "5",
+            "2",
+            "3"
+          ],
+          "answer": "3",
+          "why": "Use the inverse multiplication fact: 107 × 3 = 321."
+        },
+        {
+          "q": "A multiplication fact is 432 ÷ 108 = ?",
+          "choices": [
+            "6",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": "4",
+          "why": "Use the inverse multiplication fact: 108 × 4 = 432."
+        },
+        {
+          "q": "A multiplication fact is 545 ÷ 109 = ?",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "answer": "5",
+          "why": "Use the inverse multiplication fact: 109 × 5 = 545."
+        },
+        {
+          "q": "A multiplication fact is 660 ÷ 110 = ?",
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "5"
+          ],
+          "answer": "6",
+          "why": "Use the inverse multiplication fact: 110 × 6 = 660."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about checking calculations with inverse operations. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-103"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-105"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-105",
+      "title": "Finding Fractions of Collections",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 5,
+      "level": "Year 5",
+      "goals": [
+        "Find a unit fraction of a collection by dividing the total into equal groups, then multiply for non-unit fractions.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Find a unit fraction of a collection by dividing the total into equal groups, then multiply for non-unit fractions."
+        ],
+        [
+          "Worked example",
+          "Three fifths of 40 counters is 40 ÷ 5 × 3 = 24 counters."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "Three fifths of 40 counters is 40 ÷ 5 × 3 = 24 counters.",
+      "quiz": [
+        {
+          "q": "What is 1/4 of 436?",
+          "choices": [
+            "110",
+            "111",
+            "108",
+            "109"
+          ],
+          "answer": "109",
+          "why": "Find one 4th by dividing 436 by 4, then multiply by 1: 436 ÷ 4 × 1 = 109."
+        },
+        {
+          "q": "What is 2/5 of 550?",
+          "choices": [
+            "222",
+            "219",
+            "220",
+            "221"
+          ],
+          "answer": "220",
+          "why": "Find one 5th by dividing 550 by 5, then multiply by 2: 550 ÷ 5 × 2 = 220."
+        },
+        {
+          "q": "What is 1/6 of 666?",
+          "choices": [
+            "110",
+            "111",
+            "112",
+            "113"
+          ],
+          "answer": "111",
+          "why": "Find one 6th by dividing 666 by 6, then multiply by 1: 666 ÷ 6 × 1 = 111."
+        },
+        {
+          "q": "What is 2/7 of 784?",
+          "choices": [
+            "224",
+            "225",
+            "226",
+            "223"
+          ],
+          "answer": "224",
+          "why": "Find one 7th by dividing 784 by 7, then multiply by 2: 784 ÷ 7 × 2 = 224."
+        },
+        {
+          "q": "What is 1/8 of 904?",
+          "choices": [
+            "114",
+            "115",
+            "112",
+            "113"
+          ],
+          "answer": "113",
+          "why": "Find one 8th by dividing 904 by 8, then multiply by 1: 904 ÷ 8 × 1 = 113."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about finding fractions of collections. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-104"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-106"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-106",
+      "title": "Comparing Fractions with Related Denominators",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 6,
+      "level": "Year 5",
+      "goals": [
+        "Use equivalent fractions or a common denominator to compare fractions accurately.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use equivalent fractions or a common denominator to compare fractions accurately."
+        ],
+        [
+          "Worked example",
+          "Compare 3/4 and 5/8 by writing 3/4 as 6/8; therefore 3/4 is greater."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "Compare 3/4 and 5/8 by writing 3/4 as 6/8; therefore 3/4 is greater.",
+      "quiz": [
+        {
+          "q": "Which is greater: 4/5 or 3/4?",
+          "choices": [
+            "2/3",
+            "3/4",
+            "4/5",
+            "1/2"
+          ],
+          "answer": "4/5",
+          "why": "4/5 is closer to one whole than 3/4."
+        },
+        {
+          "q": "Which is greater: 5/6 or 4/5?",
+          "choices": [
+            "3/4",
+            "5/6",
+            "1/2",
+            "2/3"
+          ],
+          "answer": "5/6",
+          "why": "5/6 is closer to one whole than 4/5."
+        },
+        {
+          "q": "Which is greater: 6/7 or 5/6?",
+          "choices": [
+            "6/7",
+            "1/2",
+            "2/3",
+            "3/4"
+          ],
+          "answer": "6/7",
+          "why": "6/7 is closer to one whole than 5/6."
+        },
+        {
+          "q": "Which is greater: 7/8 or 6/7?",
+          "choices": [
+            "1/2",
+            "2/3",
+            "3/4",
+            "7/8"
+          ],
+          "answer": "7/8",
+          "why": "7/8 is closer to one whole than 6/7."
+        },
+        {
+          "q": "Which is greater: 8/9 or 7/8?",
+          "choices": [
+            "2/3",
+            "3/4",
+            "8/9",
+            "1/2"
+          ],
+          "answer": "8/9",
+          "why": "8/9 is closer to one whole than 7/8."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about comparing fractions with related denominators. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-105"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-107"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-107",
+      "title": "Adding and Subtracting Fractions in Context",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 7,
+      "level": "Year 5",
+      "goals": [
+        "Add or subtract fractions with related denominators and explain what the result represents.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Add or subtract fractions with related denominators and explain what the result represents."
+        ],
+        [
+          "Worked example",
+          "A ribbon is 7/8 m long. If 3/8 m is used, 4/8 m remains, which is 1/2 m."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A ribbon is 7/8 m long. If 3/8 m is used, 4/8 m remains, which is 1/2 m.",
+      "quiz": [
+        {
+          "q": "Calculate 1/5 + 2/5.",
+          "choices": [
+            "3/8",
+            "3/5",
+            "1/4",
+            "2/5"
+          ],
+          "answer": "3/5",
+          "why": "The denominators match, so add the numerators: 1 + 2 = 3."
+        },
+        {
+          "q": "Calculate 1/6 + 2/6.",
+          "choices": [
+            "3/6",
+            "1/4",
+            "2/5",
+            "3/8"
+          ],
+          "answer": "3/6",
+          "why": "The denominators match, so add the numerators: 1 + 2 = 3."
+        },
+        {
+          "q": "Calculate 1/7 + 2/7.",
+          "choices": [
+            "1/4",
+            "2/5",
+            "3/8",
+            "3/7"
+          ],
+          "answer": "3/7",
+          "why": "The denominators match, so add the numerators: 1 + 2 = 3."
+        },
+        {
+          "q": "Calculate 1/8 + 2/8.",
+          "choices": [
+            "2/5",
+            "3/8",
+            "1/4"
+          ],
+          "answer": "3/8",
+          "why": "The denominators match, so add the numerators: 1 + 2 = 3."
+        },
+        {
+          "q": "Calculate 1/9 + 2/9.",
+          "choices": [
+            "3/8",
+            "3/9",
+            "1/4",
+            "2/5"
+          ],
+          "answer": "3/9",
+          "why": "The denominators match, so add the numerators: 1 + 2 = 3."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about adding and subtracting fractions in context. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-106"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-108"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-108",
+      "title": "Understanding Fraction Multiplication as Scaling",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 8,
+      "level": "Year 5",
+      "goals": [
+        "Interpret multiplying a quantity by a fraction as taking that fraction of the quantity.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Interpret multiplying a quantity by a fraction as taking that fraction of the quantity."
+        ],
+        [
+          "Worked example",
+          "Two thirds of 27 is 27 ÷ 3 × 2 = 18."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "Two thirds of 27 is 27 ÷ 3 × 2 = 18.",
+      "quiz": [
+        {
+          "q": "What is 1/4 of 448?",
+          "choices": [
+            "112",
+            "113",
+            "114",
+            "111"
+          ],
+          "answer": "112",
+          "why": "Find one 4th by dividing 448 by 4, then multiply by 1: 448 ÷ 4 × 1 = 112."
+        },
+        {
+          "q": "What is 2/5 of 565?",
+          "choices": [
+            "227",
+            "228",
+            "225",
+            "226"
+          ],
+          "answer": "226",
+          "why": "Find one 5th by dividing 565 by 5, then multiply by 2: 565 ÷ 5 × 2 = 226."
+        },
+        {
+          "q": "What is 1/6 of 684?",
+          "choices": [
+            "116",
+            "113",
+            "114",
+            "115"
+          ],
+          "answer": "114",
+          "why": "Find one 6th by dividing 684 by 6, then multiply by 1: 684 ÷ 6 × 1 = 114."
+        },
+        {
+          "q": "What is 2/7 of 805?",
+          "choices": [
+            "229",
+            "230",
+            "231",
+            "232"
+          ],
+          "answer": "230",
+          "why": "Find one 7th by dividing 805 by 7, then multiply by 2: 805 ÷ 7 × 2 = 230."
+        },
+        {
+          "q": "What is 1/8 of 928?",
+          "choices": [
+            "116",
+            "117",
+            "118",
+            "115"
+          ],
+          "answer": "116",
+          "why": "Find one 8th by dividing 928 by 8, then multiply by 1: 928 ÷ 8 × 1 = 116."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about understanding fraction multiplication as scaling. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-107"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-109"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-109",
+      "title": "Decimal Place Value Beyond Hundredths",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 9,
+      "level": "Year 5",
+      "goals": [
+        "Extend place-value understanding to thousandths and explain the value of each digit.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Extend place-value understanding to thousandths and explain the value of each digit."
+        ],
+        [
+          "Worked example",
+          "In 4.275, the 7 represents 7 hundredths and the 5 represents 5 thousandths."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "In 4.275, the 7 represents 7 hundredths and the 5 represents 5 thousandths.",
+      "quiz": [
+        {
+          "q": "In 111.237, what is the value of the digit 2?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "0.2"
+          ],
+          "answer": "0.2",
+          "why": "The first digit after the decimal point is in the tenths place, so its value is 0.2."
+        },
+        {
+          "q": "In 112.337, what is the value of the digit 3?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "0.3",
+            "Not enough information"
+          ],
+          "answer": "0.3",
+          "why": "The first digit after the decimal point is in the tenths place, so its value is 0.3."
+        },
+        {
+          "q": "In 113.437, what is the value of the digit 4?",
+          "choices": [
+            "None of these",
+            "0.4",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "0.4",
+          "why": "The first digit after the decimal point is in the tenths place, so its value is 0.4."
+        },
+        {
+          "q": "In 114.537, what is the value of the digit 5?",
+          "choices": [
+            "0.5",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "0.5",
+          "why": "The first digit after the decimal point is in the tenths place, so its value is 0.5."
+        },
+        {
+          "q": "In 115.637, what is the value of the digit 6?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "0.6"
+          ],
+          "answer": "0.6",
+          "why": "The first digit after the decimal point is in the tenths place, so its value is 0.6."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about decimal place value beyond hundredths. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-108"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-110"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-110",
+      "title": "Ordering Decimals with Different Lengths",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 10,
+      "level": "Year 5",
+      "goals": [
+        "Compare decimals by aligning decimal points and adding placeholder zeroes when useful.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Compare decimals by aligning decimal points and adding placeholder zeroes when useful."
+        ],
+        [
+          "Worked example",
+          "4.08 = 4.080, so 4.08 is less than 4.8."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "4.08 = 4.080, so 4.08 is less than 4.8.",
+      "quiz": [
+        {
+          "q": "Which decimal is greater, 112.05 or 112.11?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "112.11",
+            "Not enough information"
+          ],
+          "answer": "112.11",
+          "why": "Compare tenths first; 112.11 has the greater tenths digit."
+        },
+        {
+          "q": "Which decimal is greater, 113.15 or 113.21?",
+          "choices": [
+            "None of these",
+            "113.21",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "113.21",
+          "why": "Compare tenths first; 113.21 has the greater tenths digit."
+        },
+        {
+          "q": "Which decimal is greater, 114.25 or 114.31?",
+          "choices": [
+            "114.31",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "114.31",
+          "why": "Compare tenths first; 114.31 has the greater tenths digit."
+        },
+        {
+          "q": "Which decimal is greater, 115.35 or 115.41?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "115.41"
+          ],
+          "answer": "115.41",
+          "why": "Compare tenths first; 115.41 has the greater tenths digit."
+        },
+        {
+          "q": "Which decimal is greater, 116.45 or 116.51?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "116.51",
+            "Not enough information"
+          ],
+          "answer": "116.51",
+          "why": "Compare tenths first; 116.51 has the greater tenths digit."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about ordering decimals with different lengths. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-109"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-111"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-111",
+      "title": "Adding and Subtracting Decimal Amounts",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 11,
+      "level": "Year 5",
+      "goals": [
+        "Align decimal points when adding or subtracting amounts and keep the units consistent.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Align decimal points when adding or subtracting amounts and keep the units consistent."
+        ],
+        [
+          "Worked example",
+          "$12.50 + $3.75 = $16.25."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "$12.50 + $3.75 = $16.25.",
+      "quiz": [
+        {
+          "q": "Calculate 113.25 + 2.5.",
+          "choices": [
+            "None of these",
+            "115.75",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "115.75",
+          "why": "Align decimal points and add: 113.25 + 2.5 = 115.75."
+        },
+        {
+          "q": "Calculate 114.25 + 3.5.",
+          "choices": [
+            "117.75",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "117.75",
+          "why": "Align decimal points and add: 114.25 + 3.5 = 117.75."
+        },
+        {
+          "q": "Calculate 115.25 + 4.5.",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "119.75"
+          ],
+          "answer": "119.75",
+          "why": "Align decimal points and add: 115.25 + 4.5 = 119.75."
+        },
+        {
+          "q": "Calculate 116.25 + 5.5.",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "121.75",
+            "Not enough information"
+          ],
+          "answer": "121.75",
+          "why": "Align decimal points and add: 116.25 + 5.5 = 121.75."
+        },
+        {
+          "q": "Calculate 117.25 + 6.5.",
+          "choices": [
+            "None of these",
+            "123.75",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "123.75",
+          "why": "Align decimal points and add: 117.25 + 6.5 = 123.75."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about adding and subtracting decimal amounts. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-110"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-112"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-112",
+      "title": "Multiplying Whole Numbers by Powers of Ten",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 12,
+      "level": "Year 5",
+      "goals": [
+        "Use place-value shifts to multiply whole numbers by 10, 100 and 1,000, explaining the change in digit value.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use place-value shifts to multiply whole numbers by 10, 100 and 1,000, explaining the change in digit value."
+        ],
+        [
+          "Worked example",
+          "36 × 100 = 3,600 because every digit's value becomes one hundred times as large."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "36 × 100 = 3,600 because every digit's value becomes one hundred times as large.",
+      "quiz": [
+        {
+          "q": "What is 1482 × 10?",
+          "choices": [
+            "14820",
+            "14821",
+            "14822",
+            "14819"
+          ],
+          "answer": "14820",
+          "why": "Multiplying by 10 makes the number 10 times as large."
+        },
+        {
+          "q": "What is 1495 × 100?",
+          "choices": [
+            "149501",
+            "149502",
+            "149499",
+            "149500"
+          ],
+          "answer": "149500",
+          "why": "Multiplying by 100 makes the number 100 times as large."
+        },
+        {
+          "q": "What is 1508 × 1000?",
+          "choices": [
+            "1508002",
+            "1507999",
+            "1508000",
+            "1508001"
+          ],
+          "answer": "1508000",
+          "why": "Multiplying by 1000 makes the number 1000 times as large."
+        },
+        {
+          "q": "What is 1521 × 10?",
+          "choices": [
+            "15209",
+            "15210",
+            "15211",
+            "15212"
+          ],
+          "answer": "15210",
+          "why": "Multiplying by 10 makes the number 10 times as large."
+        },
+        {
+          "q": "What is 1534 × 100?",
+          "choices": [
+            "153400",
+            "153401",
+            "153402",
+            "153399"
+          ],
+          "answer": "153400",
+          "why": "Multiplying by 100 makes the number 100 times as large."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about multiplying whole numbers by powers of ten. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-111"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-113"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-113",
+      "title": "Divisibility Rules for Larger Numbers",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 13,
+      "level": "Year 5",
+      "goals": [
+        "Use divisibility tests to identify factors without completing every division.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use divisibility tests to identify factors without completing every division."
+        ],
+        [
+          "Worked example",
+          "A number is divisible by 3 when the sum of its digits is divisible by 3."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "A number is divisible by 3 when the sum of its digits is divisible by 3.",
+      "quiz": [
+        {
+          "q": "Is 345 divisible by 3?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "Yes"
+          ],
+          "answer": "Yes",
+          "why": "The digit sum is 12; it is divisible by 3."
+        },
+        {
+          "q": "Is 349 divisible by 3?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "No",
+            "Not enough information"
+          ],
+          "answer": "No",
+          "why": "The digit sum is 16; it is not divisible by 3."
+        },
+        {
+          "q": "Is 352 divisible by 3?",
+          "choices": [
+            "None of these",
+            "No",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "No",
+          "why": "The digit sum is 10; it is not divisible by 3."
+        },
+        {
+          "q": "Is 354 divisible by 3?",
+          "choices": [
+            "Yes",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "Yes",
+          "why": "The digit sum is 12; it is divisible by 3."
+        },
+        {
+          "q": "Is 358 divisible by 3?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "No"
+          ],
+          "answer": "No",
+          "why": "The digit sum is 16; it is not divisible by 3."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about divisibility rules for larger numbers. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-112"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-114"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-114",
+      "title": "Prime Factor Decomposition",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 14,
+      "level": "Year 5",
+      "goals": [
+        "Break a composite number into prime factors and represent the factorisation clearly.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Break a composite number into prime factors and represent the factorisation clearly."
+        ],
+        [
+          "Worked example",
+          "60 = 2 × 2 × 3 × 5."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "60 = 2 × 2 × 3 × 5.",
+      "quiz": [
+        {
+          "q": "Which is a prime factorisation of 30?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "2 × 3 × 5",
+            "Not enough information"
+          ],
+          "answer": "2 × 3 × 5",
+          "why": "These factors are all prime and their product is 30."
+        },
+        {
+          "q": "Which is a prime factorisation of 42?",
+          "choices": [
+            "None of these",
+            "2 × 3 × 7",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "2 × 3 × 7",
+          "why": "These factors are all prime and their product is 42."
+        },
+        {
+          "q": "Which is a prime factorisation of 54?",
+          "choices": [
+            "2 × 3 × 3 × 3",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "2 × 3 × 3 × 3",
+          "why": "These factors are all prime and their product is 54."
+        },
+        {
+          "q": "Which is a prime factorisation of 66?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "2 × 3 × 11"
+          ],
+          "answer": "2 × 3 × 11",
+          "why": "These factors are all prime and their product is 66."
+        },
+        {
+          "q": "Which is a prime factorisation of 70?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "2 × 5 × 7",
+            "Not enough information"
+          ],
+          "answer": "2 × 5 × 7",
+          "why": "These factors are all prime and their product is 70."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about prime factor decomposition. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-113"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-115"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-115",
+      "title": "Using Brackets to Show the Order of Operations",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 15,
+      "level": "Year 5",
+      "goals": [
+        "Use brackets to group operations and explain how they change the value of an expression.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use brackets to group operations and explain how they change the value of an expression."
+        ],
+        [
+          "Worked example",
+          "(8 + 4) × 3 = 36, while 8 + 4 × 3 = 20."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "(8 + 4) × 3 = 36, while 8 + 4 × 3 = 20.",
+      "quiz": [
+        {
+          "q": "Evaluate (117 + 2) × 2.",
+          "choices": [
+            "237",
+            "238",
+            "239",
+            "240"
+          ],
+          "answer": "238",
+          "why": "Brackets first: 117 + 2 = 119; then multiply by 2."
+        },
+        {
+          "q": "Evaluate (118 + 3) × 2.",
+          "choices": [
+            "242",
+            "243",
+            "244",
+            "241"
+          ],
+          "answer": "242",
+          "why": "Brackets first: 118 + 3 = 121; then multiply by 2."
+        },
+        {
+          "q": "Evaluate (119 + 4) × 2.",
+          "choices": [
+            "247",
+            "248",
+            "245",
+            "246"
+          ],
+          "answer": "246",
+          "why": "Brackets first: 119 + 4 = 123; then multiply by 2."
+        },
+        {
+          "q": "Evaluate (120 + 5) × 2.",
+          "choices": [
+            "252",
+            "249",
+            "250",
+            "251"
+          ],
+          "answer": "250",
+          "why": "Brackets first: 120 + 5 = 125; then multiply by 2."
+        },
+        {
+          "q": "Evaluate (121 + 6) × 2.",
+          "choices": [
+            "253",
+            "254",
+            "255",
+            "256"
+          ],
+          "answer": "254",
+          "why": "Brackets first: 121 + 6 = 127; then multiply by 2."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about using brackets to show the order of operations. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-114"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-116"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-116",
+      "title": "Writing Number Sentences from Word Problems",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 16,
+      "level": "Year 5",
+      "goals": [
+        "Translate relationships in a written problem into a number sentence before solving.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Translate relationships in a written problem into a number sentence before solving."
+        ],
+        [
+          "Worked example",
+          "Five identical boxes hold 35 books altogether: 5 × b = 35, so b = 7."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "Five identical boxes hold 35 books altogether: 5 × b = 35, so b = 7.",
+      "quiz": [
+        {
+          "q": "Five equal groups contain 590 objects. How many are in each group?",
+          "choices": [
+            "118",
+            "119",
+            "120",
+            "117"
+          ],
+          "answer": "118",
+          "why": "Divide the total by 5: 590 ÷ 5 = 118."
+        },
+        {
+          "q": "Five equal groups contain 595 objects. How many are in each group?",
+          "choices": [
+            "120",
+            "121",
+            "118",
+            "119"
+          ],
+          "answer": "119",
+          "why": "Divide the total by 5: 595 ÷ 5 = 119."
+        },
+        {
+          "q": "Five equal groups contain 600 objects. How many are in each group?",
+          "choices": [
+            "122",
+            "119",
+            "120",
+            "121"
+          ],
+          "answer": "120",
+          "why": "Divide the total by 5: 600 ÷ 5 = 120."
+        },
+        {
+          "q": "Five equal groups contain 605 objects. How many are in each group?",
+          "choices": [
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "answer": "121",
+          "why": "Divide the total by 5: 605 ÷ 5 = 121."
+        },
+        {
+          "q": "Five equal groups contain 610 objects. How many are in each group?",
+          "choices": [
+            "122",
+            "123",
+            "124",
+            "121"
+          ],
+          "answer": "122",
+          "why": "Divide the total by 5: 610 ÷ 5 = 122."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about writing number sentences from word problems. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-115"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-117"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-117",
+      "title": "Finding and Explaining Unknown Values",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 17,
+      "level": "Year 5",
+      "goals": [
+        "Use inverse operations and equality to find an unknown in a one-step or two-step number sentence.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use inverse operations and equality to find an unknown in a one-step or two-step number sentence."
+        ],
+        [
+          "Worked example",
+          "If n + 18 = 53, subtract 18 from both sides to find n = 35."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "If n + 18 = 53, subtract 18 from both sides to find n = 35.",
+      "quiz": [
+        {
+          "q": "Find n: n + 357 = 359.",
+          "choices": [
+            "3",
+            "4",
+            "1",
+            "2"
+          ],
+          "answer": "2",
+          "why": "Subtract 357 from both sides to get n = 2."
+        },
+        {
+          "q": "Find n: n + 360 = 363.",
+          "choices": [
+            "5",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": "3",
+          "why": "Subtract 360 from both sides to get n = 3."
+        },
+        {
+          "q": "Find n: n + 363 = 367.",
+          "choices": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "4",
+          "why": "Subtract 363 from both sides to get n = 4."
+        },
+        {
+          "q": "Find n: n + 366 = 371.",
+          "choices": [
+            "5",
+            "6",
+            "7",
+            "4"
+          ],
+          "answer": "5",
+          "why": "Subtract 366 from both sides to get n = 5."
+        },
+        {
+          "q": "Find n: n + 369 = 375.",
+          "choices": [
+            "7",
+            "8",
+            "5",
+            "6"
+          ],
+          "answer": "6",
+          "why": "Subtract 369 from both sides to get n = 6."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about finding and explaining unknown values. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-116"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-118"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-118",
+      "title": "Recognising and Describing Complex Patterns",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 18,
+      "level": "Year 5",
+      "goals": [
+        "Identify how a sequence changes and use its rule to predict later terms.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Identify how a sequence changes and use its rule to predict later terms."
+        ],
+        [
+          "Worked example",
+          "In 4, 9, 14, 19, each term increases by 5; the next term is 24."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "In 4, 9, 14, 19, each term increases by 5; the next term is 24.",
+      "quiz": [
+        {
+          "q": "A sequence starts 120, 124, 128. What is the next term?",
+          "choices": [
+            "134",
+            "131",
+            "132",
+            "133"
+          ],
+          "answer": "132",
+          "why": "The sequence increases by 4 each time, so the next term is 128 + 4 = 132."
+        },
+        {
+          "q": "A sequence starts 121, 125, 129. What is the next term?",
+          "choices": [
+            "132",
+            "133",
+            "134",
+            "135"
+          ],
+          "answer": "133",
+          "why": "The sequence increases by 4 each time, so the next term is 129 + 4 = 133."
+        },
+        {
+          "q": "A sequence starts 122, 126, 130. What is the next term?",
+          "choices": [
+            "134",
+            "135",
+            "136",
+            "133"
+          ],
+          "answer": "134",
+          "why": "The sequence increases by 4 each time, so the next term is 130 + 4 = 134."
+        },
+        {
+          "q": "A sequence starts 123, 127, 131. What is the next term?",
+          "choices": [
+            "136",
+            "137",
+            "134",
+            "135"
+          ],
+          "answer": "135",
+          "why": "The sequence increases by 4 each time, so the next term is 131 + 4 = 135."
+        },
+        {
+          "q": "A sequence starts 124, 128, 132. What is the next term?",
+          "choices": [
+            "138",
+            "135",
+            "136",
+            "137"
+          ],
+          "answer": "136",
+          "why": "The sequence increases by 4 each time, so the next term is 132 + 4 = 136."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about recognising and describing complex patterns. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-117"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-119"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-119",
+      "title": "Using Factors and Multiples to Solve Problems",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 19,
+      "level": "Year 5",
+      "goals": [
+        "Apply factor pairs and common multiples to organise equal groups and repeated events.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Apply factor pairs and common multiples to organise equal groups and repeated events."
+        ],
+        [
+          "Worked example",
+          "The common multiples of 4 and 6 include 12 and 24; the smallest positive one is 12."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "The common multiples of 4 and 6 include 12 and 24; the smallest positive one is 12.",
+      "quiz": [
+        {
+          "q": "Which number is a factor of 24?",
+          "choices": [
+            "None of these",
+            "6",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "6",
+          "why": "6 divides 24 exactly, with no remainder."
+        },
+        {
+          "q": "Which number is a factor of 30?",
+          "choices": [
+            "5",
+            "Not enough information",
+            "A different unit",
+            "None of these"
+          ],
+          "answer": "5",
+          "why": "5 divides 30 exactly, with no remainder."
+        },
+        {
+          "q": "Which number is a factor of 36?",
+          "choices": [
+            "Not enough information",
+            "A different unit",
+            "None of these",
+            "6"
+          ],
+          "answer": "6",
+          "why": "6 divides 36 exactly, with no remainder."
+        },
+        {
+          "q": "Which number is a factor of 40?",
+          "choices": [
+            "A different unit",
+            "None of these",
+            "5",
+            "Not enough information"
+          ],
+          "answer": "5",
+          "why": "5 divides 40 exactly, with no remainder."
+        },
+        {
+          "q": "Which number is a factor of 48?",
+          "choices": [
+            "None of these",
+            "6",
+            "Not enough information",
+            "A different unit"
+          ],
+          "answer": "6",
+          "why": "6 divides 48 exactly, with no remainder."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about using factors and multiples to solve problems. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-118"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-120"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-120",
+      "title": "Explaining Whether an Answer Is Reasonable",
+      "module": "Module 6 — Multi-step Reasoning, Fractions and Number Relationships",
+      "sequence": 20,
+      "level": "Year 5",
+      "goals": [
+        "Use estimates, inverse operations, units and context to justify whether a solution is sensible.",
+        "Explain the strategy used and check the result using a second method or the problem context."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use estimates, inverse operations, units and context to justify whether a solution is sensible."
+        ],
+        [
+          "Worked example",
+          "If 198 people are placed in groups of about 20, roughly 10 groups are expected; 99 groups would not be reasonable."
+        ],
+        [
+          "Check your reasoning",
+          "State the units where needed, estimate the size of the answer, and use an inverse operation, diagram or alternative representation to check it."
+        ]
+      ],
+      "example": "If 198 people are placed in groups of about 20, roughly 10 groups are expected; 99 groups would not be reasonable.",
+      "quiz": [
+        {
+          "q": "Which is the best estimate for 2318 × 18?",
+          "choices": [
+            "46400",
+            "46401",
+            "46402",
+            "46399"
+          ],
+          "answer": "46400",
+          "why": "Round each factor to a nearby ten to estimate: about 2320 × 20 = 46400."
+        },
+        {
+          "q": "Which is the best estimate for 2337 × 27?",
+          "choices": [
+            "70201",
+            "70202",
+            "70199",
+            "70200"
+          ],
+          "answer": "70200",
+          "why": "Round each factor to a nearby ten to estimate: about 2340 × 30 = 70200."
+        },
+        {
+          "q": "Which is the best estimate for 2356 × 36?",
+          "choices": [
+            "94402",
+            "94399",
+            "94400",
+            "94401"
+          ],
+          "answer": "94400",
+          "why": "Round each factor to a nearby ten to estimate: about 2360 × 40 = 94400."
+        },
+        {
+          "q": "Which is the best estimate for 2375 × 45?",
+          "choices": [
+            "118999",
+            "119000",
+            "119001",
+            "119002"
+          ],
+          "answer": "119000",
+          "why": "Round each factor to a nearby ten to estimate: about 2380 × 50 = 119000."
+        },
+        {
+          "q": "Which is the best estimate for 2394 × 54?",
+          "choices": [
+            "119500",
+            "119501",
+            "119502",
+            "119499"
+          ],
+          "answer": "119500",
+          "why": "Round each factor to a nearby ten to estimate: about 2390 × 50 = 119500."
+        }
+      ],
+      "extension": "Create a challenging Year 5 problem about explaining whether an answer is reasonable. Show each step, explain why the strategy works, and check your final answer.",
+      "prerequisites": [
+        "year-5-mathematics-119"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-121"
+      ]
+    }
+  ]
+}
