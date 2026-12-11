@@ -1,0 +1,1804 @@
+{
+  "year_level": "Year 5",
+  "subject": "Mathematics",
+  "lessons": [
+    {
+      "id": "year-5-mathematics-181",
+      "title": "Choosing Operations from Context",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 1,
+      "level": "Year 5",
+      "goals": [
+        "Decide whether a problem combines amounts, finds a difference, makes equal groups or counts groups. Interpret the situation first.",
+        "Apply choosing operations from context to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Decide whether a problem combines amounts, finds a difference, makes equal groups or counts groups. Interpret the situation first."
+        ],
+        [
+          "Worked example",
+          "96 pages over 8 equal days means 96 ÷ 8 = 12 pages each day."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "96 pages over 8 equal days means 96 ÷ 8 = 12 pages each day.",
+      "quiz": [
+        {
+          "q": "Calculate 6 + 3.",
+          "choices": [
+            "9",
+            "18",
+            "3",
+            "11"
+          ],
+          "answer": "9",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 6 × 3.",
+          "choices": [
+            "9",
+            "19",
+            "17",
+            "18"
+          ],
+          "answer": "18",
+          "why": "Multiply 6 by 3."
+        },
+        {
+          "q": "Calculate 18 ÷ 6.",
+          "choices": [
+            "4",
+            "2",
+            "3",
+            "6"
+          ],
+          "answer": "3",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 18 − 6?",
+          "choices": [
+            "18",
+            "12",
+            "24",
+            "3"
+          ],
+          "answer": "12",
+          "why": "Subtract 6."
+        },
+        {
+          "q": "Which estimate is closest to 114?",
+          "choices": [
+            "120",
+            "60",
+            "180",
+            "30"
+          ],
+          "answer": "120",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about choosing operations from context. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-180"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-182"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-182",
+      "title": "Solving Problems with Missing Information",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 2,
+      "level": "Year 5",
+      "goals": [
+        "Use relationships to calculate values not stated directly. Recognise when information is genuinely missing.",
+        "Apply solving problems with missing information to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use relationships to calculate values not stated directly. Recognise when information is genuinely missing."
+        ],
+        [
+          "Worked example",
+          "Three tickets and a $4 fee cost $31. Each ticket costs (31 − 4) ÷ 3 = $9."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "Three tickets and a $4 fee cost $31. Each ticket costs (31 − 4) ÷ 3 = $9.",
+      "quiz": [
+        {
+          "q": "If □ + 7 = 27, what is □?",
+          "choices": [
+            "10",
+            "30",
+            "7",
+            "20"
+          ],
+          "answer": "20",
+          "why": "Subtract 7 from 27."
+        },
+        {
+          "q": "If x − 4 = 9, find x.",
+          "choices": [
+            "8",
+            "17",
+            "13",
+            "9"
+          ],
+          "answer": "13",
+          "why": "Add 4 to both sides."
+        },
+        {
+          "q": "Which value makes 7 × □ = 28?",
+          "choices": [
+            "6",
+            "4",
+            "3",
+            "5"
+          ],
+          "answer": "4",
+          "why": "28 ÷ 7 = 4."
+        },
+        {
+          "q": "A number plus 6 equals 16. Find it.",
+          "choices": [
+            "10",
+            "8",
+            "12",
+            "14"
+          ],
+          "answer": "10",
+          "why": "Subtract 6 from 16."
+        },
+        {
+          "q": "If 5 equal groups total 35, each group has…",
+          "choices": [
+            "8",
+            "6",
+            "35",
+            "7"
+          ],
+          "answer": "7",
+          "why": "Divide the total by 5."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about solving problems with missing information. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-181"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-183"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-183",
+      "title": "Estimating and Bounding Answers",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 3,
+      "level": "Year 5",
+      "goals": [
+        "An estimate is approximate; a bound is a range containing the exact answer. Use rounding to check reasonableness.",
+        "Apply estimating and bounding answers to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "An estimate is approximate; a bound is a range containing the exact answer. Use rounding to check reasonableness."
+        ],
+        [
+          "Worked example",
+          "198 × 6 is close to 200 × 6 = 1,200."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "198 × 6 is close to 200 × 6 = 1,200.",
+      "quiz": [
+        {
+          "q": "Calculate 8 + 5.",
+          "choices": [
+            "3",
+            "15",
+            "13",
+            "40"
+          ],
+          "answer": "13",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 8 × 5.",
+          "choices": [
+            "39",
+            "40",
+            "13",
+            "41"
+          ],
+          "answer": "40",
+          "why": "Multiply 8 by 5."
+        },
+        {
+          "q": "Calculate 40 ÷ 8.",
+          "choices": [
+            "5",
+            "8",
+            "6",
+            "4"
+          ],
+          "answer": "5",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 40 − 8?",
+          "choices": [
+            "48",
+            "5",
+            "40",
+            "32"
+          ],
+          "answer": "32",
+          "why": "Subtract 8."
+        },
+        {
+          "q": "Which estimate is closest to 152?",
+          "choices": [
+            "240",
+            "40",
+            "160",
+            "80"
+          ],
+          "answer": "160",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about estimating and bounding answers. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-182"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-184"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-184",
+      "title": "Working Backwards Through Multi-step Problems",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 4,
+      "level": "Year 5",
+      "goals": [
+        "Start with the final result and reverse operations in the opposite order to find the starting value.",
+        "Apply working backwards through multi-step problems to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Start with the final result and reverse operations in the opposite order to find the starting value."
+        ],
+        [
+          "Worked example",
+          "A number + 9 then doubled makes 50. Half 50, then subtract 9: 16."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "A number + 9 then doubled makes 50. Half 50, then subtract 9: 16.",
+      "quiz": [
+        {
+          "q": "Calculate 9 + 6.",
+          "choices": [
+            "17",
+            "15",
+            "54",
+            "3"
+          ],
+          "answer": "15",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 9 × 6.",
+          "choices": [
+            "54",
+            "15",
+            "55",
+            "53"
+          ],
+          "answer": "54",
+          "why": "Multiply 9 by 6."
+        },
+        {
+          "q": "Calculate 54 ÷ 9.",
+          "choices": [
+            "9",
+            "7",
+            "5",
+            "6"
+          ],
+          "answer": "6",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 54 − 9?",
+          "choices": [
+            "6",
+            "54",
+            "45",
+            "63"
+          ],
+          "answer": "45",
+          "why": "Subtract 9."
+        },
+        {
+          "q": "Which estimate is closest to 171?",
+          "choices": [
+            "45",
+            "180",
+            "90",
+            "270"
+          ],
+          "answer": "180",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about working backwards through multi-step problems. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-183"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-185"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-185",
+      "title": "Writing Convincing Mathematical Explanations",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 5,
+      "level": "Year 5",
+      "goals": [
+        "A complete explanation states the method, shows key steps and connects the result to the question.",
+        "Apply writing convincing mathematical explanations to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "A complete explanation states the method, shows key steps and connects the result to the question."
+        ],
+        [
+          "Worked example",
+          "Six packs of eight make 48: 6 × 8 = 48."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "Six packs of eight make 48: 6 × 8 = 48.",
+      "quiz": [
+        {
+          "q": "Calculate 11 + 7.",
+          "choices": [
+            "18",
+            "77",
+            "4",
+            "20"
+          ],
+          "answer": "18",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 11 × 7.",
+          "choices": [
+            "18",
+            "78",
+            "76",
+            "77"
+          ],
+          "answer": "77",
+          "why": "Multiply 11 by 7."
+        },
+        {
+          "q": "Calculate 77 ÷ 11.",
+          "choices": [
+            "8",
+            "6",
+            "7",
+            "11"
+          ],
+          "answer": "7",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 77 − 11?",
+          "choices": [
+            "77",
+            "66",
+            "88",
+            "7"
+          ],
+          "answer": "66",
+          "why": "Subtract 11."
+        },
+        {
+          "q": "Which estimate is closest to 209?",
+          "choices": [
+            "220",
+            "110",
+            "330",
+            "55"
+          ],
+          "answer": "220",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about writing convincing mathematical explanations. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-184"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-186"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-186",
+      "title": "Comparing Fractions in Real Situations",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 6,
+      "level": "Year 5",
+      "goals": [
+        "Compare fractions using common denominators, benchmarks or equivalent forms. The wholes must be the same size.",
+        "Apply comparing fractions in real situations to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Compare fractions using common denominators, benchmarks or equivalent forms. The wholes must be the same size."
+        ],
+        [
+          "Worked example",
+          "5/8 = 15/24 and 2/3 = 16/24, so 2/3 is larger."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "5/8 = 15/24 and 2/3 = 16/24, so 2/3 is larger.",
+      "quiz": [
+        {
+          "q": "What is 6/10 simplified?",
+          "choices": [
+            "6/5",
+            "4/10",
+            "1/6",
+            "3/5"
+          ],
+          "answer": "3/5",
+          "why": "Divide numerator and denominator by 2 where possible."
+        },
+        {
+          "q": "Which is greater: 6/10 or 3/10?",
+          "choices": [
+            "1/2",
+            "1/10",
+            "6/10",
+            "3/10"
+          ],
+          "answer": "6/10",
+          "why": "With equal denominators, compare numerators."
+        },
+        {
+          "q": "What is 1/3 of 18?",
+          "choices": [
+            "3",
+            "6",
+            "5",
+            "7"
+          ],
+          "answer": "6",
+          "why": "Divide by the denominator."
+        },
+        {
+          "q": "What is 2/5 + 1/5?",
+          "choices": [
+            "3/5",
+            "2/10",
+            "3/10",
+            "1/5"
+          ],
+          "answer": "3/5",
+          "why": "Add numerators and keep denominator."
+        },
+        {
+          "q": "What is 3/4 − 1/4?",
+          "choices": [
+            "2/4",
+            "1/4",
+            "3/8",
+            "1/2"
+          ],
+          "answer": "1/2",
+          "why": "2/4 simplifies to 1/2."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about comparing fractions in real situations. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-185"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-187"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-187",
+      "title": "Adding and Subtracting Fractions in Context",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 7,
+      "level": "Year 5",
+      "goals": [
+        "For like denominators, add or subtract numerators. For unlike denominators, rename using a common denominator.",
+        "Apply adding and subtracting fractions in context to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "For like denominators, add or subtract numerators. For unlike denominators, rename using a common denominator."
+        ],
+        [
+          "Worked example",
+          "1/2 + 1/4 = 2/4 + 1/4 = 3/4."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "1/2 + 1/4 = 2/4 + 1/4 = 3/4.",
+      "quiz": [
+        {
+          "q": "What is 2/7 + 3/7?",
+          "choices": [
+            "1/7",
+            "6/7",
+            "5/7",
+            "5/14"
+          ],
+          "answer": "5/7",
+          "why": "Add numerators."
+        },
+        {
+          "q": "What is 6/9 − 2/9?",
+          "choices": [
+            "2/9",
+            "4/9",
+            "4/18",
+            "8/9"
+          ],
+          "answer": "4/9",
+          "why": "Subtract numerators."
+        },
+        {
+          "q": "What is 1/2 + 1/4?",
+          "choices": [
+            "3/4",
+            "2/6",
+            "1/6",
+            "2/4"
+          ],
+          "answer": "3/4",
+          "why": "Rename 1/2 as 2/4."
+        },
+        {
+          "q": "What is 3/4 − 1/2?",
+          "choices": [
+            "1/2",
+            "2/4",
+            "2/2",
+            "1/4"
+          ],
+          "answer": "1/4",
+          "why": "Rename 1/2 as 2/4."
+        },
+        {
+          "q": "What is 1 whole − 3/8?",
+          "choices": [
+            "4/8",
+            "6/8",
+            "5/8",
+            "3/8"
+          ],
+          "answer": "5/8",
+          "why": "1 whole is 8/8."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about adding and subtracting fractions in context. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-186"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-188"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-188",
+      "title": "Multiplying Whole Numbers and Decimals",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 8,
+      "level": "Year 5",
+      "goals": [
+        "Use place value and known facts to multiply. Multiplying by 10 or 100 makes values ten or one hundred times greater.",
+        "Apply multiplying whole numbers and decimals to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use place value and known facts to multiply. Multiplying by 10 or 100 makes values ten or one hundred times greater."
+        ],
+        [
+          "Worked example",
+          "3.6 × 4 = 14.4."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "3.6 × 4 = 14.4.",
+      "quiz": [
+        {
+          "q": "Calculate 8 + 5.",
+          "choices": [
+            "15",
+            "13",
+            "40",
+            "3"
+          ],
+          "answer": "13",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 8 × 5.",
+          "choices": [
+            "40",
+            "13",
+            "41",
+            "39"
+          ],
+          "answer": "40",
+          "why": "Multiply 8 by 5."
+        },
+        {
+          "q": "Calculate 40 ÷ 8.",
+          "choices": [
+            "8",
+            "6",
+            "4",
+            "5"
+          ],
+          "answer": "5",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 40 − 8?",
+          "choices": [
+            "5",
+            "40",
+            "32",
+            "48"
+          ],
+          "answer": "32",
+          "why": "Subtract 8."
+        },
+        {
+          "q": "Which estimate is closest to 152?",
+          "choices": [
+            "40",
+            "160",
+            "80",
+            "240"
+          ],
+          "answer": "160",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about multiplying whole numbers and decimals. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-187"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-189"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-189",
+      "title": "Dividing with Decimals and Remainders",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 9,
+      "level": "Year 5",
+      "goals": [
+        "Division may produce a whole-number quotient, remainder or decimal. Choose a form that suits the context.",
+        "Apply dividing with decimals and remainders to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Division may produce a whole-number quotient, remainder or decimal. Choose a form that suits the context."
+        ],
+        [
+          "Worked example",
+          "$7.50 shared equally by 3 people gives $2.50 each."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "$7.50 shared equally by 3 people gives $2.50 each.",
+      "quiz": [
+        {
+          "q": "Calculate 9 + 6.",
+          "choices": [
+            "15",
+            "54",
+            "3",
+            "17"
+          ],
+          "answer": "15",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 9 × 6.",
+          "choices": [
+            "15",
+            "55",
+            "53",
+            "54"
+          ],
+          "answer": "54",
+          "why": "Multiply 9 by 6."
+        },
+        {
+          "q": "Calculate 54 ÷ 9.",
+          "choices": [
+            "7",
+            "5",
+            "6",
+            "9"
+          ],
+          "answer": "6",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 54 − 9?",
+          "choices": [
+            "54",
+            "45",
+            "63",
+            "6"
+          ],
+          "answer": "45",
+          "why": "Subtract 9."
+        },
+        {
+          "q": "Which estimate is closest to 171?",
+          "choices": [
+            "180",
+            "90",
+            "270",
+            "45"
+          ],
+          "answer": "180",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about dividing with decimals and remainders. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-188"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-190"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-190",
+      "title": "Area and Perimeter in Design Problems",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 10,
+      "level": "Year 5",
+      "goals": [
+        "Perimeter is distance around a shape; area is the surface covered. Use the correct calculation and units.",
+        "Apply area and perimeter in design problems to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Perimeter is distance around a shape; area is the surface covered. Use the correct calculation and units."
+        ],
+        [
+          "Worked example",
+          "A 9 cm by 4 cm rectangle has area 36 cm² and perimeter 26 cm."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "A 9 cm by 4 cm rectangle has area 36 cm² and perimeter 26 cm.",
+      "quiz": [
+        {
+          "q": "Calculate 11 + 7.",
+          "choices": [
+            "77",
+            "4",
+            "20",
+            "18"
+          ],
+          "answer": "18",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 11 × 7.",
+          "choices": [
+            "78",
+            "76",
+            "77",
+            "18"
+          ],
+          "answer": "77",
+          "why": "Multiply 11 by 7."
+        },
+        {
+          "q": "Calculate 77 ÷ 11.",
+          "choices": [
+            "6",
+            "7",
+            "11",
+            "8"
+          ],
+          "answer": "7",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 77 − 11?",
+          "choices": [
+            "66",
+            "88",
+            "7",
+            "77"
+          ],
+          "answer": "66",
+          "why": "Subtract 11."
+        },
+        {
+          "q": "Which estimate is closest to 209?",
+          "choices": [
+            "110",
+            "330",
+            "55",
+            "220"
+          ],
+          "answer": "220",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about area and perimeter in design problems. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-189"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-191"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-191",
+      "title": "Volume and Capacity",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 11,
+      "level": "Year 5",
+      "goals": [
+        "Volume measures three-dimensional space. A rectangular prism's volume is length × width × height.",
+        "Apply volume and capacity to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Volume measures three-dimensional space. A rectangular prism's volume is length × width × height."
+        ],
+        [
+          "Worked example",
+          "A 4 cm × 3 cm × 2 cm box has volume 24 cm³."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "A 4 cm × 3 cm × 2 cm box has volume 24 cm³.",
+      "quiz": [
+        {
+          "q": "Calculate 6 + 3.",
+          "choices": [
+            "3",
+            "11",
+            "9",
+            "18"
+          ],
+          "answer": "9",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 6 × 3.",
+          "choices": [
+            "17",
+            "18",
+            "9",
+            "19"
+          ],
+          "answer": "18",
+          "why": "Multiply 6 by 3."
+        },
+        {
+          "q": "Calculate 18 ÷ 6.",
+          "choices": [
+            "3",
+            "6",
+            "4",
+            "2"
+          ],
+          "answer": "3",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 18 − 6?",
+          "choices": [
+            "24",
+            "3",
+            "18",
+            "12"
+          ],
+          "answer": "12",
+          "why": "Subtract 6."
+        },
+        {
+          "q": "Which estimate is closest to 114?",
+          "choices": [
+            "180",
+            "30",
+            "120",
+            "60"
+          ],
+          "answer": "120",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about volume and capacity. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-190"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-192"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-192",
+      "title": "Timetables and Elapsed Time",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 12,
+      "level": "Year 5",
+      "goals": [
+        "Use timetable entries to calculate journey lengths and compare arrivals. Split calculations at hour boundaries.",
+        "Apply timetables and elapsed time to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use timetable entries to calculate journey lengths and compare arrivals. Split calculations at hour boundaries."
+        ],
+        [
+          "Worked example",
+          "9:35 am to 10:20 am is 45 minutes."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "9:35 am to 10:20 am is 45 minutes.",
+      "quiz": [
+        {
+          "q": "Calculate 7 + 4.",
+          "choices": [
+            "13",
+            "11",
+            "28",
+            "3"
+          ],
+          "answer": "11",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 7 × 4.",
+          "choices": [
+            "28",
+            "11",
+            "29",
+            "27"
+          ],
+          "answer": "28",
+          "why": "Multiply 7 by 4."
+        },
+        {
+          "q": "Calculate 28 ÷ 7.",
+          "choices": [
+            "7",
+            "5",
+            "3",
+            "4"
+          ],
+          "answer": "4",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 28 − 7?",
+          "choices": [
+            "4",
+            "28",
+            "21",
+            "35"
+          ],
+          "answer": "21",
+          "why": "Subtract 7."
+        },
+        {
+          "q": "Which estimate is closest to 133?",
+          "choices": [
+            "35",
+            "140",
+            "70",
+            "210"
+          ],
+          "answer": "140",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about timetables and elapsed time. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-191"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-193"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-193",
+      "title": "Coordinates and Grid Transformations",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 13,
+      "level": "Year 5",
+      "goals": [
+        "Coordinates give horizontal position first and vertical position second. A translation slides without turning or resizing.",
+        "Apply coordinates and grid transformations to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Coordinates give horizontal position first and vertical position second. A translation slides without turning or resizing."
+        ],
+        [
+          "Worked example",
+          "Move (2, 3) four squares right: (6, 3)."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "Move (2, 3) four squares right: (6, 3).",
+      "quiz": [
+        {
+          "q": "Calculate 8 + 5.",
+          "choices": [
+            "13",
+            "40",
+            "3",
+            "15"
+          ],
+          "answer": "13",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 8 × 5.",
+          "choices": [
+            "13",
+            "41",
+            "39",
+            "40"
+          ],
+          "answer": "40",
+          "why": "Multiply 8 by 5."
+        },
+        {
+          "q": "Calculate 40 ÷ 8.",
+          "choices": [
+            "6",
+            "4",
+            "5",
+            "8"
+          ],
+          "answer": "5",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 40 − 8?",
+          "choices": [
+            "40",
+            "32",
+            "48",
+            "5"
+          ],
+          "answer": "32",
+          "why": "Subtract 8."
+        },
+        {
+          "q": "Which estimate is closest to 152?",
+          "choices": [
+            "160",
+            "80",
+            "240",
+            "40"
+          ],
+          "answer": "160",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about coordinates and grid transformations. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-192"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-194"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-194",
+      "title": "Angle Reasoning and Shape Properties",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 14,
+      "level": "Year 5",
+      "goals": [
+        "A straight angle is 180°, a right angle is 90° and a full turn is 360°. Use these facts to find unknown angles.",
+        "Apply angle reasoning and shape properties to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "A straight angle is 180°, a right angle is 90° and a full turn is 360°. Use these facts to find unknown angles."
+        ],
+        [
+          "Worked example",
+          "65° + 45° + x = 180°, so x = 70°."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "65° + 45° + x = 180°, so x = 70°.",
+      "quiz": [
+        {
+          "q": "Calculate 9 + 6.",
+          "choices": [
+            "54",
+            "3",
+            "17",
+            "15"
+          ],
+          "answer": "15",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 9 × 6.",
+          "choices": [
+            "55",
+            "53",
+            "54",
+            "15"
+          ],
+          "answer": "54",
+          "why": "Multiply 9 by 6."
+        },
+        {
+          "q": "Calculate 54 ÷ 9.",
+          "choices": [
+            "5",
+            "6",
+            "9",
+            "7"
+          ],
+          "answer": "6",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 54 − 9?",
+          "choices": [
+            "45",
+            "63",
+            "6",
+            "54"
+          ],
+          "answer": "45",
+          "why": "Subtract 9."
+        },
+        {
+          "q": "Which estimate is closest to 171?",
+          "choices": [
+            "90",
+            "270",
+            "45",
+            "180"
+          ],
+          "answer": "180",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about angle reasoning and shape properties. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-193"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-195"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-195",
+      "title": "Choosing Useful Data Summaries",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 15,
+      "level": "Year 5",
+      "goals": [
+        "Mean is total divided by count, median is the middle ordered value and mode is most frequent. Choose a suitable measure.",
+        "Apply choosing useful data summaries to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Mean is total divided by count, median is the middle ordered value and mode is most frequent. Choose a suitable measure."
+        ],
+        [
+          "Worked example",
+          "For 2, 4, 4, 6, 9: mean 5, median 4 and mode 4."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "For 2, 4, 4, 6, 9: mean 5, median 4 and mode 4.",
+      "quiz": [
+        {
+          "q": "Calculate 11 + 7.",
+          "choices": [
+            "4",
+            "20",
+            "18",
+            "77"
+          ],
+          "answer": "18",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 11 × 7.",
+          "choices": [
+            "76",
+            "77",
+            "18",
+            "78"
+          ],
+          "answer": "77",
+          "why": "Multiply 11 by 7."
+        },
+        {
+          "q": "Calculate 77 ÷ 11.",
+          "choices": [
+            "7",
+            "11",
+            "8",
+            "6"
+          ],
+          "answer": "7",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 77 − 11?",
+          "choices": [
+            "88",
+            "7",
+            "77",
+            "66"
+          ],
+          "answer": "66",
+          "why": "Subtract 11."
+        },
+        {
+          "q": "Which estimate is closest to 209?",
+          "choices": [
+            "330",
+            "55",
+            "220",
+            "110"
+          ],
+          "answer": "220",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about choosing useful data summaries. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-194"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-196"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-196",
+      "title": "Chance, Fairness and Experimental Results",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 16,
+      "level": "Year 5",
+      "goals": [
+        "Probability describes likelihood. Fair experiments give intended outcomes equal chances; small trials may vary from theory.",
+        "Apply chance, fairness and experimental results to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Probability describes likelihood. Fair experiments give intended outcomes equal chances; small trials may vary from theory."
+        ],
+        [
+          "Worked example",
+          "A fair six-sided die has a 1/6 chance of rolling a 4."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "A fair six-sided die has a 1/6 chance of rolling a 4.",
+      "quiz": [
+        {
+          "q": "Calculate 6 + 3.",
+          "choices": [
+            "11",
+            "9",
+            "18",
+            "3"
+          ],
+          "answer": "9",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 6 × 3.",
+          "choices": [
+            "18",
+            "9",
+            "19",
+            "17"
+          ],
+          "answer": "18",
+          "why": "Multiply 6 by 3."
+        },
+        {
+          "q": "Calculate 18 ÷ 6.",
+          "choices": [
+            "6",
+            "4",
+            "2",
+            "3"
+          ],
+          "answer": "3",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 18 − 6?",
+          "choices": [
+            "3",
+            "18",
+            "12",
+            "24"
+          ],
+          "answer": "12",
+          "why": "Subtract 6."
+        },
+        {
+          "q": "Which estimate is closest to 114?",
+          "choices": [
+            "30",
+            "120",
+            "60",
+            "180"
+          ],
+          "answer": "120",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about chance, fairness and experimental results. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-195"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-197"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-197",
+      "title": "Planning a Complete Data Investigation",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 17,
+      "level": "Year 5",
+      "goals": [
+        "A strong investigation has a question, fair collection method, organised data, suitable display and evidence-based conclusion.",
+        "Apply planning a complete data investigation to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "A strong investigation has a question, fair collection method, organised data, suitable display and evidence-based conclusion."
+        ],
+        [
+          "Worked example",
+          "Survey reading times, record minutes consistently, summarise results and explain limitations."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "Survey reading times, record minutes consistently, summarise results and explain limitations.",
+      "quiz": [
+        {
+          "q": "Calculate 7 + 4.",
+          "choices": [
+            "11",
+            "28",
+            "3",
+            "13"
+          ],
+          "answer": "11",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 7 × 4.",
+          "choices": [
+            "11",
+            "29",
+            "27",
+            "28"
+          ],
+          "answer": "28",
+          "why": "Multiply 7 by 4."
+        },
+        {
+          "q": "Calculate 28 ÷ 7.",
+          "choices": [
+            "5",
+            "3",
+            "4",
+            "7"
+          ],
+          "answer": "4",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 28 − 7?",
+          "choices": [
+            "28",
+            "21",
+            "35",
+            "4"
+          ],
+          "answer": "21",
+          "why": "Subtract 7."
+        },
+        {
+          "q": "Which estimate is closest to 133?",
+          "choices": [
+            "140",
+            "70",
+            "210",
+            "35"
+          ],
+          "answer": "140",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about planning a complete data investigation. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-196"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-198"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-198",
+      "title": "Integrated Real-world Problem Solving",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 18,
+      "level": "Year 5",
+      "goals": [
+        "Real-world tasks combine number, measurement, time, money and data. Select relevant facts and check the result in context.",
+        "Apply integrated real-world problem solving to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Real-world tasks combine number, measurement, time, money and data. Select relevant facts and check the result in context."
+        ],
+        [
+          "Worked example",
+          "A 2.4 km walk takes 30 minutes; at the same pace 60 minutes covers 4.8 km."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "A 2.4 km walk takes 30 minutes; at the same pace 60 minutes covers 4.8 km.",
+      "quiz": [
+        {
+          "q": "Calculate 8 + 5.",
+          "choices": [
+            "40",
+            "3",
+            "15",
+            "13"
+          ],
+          "answer": "13",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 8 × 5.",
+          "choices": [
+            "41",
+            "39",
+            "40",
+            "13"
+          ],
+          "answer": "40",
+          "why": "Multiply 8 by 5."
+        },
+        {
+          "q": "Calculate 40 ÷ 8.",
+          "choices": [
+            "4",
+            "5",
+            "8",
+            "6"
+          ],
+          "answer": "5",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 40 − 8?",
+          "choices": [
+            "32",
+            "48",
+            "5",
+            "40"
+          ],
+          "answer": "32",
+          "why": "Subtract 8."
+        },
+        {
+          "q": "Which estimate is closest to 152?",
+          "choices": [
+            "80",
+            "240",
+            "40",
+            "160"
+          ],
+          "answer": "160",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about integrated real-world problem solving. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-197"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-199"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-199",
+      "title": "Mathematical Modelling: Represent, Solve, Review",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 19,
+      "level": "Year 5",
+      "goals": [
+        "A mathematical model uses numbers, diagrams, tables or rules to represent a real situation. Check assumptions and results.",
+        "Apply mathematical modelling: represent, solve, review to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "A mathematical model uses numbers, diagrams, tables or rules to represent a real situation. Check assumptions and results."
+        ],
+        [
+          "Worked example",
+          "Tables seat 6 people. For 31 people, 6 tables are needed."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "Tables seat 6 people. For 31 people, 6 tables are needed.",
+      "quiz": [
+        {
+          "q": "Calculate 9 + 6.",
+          "choices": [
+            "3",
+            "17",
+            "15",
+            "54"
+          ],
+          "answer": "15",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 9 × 6.",
+          "choices": [
+            "53",
+            "54",
+            "15",
+            "55"
+          ],
+          "answer": "54",
+          "why": "Multiply 9 by 6."
+        },
+        {
+          "q": "Calculate 54 ÷ 9.",
+          "choices": [
+            "6",
+            "9",
+            "7",
+            "5"
+          ],
+          "answer": "6",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 54 − 9?",
+          "choices": [
+            "63",
+            "6",
+            "54",
+            "45"
+          ],
+          "answer": "45",
+          "why": "Subtract 9."
+        },
+        {
+          "q": "Which estimate is closest to 171?",
+          "choices": [
+            "270",
+            "45",
+            "180",
+            "90"
+          ],
+          "answer": "180",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about mathematical modelling: represent, solve, review. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-198"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-200"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-200",
+      "title": "Mastery Challenge: Selecting and Checking Methods",
+      "module": "Module 10 — Integrated Mathematical Problem Solving and Mastery",
+      "sequence": 20,
+      "level": "Year 5",
+      "goals": [
+        "Mastery means independently choosing a strategy, explaining why it works and checking with another method.",
+        "Apply mastery challenge: selecting and checking methods to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Mastery means independently choosing a strategy, explaining why it works and checking with another method."
+        ],
+        [
+          "Worked example",
+          "15% of 80: 10% is 8 and 5% is 4, so 15% is 12."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "15% of 80: 10% is 8 and 5% is 4, so 15% is 12.",
+      "quiz": [
+        {
+          "q": "What is 10% of 110?",
+          "choices": [
+            "10",
+            "11",
+            "22",
+            "16"
+          ],
+          "answer": "11",
+          "why": "10% is one tenth."
+        },
+        {
+          "q": "What is 25% of 28?",
+          "choices": [
+            "7",
+            "14",
+            "11",
+            "6"
+          ],
+          "answer": "7",
+          "why": "25% is one quarter."
+        },
+        {
+          "q": "What is 50% of 22?",
+          "choices": [
+            "22",
+            "13",
+            "9",
+            "11"
+          ],
+          "answer": "11",
+          "why": "50% is one half."
+        },
+        {
+          "q": "7 out of 10 as a percentage?",
+          "choices": [
+            "35%",
+            "140%",
+            "70%",
+            "7%"
+          ],
+          "answer": "70%",
+          "why": "Convert tenths to hundredths by multiplying by 10."
+        },
+        {
+          "q": "A $110 item is discounted by 10%. Discount?",
+          "choices": [
+            "$9",
+            "$11",
+            "$22",
+            "$13"
+          ],
+          "answer": "$11",
+          "why": "Find one tenth of the price."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about mastery challenge: selecting and checking methods. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-199"
+      ],
+      "next_lessons": []
+    }
+  ]
+}
