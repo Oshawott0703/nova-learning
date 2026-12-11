@@ -1,0 +1,1804 @@
+{
+  "year_level": "Year 5",
+  "subject": "Mathematics",
+  "lessons": [
+    {
+      "id": "year-5-mathematics-161",
+      "title": "Unknowns in Number Sentences",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 1,
+      "level": "Year 5",
+      "goals": [
+        "An unknown is a value represented by a box or letter. Use inverse operations to isolate it.",
+        "Apply unknowns in number sentences to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "An unknown is a value represented by a box or letter. Use inverse operations to isolate it."
+        ],
+        [
+          "Worked example",
+          "□ + 18 = 47, so □ = 47 − 18 = 29."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "□ + 18 = 47, so □ = 47 − 18 = 29.",
+      "quiz": [
+        {
+          "q": "If □ + 6 = 26, what is □?",
+          "choices": [
+            "20",
+            "10",
+            "30",
+            "6"
+          ],
+          "answer": "20",
+          "why": "Subtract 6 from 26."
+        },
+        {
+          "q": "If x − 3 = 8, find x.",
+          "choices": [
+            "8",
+            "6",
+            "14",
+            "11"
+          ],
+          "answer": "11",
+          "why": "Add 3 to both sides."
+        },
+        {
+          "q": "Which value makes 6 × □ = 24?",
+          "choices": [
+            "5",
+            "6",
+            "4",
+            "3"
+          ],
+          "answer": "4",
+          "why": "24 ÷ 6 = 4."
+        },
+        {
+          "q": "A number plus 5 equals 15. Find it.",
+          "choices": [
+            "14",
+            "10",
+            "8",
+            "12"
+          ],
+          "answer": "10",
+          "why": "Subtract 5 from 15."
+        },
+        {
+          "q": "If 5 equal groups total 30, each group has…",
+          "choices": [
+            "6",
+            "7",
+            "5",
+            "30"
+          ],
+          "answer": "6",
+          "why": "Divide the total by 5."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about unknowns in number sentences. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-160"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-162"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-162",
+      "title": "Writing Expressions from Worded Rules",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 2,
+      "level": "Year 5",
+      "goals": [
+        "Translate words into operations: total means add, difference means subtract, groups of means multiply and shared equally means divide.",
+        "Apply writing expressions from worded rules to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Translate words into operations: total means add, difference means subtract, groups of means multiply and shared equally means divide."
+        ],
+        [
+          "Worked example",
+          "Twice n, then add 5, is 2 × n + 5."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "Twice n, then add 5, is 2 × n + 5.",
+      "quiz": [
+        {
+          "q": "Calculate 7 + 4.",
+          "choices": [
+            "28",
+            "3",
+            "13",
+            "11"
+          ],
+          "answer": "11",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 7 × 4.",
+          "choices": [
+            "29",
+            "27",
+            "28",
+            "11"
+          ],
+          "answer": "28",
+          "why": "Multiply 7 by 4."
+        },
+        {
+          "q": "Calculate 28 ÷ 7.",
+          "choices": [
+            "3",
+            "4",
+            "7",
+            "5"
+          ],
+          "answer": "4",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 28 − 7?",
+          "choices": [
+            "21",
+            "35",
+            "4",
+            "28"
+          ],
+          "answer": "21",
+          "why": "Subtract 7."
+        },
+        {
+          "q": "Which estimate is closest to 133?",
+          "choices": [
+            "70",
+            "210",
+            "35",
+            "140"
+          ],
+          "answer": "140",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about writing expressions from worded rules. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-161"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-163"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-163",
+      "title": "Evaluating Expressions by Substitution",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 3,
+      "level": "Year 5",
+      "goals": [
+        "Substitution replaces a letter with its given value. Follow the order of operations carefully.",
+        "Apply evaluating expressions by substitution to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Substitution replaces a letter with its given value. Follow the order of operations carefully."
+        ],
+        [
+          "Worked example",
+          "If a = 4, then 3a + 2 = 14."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "If a = 4, then 3a + 2 = 14.",
+      "quiz": [
+        {
+          "q": "Calculate 8 + 5.",
+          "choices": [
+            "3",
+            "15",
+            "13",
+            "40"
+          ],
+          "answer": "13",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 8 × 5.",
+          "choices": [
+            "39",
+            "40",
+            "13",
+            "41"
+          ],
+          "answer": "40",
+          "why": "Multiply 8 by 5."
+        },
+        {
+          "q": "Calculate 40 ÷ 8.",
+          "choices": [
+            "5",
+            "8",
+            "6",
+            "4"
+          ],
+          "answer": "5",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 40 − 8?",
+          "choices": [
+            "48",
+            "5",
+            "40",
+            "32"
+          ],
+          "answer": "32",
+          "why": "Subtract 8."
+        },
+        {
+          "q": "Which estimate is closest to 152?",
+          "choices": [
+            "240",
+            "40",
+            "160",
+            "80"
+          ],
+          "answer": "160",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about evaluating expressions by substitution. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-162"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-164"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-164",
+      "title": "Finding Rules in Input-output Tables",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 4,
+      "level": "Year 5",
+      "goals": [
+        "Compare input-output pairs and test a rule that works for every pair.",
+        "Apply finding rules in input-output tables to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Compare input-output pairs and test a rule that works for every pair."
+        ],
+        [
+          "Worked example",
+          "Inputs 2, 4, 6 produce 7, 9, 11: add 5."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "Inputs 2, 4, 6 produce 7, 9, 11: add 5.",
+      "quiz": [
+        {
+          "q": "Calculate 9 + 6.",
+          "choices": [
+            "17",
+            "15",
+            "54",
+            "3"
+          ],
+          "answer": "15",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 9 × 6.",
+          "choices": [
+            "54",
+            "15",
+            "55",
+            "53"
+          ],
+          "answer": "54",
+          "why": "Multiply 9 by 6."
+        },
+        {
+          "q": "Calculate 54 ÷ 9.",
+          "choices": [
+            "9",
+            "7",
+            "5",
+            "6"
+          ],
+          "answer": "6",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 54 − 9?",
+          "choices": [
+            "6",
+            "54",
+            "45",
+            "63"
+          ],
+          "answer": "45",
+          "why": "Subtract 9."
+        },
+        {
+          "q": "Which estimate is closest to 171?",
+          "choices": [
+            "45",
+            "180",
+            "90",
+            "270"
+          ],
+          "answer": "180",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about finding rules in input-output tables. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-163"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-165"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-165",
+      "title": "Solving Equations with Inverse Operations",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 5,
+      "level": "Year 5",
+      "goals": [
+        "Undo operations in reverse order to find the starting value.",
+        "Apply solving equations with inverse operations to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Undo operations in reverse order to find the starting value."
+        ],
+        [
+          "Worked example",
+          "A number × 5 then + 3 gives 28. Undo 3, then divide by 5: 5."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "A number × 5 then + 3 gives 28. Undo 3, then divide by 5: 5.",
+      "quiz": [
+        {
+          "q": "Calculate 11 + 7.",
+          "choices": [
+            "18",
+            "77",
+            "4",
+            "20"
+          ],
+          "answer": "18",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 11 × 7.",
+          "choices": [
+            "18",
+            "78",
+            "76",
+            "77"
+          ],
+          "answer": "77",
+          "why": "Multiply 11 by 7."
+        },
+        {
+          "q": "Calculate 77 ÷ 11.",
+          "choices": [
+            "8",
+            "6",
+            "7",
+            "11"
+          ],
+          "answer": "7",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 77 − 11?",
+          "choices": [
+            "77",
+            "66",
+            "88",
+            "7"
+          ],
+          "answer": "66",
+          "why": "Subtract 11."
+        },
+        {
+          "q": "Which estimate is closest to 209?",
+          "choices": [
+            "220",
+            "110",
+            "330",
+            "55"
+          ],
+          "answer": "220",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about solving equations with inverse operations. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-164"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-166"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-166",
+      "title": "Equivalent Number Sentences",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 6,
+      "level": "Year 5",
+      "goals": [
+        "Equivalent number sentences have the same value on both sides. The same change to both sides preserves equality.",
+        "Apply equivalent number sentences to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Equivalent number sentences have the same value on both sides. The same change to both sides preserves equality."
+        ],
+        [
+          "Worked example",
+          "7 + 5 = 12, so 7 + 5 + 3 = 12 + 3."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "7 + 5 = 12, so 7 + 5 + 3 = 12 + 3.",
+      "quiz": [
+        {
+          "q": "Calculate 6 + 3.",
+          "choices": [
+            "18",
+            "3",
+            "11",
+            "9"
+          ],
+          "answer": "9",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 6 × 3.",
+          "choices": [
+            "19",
+            "17",
+            "18",
+            "9"
+          ],
+          "answer": "18",
+          "why": "Multiply 6 by 3."
+        },
+        {
+          "q": "Calculate 18 ÷ 6.",
+          "choices": [
+            "2",
+            "3",
+            "6",
+            "4"
+          ],
+          "answer": "3",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 18 − 6?",
+          "choices": [
+            "12",
+            "24",
+            "3",
+            "18"
+          ],
+          "answer": "12",
+          "why": "Subtract 6."
+        },
+        {
+          "q": "Which estimate is closest to 114?",
+          "choices": [
+            "60",
+            "180",
+            "30",
+            "120"
+          ],
+          "answer": "120",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about equivalent number sentences. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-165"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-167"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-167",
+      "title": "Multi-step Problems with Unknown Values",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 7,
+      "level": "Year 5",
+      "goals": [
+        "Represent the unknown, calculate known parts first and solve one step at a time. Keep units clear.",
+        "Apply multi-step problems with unknown values to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Represent the unknown, calculate known parts first and solve one step at a time. Keep units clear."
+        ],
+        [
+          "Worked example",
+          "Four notebooks and a $3 pen cost $27. Each notebook costs (27 − 3) ÷ 4 = $6."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "Four notebooks and a $3 pen cost $27. Each notebook costs (27 − 3) ÷ 4 = $6.",
+      "quiz": [
+        {
+          "q": "Calculate 7 + 4.",
+          "choices": [
+            "3",
+            "13",
+            "11",
+            "28"
+          ],
+          "answer": "11",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 7 × 4.",
+          "choices": [
+            "27",
+            "28",
+            "11",
+            "29"
+          ],
+          "answer": "28",
+          "why": "Multiply 7 by 4."
+        },
+        {
+          "q": "Calculate 28 ÷ 7.",
+          "choices": [
+            "4",
+            "7",
+            "5",
+            "3"
+          ],
+          "answer": "4",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 28 − 7?",
+          "choices": [
+            "35",
+            "4",
+            "28",
+            "21"
+          ],
+          "answer": "21",
+          "why": "Subtract 7."
+        },
+        {
+          "q": "Which estimate is closest to 133?",
+          "choices": [
+            "210",
+            "35",
+            "140",
+            "70"
+          ],
+          "answer": "140",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about multi-step problems with unknown values. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-166"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-168"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-168",
+      "title": "Efficient Mental and Written Strategies",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 8,
+      "level": "Year 5",
+      "goals": [
+        "Use number properties to simplify calculations, then check with an estimate or inverse operation.",
+        "Apply efficient mental and written strategies to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use number properties to simplify calculations, then check with an estimate or inverse operation."
+        ],
+        [
+          "Worked example",
+          "25 × 16 = 25 × 4 × 4 = 400."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "25 × 16 = 25 × 4 × 4 = 400.",
+      "quiz": [
+        {
+          "q": "Calculate 8 + 5.",
+          "choices": [
+            "15",
+            "13",
+            "40",
+            "3"
+          ],
+          "answer": "13",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 8 × 5.",
+          "choices": [
+            "40",
+            "13",
+            "41",
+            "39"
+          ],
+          "answer": "40",
+          "why": "Multiply 8 by 5."
+        },
+        {
+          "q": "Calculate 40 ÷ 8.",
+          "choices": [
+            "8",
+            "6",
+            "4",
+            "5"
+          ],
+          "answer": "5",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 40 − 8?",
+          "choices": [
+            "5",
+            "40",
+            "32",
+            "48"
+          ],
+          "answer": "32",
+          "why": "Subtract 8."
+        },
+        {
+          "q": "Which estimate is closest to 152?",
+          "choices": [
+            "40",
+            "160",
+            "80",
+            "240"
+          ],
+          "answer": "160",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about efficient mental and written strategies. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-167"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-169"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-169",
+      "title": "Common Factors and Common Multiples",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 9,
+      "level": "Year 5",
+      "goals": [
+        "Factors divide exactly; multiples are products. Common factors help grouping and common multiples help repeating events.",
+        "Apply common factors and common multiples to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Factors divide exactly; multiples are products. Common factors help grouping and common multiples help repeating events."
+        ],
+        [
+          "Worked example",
+          "Common factors of 12 and 18 are 1, 2, 3 and 6."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "Common factors of 12 and 18 are 1, 2, 3 and 6.",
+      "quiz": [
+        {
+          "q": "Calculate 9 + 6.",
+          "choices": [
+            "15",
+            "54",
+            "3",
+            "17"
+          ],
+          "answer": "15",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 9 × 6.",
+          "choices": [
+            "15",
+            "55",
+            "53",
+            "54"
+          ],
+          "answer": "54",
+          "why": "Multiply 9 by 6."
+        },
+        {
+          "q": "Calculate 54 ÷ 9.",
+          "choices": [
+            "7",
+            "5",
+            "6",
+            "9"
+          ],
+          "answer": "6",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 54 − 9?",
+          "choices": [
+            "54",
+            "45",
+            "63",
+            "6"
+          ],
+          "answer": "45",
+          "why": "Subtract 9."
+        },
+        {
+          "q": "Which estimate is closest to 171?",
+          "choices": [
+            "180",
+            "90",
+            "270",
+            "45"
+          ],
+          "answer": "180",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about common factors and common multiples. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-168"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-170"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-170",
+      "title": "Prime Factorisation",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 10,
+      "level": "Year 5",
+      "goals": [
+        "A factor tree splits a composite number into prime factors that multiply to make the original number.",
+        "Apply prime factorisation to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "A factor tree splits a composite number into prime factors that multiply to make the original number."
+        ],
+        [
+          "Worked example",
+          "36 = 2 × 2 × 3 × 3."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "36 = 2 × 2 × 3 × 3.",
+      "quiz": [
+        {
+          "q": "Calculate 11 + 7.",
+          "choices": [
+            "77",
+            "4",
+            "20",
+            "18"
+          ],
+          "answer": "18",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 11 × 7.",
+          "choices": [
+            "78",
+            "76",
+            "77",
+            "18"
+          ],
+          "answer": "77",
+          "why": "Multiply 11 by 7."
+        },
+        {
+          "q": "Calculate 77 ÷ 11.",
+          "choices": [
+            "6",
+            "7",
+            "11",
+            "8"
+          ],
+          "answer": "7",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 77 − 11?",
+          "choices": [
+            "66",
+            "88",
+            "7",
+            "77"
+          ],
+          "answer": "66",
+          "why": "Subtract 11."
+        },
+        {
+          "q": "Which estimate is closest to 209?",
+          "choices": [
+            "110",
+            "330",
+            "55",
+            "220"
+          ],
+          "answer": "220",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about prime factorisation. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-169"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-171"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-171",
+      "title": "Order of Operations in Expressions",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 11,
+      "level": "Year 5",
+      "goals": [
+        "Use brackets first, then multiplication and division, then addition and subtraction.",
+        "Apply order of operations in expressions to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Use brackets first, then multiplication and division, then addition and subtraction."
+        ],
+        [
+          "Worked example",
+          "18 − 2 × (3 + 4) = 4."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "18 − 2 × (3 + 4) = 4.",
+      "quiz": [
+        {
+          "q": "Calculate 6 + 3.",
+          "choices": [
+            "3",
+            "11",
+            "9",
+            "18"
+          ],
+          "answer": "9",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 6 × 3.",
+          "choices": [
+            "17",
+            "18",
+            "9",
+            "19"
+          ],
+          "answer": "18",
+          "why": "Multiply 6 by 3."
+        },
+        {
+          "q": "Calculate 18 ÷ 6.",
+          "choices": [
+            "3",
+            "6",
+            "4",
+            "2"
+          ],
+          "answer": "3",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 18 − 6?",
+          "choices": [
+            "24",
+            "3",
+            "18",
+            "12"
+          ],
+          "answer": "12",
+          "why": "Subtract 6."
+        },
+        {
+          "q": "Which estimate is closest to 114?",
+          "choices": [
+            "180",
+            "30",
+            "120",
+            "60"
+          ],
+          "answer": "120",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about order of operations in expressions. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-170"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-172"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-172",
+      "title": "Interpreting Remainders in Context",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 12,
+      "level": "Year 5",
+      "goals": [
+        "A remainder may be left over, become a fraction or require another group. Interpret it in context.",
+        "Apply interpreting remainders in context to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "A remainder may be left over, become a fraction or require another group. Interpret it in context."
+        ],
+        [
+          "Worked example",
+          "37 students in vans of 8 need 5 vans."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "37 students in vans of 8 need 5 vans.",
+      "quiz": [
+        {
+          "q": "Calculate 7 + 4.",
+          "choices": [
+            "13",
+            "11",
+            "28",
+            "3"
+          ],
+          "answer": "11",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 7 × 4.",
+          "choices": [
+            "28",
+            "11",
+            "29",
+            "27"
+          ],
+          "answer": "28",
+          "why": "Multiply 7 by 4."
+        },
+        {
+          "q": "Calculate 28 ÷ 7.",
+          "choices": [
+            "7",
+            "5",
+            "3",
+            "4"
+          ],
+          "answer": "4",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 28 − 7?",
+          "choices": [
+            "4",
+            "28",
+            "21",
+            "35"
+          ],
+          "answer": "21",
+          "why": "Subtract 7."
+        },
+        {
+          "q": "Which estimate is closest to 133?",
+          "choices": [
+            "35",
+            "140",
+            "70",
+            "210"
+          ],
+          "answer": "140",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about interpreting remainders in context. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-171"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-173"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-173",
+      "title": "Unit Prices and Value for Money",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 13,
+      "level": "Year 5",
+      "goals": [
+        "Divide the total price by the number of items to find a unit price. Compare unit prices, not package totals.",
+        "Apply unit prices and value for money to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Divide the total price by the number of items to find a unit price. Compare unit prices, not package totals."
+        ],
+        [
+          "Worked example",
+          "A 6-pack costs $9.60, so each item costs $1.60."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "A 6-pack costs $9.60, so each item costs $1.60.",
+      "quiz": [
+        {
+          "q": "Calculate 8 + 5.",
+          "choices": [
+            "13",
+            "40",
+            "3",
+            "15"
+          ],
+          "answer": "13",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 8 × 5.",
+          "choices": [
+            "13",
+            "41",
+            "39",
+            "40"
+          ],
+          "answer": "40",
+          "why": "Multiply 8 by 5."
+        },
+        {
+          "q": "Calculate 40 ÷ 8.",
+          "choices": [
+            "6",
+            "4",
+            "5",
+            "8"
+          ],
+          "answer": "5",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 40 − 8?",
+          "choices": [
+            "40",
+            "32",
+            "48",
+            "5"
+          ],
+          "answer": "32",
+          "why": "Subtract 8."
+        },
+        {
+          "q": "Which estimate is closest to 152?",
+          "choices": [
+            "160",
+            "80",
+            "240",
+            "40"
+          ],
+          "answer": "160",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about unit prices and value for money. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-172"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-174"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-174",
+      "title": "Budgeting with Constraints",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 14,
+      "level": "Year 5",
+      "goals": [
+        "A budget sets a spending limit. Add costs, compare with the limit and adjust the plan if needed.",
+        "Apply budgeting with constraints to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "A budget sets a spending limit. Add costs, compare with the limit and adjust the plan if needed."
+        ],
+        [
+          "Worked example",
+          "A $60 budget with $24, $18 and $12 costs leaves $6."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "A $60 budget with $24, $18 and $12 costs leaves $6.",
+      "quiz": [
+        {
+          "q": "Calculate 9 + 6.",
+          "choices": [
+            "54",
+            "3",
+            "17",
+            "15"
+          ],
+          "answer": "15",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 9 × 6.",
+          "choices": [
+            "55",
+            "53",
+            "54",
+            "15"
+          ],
+          "answer": "54",
+          "why": "Multiply 9 by 6."
+        },
+        {
+          "q": "Calculate 54 ÷ 9.",
+          "choices": [
+            "5",
+            "6",
+            "9",
+            "7"
+          ],
+          "answer": "6",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 54 − 9?",
+          "choices": [
+            "45",
+            "63",
+            "6",
+            "54"
+          ],
+          "answer": "45",
+          "why": "Subtract 9."
+        },
+        {
+          "q": "Which estimate is closest to 171?",
+          "choices": [
+            "90",
+            "270",
+            "45",
+            "180"
+          ],
+          "answer": "180",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about budgeting with constraints. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-173"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-175"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-175",
+      "title": "Discounts and Percentage Changes",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 15,
+      "level": "Year 5",
+      "goals": [
+        "Percent means out of 100. Use benchmarks such as 50% as half, 25% as a quarter and 10% as one tenth.",
+        "Apply discounts and percentage changes to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Percent means out of 100. Use benchmarks such as 50% as half, 25% as a quarter and 10% as one tenth."
+        ],
+        [
+          "Worked example",
+          "25% of $80 is $20."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "25% of $80 is $20.",
+      "quiz": [
+        {
+          "q": "What is 10% of 110?",
+          "choices": [
+            "16",
+            "10",
+            "11",
+            "22"
+          ],
+          "answer": "11",
+          "why": "10% is one tenth."
+        },
+        {
+          "q": "What is 25% of 28?",
+          "choices": [
+            "6",
+            "7",
+            "14",
+            "11"
+          ],
+          "answer": "7",
+          "why": "25% is one quarter."
+        },
+        {
+          "q": "What is 50% of 22?",
+          "choices": [
+            "11",
+            "22",
+            "13",
+            "9"
+          ],
+          "answer": "11",
+          "why": "50% is one half."
+        },
+        {
+          "q": "7 out of 10 as a percentage?",
+          "choices": [
+            "7%",
+            "35%",
+            "140%",
+            "70%"
+          ],
+          "answer": "70%",
+          "why": "Convert tenths to hundredths by multiplying by 10."
+        },
+        {
+          "q": "A $110 item is discounted by 10%. Discount?",
+          "choices": [
+            "$13",
+            "$9",
+            "$11",
+            "$22"
+          ],
+          "answer": "$11",
+          "why": "Find one tenth of the price."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about discounts and percentage changes. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-174"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-176"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-176",
+      "title": "Equivalent Fractions, Decimals and Percentages",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 16,
+      "level": "Year 5",
+      "goals": [
+        "Equivalent forms describe the same quantity. Use hundredths to connect decimals and percentages.",
+        "Apply equivalent fractions, decimals and percentages to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Equivalent forms describe the same quantity. Use hundredths to connect decimals and percentages."
+        ],
+        [
+          "Worked example",
+          "3/4 = 0.75 = 75%."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "3/4 = 0.75 = 75%.",
+      "quiz": [
+        {
+          "q": "Calculate 6 + 3.",
+          "choices": [
+            "11",
+            "9",
+            "18",
+            "3"
+          ],
+          "answer": "9",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 6 × 3.",
+          "choices": [
+            "18",
+            "9",
+            "19",
+            "17"
+          ],
+          "answer": "18",
+          "why": "Multiply 6 by 3."
+        },
+        {
+          "q": "Calculate 18 ÷ 6.",
+          "choices": [
+            "6",
+            "4",
+            "2",
+            "3"
+          ],
+          "answer": "3",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 18 − 6?",
+          "choices": [
+            "3",
+            "18",
+            "12",
+            "24"
+          ],
+          "answer": "12",
+          "why": "Subtract 6."
+        },
+        {
+          "q": "Which estimate is closest to 114?",
+          "choices": [
+            "30",
+            "120",
+            "60",
+            "180"
+          ],
+          "answer": "120",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about equivalent fractions, decimals and percentages. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-175"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-177"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-177",
+      "title": "Decimal Calculations in Measurement and Money",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 17,
+      "level": "Year 5",
+      "goals": [
+        "Align decimal points when adding or subtracting. Rename values with zeroes and keep units consistent.",
+        "Apply decimal calculations in measurement and money to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Align decimal points when adding or subtracting. Rename values with zeroes and keep units consistent."
+        ],
+        [
+          "Worked example",
+          "2.35 m + 0.80 m = 3.15 m."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "2.35 m + 0.80 m = 3.15 m.",
+      "quiz": [
+        {
+          "q": "7.4 + 0.5 = ?",
+          "choices": [
+            "7.9",
+            "7.1",
+            "7.5",
+            "8.5"
+          ],
+          "answer": "7.9",
+          "why": "Add tenths: 0.4 + 0.5 = 0.9."
+        },
+        {
+          "q": "4.00 − 1.25 = ?",
+          "choices": [
+            "2.50",
+            "2.80",
+            "1.75",
+            "2.75"
+          ],
+          "answer": "2.75",
+          "why": "Subtract hundredths carefully."
+        },
+        {
+          "q": "What is 0.6 × 5?",
+          "choices": [
+            "30",
+            "1.1",
+            "3",
+            "0.3"
+          ],
+          "answer": "3",
+          "why": "Six tenths multiplied by 5 is 30 tenths."
+        },
+        {
+          "q": "What is 3.07 × 10?",
+          "choices": [
+            "0.307",
+            "30.7",
+            "3.7",
+            "307"
+          ],
+          "answer": "30.7",
+          "why": "Multiplying by 10 increases each digit's place value tenfold."
+        },
+        {
+          "q": "How many centimetres are in 1.2 m?",
+          "choices": [
+            "120",
+            "12",
+            "1,200",
+            "102"
+          ],
+          "answer": "120",
+          "why": "Multiply metres by 100."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about decimal calculations in measurement and money. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-176"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-178"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-178",
+      "title": "Checking Financial Calculations and Change",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 18,
+      "level": "Year 5",
+      "goals": [
+        "Estimate before calculating, then check change by adding it to the purchase cost.",
+        "Apply checking financial calculations and change to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Estimate before calculating, then check change by adding it to the purchase cost."
+        ],
+        [
+          "Worked example",
+          "$20 − $13.70 = $6.30; the cost plus change is $20."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "$20 − $13.70 = $6.30; the cost plus change is $20.",
+      "quiz": [
+        {
+          "q": "Calculate 8 + 5.",
+          "choices": [
+            "40",
+            "3",
+            "15",
+            "13"
+          ],
+          "answer": "13",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 8 × 5.",
+          "choices": [
+            "41",
+            "39",
+            "40",
+            "13"
+          ],
+          "answer": "40",
+          "why": "Multiply 8 by 5."
+        },
+        {
+          "q": "Calculate 40 ÷ 8.",
+          "choices": [
+            "4",
+            "5",
+            "8",
+            "6"
+          ],
+          "answer": "5",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 40 − 8?",
+          "choices": [
+            "32",
+            "48",
+            "5",
+            "40"
+          ],
+          "answer": "32",
+          "why": "Subtract 8."
+        },
+        {
+          "q": "Which estimate is closest to 152?",
+          "choices": [
+            "80",
+            "240",
+            "40",
+            "160"
+          ],
+          "answer": "160",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about checking financial calculations and change. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-177"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-179"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-179",
+      "title": "Multi-step Strategy Design",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 19,
+      "level": "Year 5",
+      "goals": [
+        "Break complex problems into steps, record intermediate results and compare methods for clarity.",
+        "Apply multi-step strategy design to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "Break complex problems into steps, record intermediate results and compare methods for clarity."
+        ],
+        [
+          "Worked example",
+          "18 × 25 = 18 × 100 ÷ 4 = 450."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "18 × 25 = 18 × 100 ÷ 4 = 450.",
+      "quiz": [
+        {
+          "q": "Calculate 9 + 6.",
+          "choices": [
+            "3",
+            "17",
+            "15",
+            "54"
+          ],
+          "answer": "15",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 9 × 6.",
+          "choices": [
+            "53",
+            "54",
+            "15",
+            "55"
+          ],
+          "answer": "54",
+          "why": "Multiply 9 by 6."
+        },
+        {
+          "q": "Calculate 54 ÷ 9.",
+          "choices": [
+            "6",
+            "9",
+            "7",
+            "5"
+          ],
+          "answer": "6",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 54 − 9?",
+          "choices": [
+            "63",
+            "6",
+            "54",
+            "45"
+          ],
+          "answer": "45",
+          "why": "Subtract 9."
+        },
+        {
+          "q": "Which estimate is closest to 171?",
+          "choices": [
+            "270",
+            "45",
+            "180",
+            "90"
+          ],
+          "answer": "180",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about multi-step strategy design. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-178"
+      ],
+      "next_lessons": [
+        "year-5-mathematics-180"
+      ]
+    },
+    {
+      "id": "year-5-mathematics-180",
+      "title": "Explaining and Defending a Mathematical Strategy",
+      "module": "Module 9 — Algebraic Thinking, Operations and Financial Reasoning",
+      "sequence": 20,
+      "level": "Year 5",
+      "goals": [
+        "A strong solution explains why a method works, shows key steps and checks the result using another representation.",
+        "Apply explaining and defending a mathematical strategy to an unfamiliar problem and explain the chosen method."
+      ],
+      "sections": [
+        [
+          "Understand the concept",
+          "A strong solution explains why a method works, shows key steps and checks the result using another representation."
+        ],
+        [
+          "Worked example",
+          "To check 9 × 7 = 63, use 63 ÷ 9 = 7."
+        ],
+        [
+          "Check your reasoning",
+          "Estimate the result, check units and use an inverse operation or second method to verify the answer."
+        ]
+      ],
+      "example": "To check 9 × 7 = 63, use 63 ÷ 9 = 7.",
+      "quiz": [
+        {
+          "q": "Calculate 11 + 7.",
+          "choices": [
+            "20",
+            "18",
+            "77",
+            "4"
+          ],
+          "answer": "18",
+          "why": "Add the two values."
+        },
+        {
+          "q": "Calculate 11 × 7.",
+          "choices": [
+            "77",
+            "18",
+            "78",
+            "76"
+          ],
+          "answer": "77",
+          "why": "Multiply 11 by 7."
+        },
+        {
+          "q": "Calculate 77 ÷ 11.",
+          "choices": [
+            "11",
+            "8",
+            "6",
+            "7"
+          ],
+          "answer": "7",
+          "why": "Division reverses multiplication."
+        },
+        {
+          "q": "What is 77 − 11?",
+          "choices": [
+            "7",
+            "77",
+            "66",
+            "88"
+          ],
+          "answer": "66",
+          "why": "Subtract 11."
+        },
+        {
+          "q": "Which estimate is closest to 209?",
+          "choices": [
+            "55",
+            "220",
+            "110",
+            "330"
+          ],
+          "answer": "220",
+          "why": "Round 19 to 20 for an estimate."
+        }
+      ],
+      "extension": "Create and solve a challenging Year 5 problem about explaining and defending a mathematical strategy. Show your steps and explain how you checked the result.",
+      "prerequisites": [
+        "year-5-mathematics-179"
+      ],
+      "next_lessons": []
+    }
+  ]
+}
