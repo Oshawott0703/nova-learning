@@ -1,0 +1,1805 @@
+{
+  "year_level": "Year 5",
+  "subject": "Science",
+  "module": "Module 5 — Forces, Motion and Human Systems",
+  "lessons": [
+    {
+      "id": "year-5-science-081",
+      "title": "Forces: Pushes and Pulls",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 81,
+      "level": "Year 5",
+      "goals": [
+        "Explain forces: pushes and pulls using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A force is a push or pull that can change an object's motion, direction or shape. Forces are measured in newtons."
+        ],
+        [
+          "Explore the concept",
+          "Forces may act through contact or at a distance. Gravity and magnetism can act without direct contact."
+        ],
+        [
+          "Apply and connect",
+          "A kicked soccer ball changes speed and direction. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "A kicked soccer ball changes speed and direction.",
+      "quiz": [
+        {
+          "q": "What is a force?",
+          "choices": [
+            "A push or pull",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "A push or pull",
+          "why": "A push or pull is the key idea for this lesson. A force is a push or pull that can change an object's motion, direction or shape. Forces are measured in newtons."
+        },
+        {
+          "q": "Which example best applies forces: pushes and pulls?",
+          "choices": [
+            "A kicked soccer ball changes speed and direction.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "A kicked soccer ball changes speed and direction.",
+          "why": "A kicked soccer ball changes speed and direction."
+        },
+        {
+          "q": "What can a force change?",
+          "choices": [
+            "An object's motion, direction or shape",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "An object's motion, direction or shape",
+          "why": "An object's motion, direction or shape follows from the scientific explanation. Forces may act through contact or at a distance. Gravity and magnetism can act without direct contact."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about forces: pushes and pulls?",
+          "choices": [
+            "A force is not always needed to keep an object moving steadily when forces are balanced.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "A force is not always needed to keep an object moving steadily when forces are balanced.",
+          "why": "A force is not always needed to keep an object moving steadily when forces are balanced."
+        },
+        {
+          "q": "Which activity would provide useful evidence about forces: pushes and pulls?",
+          "choices": [
+            "Use arrows to identify pushes and pulls in a familiar activity.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Use arrows to identify pushes and pulls in a familiar activity.",
+          "why": "This activity connects observations or a model directly to the concept. Use arrows to identify pushes and pulls in a familiar activity."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about forces: pushes and pulls. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-080"
+      ],
+      "next_lessons": [
+        "year-5-science-082"
+      ]
+    },
+    {
+      "id": "year-5-science-082",
+      "title": "Balanced and Unbalanced Forces",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 82,
+      "level": "Year 5",
+      "goals": [
+        "Explain balanced and unbalanced forces using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Balanced forces are equal in size and opposite in direction, so they do not change an object's motion. Unbalanced forces cause motion to change."
+        ],
+        [
+          "Explore the concept",
+          "An object at rest remains at rest if its forces are balanced. A moving object can continue at steady velocity when the overall force is balanced."
+        ],
+        [
+          "Apply and connect",
+          "A book on a table has gravity downward and a support force upward. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "A book on a table has gravity downward and a support force upward.",
+      "quiz": [
+        {
+          "q": "What happens when forces are balanced?",
+          "choices": [
+            "There is no change in motion",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "There is no change in motion",
+          "why": "There is no change in motion is the key idea for this lesson. Balanced forces are equal in size and opposite in direction, so they do not change an object's motion. Unbalanced forces cause motion to change."
+        },
+        {
+          "q": "Which example best applies balanced and unbalanced forces?",
+          "choices": [
+            "A book on a table has gravity downward and a support force upward.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "A book on a table has gravity downward and a support force upward.",
+          "why": "A book on a table has gravity downward and a support force upward."
+        },
+        {
+          "q": "A toy car speeds up after a push. What does this show?",
+          "choices": [
+            "The forces are unbalanced",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "The forces are unbalanced",
+          "why": "The forces are unbalanced follows from the scientific explanation. An object at rest remains at rest if its forces are balanced. A moving object can continue at steady velocity when the overall force is balanced."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about balanced and unbalanced forces?",
+          "choices": [
+            "Balanced forces do not mean that no forces act; they mean the forces cancel overall.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "Balanced forces do not mean that no forces act; they mean the forces cancel overall.",
+          "why": "Balanced forces do not mean that no forces act; they mean the forces cancel overall."
+        },
+        {
+          "q": "Which activity would provide useful evidence about balanced and unbalanced forces?",
+          "choices": [
+            "Draw force arrows for a stationary object and explain why it stays still.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Draw force arrows for a stationary object and explain why it stays still.",
+          "why": "This activity connects observations or a model directly to the concept. Draw force arrows for a stationary object and explain why it stays still."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about balanced and unbalanced forces. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-081"
+      ],
+      "next_lessons": [
+        "year-5-science-083"
+      ]
+    },
+    {
+      "id": "year-5-science-083",
+      "title": "Gravity Pulls Objects",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 83,
+      "level": "Year 5",
+      "goals": [
+        "Explain gravity pulls objects using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Gravity is an attractive force between objects with mass. Earth's gravity pulls objects towards Earth's centre."
+        ],
+        [
+          "Explore the concept",
+          "Gravity gives objects weight and helps keep moons and planets in orbit. Mass is the amount of matter; weight is gravitational force."
+        ],
+        [
+          "Apply and connect",
+          "A dropped pencil falls towards the floor because Earth attracts it. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "A dropped pencil falls towards the floor because Earth attracts it.",
+      "quiz": [
+        {
+          "q": "Which way does Earth's gravity pull nearby objects?",
+          "choices": [
+            "Towards Earth's centre",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "Towards Earth's centre",
+          "why": "Towards Earth's centre is the key idea for this lesson. Gravity is an attractive force between objects with mass. Earth's gravity pulls objects towards Earth's centre."
+        },
+        {
+          "q": "Which example best applies gravity pulls objects?",
+          "choices": [
+            "A dropped pencil falls towards the floor because Earth attracts it.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "A dropped pencil falls towards the floor because Earth attracts it.",
+          "why": "A dropped pencil falls towards the floor because Earth attracts it."
+        },
+        {
+          "q": "Are mass and weight the same?",
+          "choices": [
+            "No, mass is matter amount and weight is gravitational force",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "No, mass is matter amount and weight is gravitational force",
+          "why": "No, mass is matter amount and weight is gravitational force follows from the scientific explanation. Gravity gives objects weight and helps keep moons and planets in orbit. Mass is the amount of matter; weight is gravitational force."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about gravity pulls objects?",
+          "choices": [
+            "Gravity still acts on objects in orbit; astronauts and spacecraft fall together around Earth.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "Gravity still acts on objects in orbit; astronauts and spacecraft fall together around Earth.",
+          "why": "Gravity still acts on objects in orbit; astronauts and spacecraft fall together around Earth."
+        },
+        {
+          "q": "Which activity would provide useful evidence about gravity pulls objects?",
+          "choices": [
+            "Compare the motion of objects released from the same height.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Compare the motion of objects released from the same height.",
+          "why": "This activity connects observations or a model directly to the concept. Compare the motion of objects released from the same height."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about gravity pulls objects. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-082"
+      ],
+      "next_lessons": [
+        "year-5-science-084"
+      ]
+    },
+    {
+      "id": "year-5-science-084",
+      "title": "Friction Opposes Motion",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 84,
+      "level": "Year 5",
+      "goals": [
+        "Explain friction opposes motion using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Friction acts between surfaces in contact and opposes their relative movement. It can slow objects and produce heat."
+        ],
+        [
+          "Explore the concept",
+          "Friction depends on surface materials and how strongly they are pressed together. It can be useful for grip and braking, but can also cause wear."
+        ],
+        [
+          "Apply and connect",
+          "Shoe soles grip the ground because friction helps prevent slipping. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "Shoe soles grip the ground because friction helps prevent slipping.",
+      "quiz": [
+        {
+          "q": "Why do shoe soles need friction?",
+          "choices": [
+            "To provide grip against the ground",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "To provide grip against the ground",
+          "why": "To provide grip against the ground is the key idea for this lesson. Friction acts between surfaces in contact and opposes their relative movement. It can slow objects and produce heat."
+        },
+        {
+          "q": "Which example best applies friction opposes motion?",
+          "choices": [
+            "Shoe soles grip the ground because friction helps prevent slipping.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "Shoe soles grip the ground because friction helps prevent slipping.",
+          "why": "Shoe soles grip the ground because friction helps prevent slipping."
+        },
+        {
+          "q": "What can high friction do to moving machine parts?",
+          "choices": [
+            "Create heat and cause wear",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "Create heat and cause wear",
+          "why": "Create heat and cause wear follows from the scientific explanation. Friction depends on surface materials and how strongly they are pressed together. It can be useful for grip and braking, but can also cause wear."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about friction opposes motion?",
+          "choices": [
+            "Friction is not always unwanted; walking and braking depend on it.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "Friction is not always unwanted; walking and braking depend on it.",
+          "why": "Friction is not always unwanted; walking and braking depend on it."
+        },
+        {
+          "q": "Which activity would provide useful evidence about friction opposes motion?",
+          "choices": [
+            "Compare the travel distance of a toy car on different surfaces.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Compare the travel distance of a toy car on different surfaces.",
+          "why": "This activity connects observations or a model directly to the concept. Compare the travel distance of a toy car on different surfaces."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about friction opposes motion. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-083"
+      ],
+      "next_lessons": [
+        "year-5-science-085"
+      ]
+    },
+    {
+      "id": "year-5-science-085",
+      "title": "Air Resistance",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 85,
+      "level": "Year 5",
+      "goals": [
+        "Explain air resistance using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Air resistance is a drag force that opposes an object moving through air."
+        ],
+        [
+          "Explore the concept",
+          "An object's speed, shape and surface area affect air resistance. A broad parachute experiences more drag than a compact object."
+        ],
+        [
+          "Apply and connect",
+          "A parachute canopy spreads out to increase air resistance and slow descent. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "A parachute canopy spreads out to increase air resistance and slow descent.",
+      "quiz": [
+        {
+          "q": "Why does a parachute have a broad canopy?",
+          "choices": [
+            "To increase air resistance and slow its fall",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "To increase air resistance and slow its fall",
+          "why": "To increase air resistance and slow its fall is the key idea for this lesson. Air resistance is a drag force that opposes an object moving through air."
+        },
+        {
+          "q": "Which example best applies air resistance?",
+          "choices": [
+            "A parachute canopy spreads out to increase air resistance and slow descent.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "A parachute canopy spreads out to increase air resistance and slow descent.",
+          "why": "A parachute canopy spreads out to increase air resistance and slow descent."
+        },
+        {
+          "q": "Which usually has more air resistance at the same speed: a broad sheet or a streamlined shape?",
+          "choices": [
+            "A broad sheet",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "A broad sheet",
+          "why": "A broad sheet follows from the scientific explanation. An object's speed, shape and surface area affect air resistance. A broad parachute experiences more drag than a compact object."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about air resistance?",
+          "choices": [
+            "Air resistance acts opposite to movement through air.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "Air resistance acts opposite to movement through air.",
+          "why": "Air resistance acts opposite to movement through air."
+        },
+        {
+          "q": "Which activity would provide useful evidence about air resistance?",
+          "choices": [
+            "Drop equal paper shapes safely and compare how their shapes affect falling.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Drop equal paper shapes safely and compare how their shapes affect falling.",
+          "why": "This activity connects observations or a model directly to the concept. Drop equal paper shapes safely and compare how their shapes affect falling."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about air resistance. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-084"
+      ],
+      "next_lessons": [
+        "year-5-science-086"
+      ]
+    },
+    {
+      "id": "year-5-science-086",
+      "title": "Water Resistance",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 86,
+      "level": "Year 5",
+      "goals": [
+        "Explain water resistance using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Water resistance is drag that opposes movement through water. It depends on speed, shape and how water flows around an object."
+        ],
+        [
+          "Explore the concept",
+          "Streamlined shapes allow water to flow around an object more easily, often reducing drag."
+        ],
+        [
+          "Apply and connect",
+          "A streamlined boat hull helps it move through water with less resistance. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "A streamlined boat hull helps it move through water with less resistance.",
+      "quiz": [
+        {
+          "q": "What does water resistance oppose?",
+          "choices": [
+            "Movement through water",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "Movement through water",
+          "why": "Movement through water is the key idea for this lesson. Water resistance is drag that opposes movement through water. It depends on speed, shape and how water flows around an object."
+        },
+        {
+          "q": "Which example best applies water resistance?",
+          "choices": [
+            "A streamlined boat hull helps it move through water with less resistance.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "A streamlined boat hull helps it move through water with less resistance.",
+          "why": "A streamlined boat hull helps it move through water with less resistance."
+        },
+        {
+          "q": "Why are many boat hulls streamlined?",
+          "choices": [
+            "To reduce drag",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "To reduce drag",
+          "why": "To reduce drag follows from the scientific explanation. Streamlined shapes allow water to flow around an object more easily, often reducing drag."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about water resistance?",
+          "choices": [
+            "Water resistance is drag; buoyancy is the upward force exerted by a fluid.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "Water resistance is drag; buoyancy is the upward force exerted by a fluid.",
+          "why": "Water resistance is drag; buoyancy is the upward force exerted by a fluid."
+        },
+        {
+          "q": "Which activity would provide useful evidence about water resistance?",
+          "choices": [
+            "Compare two model hull shapes in a supervised water test.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Compare two model hull shapes in a supervised water test.",
+          "why": "This activity connects observations or a model directly to the concept. Compare two model hull shapes in a supervised water test."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about water resistance. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-085"
+      ],
+      "next_lessons": [
+        "year-5-science-087"
+      ]
+    },
+    {
+      "id": "year-5-science-087",
+      "title": "Magnets Exert Forces",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 87,
+      "level": "Year 5",
+      "goals": [
+        "Explain magnets exert forces using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Magnets attract magnetic materials such as iron and steel. Magnets also exert forces on other magnets."
+        ],
+        [
+          "Explore the concept",
+          "Like poles repel; unlike poles attract. Magnetic forces can act without the magnets touching."
+        ],
+        [
+          "Apply and connect",
+          "Two north poles push apart, while a north and south pole pull together. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "Two north poles push apart, while a north and south pole pull together.",
+      "quiz": [
+        {
+          "q": "What happens when two north poles are brought together?",
+          "choices": [
+            "They repel",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "They repel",
+          "why": "They repel is the key idea for this lesson. Magnets attract magnetic materials such as iron and steel. Magnets also exert forces on other magnets."
+        },
+        {
+          "q": "Which example best applies magnets exert forces?",
+          "choices": [
+            "Two north poles push apart, while a north and south pole pull together.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "Two north poles push apart, while a north and south pole pull together.",
+          "why": "Two north poles push apart, while a north and south pole pull together."
+        },
+        {
+          "q": "Which material is attracted to a magnet?",
+          "choices": [
+            "Iron",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "Iron",
+          "why": "Iron follows from the scientific explanation. Like poles repel; unlike poles attract. Magnetic forces can act without the magnets touching."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about magnets exert forces?",
+          "choices": [
+            "Not all metals are magnetic; aluminium and copper are not attracted like iron.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "Not all metals are magnetic; aluminium and copper are not attracted like iron.",
+          "why": "Not all metals are magnetic; aluminium and copper are not attracted like iron."
+        },
+        {
+          "q": "Which activity would provide useful evidence about magnets exert forces?",
+          "choices": [
+            "Test a range of safe classroom materials and record which are attracted.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Test a range of safe classroom materials and record which are attracted.",
+          "why": "This activity connects observations or a model directly to the concept. Test a range of safe classroom materials and record which are attracted."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about magnets exert forces. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-086"
+      ],
+      "next_lessons": [
+        "year-5-science-088"
+      ]
+    },
+    {
+      "id": "year-5-science-088",
+      "title": "Magnetic Fields",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 88,
+      "level": "Year 5",
+      "goals": [
+        "Explain magnetic fields using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A magnetic field is the region around a magnet where magnetic forces can act. A bar magnet's field is strongest near its poles."
+        ],
+        [
+          "Explore the concept",
+          "Field patterns can be represented with lines. A compass shows the field direction at its location."
+        ],
+        [
+          "Apply and connect",
+          "A compass needle turns to align with the field around a nearby magnet. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "A compass needle turns to align with the field around a nearby magnet.",
+      "quiz": [
+        {
+          "q": "What does a magnetic field describe?",
+          "choices": [
+            "The region where magnetic forces can act",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "The region where magnetic forces can act",
+          "why": "The region where magnetic forces can act is the key idea for this lesson. A magnetic field is the region around a magnet where magnetic forces can act. A bar magnet's field is strongest near its poles."
+        },
+        {
+          "q": "Which example best applies magnetic fields?",
+          "choices": [
+            "A compass needle turns to align with the field around a nearby magnet.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "A compass needle turns to align with the field around a nearby magnet.",
+          "why": "A compass needle turns to align with the field around a nearby magnet."
+        },
+        {
+          "q": "Where is a bar magnet's field usually strongest?",
+          "choices": [
+            "Near its poles",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "Near its poles",
+          "why": "Near its poles follows from the scientific explanation. Field patterns can be represented with lines. A compass shows the field direction at its location."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about magnetic fields?",
+          "choices": [
+            "Field lines are a model, not physical threads in space.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "Field lines are a model, not physical threads in space.",
+          "why": "Field lines are a model, not physical threads in space."
+        },
+        {
+          "q": "Which activity would provide useful evidence about magnetic fields?",
+          "choices": [
+            "Use a compass at several positions around a magnet to map field direction.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Use a compass at several positions around a magnet to map field direction.",
+          "why": "This activity connects observations or a model directly to the concept. Use a compass at several positions around a magnet to map field direction."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about magnetic fields. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-087"
+      ],
+      "next_lessons": [
+        "year-5-science-089"
+      ]
+    },
+    {
+      "id": "year-5-science-089",
+      "title": "Simple Machines Make Work Easier",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 89,
+      "level": "Year 5",
+      "goals": [
+        "Explain simple machines make work easier using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Simple machines change the size or direction of a force, or the distance over which it acts. Examples include levers, pulleys, wheels and axles, ramps, wedges and screws."
+        ],
+        [
+          "Explore the concept",
+          "A machine does not remove the need to transfer energy. It can make a task easier by changing how a force is applied."
+        ],
+        [
+          "Apply and connect",
+          "A ramp lets a heavy object be raised with a smaller force over a longer distance. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "A ramp lets a heavy object be raised with a smaller force over a longer distance.",
+      "quiz": [
+        {
+          "q": "Which simple machine is a ramp?",
+          "choices": [
+            "An inclined plane",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "An inclined plane",
+          "why": "An inclined plane is the key idea for this lesson. Simple machines change the size or direction of a force, or the distance over which it acts. Examples include levers, pulleys, wheels and axles, ramps, wedges and screws."
+        },
+        {
+          "q": "Which example best applies simple machines make work easier?",
+          "choices": [
+            "A ramp lets a heavy object be raised with a smaller force over a longer distance.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "A ramp lets a heavy object be raised with a smaller force over a longer distance.",
+          "why": "A ramp lets a heavy object be raised with a smaller force over a longer distance."
+        },
+        {
+          "q": "How can a ramp make lifting easier?",
+          "choices": [
+            "It reduces the force needed by spreading the lift over a longer distance",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "It reduces the force needed by spreading the lift over a longer distance",
+          "why": "It reduces the force needed by spreading the lift over a longer distance follows from the scientific explanation. A machine does not remove the need to transfer energy. It can make a task easier by changing how a force is applied."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about simple machines make work easier?",
+          "choices": [
+            "A simple machine does not create energy or remove all effort.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "A simple machine does not create energy or remove all effort.",
+          "why": "A simple machine does not create energy or remove all effort."
+        },
+        {
+          "q": "Which activity would provide useful evidence about simple machines make work easier?",
+          "choices": [
+            "Identify simple machines in everyday tools and explain their purpose.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Identify simple machines in everyday tools and explain their purpose.",
+          "why": "This activity connects observations or a model directly to the concept. Identify simple machines in everyday tools and explain their purpose."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about simple machines make work easier. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-088"
+      ],
+      "next_lessons": [
+        "year-5-science-090"
+      ]
+    },
+    {
+      "id": "year-5-science-090",
+      "title": "Levers and Pulleys",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 90,
+      "level": "Year 5",
+      "goals": [
+        "Explain levers and pulleys using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A lever is a rigid bar that turns around a pivot called a fulcrum. A pulley uses a grooved wheel and rope."
+        ],
+        [
+          "Explore the concept",
+          "The positions of load, effort and fulcrum affect a lever. A fixed pulley changes force direction; pulley systems can reduce effort."
+        ],
+        [
+          "Apply and connect",
+          "A seesaw is a lever; a flagpole commonly uses a fixed pulley. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "A seesaw is a lever; a flagpole commonly uses a fixed pulley.",
+      "quiz": [
+        {
+          "q": "What is a lever's pivot called?",
+          "choices": [
+            "The fulcrum",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "The fulcrum",
+          "why": "The fulcrum is the key idea for this lesson. A lever is a rigid bar that turns around a pivot called a fulcrum. A pulley uses a grooved wheel and rope."
+        },
+        {
+          "q": "Which example best applies levers and pulleys?",
+          "choices": [
+            "A seesaw is a lever; a flagpole commonly uses a fixed pulley.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "A seesaw is a lever; a flagpole commonly uses a fixed pulley.",
+          "why": "A seesaw is a lever; a flagpole commonly uses a fixed pulley."
+        },
+        {
+          "q": "What can a fixed pulley change?",
+          "choices": [
+            "The direction of an applied force",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "The direction of an applied force",
+          "why": "The direction of an applied force follows from the scientific explanation. The positions of load, effort and fulcrum affect a lever. A fixed pulley changes force direction; pulley systems can reduce effort."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about levers and pulleys?",
+          "choices": [
+            "The fulcrum is the pivot, not the load or effort.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "The fulcrum is the pivot, not the load or effort.",
+          "why": "The fulcrum is the pivot, not the load or effort."
+        },
+        {
+          "q": "Which activity would provide useful evidence about levers and pulleys?",
+          "choices": [
+            "Label the load, effort and fulcrum on a lever diagram.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Label the load, effort and fulcrum on a lever diagram.",
+          "why": "This activity connects observations or a model directly to the concept. Label the load, effort and fulcrum on a lever diagram."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about levers and pulleys. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-089"
+      ],
+      "next_lessons": [
+        "year-5-science-091"
+      ]
+    },
+    {
+      "id": "year-5-science-091",
+      "title": "Wheels, Axles and Inclined Planes",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 91,
+      "level": "Year 5",
+      "goals": [
+        "Explain wheels, axles and inclined planes using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A wheel and axle has a wheel connected to a smaller axle. An inclined plane is a sloping surface used to move objects between heights."
+        ],
+        [
+          "Explore the concept",
+          "These machines can reduce effort or make movement more controlled. Their usefulness depends on the task and design."
+        ],
+        [
+          "Apply and connect",
+          "A trolley uses wheels and axles; a loading ramp is an inclined plane. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "A trolley uses wheels and axles; a loading ramp is an inclined plane.",
+      "quiz": [
+        {
+          "q": "Which simple machine is a loading ramp?",
+          "choices": [
+            "An inclined plane",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "An inclined plane",
+          "why": "An inclined plane is the key idea for this lesson. A wheel and axle has a wheel connected to a smaller axle. An inclined plane is a sloping surface used to move objects between heights."
+        },
+        {
+          "q": "Which example best applies wheels, axles and inclined planes?",
+          "choices": [
+            "A trolley uses wheels and axles; a loading ramp is an inclined plane.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "A trolley uses wheels and axles; a loading ramp is an inclined plane.",
+          "why": "A trolley uses wheels and axles; a loading ramp is an inclined plane."
+        },
+        {
+          "q": "How do wheels help a trolley move?",
+          "choices": [
+            "They rotate around axles and reduce resistance to movement",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "They rotate around axles and reduce resistance to movement",
+          "why": "They rotate around axles and reduce resistance to movement follows from the scientific explanation. These machines can reduce effort or make movement more controlled. Their usefulness depends on the task and design."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about wheels, axles and inclined planes?",
+          "choices": [
+            "Wheels do not eliminate friction; they change how contact and movement occur.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "Wheels do not eliminate friction; they change how contact and movement occur.",
+          "why": "Wheels do not eliminate friction; they change how contact and movement occur."
+        },
+        {
+          "q": "Which activity would provide useful evidence about wheels, axles and inclined planes?",
+          "choices": [
+            "Find examples of wheels, axles and ramps around a building.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Find examples of wheels, axles and ramps around a building.",
+          "why": "This activity connects observations or a model directly to the concept. Find examples of wheels, axles and ramps around a building."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about wheels, axles and inclined planes. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-090"
+      ],
+      "next_lessons": [
+        "year-5-science-092"
+      ]
+    },
+    {
+      "id": "year-5-science-092",
+      "title": "Levers in the Human Body",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 92,
+      "level": "Year 5",
+      "goals": [
+        "Explain levers in the human body using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Bones, joints and muscles work together to move the body. In many movements, bones act as levers, joints are fulcrums and muscles provide effort."
+        ],
+        [
+          "Explore the concept",
+          "The arrangement changes the movement produced. Muscles pull rather than push, so many movements use opposing muscle pairs."
+        ],
+        [
+          "Apply and connect",
+          "When the elbow bends, an upper-arm muscle pulls on the forearm around the elbow joint. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "When the elbow bends, an upper-arm muscle pulls on the forearm around the elbow joint.",
+      "quiz": [
+        {
+          "q": "In an arm lever, what acts as the fulcrum?",
+          "choices": [
+            "The elbow joint",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "The elbow joint",
+          "why": "The elbow joint is the key idea for this lesson. Bones, joints and muscles work together to move the body. In many movements, bones act as levers, joints are fulcrums and muscles provide effort."
+        },
+        {
+          "q": "Which example best applies levers in the human body?",
+          "choices": [
+            "When the elbow bends, an upper-arm muscle pulls on the forearm around the elbow joint.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "When the elbow bends, an upper-arm muscle pulls on the forearm around the elbow joint.",
+          "why": "When the elbow bends, an upper-arm muscle pulls on the forearm around the elbow joint."
+        },
+        {
+          "q": "What provides effort when the elbow bends?",
+          "choices": [
+            "A contracting muscle",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "A contracting muscle",
+          "why": "A contracting muscle follows from the scientific explanation. The arrangement changes the movement produced. Muscles pull rather than push, so many movements use opposing muscle pairs."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about levers in the human body?",
+          "choices": [
+            "Muscles pull on bones through tendons; bones do not move themselves.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "Muscles pull on bones through tendons; bones do not move themselves.",
+          "why": "Muscles pull on bones through tendons; bones do not move themselves."
+        },
+        {
+          "q": "Which activity would provide useful evidence about levers in the human body?",
+          "choices": [
+            "Use a ruler and pivot to model how an arm lever works.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Use a ruler and pivot to model how an arm lever works.",
+          "why": "This activity connects observations or a model directly to the concept. Use a ruler and pivot to model how an arm lever works."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about levers in the human body. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-091"
+      ],
+      "next_lessons": [
+        "year-5-science-093"
+      ]
+    },
+    {
+      "id": "year-5-science-093",
+      "title": "The Human Skeleton",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 93,
+      "level": "Year 5",
+      "goals": [
+        "Explain the human skeleton using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "The skeleton supports the body, protects organs and works with muscles to allow movement. Bones also store minerals and contain marrow."
+        ],
+        [
+          "Explore the concept",
+          "Different bones have different shapes and functions. The skull protects the brain; ribs help protect the heart and lungs."
+        ],
+        [
+          "Apply and connect",
+          "The rib cage forms a protective structure around organs in the chest. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "The rib cage forms a protective structure around organs in the chest.",
+      "quiz": [
+        {
+          "q": "Which structure protects the brain?",
+          "choices": [
+            "The skull",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "The skull",
+          "why": "The skull is the key idea for this lesson. The skeleton supports the body, protects organs and works with muscles to allow movement. Bones also store minerals and contain marrow."
+        },
+        {
+          "q": "Which example best applies the human skeleton?",
+          "choices": [
+            "The rib cage forms a protective structure around organs in the chest.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "The rib cage forms a protective structure around organs in the chest.",
+          "why": "The rib cage forms a protective structure around organs in the chest."
+        },
+        {
+          "q": "What is one role of the rib cage?",
+          "choices": [
+            "It helps protect the heart and lungs",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "It helps protect the heart and lungs",
+          "why": "It helps protect the heart and lungs follows from the scientific explanation. Different bones have different shapes and functions. The skull protects the brain; ribs help protect the heart and lungs."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about the human skeleton?",
+          "choices": [
+            "The skeleton is living tissue; bones can grow and repair.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "The skeleton is living tissue; bones can grow and repair.",
+          "why": "The skeleton is living tissue; bones can grow and repair."
+        },
+        {
+          "q": "Which activity would provide useful evidence about the human skeleton?",
+          "choices": [
+            "Match selected bones with their locations and functions.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Match selected bones with their locations and functions.",
+          "why": "This activity connects observations or a model directly to the concept. Match selected bones with their locations and functions."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about the human skeleton. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-092"
+      ],
+      "next_lessons": [
+        "year-5-science-094"
+      ]
+    },
+    {
+      "id": "year-5-science-094",
+      "title": "Joints and Movement",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 94,
+      "level": "Year 5",
+      "goals": [
+        "Explain joints and movement using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A joint is where two or more bones meet. Different joint structures allow different kinds of movement or provide stability."
+        ],
+        [
+          "Explore the concept",
+          "The elbow is a hinge joint that mainly bends and straightens. The shoulder is a ball-and-socket joint that moves in many directions."
+        ],
+        [
+          "Apply and connect",
+          "The shoulder has a wider range of movement than the elbow. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "The shoulder has a wider range of movement than the elbow.",
+      "quiz": [
+        {
+          "q": "Which joint type is found at the elbow?",
+          "choices": [
+            "A hinge joint",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "A hinge joint",
+          "why": "A hinge joint is the key idea for this lesson. A joint is where two or more bones meet. Different joint structures allow different kinds of movement or provide stability."
+        },
+        {
+          "q": "Which example best applies joints and movement?",
+          "choices": [
+            "The shoulder has a wider range of movement than the elbow.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "The shoulder has a wider range of movement than the elbow.",
+          "why": "The shoulder has a wider range of movement than the elbow."
+        },
+        {
+          "q": "Why can the shoulder move in more directions?",
+          "choices": [
+            "It is a ball-and-socket joint",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "It is a ball-and-socket joint",
+          "why": "It is a ball-and-socket joint follows from the scientific explanation. The elbow is a hinge joint that mainly bends and straightens. The shoulder is a ball-and-socket joint that moves in many directions."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about joints and movement?",
+          "choices": [
+            "Not every joint is designed for a large range of movement; some prioritise stability.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "Not every joint is designed for a large range of movement; some prioritise stability.",
+          "why": "Not every joint is designed for a large range of movement; some prioritise stability."
+        },
+        {
+          "q": "Which activity would provide useful evidence about joints and movement?",
+          "choices": [
+            "Compare the movement possible at the elbow, shoulder and wrist without forcing them.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Compare the movement possible at the elbow, shoulder and wrist without forcing them.",
+          "why": "This activity connects observations or a model directly to the concept. Compare the movement possible at the elbow, shoulder and wrist without forcing them."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about joints and movement. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-093"
+      ],
+      "next_lessons": [
+        "year-5-science-095"
+      ]
+    },
+    {
+      "id": "year-5-science-095",
+      "title": "Muscles Work in Pairs",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 95,
+      "level": "Year 5",
+      "goals": [
+        "Explain muscles work in pairs using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Skeletal muscles pull on bones to create movement. Many muscles work in opposing pairs: one contracts while the other relaxes."
+        ],
+        [
+          "Explore the concept",
+          "A muscle can pull but cannot push. At the elbow, the biceps and triceps work as an opposing pair."
+        ],
+        [
+          "Apply and connect",
+          "When the biceps contracts, the elbow bends; when the triceps contracts, the elbow straightens. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "When the biceps contracts, the elbow bends; when the triceps contracts, the elbow straightens.",
+      "quiz": [
+        {
+          "q": "Why do many muscles work in opposing pairs?",
+          "choices": [
+            "Muscles pull, so another muscle is needed to move the joint the other way",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "Muscles pull, so another muscle is needed to move the joint the other way",
+          "why": "Muscles pull, so another muscle is needed to move the joint the other way is the key idea for this lesson. Skeletal muscles pull on bones to create movement. Many muscles work in opposing pairs: one contracts while the other relaxes."
+        },
+        {
+          "q": "Which example best applies muscles work in pairs?",
+          "choices": [
+            "When the biceps contracts, the elbow bends; when the triceps contracts, the elbow straightens.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "When the biceps contracts, the elbow bends; when the triceps contracts, the elbow straightens.",
+          "why": "When the biceps contracts, the elbow bends; when the triceps contracts, the elbow straightens."
+        },
+        {
+          "q": "Which muscle contracts to bend the elbow?",
+          "choices": [
+            "The biceps",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "The biceps",
+          "why": "The biceps follows from the scientific explanation. A muscle can pull but cannot push. At the elbow, the biceps and triceps work as an opposing pair."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about muscles work in pairs?",
+          "choices": [
+            "Muscles do not push bones directly; they pull through tendons.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "Muscles do not push bones directly; they pull through tendons.",
+          "why": "Muscles do not push bones directly; they pull through tendons."
+        },
+        {
+          "q": "Which activity would provide useful evidence about muscles work in pairs?",
+          "choices": [
+            "Use a paper model to show how opposing pulls bend and straighten a joint.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Use a paper model to show how opposing pulls bend and straighten a joint.",
+          "why": "This activity connects observations or a model directly to the concept. Use a paper model to show how opposing pulls bend and straighten a joint."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about muscles work in pairs. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-094"
+      ],
+      "next_lessons": [
+        "year-5-science-096"
+      ]
+    },
+    {
+      "id": "year-5-science-096",
+      "title": "The Digestive System",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 96,
+      "level": "Year 5",
+      "goals": [
+        "Explain the digestive system using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Digestion breaks food into smaller substances that the body can absorb and use. The system includes the mouth, oesophagus, stomach and intestines."
+        ],
+        [
+          "Explore the concept",
+          "Mechanical digestion breaks food physically; chemical digestion uses substances such as enzymes. Most nutrient absorption occurs in the small intestine."
+        ],
+        [
+          "Apply and connect",
+          "Chewing breaks food into smaller pieces, while saliva begins the chemical digestion of starch. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "Chewing breaks food into smaller pieces, while saliva begins the chemical digestion of starch.",
+      "quiz": [
+        {
+          "q": "Where does most nutrient absorption occur?",
+          "choices": [
+            "The small intestine",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "The small intestine",
+          "why": "The small intestine is the key idea for this lesson. Digestion breaks food into smaller substances that the body can absorb and use. The system includes the mouth, oesophagus, stomach and intestines."
+        },
+        {
+          "q": "Which example best applies the digestive system?",
+          "choices": [
+            "Chewing breaks food into smaller pieces, while saliva begins the chemical digestion of starch.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "Chewing breaks food into smaller pieces, while saliva begins the chemical digestion of starch.",
+          "why": "Chewing breaks food into smaller pieces, while saliva begins the chemical digestion of starch."
+        },
+        {
+          "q": "What is mechanical digestion?",
+          "choices": [
+            "Physically breaking food into smaller pieces",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "Physically breaking food into smaller pieces",
+          "why": "Physically breaking food into smaller pieces follows from the scientific explanation. Mechanical digestion breaks food physically; chemical digestion uses substances such as enzymes. Most nutrient absorption occurs in the small intestine."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about the digestive system?",
+          "choices": [
+            "The stomach is important, but most nutrient absorption happens in the small intestine.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "The stomach is important, but most nutrient absorption happens in the small intestine.",
+          "why": "The stomach is important, but most nutrient absorption happens in the small intestine."
+        },
+        {
+          "q": "Which activity would provide useful evidence about the digestive system?",
+          "choices": [
+            "Trace the path of food through a labelled digestive-system diagram.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Trace the path of food through a labelled digestive-system diagram.",
+          "why": "This activity connects observations or a model directly to the concept. Trace the path of food through a labelled digestive-system diagram."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about the digestive system. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-095"
+      ],
+      "next_lessons": [
+        "year-5-science-097"
+      ]
+    },
+    {
+      "id": "year-5-science-097",
+      "title": "The Respiratory System",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 97,
+      "level": "Year 5",
+      "goals": [
+        "Explain the respiratory system using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "The respiratory system brings oxygen into the body and removes carbon dioxide. Air travels through airways to the lungs."
+        ],
+        [
+          "Explore the concept",
+          "The diaphragm and chest muscles change chest volume during breathing. Gas exchange occurs in tiny air sacs called alveoli."
+        ],
+        [
+          "Apply and connect",
+          "When the diaphragm contracts and moves down, the chest cavity expands and air enters the lungs. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "When the diaphragm contracts and moves down, the chest cavity expands and air enters the lungs.",
+      "quiz": [
+        {
+          "q": "Which gas does the body take in for cellular respiration?",
+          "choices": [
+            "Oxygen",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "Oxygen",
+          "why": "Oxygen is the key idea for this lesson. The respiratory system brings oxygen into the body and removes carbon dioxide. Air travels through airways to the lungs."
+        },
+        {
+          "q": "Which example best applies the respiratory system?",
+          "choices": [
+            "When the diaphragm contracts and moves down, the chest cavity expands and air enters the lungs.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "When the diaphragm contracts and moves down, the chest cavity expands and air enters the lungs.",
+          "why": "When the diaphragm contracts and moves down, the chest cavity expands and air enters the lungs."
+        },
+        {
+          "q": "Where does gas exchange occur in the lungs?",
+          "choices": [
+            "In the alveoli",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "In the alveoli",
+          "why": "In the alveoli follows from the scientific explanation. The diaphragm and chest muscles change chest volume during breathing. Gas exchange occurs in tiny air sacs called alveoli."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about the respiratory system?",
+          "choices": [
+            "Breathing moves air; gas exchange is the movement of gases between alveoli and blood.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "Breathing moves air; gas exchange is the movement of gases between alveoli and blood.",
+          "why": "Breathing moves air; gas exchange is the movement of gases between alveoli and blood."
+        },
+        {
+          "q": "Which activity would provide useful evidence about the respiratory system?",
+          "choices": [
+            "Use a bottle-and-balloon model to represent changes in chest volume.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Use a bottle-and-balloon model to represent changes in chest volume.",
+          "why": "This activity connects observations or a model directly to the concept. Use a bottle-and-balloon model to represent changes in chest volume."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about the respiratory system. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-096"
+      ],
+      "next_lessons": [
+        "year-5-science-098"
+      ]
+    },
+    {
+      "id": "year-5-science-098",
+      "title": "The Circulatory System",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 98,
+      "level": "Year 5",
+      "goals": [
+        "Explain the circulatory system using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "The circulatory system moves blood around the body. The heart pumps blood through vessels to deliver oxygen and nutrients and carry away wastes."
+        ],
+        [
+          "Explore the concept",
+          "Arteries carry blood away from the heart, veins return blood to the heart and capillaries allow exchange with tissues. The heart has four chambers."
+        ],
+        [
+          "Apply and connect",
+          "During activity, heart rate often increases to deliver more oxygen to working muscles. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "During activity, heart rate often increases to deliver more oxygen to working muscles.",
+      "quiz": [
+        {
+          "q": "What is the heart's main job?",
+          "choices": [
+            "To pump blood around the body",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "To pump blood around the body",
+          "why": "To pump blood around the body is the key idea for this lesson. The circulatory system moves blood around the body. The heart pumps blood through vessels to deliver oxygen and nutrients and carry away wastes."
+        },
+        {
+          "q": "Which example best applies the circulatory system?",
+          "choices": [
+            "During activity, heart rate often increases to deliver more oxygen to working muscles.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "During activity, heart rate often increases to deliver more oxygen to working muscles.",
+          "why": "During activity, heart rate often increases to deliver more oxygen to working muscles."
+        },
+        {
+          "q": "Which vessels allow exchange with body tissues?",
+          "choices": [
+            "Capillaries",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "Capillaries",
+          "why": "Capillaries follows from the scientific explanation. Arteries carry blood away from the heart, veins return blood to the heart and capillaries allow exchange with tissues. The heart has four chambers."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about the circulatory system?",
+          "choices": [
+            "Arteries and veins are named by direction of blood flow relative to the heart, not oxygen content.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "Arteries and veins are named by direction of blood flow relative to the heart, not oxygen content.",
+          "why": "Arteries and veins are named by direction of blood flow relative to the heart, not oxygen content."
+        },
+        {
+          "q": "Which activity would provide useful evidence about the circulatory system?",
+          "choices": [
+            "Trace a simplified route of blood between the heart, lungs and body.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Trace a simplified route of blood between the heart, lungs and body.",
+          "why": "This activity connects observations or a model directly to the concept. Trace a simplified route of blood between the heart, lungs and body."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about the circulatory system. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-097"
+      ],
+      "next_lessons": [
+        "year-5-science-099"
+      ]
+    },
+    {
+      "id": "year-5-science-099",
+      "title": "The Nervous System and Senses",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 99,
+      "level": "Year 5",
+      "goals": [
+        "Explain the nervous system and senses using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "The nervous system detects information, processes it and coordinates responses. The brain, spinal cord and nerves work together."
+        ],
+        [
+          "Explore the concept",
+          "Sense organs contain receptors that detect stimuli such as light, sound, pressure and chemicals. Nerves carry messages between the body and central nervous system."
+        ],
+        [
+          "Apply and connect",
+          "Touching a cool surface activates receptors that send signals along nerves to the brain. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "Touching a cool surface activates receptors that send signals along nerves to the brain.",
+      "quiz": [
+        {
+          "q": "What are the main parts of the central nervous system?",
+          "choices": [
+            "The brain and spinal cord",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "The brain and spinal cord",
+          "why": "The brain and spinal cord is the key idea for this lesson. The nervous system detects information, processes it and coordinates responses. The brain, spinal cord and nerves work together."
+        },
+        {
+          "q": "Which example best applies the nervous system and senses?",
+          "choices": [
+            "Touching a cool surface activates receptors that send signals along nerves to the brain.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "Touching a cool surface activates receptors that send signals along nerves to the brain.",
+          "why": "Touching a cool surface activates receptors that send signals along nerves to the brain."
+        },
+        {
+          "q": "What do sensory receptors do?",
+          "choices": [
+            "Detect stimuli such as light, sound or pressure",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "Detect stimuli such as light, sound or pressure",
+          "why": "Detect stimuli such as light, sound or pressure follows from the scientific explanation. Sense organs contain receptors that detect stimuli such as light, sound, pressure and chemicals. Nerves carry messages between the body and central nervous system."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about the nervous system and senses?",
+          "choices": [
+            "The brain does not receive information directly from the outside world; sensory receptors detect stimuli and nerves carry signals.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "The brain does not receive information directly from the outside world; sensory receptors detect stimuli and nerves carry signals.",
+          "why": "The brain does not receive information directly from the outside world; sensory receptors detect stimuli and nerves carry signals."
+        },
+        {
+          "q": "Which activity would provide useful evidence about the nervous system and senses?",
+          "choices": [
+            "Map the pathway from a stimulus at a sense organ to a response.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Map the pathway from a stimulus at a sense organ to a response.",
+          "why": "This activity connects observations or a model directly to the concept. Map the pathway from a stimulus at a sense organ to a response."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about the nervous system and senses. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-098"
+      ],
+      "next_lessons": [
+        "year-5-science-100"
+      ]
+    },
+    {
+      "id": "year-5-science-100",
+      "title": "Healthy Body Systems Work Together",
+      "module": "Module 5 — Forces, Motion and Human Systems",
+      "sequence": 100,
+      "level": "Year 5",
+      "goals": [
+        "Explain healthy body systems work together using accurate scientific vocabulary.",
+        "Apply the idea to an example, model or investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Body systems interact to keep the body functioning. Digestion supplies nutrients, breathing supplies oxygen and circulation transports materials."
+        ],
+        [
+          "Explore the concept",
+          "During exercise, muscles need more oxygen and nutrients and produce more waste. Heart rate and breathing rate may increase to meet these needs."
+        ],
+        [
+          "Apply and connect",
+          "When a person runs, breathing and heart rate rise to support working muscles. Use the scientific idea to explain what happens and identify evidence that could support the explanation."
+        ]
+      ],
+      "example": "When a person runs, breathing and heart rate rise to support working muscles.",
+      "quiz": [
+        {
+          "q": "Why do heart rate and breathing often increase during exercise?",
+          "choices": [
+            "Working muscles need more oxygen and nutrient delivery",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "Working muscles need more oxygen and nutrient delivery",
+          "why": "Working muscles need more oxygen and nutrient delivery is the key idea for this lesson. Body systems interact to keep the body functioning. Digestion supplies nutrients, breathing supplies oxygen and circulation transports materials."
+        },
+        {
+          "q": "Which example best applies healthy body systems work together?",
+          "choices": [
+            "When a person runs, breathing and heart rate rise to support working muscles.",
+            "An unrelated event with no connection to the concept",
+            "A claim that contradicts the explanation",
+            "A guess without an observation"
+          ],
+          "answer": "When a person runs, breathing and heart rate rise to support working muscles.",
+          "why": "When a person runs, breathing and heart rate rise to support working muscles."
+        },
+        {
+          "q": "How do digestive and circulatory systems work together?",
+          "choices": [
+            "Digestion makes nutrients available and blood transports them around the body",
+            "It is unrelated to the topic",
+            "It happens only because of sound",
+            "It always changes colour"
+          ],
+          "answer": "Digestion makes nutrients available and blood transports them around the body",
+          "why": "Digestion makes nutrients available and blood transports them around the body follows from the scientific explanation. During exercise, muscles need more oxygen and nutrients and produce more waste. Heart rate and breathing rate may increase to meet these needs."
+        },
+        {
+          "q": "Which statement avoids a common misunderstanding about healthy body systems work together?",
+          "choices": [
+            "Body systems are connected; one system rarely works completely alone.",
+            "Scientific evidence is never needed",
+            "One observation proves every possible case",
+            "The topic has no real-world examples"
+          ],
+          "answer": "Body systems are connected; one system rarely works completely alone.",
+          "why": "Body systems are connected; one system rarely works completely alone."
+        },
+        {
+          "q": "Which activity would provide useful evidence about healthy body systems work together?",
+          "choices": [
+            "Create a flow diagram showing how oxygen travels from the lungs to a muscle.",
+            "Change several conditions at once and record nothing",
+            "Guess the result without observing",
+            "Ignore measurements and evidence"
+          ],
+          "answer": "Create a flow diagram showing how oxygen travels from the lungs to a muscle.",
+          "why": "This activity connects observations or a model directly to the concept. Create a flow diagram showing how oxygen travels from the lungs to a muscle."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a fair investigation about healthy body systems work together. Explain what evidence would support your conclusion.",
+      "prerequisites": [
+        "year-5-science-099"
+      ],
+      "next_lessons": []
+    }
+  ]
+}
