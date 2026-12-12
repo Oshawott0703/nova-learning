@@ -1,0 +1,1825 @@
+{
+  "year_level": "Year 5",
+  "subject": "Science",
+  "module": "Module 8 — Food, Farming and Living Systems",
+  "lessons": [
+    {
+      "id": "year-5-science-141",
+      "title": "How Farms Produce Food",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 141,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about how farms produce food.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "Farms are managed ecosystems",
+          "A farm is an area where people grow crops or raise animals for food and other useful products. Farms depend on sunlight, water, soil, living organisms and human decisions. A crop farm may grow grains, fruit or vegetables, while a livestock farm raises animals. Many farms combine several activities."
+        ],
+        [
+          "Inputs and outputs",
+          "Inputs are things brought into a system, such as seeds, water, animal feed and energy. Outputs are products or materials that leave it, such as grain, milk, fruit or manure. Farmers plan how to use inputs carefully and reduce waste."
+        ],
+        [
+          "A connected system",
+          "Weather, soil condition, pests, pollinators and available water can all affect production. Changing one part of a farm may affect other parts, so decisions are based on observations and evidence."
+        ]
+      ],
+      "example": "A wheat farm uses seed, soil, sunlight, rain and farm equipment as inputs. The harvested grain is an output; leftover straw may be used as animal bedding or returned to the soil.",
+      "quiz": [
+        {
+          "q": "Which item is an input to a crop farm?",
+          "choices": [
+            "Seed planted in a field",
+            "Grain packed for sale",
+            "Fruit displayed in a shop",
+            "A meal eaten at home"
+          ],
+          "answer": "Seed planted in a field",
+          "why": "Seed is supplied before the crop grows, so it is an input to the farm system."
+        },
+        {
+          "q": "Which is an example of an output from a dairy farm?",
+          "choices": [
+            "Milk",
+            "Rainfall",
+            "Sunlight",
+            "Soil minerals"
+          ],
+          "answer": "Milk",
+          "why": "Milk is a product that leaves the farm system."
+        },
+        {
+          "q": "Why is a farm described as a system?",
+          "choices": [
+            "Its living and non-living parts interact",
+            "It contains only machines",
+            "It never changes",
+            "Every farm grows the same crop"
+          ],
+          "answer": "Its living and non-living parts interact",
+          "why": "A farm includes interacting organisms, resources, environmental conditions and human decisions."
+        },
+        {
+          "q": "Which could affect crop production?",
+          "choices": [
+            "Water availability",
+            "The colour of a distant building",
+            "The name of the road",
+            "The shape of a shop sign"
+          ],
+          "answer": "Water availability",
+          "why": "Water availability directly affects plant growth and farm decisions."
+        },
+        {
+          "q": "What is a useful way to reduce farm waste?",
+          "choices": [
+            "Reuse suitable by-products",
+            "Throw every material away",
+            "Use more packaging each time",
+            "Ignore leftover materials"
+          ],
+          "answer": "Reuse suitable by-products",
+          "why": "Some by-products can be reused safely, reducing the amount treated as waste."
+        }
+      ],
+      "extension": "Draw a simple input-process-output diagram for a local food product. Label at least three inputs and two outputs.",
+      "prerequisites": [
+        "year-5-science-140"
+      ],
+      "next_lessons": [
+        "year-5-science-142"
+      ]
+    },
+    {
+      "id": "year-5-science-142",
+      "title": "The Needs of a Healthy Crop",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 142,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about the needs of a healthy crop.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "What plants need",
+          "Most crop plants need light, water, air, suitable warmth, mineral nutrients and room for roots and leaves. These needs support photosynthesis, growth and the formation of flowers, fruits or seeds."
+        ],
+        [
+          "A limiting factor",
+          "If one essential need is in short supply, it can limit growth even when other needs are plentiful. Extra water cannot fully solve a lack of light, and extra light cannot replace missing mineral nutrients."
+        ],
+        [
+          "Observe before changing",
+          "Growers monitor plants for leaf colour, growth, soil moisture and signs of disease. Measurements over time help identify which factor may be affecting a crop."
+        ]
+      ],
+      "example": "Two identical seedlings receive the same light and soil, but one pot is watered regularly and the other is not. Comparing their growth can help investigate the role of water.",
+      "quiz": [
+        {
+          "q": "Which is essential for most green crop plants to photosynthesise?",
+          "choices": [
+            "Light",
+            "Plastic",
+            "Sound",
+            "Metal"
+          ],
+          "answer": "Light",
+          "why": "Light supplies the energy used in photosynthesis."
+        },
+        {
+          "q": "What is a limiting factor?",
+          "choices": [
+            "A needed condition in short supply",
+            "A tool used to measure length",
+            "A type of seed packet",
+            "A finished crop product"
+          ],
+          "answer": "A needed condition in short supply",
+          "why": "A limiting factor is a resource or condition that restricts growth when it is insufficient."
+        },
+        {
+          "q": "If a plant lacks water, what may happen?",
+          "choices": [
+            "Growth may slow",
+            "It will make its own soil",
+            "It will stop needing light",
+            "Its roots become metal"
+          ],
+          "answer": "Growth may slow",
+          "why": "Water is needed for many plant processes, so a shortage can slow growth."
+        },
+        {
+          "q": "Why monitor plants over time?",
+          "choices": [
+            "To notice changes and patterns",
+            "To avoid collecting evidence",
+            "To make every plant identical",
+            "To replace sunlight"
+          ],
+          "answer": "To notice changes and patterns",
+          "why": "Repeated observations can reveal when growth changes and suggest possible causes."
+        },
+        {
+          "q": "In a fair plant test, what should usually happen?",
+          "choices": [
+            "Change one factor and control others",
+            "Change every factor together",
+            "Measure different plants with different tools each day",
+            "Ignore the starting conditions"
+          ],
+          "answer": "Change one factor and control others",
+          "why": "Changing one factor while controlling others makes it easier to interpret the result."
+        }
+      ],
+      "extension": "Plan a fair investigation of one plant need. Change only one factor and keep the other conditions as similar as possible.",
+      "prerequisites": [
+        "year-5-science-141"
+      ],
+      "next_lessons": [
+        "year-5-science-143"
+      ]
+    },
+    {
+      "id": "year-5-science-143",
+      "title": "Soil Types and Their Properties",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 143,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about soil types and their properties.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "Soil is a mixture",
+          "Soil contains mineral particles, decayed organic matter, water, air and living organisms. The proportions vary between places and affect how soil behaves."
+        ],
+        [
+          "Sand, silt and clay",
+          "Sandy soil has relatively large particles and usually drains quickly. Clay has very small particles and can hold more water but may drain slowly. Loam is a mixture of particle sizes and often supports plant growth well."
+        ],
+        [
+          "Test properties",
+          "A soil sample can be compared by observing its texture, how quickly water drains through it and how well it holds together when damp. Use equal amounts and the same method for a fair comparison."
+        ]
+      ],
+      "example": "A gardener notices that water drains quickly through a sandy garden bed. Adding suitable organic matter can improve the soil's ability to hold water and support soil life.",
+      "quiz": [
+        {
+          "q": "Which soil usually has the largest particles?",
+          "choices": [
+            "Sandy soil",
+            "Clay soil",
+            "Fine silt only",
+            "Pure humus"
+          ],
+          "answer": "Sandy soil",
+          "why": "Sand particles are generally larger than silt and clay particles."
+        },
+        {
+          "q": "Which soil often holds water strongly but drains slowly?",
+          "choices": [
+            "Clay soil",
+            "Coarse sand",
+            "Gravel only",
+            "Dry leaf litter"
+          ],
+          "answer": "Clay soil",
+          "why": "Clay has very small particles and can retain water in small spaces."
+        },
+        {
+          "q": "What is loam?",
+          "choices": [
+            "A mixture of different soil particle sizes",
+            "A type of plastic",
+            "Water with dissolved salt",
+            "A layer of solid rock only"
+          ],
+          "answer": "A mixture of different soil particle sizes",
+          "why": "Loam contains a mixture of sand, silt and clay, often with organic matter."
+        },
+        {
+          "q": "Why use equal soil amounts in a drainage test?",
+          "choices": [
+            "To make the comparison fairer",
+            "To make the soil change colour",
+            "To stop water moving",
+            "To guarantee identical results"
+          ],
+          "answer": "To make the comparison fairer",
+          "why": "Equal amounts help ensure that differences are not simply caused by using different sample sizes."
+        },
+        {
+          "q": "Which property can a drainage test investigate?",
+          "choices": [
+            "How quickly water passes through soil",
+            "The exact age of every soil particle",
+            "The number of stars visible",
+            "The colour of the air"
+          ],
+          "answer": "How quickly water passes through soil",
+          "why": "A drainage test records how quickly water moves through a soil sample."
+        }
+      ],
+      "extension": "Compare two safe soil samples using the same volume of water. Record drainage observations and explain why one test alone cannot describe every soil property.",
+      "prerequisites": [
+        "year-5-science-142"
+      ],
+      "next_lessons": [
+        "year-5-science-144"
+      ]
+    },
+    {
+      "id": "year-5-science-144",
+      "title": "Soil Organisms and Soil Health",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 144,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about soil organisms and soil health.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "A living soil community",
+          "Healthy soil is home to organisms such as bacteria, fungi, earthworms and small insects. They live in spaces between soil particles and interact with dead plant material and one another."
+        ],
+        [
+          "Decomposition returns materials",
+          "Many soil organisms break down dead leaves and other organic matter. Decomposition releases nutrients that plants can use again. Earthworms can also mix organic material through the soil."
+        ],
+        [
+          "Protecting soil life",
+          "Compacted soil has fewer air spaces, and some chemicals can harm non-target organisms. Keeping soil covered and adding suitable compost can support soil structure and living communities."
+        ]
+      ],
+      "example": "An earthworm moves through damp soil and helps mix organic matter. Its tunnels can create spaces that allow air and water to move through the soil.",
+      "quiz": [
+        {
+          "q": "Which organism is commonly found in healthy soil?",
+          "choices": [
+            "Earthworm",
+            "Dolphin",
+            "Eagle",
+            "Shark"
+          ],
+          "answer": "Earthworm",
+          "why": "Earthworms live in soil and help mix organic material."
+        },
+        {
+          "q": "What is decomposition?",
+          "choices": [
+            "The breakdown of dead organic material",
+            "The freezing of metal",
+            "The movement of planets",
+            "The formation of plastic"
+          ],
+          "answer": "The breakdown of dead organic material",
+          "why": "Decomposers break down dead material into simpler substances."
+        },
+        {
+          "q": "Why are decomposers important?",
+          "choices": [
+            "They help return nutrients to ecosystems",
+            "They remove all minerals from Earth",
+            "They stop plants growing",
+            "They make sunlight"
+          ],
+          "answer": "They help return nutrients to ecosystems",
+          "why": "Decomposition helps nutrients become available for reuse by living things."
+        },
+        {
+          "q": "What can soil tunnels help with?",
+          "choices": [
+            "Movement of air and water",
+            "Blocking all roots",
+            "Creating sunlight",
+            "Stopping rainfall"
+          ],
+          "answer": "Movement of air and water",
+          "why": "Tunnels and spaces can allow air and water to move through soil."
+        },
+        {
+          "q": "Which action can support soil life?",
+          "choices": [
+            "Adding suitable compost",
+            "Compacting every garden bed",
+            "Removing all organic matter",
+            "Covering soil with plastic waste"
+          ],
+          "answer": "Adding suitable compost",
+          "why": "Suitable compost adds organic matter that can support soil structure and organisms."
+        }
+      ],
+      "extension": "Observe a small patch of soil without removing living organisms. List evidence of soil life and explain why a healthy soil community matters to plants.",
+      "prerequisites": [
+        "year-5-science-143"
+      ],
+      "next_lessons": [
+        "year-5-science-145"
+      ]
+    },
+    {
+      "id": "year-5-science-145",
+      "title": "Crop Rotation and Soil Nutrients",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 145,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about crop rotation and soil nutrients.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "Why farmers rotate crops",
+          "Growing the same crop in the same place year after year can use particular nutrients and allow some crop-specific pests or diseases to build up. Crop rotation means growing different types of crops in a planned sequence."
+        ],
+        [
+          "Different crops have different effects",
+          "Some crops need large amounts of particular nutrients. Legume plants, such as peas and beans, can work with bacteria in root nodules that help make nitrogen available in ecosystems."
+        ],
+        [
+          "Planning a sequence",
+          "A rotation plan considers plant families, nutrient needs, disease risks and local conditions. Rotation does not guarantee that every problem disappears, but it can help maintain productive soil."
+        ]
+      ],
+      "example": "A grower may plant a cereal crop in one season and a legume crop in a later season. The different crops use the field in different ways and can support soil management.",
+      "quiz": [
+        {
+          "q": "What is crop rotation?",
+          "choices": [
+            "Growing different crops in a planned sequence",
+            "Growing one crop forever in one spot",
+            "Moving a farm to another planet",
+            "Harvesting every crop on the same day"
+          ],
+          "answer": "Growing different crops in a planned sequence",
+          "why": "Crop rotation changes the crop grown in a field over planned seasons."
+        },
+        {
+          "q": "Why can rotation help manage crop diseases?",
+          "choices": [
+            "Some diseases are linked to particular crop groups",
+            "It makes all diseases disappear instantly",
+            "It removes the need to observe crops",
+            "It stops all weather changes"
+          ],
+          "answer": "Some diseases are linked to particular crop groups",
+          "why": "Changing crop groups can interrupt conditions that allow some crop-specific pests or diseases to build up."
+        },
+        {
+          "q": "Which group includes legumes?",
+          "choices": [
+            "Peas and beans",
+            "Wheat and rice",
+            "Apples and pears",
+            "Carrots and potatoes"
+          ],
+          "answer": "Peas and beans",
+          "why": "Peas and beans are legumes."
+        },
+        {
+          "q": "What happens in legume root nodules?",
+          "choices": [
+            "Some bacteria help make nitrogen available",
+            "Roots produce plastic",
+            "Water turns into sunlight",
+            "Seeds become insects"
+          ],
+          "answer": "Some bacteria help make nitrogen available",
+          "why": "Bacteria associated with legume roots help make nitrogen available in the ecosystem."
+        },
+        {
+          "q": "What should a rotation plan consider?",
+          "choices": [
+            "Crop families and nutrient needs",
+            "Only the colour of farm fences",
+            "The nearest television channel",
+            "The shape of the farmer's hat"
+          ],
+          "answer": "Crop families and nutrient needs",
+          "why": "Crop families, nutrient demands and disease risks help guide a useful rotation."
+        }
+      ],
+      "extension": "Create a three-season rotation using a cereal, a legume and a leafy vegetable. Explain one reason for the order you chose.",
+      "prerequisites": [
+        "year-5-science-144"
+      ],
+      "next_lessons": [
+        "year-5-science-146"
+      ]
+    },
+    {
+      "id": "year-5-science-146",
+      "title": "Irrigation and Water-Smart Farming",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 146,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about irrigation and water-smart farming.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "Water matters on farms",
+          "Crops need water for photosynthesis, transporting materials and keeping cells firm. Too little water can slow growth; too much can reduce air in the soil and damage roots."
+        ],
+        [
+          "Ways to deliver water",
+          "Flood, sprinkler and drip irrigation are different ways to supply water. Drip systems deliver water near plant roots, while sprinklers spread water over a wider area. Each method suits different crops, soils and locations."
+        ],
+        [
+          "Use evidence to save water",
+          "Farmers can check soil moisture, weather forecasts and crop needs before watering. Scheduling irrigation carefully can reduce unnecessary water use."
+        ]
+      ],
+      "example": "A vegetable grower uses a soil-moisture reading and the weather forecast to decide whether to irrigate. This is more informed than watering automatically every day.",
+      "quiz": [
+        {
+          "q": "Why do crops need water?",
+          "choices": [
+            "For processes including photosynthesis and transport",
+            "To replace all air",
+            "To make soil disappear",
+            "To stop roots growing"
+          ],
+          "answer": "For processes including photosynthesis and transport",
+          "why": "Water supports photosynthesis, transport and the firmness of plant cells."
+        },
+        {
+          "q": "What does drip irrigation do?",
+          "choices": [
+            "Delivers water near plant roots",
+            "Sprays water into the sky",
+            "Removes all water from soil",
+            "Turns water into fertiliser"
+          ],
+          "answer": "Delivers water near plant roots",
+          "why": "Drip irrigation supplies water close to the root zone."
+        },
+        {
+          "q": "What can too much water do to soil?",
+          "choices": [
+            "Reduce air spaces available to roots",
+            "Create more sunlight",
+            "Make every plant a cactus",
+            "Remove gravity"
+          ],
+          "answer": "Reduce air spaces available to roots",
+          "why": "Waterlogging can fill soil spaces and reduce oxygen available to roots."
+        },
+        {
+          "q": "Which information can help decide when to irrigate?",
+          "choices": [
+            "Soil moisture and weather forecast",
+            "The colour of a tractor",
+            "A random number",
+            "The date of a school concert"
+          ],
+          "answer": "Soil moisture and weather forecast",
+          "why": "Soil moisture and weather information help estimate whether watering is needed."
+        },
+        {
+          "q": "Why might drip irrigation be useful?",
+          "choices": [
+            "It can reduce water delivered away from plant roots",
+            "It guarantees no evaporation anywhere",
+            "It works identically for every crop",
+            "It makes rainfall unnecessary"
+          ],
+          "answer": "It can reduce water delivered away from plant roots",
+          "why": "Delivering water near roots can reduce unnecessary watering in suitable settings."
+        }
+      ],
+      "extension": "Compare two irrigation methods in a table. Include where the water goes, one possible advantage and one limitation of each.",
+      "prerequisites": [
+        "year-5-science-145"
+      ],
+      "next_lessons": [
+        "year-5-science-147"
+      ]
+    },
+    {
+      "id": "year-5-science-147",
+      "title": "Greenhouses and Controlled Environments",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 147,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about greenhouses and controlled environments.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "A controlled growing space",
+          "A greenhouse is a structure that allows growers to manage some conditions around plants, such as temperature, ventilation, light and water. It can protect crops from some weather and pests."
+        ],
+        [
+          "Managing conditions",
+          "Vents can release warm air, shade cloth can reduce intense sunlight, and watering systems can supply water. These controls need monitoring because a greenhouse can become too hot or humid."
+        ],
+        [
+          "Benefits and trade-offs",
+          "Greenhouses may extend growing seasons or support crops in difficult conditions. They also require materials, space and sometimes energy for heating, cooling or lighting."
+        ]
+      ],
+      "example": "A grower opens greenhouse vents on a warm day to help reduce the temperature. A thermometer before and after ventilation can show whether the change helped.",
+      "quiz": [
+        {
+          "q": "What is a greenhouse used for?",
+          "choices": [
+            "Managing growing conditions around plants",
+            "Making plants grow without water",
+            "Replacing every farm worker",
+            "Stopping all seasons"
+          ],
+          "answer": "Managing growing conditions around plants",
+          "why": "A greenhouse lets growers manage some environmental conditions."
+        },
+        {
+          "q": "What can vents help do?",
+          "choices": [
+            "Release warm air",
+            "Make soil from glass",
+            "Create seeds",
+            "Stop plants using light"
+          ],
+          "answer": "Release warm air",
+          "why": "Opening vents allows warm air to leave and supports air movement."
+        },
+        {
+          "q": "What can shade cloth reduce?",
+          "choices": [
+            "Intense sunlight",
+            "The number of roots",
+            "The mass of the Earth",
+            "All soil nutrients"
+          ],
+          "answer": "Intense sunlight",
+          "why": "Shade cloth can reduce the intensity of sunlight reaching plants."
+        },
+        {
+          "q": "Which is a possible greenhouse trade-off?",
+          "choices": [
+            "It may need energy for heating or cooling",
+            "It never needs materials",
+            "It cannot become too hot",
+            "It always uses no water"
+          ],
+          "answer": "It may need energy for heating or cooling",
+          "why": "Some greenhouses require energy to control temperature or lighting."
+        },
+        {
+          "q": "Why monitor greenhouse temperature?",
+          "choices": [
+            "Conditions can change and affect plant growth",
+            "Temperature never changes indoors",
+            "Plants do not respond to warmth",
+            "A thermometer makes plants grow"
+          ],
+          "answer": "Conditions can change and affect plant growth",
+          "why": "Monitoring provides evidence about whether conditions remain suitable."
+        }
+      ],
+      "extension": "Design a simple greenhouse plan for a chosen crop. Label how you would manage light, temperature, air movement and water.",
+      "prerequisites": [
+        "year-5-science-146"
+      ],
+      "next_lessons": [
+        "year-5-science-148"
+      ]
+    },
+    {
+      "id": "year-5-science-148",
+      "title": "Managing Pests Without Harming Ecosystems",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 148,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about managing pests without harming ecosystems.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "Pests and crop damage",
+          "A pest is an organism that causes unwanted damage in a particular setting. Some insects eat leaves or fruit, while weeds compete with crops for light, water and nutrients."
+        ],
+        [
+          "Integrated pest management",
+          "Integrated pest management combines monitoring, prevention and several control methods. These may include removing affected plant parts, using physical barriers, choosing resistant varieties or encouraging natural predators."
+        ],
+        [
+          "Avoid harming helpful organisms",
+          "Not every insect is a pest. Bees and other pollinators help some crops reproduce, while predators can reduce pest numbers. Decisions should consider the whole farm ecosystem."
+        ]
+      ],
+      "example": "A grower finds caterpillars on a small number of plants. They first identify the species and check how widespread the problem is before choosing a response.",
+      "quiz": [
+        {
+          "q": "What is a crop pest?",
+          "choices": [
+            "An organism causing unwanted crop damage",
+            "Every insect in a garden",
+            "A helpful pollinator in every case",
+            "A type of irrigation pipe"
+          ],
+          "answer": "An organism causing unwanted crop damage",
+          "why": "A pest is defined by the damage it causes in a particular setting."
+        },
+        {
+          "q": "What is integrated pest management?",
+          "choices": [
+            "Combining monitoring, prevention and suitable controls",
+            "Using one chemical without checking",
+            "Removing every living organism",
+            "Ignoring crop damage"
+          ],
+          "answer": "Combining monitoring, prevention and suitable controls",
+          "why": "Integrated pest management uses evidence and a range of methods."
+        },
+        {
+          "q": "Why identify an insect before controlling it?",
+          "choices": [
+            "It may be a helpful species",
+            "All insects cause the same damage",
+            "Identification changes the weather",
+            "Every insect eats the same food"
+          ],
+          "answer": "It may be a helpful species",
+          "why": "Some insects pollinate crops or prey on pests, so identification matters."
+        },
+        {
+          "q": "Which is a physical pest-control method?",
+          "choices": [
+            "A barrier over a crop",
+            "Adding more weeds",
+            "Leaving damaged fruit on the ground",
+            "Ignoring the problem"
+          ],
+          "answer": "A barrier over a crop",
+          "why": "A physical barrier can prevent some pests from reaching plants."
+        },
+        {
+          "q": "What should a grower check before acting?",
+          "choices": [
+            "How widespread the damage is",
+            "The colour of the clouds only",
+            "The number of farm gates",
+            "The shape of a lunchbox"
+          ],
+          "answer": "How widespread the damage is",
+          "why": "Checking the extent of damage helps decide whether action is needed."
+        }
+      ],
+      "extension": "Make a decision tree for investigating an unfamiliar garden insect. Include identification, checking the level of damage and considering helpful species.",
+      "prerequisites": [
+        "year-5-science-147"
+      ],
+      "next_lessons": [
+        "year-5-science-149"
+      ]
+    },
+    {
+      "id": "year-5-science-149",
+      "title": "Farm Pollinators and Crop Production",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 149,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about farm pollinators and crop production.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "Pollination helps plants reproduce",
+          "Pollination is the transfer of pollen from an anther to a stigma in a flower. It can allow fertilisation and seed formation. Some crops produce more fruit when pollinators visit their flowers."
+        ],
+        [
+          "Many pollinators",
+          "Bees, butterflies, moths, birds and other animals can move pollen. Some plants are pollinated by wind. Different flowers have features that suit different pollination methods."
+        ],
+        [
+          "Supporting pollinators",
+          "Flowering habitat, safe nesting places and careful use of pest controls can support pollinator populations. A farm with varied flowering plants may provide food at different times."
+        ]
+      ],
+      "example": "A flowering crop has fewer visits from insects when nearby flowering plants are removed. Planting suitable flowering strips may provide additional food for pollinators.",
+      "quiz": [
+        {
+          "q": "What is pollination?",
+          "choices": [
+            "Transfer of pollen to a flower's stigma",
+            "A seed growing into a tree",
+            "Water moving through soil",
+            "A fruit changing colour"
+          ],
+          "answer": "Transfer of pollen to a flower's stigma",
+          "why": "Pollination is the transfer of pollen from an anther to a stigma."
+        },
+        {
+          "q": "Which animal can pollinate flowers?",
+          "choices": [
+            "Bee",
+            "Earthworm",
+            "Shark",
+            "Kangaroo only"
+          ],
+          "answer": "Bee",
+          "why": "Bees visit flowers and can carry pollen between them."
+        },
+        {
+          "q": "How can flowering strips help farms?",
+          "choices": [
+            "They can provide food for pollinators",
+            "They remove the need for soil",
+            "They stop all insects",
+            "They make crops grow without water"
+          ],
+          "answer": "They can provide food for pollinators",
+          "why": "Flowering plants can provide nectar and pollen for visiting animals."
+        },
+        {
+          "q": "Which plant may be pollinated by wind?",
+          "choices": [
+            "Some grasses",
+            "Every flowering plant",
+            "All orchids only",
+            "No plants"
+          ],
+          "answer": "Some grasses",
+          "why": "Many grasses release pollen that can be carried by wind."
+        },
+        {
+          "q": "Why is one short pollinator observation limited?",
+          "choices": [
+            "Animal activity can change during the day",
+            "It measures every season",
+            "It proves no pollinators exist",
+            "It identifies every species automatically"
+          ],
+          "answer": "Animal activity can change during the day",
+          "why": "Pollinator activity varies with time and conditions, so one short sample may not represent a whole day."
+        }
+      ],
+      "extension": "Observe flowers from a respectful distance and record visiting animals without disturbing them. Explain why a short observation may not represent activity all day.",
+      "prerequisites": [
+        "year-5-science-148"
+      ],
+      "next_lessons": [
+        "year-5-science-150"
+      ]
+    },
+    {
+      "id": "year-5-science-150",
+      "title": "From Harvest to the Food Shop",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 150,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about from harvest to the food shop.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "Harvesting at the right time",
+          "Crops are harvested when the useful part is ready. The best time depends on the crop and its intended use. Grain, leafy vegetables and fruit have different signs of readiness."
+        ],
+        [
+          "Handling after harvest",
+          "Food may be cleaned, sorted, cooled, packed or processed after harvesting. Careful handling helps protect quality and reduce damage or spoilage."
+        ],
+        [
+          "A supply chain",
+          "Food often travels through several stages between a farm and a shop. Each stage needs suitable storage and transport so the product reaches people in good condition."
+        ]
+      ],
+      "example": "Apples may be picked, sorted by quality, packed into boxes, transported in suitable conditions and displayed in a shop. Each step needs careful handling.",
+      "quiz": [
+        {
+          "q": "Why are crops harvested at different times?",
+          "choices": [
+            "Different crops have different signs of readiness",
+            "All crops ripen at exactly the same time",
+            "Harvest time depends only on packaging",
+            "Plants do not change as they grow"
+          ],
+          "answer": "Different crops have different signs of readiness",
+          "why": "Different crops are ready at different stages and are used in different ways."
+        },
+        {
+          "q": "Which may happen after harvest?",
+          "choices": [
+            "Sorting and cooling",
+            "Photosynthesis in the field",
+            "Seed germination in soil",
+            "Pollination of the same flower"
+          ],
+          "answer": "Sorting and cooling",
+          "why": "Food may be sorted, cleaned, cooled and packed after harvesting."
+        },
+        {
+          "q": "Why handle food carefully after harvest?",
+          "choices": [
+            "To reduce damage and spoilage",
+            "To make it heavier",
+            "To remove all nutrients",
+            "To stop it being transported"
+          ],
+          "answer": "To reduce damage and spoilage",
+          "why": "Careful handling helps maintain quality and reduce spoilage."
+        },
+        {
+          "q": "What is a supply chain?",
+          "choices": [
+            "The stages food passes through from production to people",
+            "A type of root system",
+            "A soil particle",
+            "A flower part"
+          ],
+          "answer": "The stages food passes through from production to people",
+          "why": "A supply chain includes the linked stages that move food from producers to consumers."
+        },
+        {
+          "q": "Which stage can protect fruit quality?",
+          "choices": [
+            "Suitable transport and storage",
+            "Leaving boxes in unsuitable heat",
+            "Dropping every crate",
+            "Removing all labels"
+          ],
+          "answer": "Suitable transport and storage",
+          "why": "Suitable transport and storage help reduce damage and deterioration."
+        }
+      ],
+      "extension": "Map the journey of a food item from harvest to a shop. Identify two stages where damage or spoilage could be reduced.",
+      "prerequisites": [
+        "year-5-science-149"
+      ],
+      "next_lessons": [
+        "year-5-science-151"
+      ]
+    },
+    {
+      "id": "year-5-science-151",
+      "title": "Keeping Food Safe and Fresh",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 151,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about keeping food safe and fresh.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "Microbes and food spoilage",
+          "Some microorganisms can grow on food and cause it to spoil. Others are useful in making foods. Whether microbes grow depends on factors such as temperature, moisture, available nutrients and time."
+        ],
+        [
+          "Ways to slow spoilage",
+          "Cooling, freezing, drying and sealing can slow the growth of many microorganisms or reduce conditions they need. Different foods require different storage methods."
+        ],
+        [
+          "Safe food habits",
+          "Follow storage instructions, keep raw and ready-to-eat foods separate, wash hands and use clean equipment. Do not taste food to decide whether it is safe."
+        ]
+      ],
+      "example": "Milk is kept refrigerated because lower temperatures slow the growth of many microorganisms. Refrigeration does not make food safe forever, so use-by and storage instructions still matter.",
+      "quiz": [
+        {
+          "q": "What can cause food spoilage?",
+          "choices": [
+            "Growth of some microorganisms",
+            "The movement of the Moon",
+            "A food label being printed",
+            "A clean storage shelf"
+          ],
+          "answer": "Growth of some microorganisms",
+          "why": "Some microorganisms grow on food and cause it to spoil."
+        },
+        {
+          "q": "How does refrigeration help?",
+          "choices": [
+            "It slows the growth of many microorganisms",
+            "It sterilises every food forever",
+            "It removes all water from food",
+            "It replaces safe handling"
+          ],
+          "answer": "It slows the growth of many microorganisms",
+          "why": "Lower temperatures slow the growth of many microorganisms."
+        },
+        {
+          "q": "Which method removes water to help preserve food?",
+          "choices": [
+            "Drying",
+            "Adding extra moisture",
+            "Leaving food uncovered in rain",
+            "Warming it continuously"
+          ],
+          "answer": "Drying",
+          "why": "Drying reduces available water and can slow the growth of many microbes."
+        },
+        {
+          "q": "What should you do to check food safety?",
+          "choices": [
+            "Follow storage instructions and dates",
+            "Taste it to test safety",
+            "Ignore refrigeration advice",
+            "Mix raw and ready-to-eat foods"
+          ],
+          "answer": "Follow storage instructions and dates",
+          "why": "Safe habits include following storage instructions and keeping foods separate."
+        },
+        {
+          "q": "Can refrigeration keep food safe forever?",
+          "choices": [
+            "No, storage times and instructions still matter",
+            "Yes, all foods last forever",
+            "Only if the fridge light is on",
+            "Yes, if the container is blue"
+          ],
+          "answer": "No, storage times and instructions still matter",
+          "why": "Refrigeration slows microbial growth but does not stop all change indefinitely."
+        }
+      ],
+      "extension": "Explain why drying can help preserve some foods. Identify one food that is commonly dried and describe how removing water changes storage.",
+      "prerequisites": [
+        "year-5-science-150"
+      ],
+      "next_lessons": [
+        "year-5-science-152"
+      ]
+    },
+    {
+      "id": "year-5-science-152",
+      "title": "Food Labels and Scientific Information",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 152,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about food labels and scientific information.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "Labels communicate information",
+          "Food labels can include ingredients, allergen information, storage instructions, nutrition information, dates and country-of-origin details. The information helps people make informed choices."
+        ],
+        [
+          "Use evidence carefully",
+          "A label is a source of information, but different claims answer different questions. A nutrition panel gives information about nutrients; it does not by itself describe every part of how a food was produced."
+        ],
+        [
+          "Compare fairly",
+          "When comparing two products, use the same serving size or a consistent quantity. Check the date and context of the information rather than relying only on large claims on the front of a packet."
+        ]
+      ],
+      "example": "To compare the sugar in two breakfast cereals, read the nutrition information per 100 grams for both products rather than comparing different serving sizes.",
+      "quiz": [
+        {
+          "q": "Which information may appear on a food label?",
+          "choices": [
+            "Ingredients",
+            "The weather next month",
+            "The shopper's school marks",
+            "The number of birds outside"
+          ],
+          "answer": "Ingredients",
+          "why": "Food labels commonly list ingredients and other product information."
+        },
+        {
+          "q": "What does a nutrition panel provide?",
+          "choices": [
+            "Information about nutrients",
+            "A full history of the farm",
+            "A guarantee of environmental impact",
+            "The exact number of microbes"
+          ],
+          "answer": "Information about nutrients",
+          "why": "A nutrition panel reports nutrient information for a stated quantity."
+        },
+        {
+          "q": "Why compare products per 100 grams?",
+          "choices": [
+            "It gives a consistent quantity for comparison",
+            "It makes the packets the same size",
+            "It removes all differences",
+            "It changes the ingredients"
+          ],
+          "answer": "It gives a consistent quantity for comparison",
+          "why": "Using the same quantity makes comparisons more consistent."
+        },
+        {
+          "q": "What should you check when comparing nutrition information?",
+          "choices": [
+            "The units and serving sizes",
+            "Only the packet colour",
+            "The shop's opening time",
+            "The brand logo size"
+          ],
+          "answer": "The units and serving sizes",
+          "why": "Serving sizes and units affect how the values should be interpreted."
+        },
+        {
+          "q": "Does one label claim describe every part of production?",
+          "choices": [
+            "No, different claims provide different information",
+            "Yes, every label gives every detail",
+            "Only if the packet is large",
+            "Only if the food is fresh"
+          ],
+          "answer": "No, different claims provide different information",
+          "why": "A label provides selected information and cannot describe every aspect of production."
+        }
+      ],
+      "extension": "Choose two packaged foods at home with an adult. Compare one clearly defined feature using the same units and explain what the comparison cannot tell you.",
+      "prerequisites": [
+        "year-5-science-151"
+      ],
+      "next_lessons": [
+        "year-5-science-153"
+      ]
+    },
+    {
+      "id": "year-5-science-153",
+      "title": "Measuring Growth in a Plant Trial",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 153,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about measuring growth in a plant trial.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "A plant trial needs a question",
+          "A plant-growth investigation begins with a question that can be tested, such as whether different amounts of light affect seedling height. A useful question identifies what will be changed and what will be measured."
+        ],
+        [
+          "Control other conditions",
+          "Use similar seedlings, the same type of pot and soil, equal watering and the same measurement schedule. Change only the factor being investigated so the comparison is fair."
+        ],
+        [
+          "Record more than one result",
+          "Measure several plants in each group when possible. Repeated measurements help show variation and make it less likely that one unusual plant determines the conclusion."
+        ]
+      ],
+      "example": "A class compares seedlings in bright and shaded places. Measuring each seedling weekly gives more useful evidence than measuring only one plant at the end.",
+      "quiz": [
+        {
+          "q": "What is a dependent variable in a plant trial?",
+          "choices": [
+            "The measurement recorded as the outcome",
+            "The factor deliberately changed",
+            "A condition kept the same",
+            "The title of the worksheet"
+          ],
+          "answer": "The measurement recorded as the outcome",
+          "why": "The dependent variable is the outcome measured in the investigation."
+        },
+        {
+          "q": "What is an independent variable?",
+          "choices": [
+            "The factor deliberately changed",
+            "The final conclusion",
+            "A random observation",
+            "The measuring container"
+          ],
+          "answer": "The factor deliberately changed",
+          "why": "The independent variable is the factor changed to test its effect."
+        },
+        {
+          "q": "Why use similar seedlings?",
+          "choices": [
+            "To make starting conditions more comparable",
+            "To guarantee identical growth",
+            "To remove the need for measurements",
+            "To change the soil type"
+          ],
+          "answer": "To make starting conditions more comparable",
+          "why": "Similar seedlings help reduce differences unrelated to the factor being tested."
+        },
+        {
+          "q": "Why measure several plants in each group?",
+          "choices": [
+            "To account for natural variation",
+            "To make the data harder to read",
+            "To avoid repeating the test",
+            "To ensure every value is equal"
+          ],
+          "answer": "To account for natural variation",
+          "why": "Several plants provide a better picture of variation within each group."
+        },
+        {
+          "q": "Which is a controlled variable in a light trial?",
+          "choices": [
+            "Amount of water given",
+            "The light level being tested",
+            "The height being measured",
+            "The conclusion"
+          ],
+          "answer": "Amount of water given",
+          "why": "Water should be kept consistent if light is the factor being investigated."
+        }
+      ],
+      "extension": "Write a method for testing how light affects seedling growth. State the independent variable, dependent variable and three controlled variables.",
+      "prerequisites": [
+        "year-5-science-152"
+      ],
+      "next_lessons": [
+        "year-5-science-154"
+      ]
+    },
+    {
+      "id": "year-5-science-154",
+      "title": "Comparing Farming Methods",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 154,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about comparing farming methods.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "Different systems produce food",
+          "Food can be produced in many ways, including broad-acre cropping, orchards, market gardens, grazing and protected growing. Local climate, soil, water and markets influence which systems are suitable."
+        ],
+        [
+          "Compare evidence, not labels",
+          "A farming method can have benefits and limitations. To compare methods, look at evidence such as water use, soil condition, energy needs, biodiversity and the amount and type of food produced."
+        ],
+        [
+          "No single measure tells the whole story",
+          "A method that uses less water may require more energy or materials. A fair comparison considers several factors and explains the limits of available information."
+        ]
+      ],
+      "example": "A greenhouse and an outdoor garden may grow the same vegetable. Comparing water use alone would miss differences in energy, land use, crop losses and growing season.",
+      "quiz": [
+        {
+          "q": "What is one example of a food production system?",
+          "choices": [
+            "An orchard",
+            "A weather satellite",
+            "A library catalogue",
+            "A mountain range"
+          ],
+          "answer": "An orchard",
+          "why": "An orchard is a managed system for growing fruit."
+        },
+        {
+          "q": "Why compare several measures of farming?",
+          "choices": [
+            "One measure cannot show every impact",
+            "Every measure always gives the same result",
+            "It makes evidence unnecessary",
+            "Only cost matters in every case"
+          ],
+          "answer": "One measure cannot show every impact",
+          "why": "Farming affects resources and ecosystems in several ways, so multiple measures are useful."
+        },
+        {
+          "q": "Which is an environmental measure?",
+          "choices": [
+            "Water used to grow a crop",
+            "The colour of a farm logo",
+            "The name of a tractor",
+            "The number of signs on a road"
+          ],
+          "answer": "Water used to grow a crop",
+          "why": "Water use is one environmental measure that can be compared."
+        },
+        {
+          "q": "What is a trade-off?",
+          "choices": [
+            "A benefit in one area may involve a cost in another",
+            "A result with no limits",
+            "A type of seed",
+            "A way to avoid evidence"
+          ],
+          "answer": "A benefit in one area may involve a cost in another",
+          "why": "A trade-off occurs when improving one factor may make another factor less favourable."
+        },
+        {
+          "q": "How should two systems be compared fairly?",
+          "choices": [
+            "Use consistent measures and explain limits",
+            "Choose only the result you prefer",
+            "Use different units without conversion",
+            "Ignore the growing conditions"
+          ],
+          "answer": "Use consistent measures and explain limits",
+          "why": "Consistent measures and clear context make comparisons more meaningful."
+        }
+      ],
+      "extension": "Create a comparison table for two ways to grow the same crop. Choose at least three measures and explain why each matters.",
+      "prerequisites": [
+        "year-5-science-153"
+      ],
+      "next_lessons": [
+        "year-5-science-155"
+      ]
+    },
+    {
+      "id": "year-5-science-155",
+      "title": "Aquaculture: Farming in Water",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 155,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about aquaculture: farming in water.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "Growing aquatic food",
+          "Aquaculture is the farming of aquatic organisms such as fish, shellfish and seaweed. It can take place in ponds, tanks, cages or other managed water environments."
+        ],
+        [
+          "Water conditions matter",
+          "Aquatic organisms depend on suitable water temperature, oxygen levels, cleanliness and food. Crowding or waste build-up can affect health and water quality."
+        ],
+        [
+          "Responsible management",
+          "Aquaculture systems need monitoring and planning to reduce disease, escapes and pollution. Different species and locations require different approaches."
+        ]
+      ],
+      "example": "A fish farm measures water oxygen and temperature because both can affect fish health. Records help workers notice changes before they become serious.",
+      "quiz": [
+        {
+          "q": "What is aquaculture?",
+          "choices": [
+            "Farming aquatic organisms",
+            "Fishing only from wild rivers",
+            "Growing trees in dry soil",
+            "Collecting rainwater from roofs"
+          ],
+          "answer": "Farming aquatic organisms",
+          "why": "Aquaculture is the managed farming of organisms that live in water."
+        },
+        {
+          "q": "Which condition matters to farmed fish?",
+          "choices": [
+            "Dissolved oxygen in water",
+            "The colour of the tank label",
+            "The height of nearby buildings",
+            "The number of clouds in a drawing"
+          ],
+          "answer": "Dissolved oxygen in water",
+          "why": "Fish need suitable oxygen levels in the water."
+        },
+        {
+          "q": "What can overcrowding cause?",
+          "choices": [
+            "More stress and waste in the water",
+            "More space for each fish",
+            "No change in water quality",
+            "Instantly cleaner water"
+          ],
+          "answer": "More stress and waste in the water",
+          "why": "Crowding can affect animal health and increase waste in the system."
+        },
+        {
+          "q": "Why monitor water temperature?",
+          "choices": [
+            "It affects aquatic organisms",
+            "It measures the size of the tank",
+            "It removes disease automatically",
+            "It tells the fish what to eat"
+          ],
+          "answer": "It affects aquatic organisms",
+          "why": "Temperature is an important condition for aquatic organisms."
+        },
+        {
+          "q": "Which is a responsible aquaculture practice?",
+          "choices": [
+            "Monitoring water quality",
+            "Allowing waste to build up",
+            "Ignoring escapes",
+            "Using the same conditions for every species"
+          ],
+          "answer": "Monitoring water quality",
+          "why": "Monitoring helps managers notice problems and protect the farm environment."
+        }
+      ],
+      "extension": "Design a simple monitoring plan for an aquaculture tank. Include three measurements and explain what a sudden change might indicate.",
+      "prerequisites": [
+        "year-5-science-154"
+      ],
+      "next_lessons": [
+        "year-5-science-156"
+      ]
+    },
+    {
+      "id": "year-5-science-156",
+      "title": "Sustainable Fishing and Ocean Resources",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 156,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about sustainable fishing and ocean resources.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "Wild fisheries and food",
+          "Fishing from wild populations depends on fish and other aquatic organisms reproducing and maintaining populations. If too many are removed too quickly, populations may struggle to recover."
+        ],
+        [
+          "Evidence for sustainable decisions",
+          "Scientists and fisheries managers use surveys, catch records and knowledge of life cycles to estimate population health. Size limits, seasonal closures and protected areas can help manage fishing."
+        ],
+        [
+          "Connected ocean ecosystems",
+          "Fishing decisions can affect food webs and habitats. Responsible management considers the target species, other species caught and the health of the wider ecosystem."
+        ]
+      ],
+      "example": "A seasonal fishing closure may protect a species during an important breeding period, giving more individuals a chance to reproduce.",
+      "quiz": [
+        {
+          "q": "What is a wild fishery?",
+          "choices": [
+            "A fish population harvested from its natural environment",
+            "A fish tank in a classroom",
+            "A vegetable garden",
+            "A greenhouse crop"
+          ],
+          "answer": "A fish population harvested from its natural environment",
+          "why": "Wild fisheries involve catching organisms from natural aquatic populations."
+        },
+        {
+          "q": "What can happen if too many fish are caught?",
+          "choices": [
+            "The population may struggle to recover",
+            "The population always doubles",
+            "The water becomes fresh",
+            "All predators disappear immediately"
+          ],
+          "answer": "The population may struggle to recover",
+          "why": "Removing fish faster than populations can replace them can reduce their numbers."
+        },
+        {
+          "q": "Why do scientists collect catch records?",
+          "choices": [
+            "To help estimate changes in fish populations",
+            "To predict every storm exactly",
+            "To count all ocean animals perfectly",
+            "To measure mountain height"
+          ],
+          "answer": "To help estimate changes in fish populations",
+          "why": "Catch records are one source of evidence about fishing activity and population trends."
+        },
+        {
+          "q": "What is a seasonal fishing closure?",
+          "choices": [
+            "A period when fishing is not allowed in an area or for a species",
+            "A new fishing boat",
+            "A type of net",
+            "A fish feeding time"
+          ],
+          "answer": "A period when fishing is not allowed in an area or for a species",
+          "why": "Closures can protect species during important life-cycle periods."
+        },
+        {
+          "q": "Why consider food webs in fishing decisions?",
+          "choices": [
+            "Removing one species can affect other organisms",
+            "Food webs never change",
+            "Every species has no predators",
+            "Only one species lives in the ocean"
+          ],
+          "answer": "Removing one species can affect other organisms",
+          "why": "Species are connected through feeding relationships, so changes can affect an ecosystem."
+        }
+      ],
+      "extension": "Explain why catch records from one boat on one day are not enough to judge the health of an entire fish population.",
+      "prerequisites": [
+        "year-5-science-155"
+      ],
+      "next_lessons": [
+        "year-5-science-157"
+      ]
+    },
+    {
+      "id": "year-5-science-157",
+      "title": "Animal Needs in Farming Systems",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 157,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about animal needs in farming systems.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "Animals have basic needs",
+          "Farm animals need suitable food, clean water, air, shelter and enough space to move and rest. Their needs vary with species, age, health and environment."
+        ],
+        [
+          "Observe behaviour and condition",
+          "Changes in eating, movement or behaviour can be signs that an animal's needs are not being met. People responsible for animals monitor them and seek qualified help when needed."
+        ],
+        [
+          "Designing suitable environments",
+          "Pens, shelters and grazing areas should provide protection and access to resources. Good planning considers weather, hygiene, safe movement and the animals' natural behaviours."
+        ]
+      ],
+      "example": "A shaded area and reliable water supply can help grazing animals cope with hot conditions. Workers still need to check that all animals can reach them.",
+      "quiz": [
+        {
+          "q": "Which is a basic need of farm animals?",
+          "choices": [
+            "Clean water",
+            "Plastic toys only",
+            "Bright lights all night",
+            "No shelter in every climate"
+          ],
+          "answer": "Clean water",
+          "why": "Animals need access to clean water as part of their care."
+        },
+        {
+          "q": "Why provide suitable shelter?",
+          "choices": [
+            "To protect animals from weather and provide a resting place",
+            "To prevent all movement",
+            "To replace food",
+            "To stop animals breathing fresh air"
+          ],
+          "answer": "To protect animals from weather and provide a resting place",
+          "why": "Shelter can protect animals from weather and support rest."
+        },
+        {
+          "q": "What might a change in animal behaviour indicate?",
+          "choices": [
+            "A possible problem with health or conditions",
+            "That the animal no longer needs water",
+            "That the weather has stopped",
+            "That food is unnecessary"
+          ],
+          "answer": "A possible problem with health or conditions",
+          "why": "Changes in eating or movement can be signs that an animal needs attention."
+        },
+        {
+          "q": "Why does space matter?",
+          "choices": [
+            "Animals need room to move and rest",
+            "Animals should never move",
+            "It changes the species",
+            "It removes the need for food"
+          ],
+          "answer": "Animals need room to move and rest",
+          "why": "Suitable space supports movement, resting and other behaviours."
+        },
+        {
+          "q": "Who should be contacted about an animal health concern?",
+          "choices": [
+            "A qualified animal-care professional",
+            "A random online poll",
+            "A shop sign maker",
+            "A person with no relevant knowledge"
+          ],
+          "answer": "A qualified animal-care professional",
+          "why": "Qualified professionals can assess animal health and recommend appropriate care."
+        }
+      ],
+      "extension": "List the features of a suitable shelter for a farm animal of your choice. Link each feature to a need it supports.",
+      "prerequisites": [
+        "year-5-science-156"
+      ],
+      "next_lessons": [
+        "year-5-science-158"
+      ]
+    },
+    {
+      "id": "year-5-science-158",
+      "title": "Farm Waste as a Useful Resource",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 158,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about farm waste as a useful resource.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "Farm materials can be reused",
+          "Some farm by-products, such as plant stalks, manure and food scraps, can become useful materials instead of waste. The safe use depends on the material and how it is treated."
+        ],
+        [
+          "Composting and nutrient return",
+          "Suitable plant waste can be composted. Decomposition produces a material that can improve soil structure and return some nutrients to growing areas."
+        ],
+        [
+          "Plan for safety and quality",
+          "Not every waste material belongs in compost. Contaminants, chemicals and unsuitable animal waste can create risks. Follow reliable local guidance and use appropriate handling."
+        ]
+      ],
+      "example": "Clean vegetable trimmings can be composted and later used in a garden bed. Plastic packaging cannot be composted in the same way.",
+      "quiz": [
+        {
+          "q": "Which material may be composted when suitable and uncontaminated?",
+          "choices": [
+            "Vegetable scraps",
+            "Plastic wrap",
+            "Glass bottles",
+            "Metal cans"
+          ],
+          "answer": "Vegetable scraps",
+          "why": "Suitable plant-based food scraps can break down during composting."
+        },
+        {
+          "q": "What does composting do?",
+          "choices": [
+            "Breaks down suitable organic materials",
+            "Turns plastic into soil",
+            "Freezes every nutrient",
+            "Removes all microorganisms"
+          ],
+          "answer": "Breaks down suitable organic materials",
+          "why": "Composting uses decomposers to break down organic materials."
+        },
+        {
+          "q": "Why can compost help soil?",
+          "choices": [
+            "It adds organic matter",
+            "It replaces all minerals forever",
+            "It stops roots growing",
+            "It makes soil waterproof"
+          ],
+          "answer": "It adds organic matter",
+          "why": "Compost can improve soil structure and return some nutrients."
+        },
+        {
+          "q": "Which item should not go into a basic garden compost?",
+          "choices": [
+            "Plastic packaging",
+            "Dry leaves",
+            "Vegetable peelings",
+            "Untreated grass clippings"
+          ],
+          "answer": "Plastic packaging",
+          "why": "Plastic does not decompose like organic garden materials."
+        },
+        {
+          "q": "Why follow local composting guidance?",
+          "choices": [
+            "Some materials need special handling",
+            "Every waste item is always safe",
+            "All compost systems work identically",
+            "Guidance removes the need to sort"
+          ],
+          "answer": "Some materials need special handling",
+          "why": "Different systems accept different materials, and some wastes need special treatment."
+        }
+      ],
+      "extension": "Sort a list of common garden and kitchen leftovers into suitable compost materials and items that should be kept out. Explain two choices.",
+      "prerequisites": [
+        "year-5-science-157"
+      ],
+      "next_lessons": [
+        "year-5-science-159"
+      ]
+    },
+    {
+      "id": "year-5-science-159",
+      "title": "Designing a School Food Garden",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 159,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about designing a school food garden.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "A garden is a learning system",
+          "A school food garden can provide a place to investigate plant needs, soil, pollination, water use and seasonal change. It also connects science learning with food and local environments."
+        ],
+        [
+          "Plan for the site",
+          "A useful design considers sunlight, safe access to water, soil condition, drainage, available space and the needs of chosen plants. Paths and labels make the garden easier to care for."
+        ],
+        [
+          "Share care and observations",
+          "A garden plan can include a watering schedule, observation log and responsibilities. Records help a class learn from successes and make improvements over time."
+        ]
+      ],
+      "example": "A class places leafy vegetables where they receive suitable sunlight and keeps a labelled observation chart to track growth and watering.",
+      "quiz": [
+        {
+          "q": "What can a school food garden help students investigate?",
+          "choices": [
+            "Plant growth and soil",
+            "The inside of distant stars directly",
+            "The age of every mountain",
+            "The speed of sound underwater"
+          ],
+          "answer": "Plant growth and soil",
+          "why": "A garden provides opportunities to observe plants, soil, water and organisms."
+        },
+        {
+          "q": "Why consider sunlight when placing garden beds?",
+          "choices": [
+            "Plants have different light needs",
+            "Sunlight changes the soil into plastic",
+            "Plants never use light",
+            "It determines the school timetable"
+          ],
+          "answer": "Plants have different light needs",
+          "why": "Light is important for photosynthesis and different crops have different requirements."
+        },
+        {
+          "q": "What is the purpose of a watering schedule?",
+          "choices": [
+            "To organise care and avoid unnecessary watering",
+            "To guarantee rain",
+            "To stop students observing plants",
+            "To make every plant the same size"
+          ],
+          "answer": "To organise care and avoid unnecessary watering",
+          "why": "A schedule helps coordinate care, although it should be adjusted using observations."
+        },
+        {
+          "q": "Why label garden plants?",
+          "choices": [
+            "To identify what is growing",
+            "To change their genetics",
+            "To prevent all insects",
+            "To measure rainfall automatically"
+          ],
+          "answer": "To identify what is growing",
+          "why": "Labels help people identify plants and keep useful records."
+        },
+        {
+          "q": "What makes a garden observation useful?",
+          "choices": [
+            "Recording changes over time",
+            "Writing only a guess",
+            "Removing all labels",
+            "Measuring different things each time without notes"
+          ],
+          "answer": "Recording changes over time",
+          "why": "Repeated records can reveal patterns in plant growth and garden conditions."
+        }
+      ],
+      "extension": "Sketch a school garden with at least three labelled features. Explain how the design supports plant growth and makes water use sensible.",
+      "prerequisites": [
+        "year-5-science-158"
+      ],
+      "next_lessons": [
+        "year-5-science-160"
+      ]
+    },
+    {
+      "id": "year-5-science-160",
+      "title": "Evaluating a Sustainable Food System",
+      "module": "Module 8 — Food, Farming and Living Systems",
+      "sequence": 160,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about evaluating a sustainable food system.",
+        "Use observations or evidence to describe how the system works.",
+        "Apply the science idea to a realistic example."
+      ],
+      "sections": [
+        [
+          "Evaluate the whole system",
+          "A sustainable food system aims to provide food while caring for natural resources and communities over time. It considers soil, water, energy, biodiversity, waste and people's needs."
+        ],
+        [
+          "Use a set of measures",
+          "A decision is stronger when it uses several measures rather than one attractive statistic. Evidence might include water used per crop, soil cover, energy use, waste produced and habitat supported."
+        ],
+        [
+          "Explain trade-offs and improve",
+          "Every system has limits and trade-offs. A useful evaluation identifies strengths, areas to improve and evidence that could be collected next. Improvements can be tested and reviewed."
+        ]
+      ],
+      "example": "A garden project may produce plenty of vegetables but use more water than expected. The class could measure water use and test mulch or drip watering as improvements.",
+      "quiz": [
+        {
+          "q": "What does a sustainable food system consider?",
+          "choices": [
+            "Resources and environmental effects over time",
+            "Only the colour of food packets",
+            "Only one day's harvest",
+            "The size of a farm sign"
+          ],
+          "answer": "Resources and environmental effects over time",
+          "why": "Sustainability considers long-term resource use and environmental and community needs."
+        },
+        {
+          "q": "Why use several measures in an evaluation?",
+          "choices": [
+            "They show different parts of the system",
+            "They guarantee the system is perfect",
+            "They remove all uncertainty",
+            "They make observations unnecessary"
+          ],
+          "answer": "They show different parts of the system",
+          "why": "Multiple measures help describe different impacts and benefits."
+        },
+        {
+          "q": "Which could be a useful measure?",
+          "choices": [
+            "Water used per crop",
+            "The number of letters in the farm name",
+            "The colour of the classroom wall",
+            "The shape of a lunch plate"
+          ],
+          "answer": "Water used per crop",
+          "why": "Water use per crop is measurable and relevant to resource management."
+        },
+        {
+          "q": "What should an evaluation include?",
+          "choices": [
+            "Strengths, trade-offs and possible improvements",
+            "Only praise",
+            "Only one unsupported opinion",
+            "A claim with no evidence"
+          ],
+          "answer": "Strengths, trade-offs and possible improvements",
+          "why": "A balanced evaluation explains what works, what is limited and what could improve."
+        },
+        {
+          "q": "How can an improvement be checked?",
+          "choices": [
+            "Collect evidence before and after the change",
+            "Assume it worked immediately",
+            "Avoid measuring anything",
+            "Change several factors without recording them"
+          ],
+          "answer": "Collect evidence before and after the change",
+          "why": "Evidence collected before and after can help assess whether the change made a difference."
+        }
+      ],
+      "extension": "Write a short evaluation of a food-growing system. Include two strengths, one trade-off, one improvement and the evidence needed to judge the improvement.",
+      "prerequisites": [
+        "year-5-science-159"
+      ],
+      "next_lessons": []
+    }
+  ]
+}
