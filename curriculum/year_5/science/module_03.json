@@ -1,0 +1,1804 @@
+{
+  "year_level": "Year 5",
+  "subject": "Science",
+  "lessons": [
+    {
+      "id": "year-5-science-041",
+      "title": "Conduction",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 41,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Conduction transfers thermal energy through a material or between objects in contact. Metals are generally good conductors."
+        ],
+        [
+          "Explore the concept",
+          "Conduction transfers thermal energy through a material or between objects in contact. Metals are generally good conductors. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A metal spoon warms in soup as energy moves along it.",
+      "quiz": [
+        {
+          "q": "What is the key idea in conduction?",
+          "choices": [
+            "Thermal energy transfer through contact",
+            "Transfer only by light",
+            "Movement of water vapour",
+            "Sound bouncing from a wall"
+          ],
+          "answer": "Thermal energy transfer through contact",
+          "why": "The concept is described by: Conduction transfers thermal energy through a material or between objects in contact."
+        },
+        {
+          "q": "Which statement best describes conduction?",
+          "choices": [
+            "Conduction transfers thermal energy through a material or between objects in contact",
+            "Movement of water vapour",
+            "Sound bouncing from a wall",
+            "Transfer only by light"
+          ],
+          "answer": "Conduction transfers thermal energy through a material or between objects in contact",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates conduction?",
+          "choices": [
+            "A metal spoon warms in soup as energy moves along it.",
+            "Sound bouncing from a wall",
+            "Transfer only by light",
+            "Movement of water vapour"
+          ],
+          "answer": "A metal spoon warms in soup as energy moves along it.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate conduction?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Transfer only by light",
+            "Movement of water vapour",
+            "Sound bouncing from a wall"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about conduction be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Movement of water vapour",
+            "Sound bouncing from a wall",
+            "Transfer only by light"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about conduction. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-040"
+      ],
+      "next_lessons": [
+        "year-5-science-042"
+      ]
+    },
+    {
+      "id": "year-5-science-042",
+      "title": "Convection in Fluids",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 42,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Convection transfers energy through moving liquids or gases. Warm fluid often expands, becomes less dense and rises; cooler fluid replaces it."
+        ],
+        [
+          "Explore the concept",
+          "Convection transfers energy through moving liquids or gases. Warm fluid often expands, becomes less dense and rises; cooler fluid replaces it. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "Warm air rises above a heater while cooler air moves in.",
+      "quiz": [
+        {
+          "q": "What is the key idea in convection in fluids?",
+          "choices": [
+            "Liquids and gases",
+            "Only solids",
+            "Only metals",
+            "A vacuum"
+          ],
+          "answer": "Liquids and gases",
+          "why": "The concept is described by: Convection transfers energy through moving liquids or gases."
+        },
+        {
+          "q": "Which statement best describes convection in fluids?",
+          "choices": [
+            "Convection transfers energy through moving liquids or gases",
+            "Only metals",
+            "A vacuum",
+            "Only solids"
+          ],
+          "answer": "Convection transfers energy through moving liquids or gases",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates convection in fluids?",
+          "choices": [
+            "Warm air rises above a heater while cooler air moves in.",
+            "A vacuum",
+            "Only solids",
+            "Only metals"
+          ],
+          "answer": "Warm air rises above a heater while cooler air moves in.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate convection in fluids?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Only solids",
+            "Only metals",
+            "A vacuum"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about convection in fluids be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Only metals",
+            "A vacuum",
+            "Only solids"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about convection in fluids. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-041"
+      ],
+      "next_lessons": [
+        "year-5-science-043"
+      ]
+    },
+    {
+      "id": "year-5-science-043",
+      "title": "Thermal Radiation",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 43,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Thermal radiation transfers energy by electromagnetic waves, mainly infrared. It does not require contact or particles and travels through empty space."
+        ],
+        [
+          "Explore the concept",
+          "Thermal radiation transfers energy by electromagnetic waves, mainly infrared. It does not require contact or particles and travels through empty space. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "Energy from the Sun reaches Earth through space by radiation.",
+      "quiz": [
+        {
+          "q": "What is the key idea in thermal radiation?",
+          "choices": [
+            "Radiation",
+            "Conduction",
+            "Convection",
+            "All three require air"
+          ],
+          "answer": "Radiation",
+          "why": "The concept is described by: Thermal radiation transfers energy by electromagnetic waves, mainly infrared."
+        },
+        {
+          "q": "Which statement best describes thermal radiation?",
+          "choices": [
+            "Thermal radiation transfers energy by electromagnetic waves, mainly infrared",
+            "Convection",
+            "All three require air",
+            "Conduction"
+          ],
+          "answer": "Thermal radiation transfers energy by electromagnetic waves, mainly infrared",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates thermal radiation?",
+          "choices": [
+            "Energy from the Sun reaches Earth through space by radiation.",
+            "All three require air",
+            "Conduction",
+            "Convection"
+          ],
+          "answer": "Energy from the Sun reaches Earth through space by radiation.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate thermal radiation?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Conduction",
+            "Convection",
+            "All three require air"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about thermal radiation be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Convection",
+            "All three require air",
+            "Conduction"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about thermal radiation. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-042"
+      ],
+      "next_lessons": [
+        "year-5-science-044"
+      ]
+    },
+    {
+      "id": "year-5-science-044",
+      "title": "Thermal Insulation",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 44,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Insulation slows energy transfer. Designs may trap air, use low-conductivity materials, reduce gaps or use reflective surfaces."
+        ],
+        [
+          "Explore the concept",
+          "Insulation slows energy transfer. Designs may trap air, use low-conductivity materials, reduce gaps or use reflective surfaces. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "An insulated bottle uses layers and trapped air or a vacuum space.",
+      "quiz": [
+        {
+          "q": "What is the key idea in thermal insulation?",
+          "choices": [
+            "To slow thermal energy transfer",
+            "To create unlimited energy",
+            "To make every object hotter",
+            "To stop particles existing"
+          ],
+          "answer": "To slow thermal energy transfer",
+          "why": "The concept is described by: Insulation slows energy transfer."
+        },
+        {
+          "q": "Which statement best describes thermal insulation?",
+          "choices": [
+            "Insulation slows energy transfer",
+            "To make every object hotter",
+            "To stop particles existing",
+            "To create unlimited energy"
+          ],
+          "answer": "Insulation slows energy transfer",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates thermal insulation?",
+          "choices": [
+            "An insulated bottle uses layers and trapped air or a vacuum space.",
+            "To stop particles existing",
+            "To create unlimited energy",
+            "To make every object hotter"
+          ],
+          "answer": "An insulated bottle uses layers and trapped air or a vacuum space.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate thermal insulation?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "To create unlimited energy",
+            "To make every object hotter",
+            "To stop particles existing"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about thermal insulation be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "To make every object hotter",
+            "To stop particles existing",
+            "To create unlimited energy"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about thermal insulation. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-043"
+      ],
+      "next_lessons": [
+        "year-5-science-045"
+      ]
+    },
+    {
+      "id": "year-5-science-045",
+      "title": "Temperature and Thermal Energy",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 45,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Temperature relates to average particle kinetic energy. Total thermal energy also depends on amount and material."
+        ],
+        [
+          "Explore the concept",
+          "Temperature relates to average particle kinetic energy. Total thermal energy also depends on amount and material. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A bathtub of warm water may contain more thermal energy than a tiny hotter cup.",
+      "quiz": [
+        {
+          "q": "What is the key idea in temperature and thermal energy?",
+          "choices": [
+            "How hot or cold something is",
+            "The total mass",
+            "The colour of a surface",
+            "The amount of sound"
+          ],
+          "answer": "How hot or cold something is",
+          "why": "The concept is described by: Temperature relates to average particle kinetic energy."
+        },
+        {
+          "q": "Which statement best describes temperature and thermal energy?",
+          "choices": [
+            "Temperature relates to average particle kinetic energy",
+            "The colour of a surface",
+            "The amount of sound",
+            "The total mass"
+          ],
+          "answer": "Temperature relates to average particle kinetic energy",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates temperature and thermal energy?",
+          "choices": [
+            "A bathtub of warm water may contain more thermal energy than a tiny hotter cup.",
+            "The amount of sound",
+            "The total mass",
+            "The colour of a surface"
+          ],
+          "answer": "A bathtub of warm water may contain more thermal energy than a tiny hotter cup.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate temperature and thermal energy?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "The total mass",
+            "The colour of a surface",
+            "The amount of sound"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about temperature and thermal energy be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "The colour of a surface",
+            "The amount of sound",
+            "The total mass"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about temperature and thermal energy. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-044"
+      ],
+      "next_lessons": [
+        "year-5-science-046"
+      ]
+    },
+    {
+      "id": "year-5-science-046",
+      "title": "Reflection of Light",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 46,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Reflection occurs when light bounces off a surface. Smooth surfaces can form clear images; rough surfaces scatter light."
+        ],
+        [
+          "Explore the concept",
+          "Reflection occurs when light bounces off a surface. Smooth surfaces can form clear images; rough surfaces scatter light. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A torch beam reflects from a mirror.",
+      "quiz": [
+        {
+          "q": "What is the key idea in reflection of light?",
+          "choices": [
+            "Light bouncing off a surface",
+            "Light changing into sound",
+            "Light becoming mass",
+            "Light passing through every material"
+          ],
+          "answer": "Light bouncing off a surface",
+          "why": "The concept is described by: Reflection occurs when light bounces off a surface."
+        },
+        {
+          "q": "Which statement best describes reflection of light?",
+          "choices": [
+            "Reflection occurs when light bounces off a surface",
+            "Light becoming mass",
+            "Light passing through every material",
+            "Light changing into sound"
+          ],
+          "answer": "Reflection occurs when light bounces off a surface",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates reflection of light?",
+          "choices": [
+            "A torch beam reflects from a mirror.",
+            "Light passing through every material",
+            "Light changing into sound",
+            "Light becoming mass"
+          ],
+          "answer": "A torch beam reflects from a mirror.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate reflection of light?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Light changing into sound",
+            "Light becoming mass",
+            "Light passing through every material"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about reflection of light be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Light becoming mass",
+            "Light passing through every material",
+            "Light changing into sound"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about reflection of light. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-045"
+      ],
+      "next_lessons": [
+        "year-5-science-047"
+      ]
+    },
+    {
+      "id": "year-5-science-047",
+      "title": "Refraction of Light",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 47,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Refraction is a change in light direction as it passes between materials where its speed changes. It can make objects appear shifted."
+        ],
+        [
+          "Explore the concept",
+          "Refraction is a change in light direction as it passes between materials where its speed changes. It can make objects appear shifted. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A straw in water appears bent because light changes direction at the water-air boundary.",
+      "quiz": [
+        {
+          "q": "What is the key idea in refraction of light?",
+          "choices": [
+            "A change in light direction between materials",
+            "Light bouncing from a mirror",
+            "Light being absorbed completely",
+            "Sound changing pitch"
+          ],
+          "answer": "A change in light direction between materials",
+          "why": "The concept is described by: Refraction is a change in light direction as it passes between materials where its speed changes."
+        },
+        {
+          "q": "Which statement best describes refraction of light?",
+          "choices": [
+            "Refraction is a change in light direction as it passes between materials where its speed changes",
+            "Light being absorbed completely",
+            "Sound changing pitch",
+            "Light bouncing from a mirror"
+          ],
+          "answer": "Refraction is a change in light direction as it passes between materials where its speed changes",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates refraction of light?",
+          "choices": [
+            "A straw in water appears bent because light changes direction at the water-air boundary.",
+            "Sound changing pitch",
+            "Light bouncing from a mirror",
+            "Light being absorbed completely"
+          ],
+          "answer": "A straw in water appears bent because light changes direction at the water-air boundary.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate refraction of light?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Light bouncing from a mirror",
+            "Light being absorbed completely",
+            "Sound changing pitch"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about refraction of light be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Light being absorbed completely",
+            "Sound changing pitch",
+            "Light bouncing from a mirror"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about refraction of light. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-046"
+      ],
+      "next_lessons": [
+        "year-5-science-048"
+      ]
+    },
+    {
+      "id": "year-5-science-048",
+      "title": "Light Travels in Straight Lines",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 48,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "In a uniform transparent material, light travels in straight lines. This helps explain shadows and pinhole camera images."
+        ],
+        [
+          "Explore the concept",
+          "In a uniform transparent material, light travels in straight lines. This helps explain shadows and pinhole camera images. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A pinhole camera image is upside down because rays cross at the opening.",
+      "quiz": [
+        {
+          "q": "What is the key idea in light travels in straight lines?",
+          "choices": [
+            "In straight lines",
+            "In circles only",
+            "In random zigzags",
+            "Only upwards"
+          ],
+          "answer": "In straight lines",
+          "why": "The concept is described by: In a uniform transparent material, light travels in straight lines."
+        },
+        {
+          "q": "Which statement best describes light travels in straight lines?",
+          "choices": [
+            "In a uniform transparent material, light travels in straight lines",
+            "In random zigzags",
+            "Only upwards",
+            "In circles only"
+          ],
+          "answer": "In a uniform transparent material, light travels in straight lines",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates light travels in straight lines?",
+          "choices": [
+            "A pinhole camera image is upside down because rays cross at the opening.",
+            "Only upwards",
+            "In circles only",
+            "In random zigzags"
+          ],
+          "answer": "A pinhole camera image is upside down because rays cross at the opening.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate light travels in straight lines?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "In circles only",
+            "In random zigzags",
+            "Only upwards"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about light travels in straight lines be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "In random zigzags",
+            "Only upwards",
+            "In circles only"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about light travels in straight lines. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-047"
+      ],
+      "next_lessons": [
+        "year-5-science-049"
+      ]
+    },
+    {
+      "id": "year-5-science-049",
+      "title": "Sound Is Produced by Vibrations",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 49,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Sound begins when an object vibrates. Vibrations transfer energy through a medium such as air, water or a solid. Sound cannot travel through a vacuum."
+        ],
+        [
+          "Explore the concept",
+          "Sound begins when an object vibrates. Vibrations transfer energy through a medium such as air, water or a solid. Sound cannot travel through a vacuum. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A plucked guitar string vibrates and makes nearby air vibrate.",
+      "quiz": [
+        {
+          "q": "What is the key idea in sound is produced by vibrations?",
+          "choices": [
+            "Vibrations",
+            "Stillness",
+            "Magnetism alone",
+            "Light reflection"
+          ],
+          "answer": "Vibrations",
+          "why": "The concept is described by: Sound begins when an object vibrates."
+        },
+        {
+          "q": "Which statement best describes sound is produced by vibrations?",
+          "choices": [
+            "Sound begins when an object vibrates",
+            "Magnetism alone",
+            "Light reflection",
+            "Stillness"
+          ],
+          "answer": "Sound begins when an object vibrates",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates sound is produced by vibrations?",
+          "choices": [
+            "A plucked guitar string vibrates and makes nearby air vibrate.",
+            "Light reflection",
+            "Stillness",
+            "Magnetism alone"
+          ],
+          "answer": "A plucked guitar string vibrates and makes nearby air vibrate.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate sound is produced by vibrations?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Stillness",
+            "Magnetism alone",
+            "Light reflection"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about sound is produced by vibrations be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Magnetism alone",
+            "Light reflection",
+            "Stillness"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about sound is produced by vibrations. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-048"
+      ],
+      "next_lessons": [
+        "year-5-science-050"
+      ]
+    },
+    {
+      "id": "year-5-science-050",
+      "title": "Pitch",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 50,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Pitch describes how high or low a sound seems and relates to vibration frequency. Faster vibrations generally produce higher pitch."
+        ],
+        [
+          "Explore the concept",
+          "Pitch describes how high or low a sound seems and relates to vibration frequency. Faster vibrations generally produce higher pitch. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A short, tight guitar string usually produces a higher pitch than a longer, looser string.",
+      "quiz": [
+        {
+          "q": "What is the key idea in pitch?",
+          "choices": [
+            "How high or low a sound seems",
+            "How bright a light is",
+            "How heavy an object is",
+            "How long a sound lasts"
+          ],
+          "answer": "How high or low a sound seems",
+          "why": "The concept is described by: Pitch describes how high or low a sound seems and relates to vibration frequency."
+        },
+        {
+          "q": "Which statement best describes pitch?",
+          "choices": [
+            "Pitch describes how high or low a sound seems and relates to vibration frequency",
+            "How heavy an object is",
+            "How long a sound lasts",
+            "How bright a light is"
+          ],
+          "answer": "Pitch describes how high or low a sound seems and relates to vibration frequency",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates pitch?",
+          "choices": [
+            "A short, tight guitar string usually produces a higher pitch than a longer, looser string.",
+            "How long a sound lasts",
+            "How bright a light is",
+            "How heavy an object is"
+          ],
+          "answer": "A short, tight guitar string usually produces a higher pitch than a longer, looser string.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate pitch?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "How bright a light is",
+            "How heavy an object is",
+            "How long a sound lasts"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about pitch be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "How heavy an object is",
+            "How long a sound lasts",
+            "How bright a light is"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about pitch. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-049"
+      ],
+      "next_lessons": [
+        "year-5-science-051"
+      ]
+    },
+    {
+      "id": "year-5-science-051",
+      "title": "Loudness and Sound Energy",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 51,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Loudness relates to sound wave amplitude and intensity. Pitch and loudness are different: a low sound can be loud or quiet."
+        ],
+        [
+          "Explore the concept",
+          "Loudness relates to sound wave amplitude and intensity. Pitch and loudness are different: a low sound can be loud or quiet. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A drum can make a low-pitched sound softly or loudly depending on how it is struck.",
+      "quiz": [
+        {
+          "q": "What is the key idea in loudness and sound energy?",
+          "choices": [
+            "Amplitude and intensity of a sound wave",
+            "Colour of the source",
+            "Speed of light",
+            "Object's mass only"
+          ],
+          "answer": "Amplitude and intensity of a sound wave",
+          "why": "The concept is described by: Loudness relates to sound wave amplitude and intensity."
+        },
+        {
+          "q": "Which statement best describes loudness and sound energy?",
+          "choices": [
+            "Loudness relates to sound wave amplitude and intensity",
+            "Speed of light",
+            "Object's mass only",
+            "Colour of the source"
+          ],
+          "answer": "Loudness relates to sound wave amplitude and intensity",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates loudness and sound energy?",
+          "choices": [
+            "A drum can make a low-pitched sound softly or loudly depending on how it is struck.",
+            "Object's mass only",
+            "Colour of the source",
+            "Speed of light"
+          ],
+          "answer": "A drum can make a low-pitched sound softly or loudly depending on how it is struck.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate loudness and sound energy?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Colour of the source",
+            "Speed of light",
+            "Object's mass only"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about loudness and sound energy be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Speed of light",
+            "Object's mass only",
+            "Colour of the source"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about loudness and sound energy. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-050"
+      ],
+      "next_lessons": [
+        "year-5-science-052"
+      ]
+    },
+    {
+      "id": "year-5-science-052",
+      "title": "How Sound Travels",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 52,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Sound travels through gases, liquids and solids as particles pass vibrations along. It cannot travel through empty space."
+        ],
+        [
+          "Explore the concept",
+          "Sound travels through gases, liquids and solids as particles pass vibrations along. It cannot travel through empty space. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A sound can travel through a solid rail as well as through air.",
+      "quiz": [
+        {
+          "q": "What is the key idea in how sound travels?",
+          "choices": [
+            "A material medium",
+            "Sunlight",
+            "A magnetic field",
+            "A vacuum"
+          ],
+          "answer": "A material medium",
+          "why": "The concept is described by: Sound travels through gases, liquids and solids as particles pass vibrations along."
+        },
+        {
+          "q": "Which statement best describes how sound travels?",
+          "choices": [
+            "Sound travels through gases, liquids and solids as particles pass vibrations along",
+            "A magnetic field",
+            "A vacuum",
+            "Sunlight"
+          ],
+          "answer": "Sound travels through gases, liquids and solids as particles pass vibrations along",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates how sound travels?",
+          "choices": [
+            "A sound can travel through a solid rail as well as through air.",
+            "A vacuum",
+            "Sunlight",
+            "A magnetic field"
+          ],
+          "answer": "A sound can travel through a solid rail as well as through air.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate how sound travels?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Sunlight",
+            "A magnetic field",
+            "A vacuum"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about how sound travels be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "A magnetic field",
+            "A vacuum",
+            "Sunlight"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about how sound travels. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-051"
+      ],
+      "next_lessons": [
+        "year-5-science-053"
+      ]
+    },
+    {
+      "id": "year-5-science-053",
+      "title": "Echoes and Sound Reflection",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 53,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "An echo is reflected sound that returns to a listener. Large hard surfaces often reflect sound; soft porous materials can absorb some."
+        ],
+        [
+          "Explore the concept",
+          "An echo is reflected sound that returns to a listener. Large hard surfaces often reflect sound; soft porous materials can absorb some. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A shout in a canyon may return as an echo.",
+      "quiz": [
+        {
+          "q": "What is the key idea in echoes and sound reflection?",
+          "choices": [
+            "Sound reflecting from a surface",
+            "Sound changing into light",
+            "A source stopping vibration",
+            "Air becoming solid"
+          ],
+          "answer": "Sound reflecting from a surface",
+          "why": "The concept is described by: An echo is reflected sound that returns to a listener."
+        },
+        {
+          "q": "Which statement best describes echoes and sound reflection?",
+          "choices": [
+            "An echo is reflected sound that returns to a listener",
+            "A source stopping vibration",
+            "Air becoming solid",
+            "Sound changing into light"
+          ],
+          "answer": "An echo is reflected sound that returns to a listener",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates echoes and sound reflection?",
+          "choices": [
+            "A shout in a canyon may return as an echo.",
+            "Air becoming solid",
+            "Sound changing into light",
+            "A source stopping vibration"
+          ],
+          "answer": "A shout in a canyon may return as an echo.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate echoes and sound reflection?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Sound changing into light",
+            "A source stopping vibration",
+            "Air becoming solid"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about echoes and sound reflection be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "A source stopping vibration",
+            "Air becoming solid",
+            "Sound changing into light"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about echoes and sound reflection. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-052"
+      ],
+      "next_lessons": [
+        "year-5-science-054"
+      ]
+    },
+    {
+      "id": "year-5-science-054",
+      "title": "Using Sound to Measure Distance",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 54,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Sound travels at a finite speed. For an echo, measured time includes the outward and return journey, so distance to the surface is half the total travel distance."
+        ],
+        [
+          "Explore the concept",
+          "Sound travels at a finite speed. For an echo, measured time includes the outward and return journey, so distance to the surface is half the total travel distance. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "Sonar estimates underwater distance using the time for a sound pulse to return.",
+      "quiz": [
+        {
+          "q": "What is the key idea in using sound to measure distance?",
+          "choices": [
+            "The sound travels to the surface and back",
+            "Sound only travels half the time",
+            "The receiver moves twice as fast",
+            "The wave disappears halfway"
+          ],
+          "answer": "The sound travels to the surface and back",
+          "why": "The concept is described by: Sound travels at a finite speed."
+        },
+        {
+          "q": "Which statement best describes using sound to measure distance?",
+          "choices": [
+            "Sound travels at a finite speed",
+            "The receiver moves twice as fast",
+            "The wave disappears halfway",
+            "Sound only travels half the time"
+          ],
+          "answer": "Sound travels at a finite speed",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates using sound to measure distance?",
+          "choices": [
+            "Sonar estimates underwater distance using the time for a sound pulse to return.",
+            "The wave disappears halfway",
+            "Sound only travels half the time",
+            "The receiver moves twice as fast"
+          ],
+          "answer": "Sonar estimates underwater distance using the time for a sound pulse to return.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate using sound to measure distance?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Sound only travels half the time",
+            "The receiver moves twice as fast",
+            "The wave disappears halfway"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about using sound to measure distance be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "The receiver moves twice as fast",
+            "The wave disappears halfway",
+            "Sound only travels half the time"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about using sound to measure distance. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-053"
+      ],
+      "next_lessons": [
+        "year-5-science-055"
+      ]
+    },
+    {
+      "id": "year-5-science-055",
+      "title": "Luminous Objects and Reflectors",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 55,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A luminous object produces its own light. A non-luminous object is seen when it reflects light from another source."
+        ],
+        [
+          "Explore the concept",
+          "A luminous object produces its own light. A non-luminous object is seen when it reflects light from another source. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A torch is luminous; a book reflects light from a lamp.",
+      "quiz": [
+        {
+          "q": "What is the key idea in luminous objects and reflectors?",
+          "choices": [
+            "A lit torch",
+            "The Moon",
+            "A book",
+            "A mirror"
+          ],
+          "answer": "A lit torch",
+          "why": "The concept is described by: A luminous object produces its own light."
+        },
+        {
+          "q": "Which statement best describes luminous objects and reflectors?",
+          "choices": [
+            "A luminous object produces its own light",
+            "A book",
+            "A mirror",
+            "The Moon"
+          ],
+          "answer": "A luminous object produces its own light",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates luminous objects and reflectors?",
+          "choices": [
+            "A torch is luminous; a book reflects light from a lamp.",
+            "A mirror",
+            "The Moon",
+            "A book"
+          ],
+          "answer": "A torch is luminous; a book reflects light from a lamp.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate luminous objects and reflectors?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "The Moon",
+            "A book",
+            "A mirror"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about luminous objects and reflectors be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "A book",
+            "A mirror",
+            "The Moon"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about luminous objects and reflectors. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-054"
+      ],
+      "next_lessons": [
+        "year-5-science-056"
+      ]
+    },
+    {
+      "id": "year-5-science-056",
+      "title": "Shadows: Size and Position",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 56,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A shadow forms where an opaque object blocks light. Its size depends on the relative positions of source, object and screen."
+        ],
+        [
+          "Explore the concept",
+          "A shadow forms where an opaque object blocks light. Its size depends on the relative positions of source, object and screen. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A hand near a torch can cast a larger shadow on a wall.",
+      "quiz": [
+        {
+          "q": "What is the key idea in shadows: size and position?",
+          "choices": [
+            "A light source, an opaque object and a surface",
+            "Only a mirror",
+            "Only sound",
+            "A transparent object only"
+          ],
+          "answer": "A light source, an opaque object and a surface",
+          "why": "The concept is described by: A shadow forms where an opaque object blocks light."
+        },
+        {
+          "q": "Which statement best describes shadows: size and position?",
+          "choices": [
+            "A shadow forms where an opaque object blocks light",
+            "Only sound",
+            "A transparent object only",
+            "Only a mirror"
+          ],
+          "answer": "A shadow forms where an opaque object blocks light",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates shadows: size and position?",
+          "choices": [
+            "A hand near a torch can cast a larger shadow on a wall.",
+            "A transparent object only",
+            "Only a mirror",
+            "Only sound"
+          ],
+          "answer": "A hand near a torch can cast a larger shadow on a wall.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate shadows: size and position?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Only a mirror",
+            "Only sound",
+            "A transparent object only"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about shadows: size and position be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Only sound",
+            "A transparent object only",
+            "Only a mirror"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about shadows: size and position. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-055"
+      ],
+      "next_lessons": [
+        "year-5-science-057"
+      ]
+    },
+    {
+      "id": "year-5-science-057",
+      "title": "Colour and Light",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 57,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "White light contains visible colours. An object appears a colour because it reflects some wavelengths more strongly and absorbs others."
+        ],
+        [
+          "Explore the concept",
+          "White light contains visible colours. An object appears a colour because it reflects some wavelengths more strongly and absorbs others. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A red object under white light reflects more red light towards the eye.",
+      "quiz": [
+        {
+          "q": "What is the key idea in colour and light?",
+          "choices": [
+            "It reflects red light more strongly",
+            "It creates red light from nothing",
+            "It absorbs every colour equally",
+            "It reflects only infrared"
+          ],
+          "answer": "It reflects red light more strongly",
+          "why": "The concept is described by: White light contains visible colours."
+        },
+        {
+          "q": "Which statement best describes colour and light?",
+          "choices": [
+            "White light contains visible colours",
+            "It absorbs every colour equally",
+            "It reflects only infrared",
+            "It creates red light from nothing"
+          ],
+          "answer": "White light contains visible colours",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates colour and light?",
+          "choices": [
+            "A red object under white light reflects more red light towards the eye.",
+            "It reflects only infrared",
+            "It creates red light from nothing",
+            "It absorbs every colour equally"
+          ],
+          "answer": "A red object under white light reflects more red light towards the eye.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate colour and light?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "It creates red light from nothing",
+            "It absorbs every colour equally",
+            "It reflects only infrared"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about colour and light be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "It absorbs every colour equally",
+            "It reflects only infrared",
+            "It creates red light from nothing"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about colour and light. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-056"
+      ],
+      "next_lessons": [
+        "year-5-science-058"
+      ]
+    },
+    {
+      "id": "year-5-science-058",
+      "title": "Simple Electric Circuits",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 58,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A simple circuit needs a complete conducting path, a power source and components. A broken path stops current flow."
+        ],
+        [
+          "Explore the concept",
+          "A simple circuit needs a complete conducting path, a power source and components. A broken path stops current flow. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A switch opens or closes a circuit to control a lamp.",
+      "quiz": [
+        {
+          "q": "What is the key idea in simple electric circuits?",
+          "choices": [
+            "A complete conducting path",
+            "A broken wire",
+            "Only a lamp",
+            "A plastic loop"
+          ],
+          "answer": "A complete conducting path",
+          "why": "The concept is described by: A simple circuit needs a complete conducting path, a power source and components."
+        },
+        {
+          "q": "Which statement best describes simple electric circuits?",
+          "choices": [
+            "A simple circuit needs a complete conducting path, a power source and components",
+            "Only a lamp",
+            "A plastic loop",
+            "A broken wire"
+          ],
+          "answer": "A simple circuit needs a complete conducting path, a power source and components",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates simple electric circuits?",
+          "choices": [
+            "A switch opens or closes a circuit to control a lamp.",
+            "A plastic loop",
+            "A broken wire",
+            "Only a lamp"
+          ],
+          "answer": "A switch opens or closes a circuit to control a lamp.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate simple electric circuits?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "A broken wire",
+            "Only a lamp",
+            "A plastic loop"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about simple electric circuits be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Only a lamp",
+            "A plastic loop",
+            "A broken wire"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about simple electric circuits. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-057"
+      ],
+      "next_lessons": [
+        "year-5-science-059"
+      ]
+    },
+    {
+      "id": "year-5-science-059",
+      "title": "Circuit Components and Symbols",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 59,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Circuit diagrams use standard symbols for cells, batteries, lamps, switches and wires. Symbols make circuits easier to communicate."
+        ],
+        [
+          "Explore the concept",
+          "Circuit diagrams use standard symbols for cells, batteries, lamps, switches and wires. Symbols make circuits easier to communicate. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A diagram shows a cell connected by wires to a lamp and switch.",
+      "quiz": [
+        {
+          "q": "What is the key idea in circuit components and symbols?",
+          "choices": [
+            "They make diagrams clear and widely understood",
+            "They make components produce more energy",
+            "They show wire colour only",
+            "They replace safety rules"
+          ],
+          "answer": "They make diagrams clear and widely understood",
+          "why": "The concept is described by: Circuit diagrams use standard symbols for cells, batteries, lamps, switches and wires."
+        },
+        {
+          "q": "Which statement best describes circuit components and symbols?",
+          "choices": [
+            "Circuit diagrams use standard symbols for cells, batteries, lamps, switches and wires",
+            "They show wire colour only",
+            "They replace safety rules",
+            "They make components produce more energy"
+          ],
+          "answer": "Circuit diagrams use standard symbols for cells, batteries, lamps, switches and wires",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates circuit components and symbols?",
+          "choices": [
+            "A diagram shows a cell connected by wires to a lamp and switch.",
+            "They replace safety rules",
+            "They make components produce more energy",
+            "They show wire colour only"
+          ],
+          "answer": "A diagram shows a cell connected by wires to a lamp and switch.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate circuit components and symbols?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "They make components produce more energy",
+            "They show wire colour only",
+            "They replace safety rules"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about circuit components and symbols be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "They show wire colour only",
+            "They replace safety rules",
+            "They make components produce more energy"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about circuit components and symbols. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-058"
+      ],
+      "next_lessons": [
+        "year-5-science-060"
+      ]
+    },
+    {
+      "id": "year-5-science-060",
+      "title": "Series and Parallel Circuits",
+      "module": "Module 3 — Energy, Light and Sound",
+      "sequence": 60,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Series components share one path. Parallel circuits have multiple paths; a break in one parallel branch need not stop the others."
+        ],
+        [
+          "Explore the concept",
+          "Series components share one path. Parallel circuits have multiple paths; a break in one parallel branch need not stop the others. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "Household lights are arranged in parallel so one can be switched off independently.",
+      "quiz": [
+        {
+          "q": "What is the key idea in series and parallel circuits?",
+          "choices": [
+            "Components share one path",
+            "Every component has a separate path",
+            "There are no wires",
+            "Current cannot flow"
+          ],
+          "answer": "Components share one path",
+          "why": "The concept is described by: Series components share one path."
+        },
+        {
+          "q": "Which statement best describes series and parallel circuits?",
+          "choices": [
+            "Series components share one path",
+            "There are no wires",
+            "Current cannot flow",
+            "Every component has a separate path"
+          ],
+          "answer": "Series components share one path",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates series and parallel circuits?",
+          "choices": [
+            "Household lights are arranged in parallel so one can be switched off independently.",
+            "Current cannot flow",
+            "Every component has a separate path",
+            "There are no wires"
+          ],
+          "answer": "Household lights are arranged in parallel so one can be switched off independently.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate series and parallel circuits?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Every component has a separate path",
+            "There are no wires",
+            "Current cannot flow"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about series and parallel circuits be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "There are no wires",
+            "Current cannot flow",
+            "Every component has a separate path"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about series and parallel circuits. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-059"
+      ],
+      "next_lessons": []
+    }
+  ]
+}
