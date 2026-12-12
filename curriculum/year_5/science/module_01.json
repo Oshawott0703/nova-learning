@@ -1,0 +1,1802 @@
+{
+  "year_level": "Year 5",
+  "subject": "Science",
+  "lessons": [
+    {
+      "id": "year-5-science-001",
+      "title": "Planning a Scientific Investigation",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 1,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key idea using scientific vocabulary.",
+        "Apply the idea when planning or interpreting an investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A scientific investigation begins with a focused question that can be explored through observations or measurements. A useful plan identifies the equipment, steps and evidence needed to answer it."
+        ],
+        [
+          "Explore the concept",
+          "A scientific investigation begins with a focused question that can be explored through observations or measurements. A useful plan identifies the equipment, steps and evidence needed to answer it. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "A class investigates whether sunlight affects seedling growth. They use identical seedlings, place them in different light conditions and measure height every two days.",
+      "quiz": [
+        {
+          "q": "What makes a question suitable for an investigation?",
+          "choices": [
+            "It can be answered with observations or measurements",
+            "It asks for a favourite",
+            "It has no possible evidence",
+            "It is about an opinion"
+          ],
+          "answer": "It can be answered with observations or measurements",
+          "why": "A testable question can be investigated by collecting evidence."
+        },
+        {
+          "q": "What should a procedure contain?",
+          "choices": [
+            "Ordered steps",
+            "Only a conclusion",
+            "A guess",
+            "A list of unrelated facts"
+          ],
+          "answer": "Ordered steps",
+          "why": "Clear steps allow another person to repeat the method."
+        },
+        {
+          "q": "When should equipment be listed?",
+          "choices": [
+            "Before the investigation",
+            "After deleting results",
+            "Only in the conclusion",
+            "Never"
+          ],
+          "answer": "Before the investigation",
+          "why": "Planning materials helps ensure the method can be carried out."
+        },
+        {
+          "q": "Which is evidence?",
+          "choices": [
+            "A measured plant height",
+            "A personal preference",
+            "A rumour",
+            "A guess"
+          ],
+          "answer": "A measured plant height",
+          "why": "A measurement is recorded information."
+        },
+        {
+          "q": "Why plan how data will be recorded?",
+          "choices": [
+            "To organise evidence consistently",
+            "To guarantee a result",
+            "To avoid measurements",
+            "To change the prediction"
+          ],
+          "answer": "To organise evidence consistently",
+          "why": "A planned record makes results easier to compare."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about planning a scientific investigation. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [],
+      "next_lessons": [
+        "year-5-science-002"
+      ]
+    },
+    {
+      "id": "year-5-science-002",
+      "title": "Testable Questions and Predictions",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 2,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key idea using scientific vocabulary.",
+        "Apply the idea when planning or interpreting an investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A testable question can be explored by changing or comparing a factor and collecting evidence. A prediction states what may happen and should include a reason based on prior knowledge."
+        ],
+        [
+          "Explore the concept",
+          "A testable question can be explored by changing or comparing a factor and collecting evidence. A prediction states what may happen and should include a reason based on prior knowledge. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "Question: Does warmer water dissolve sugar faster? Prediction: Sugar may dissolve faster in warmer water because particles move more quickly at higher temperatures.",
+      "quiz": [
+        {
+          "q": "Which is testable?",
+          "choices": [
+            "Does water temperature affect dissolving time?",
+            "Which season is nicest?",
+            "Are flowers beautiful?",
+            "What is the best colour?"
+          ],
+          "answer": "Does water temperature affect dissolving time?",
+          "why": "Dissolving time can be measured at different temperatures."
+        },
+        {
+          "q": "What is a prediction?",
+          "choices": [
+            "An informed expectation",
+            "A final measurement",
+            "An equipment list",
+            "A personal favourite"
+          ],
+          "answer": "An informed expectation",
+          "why": "A prediction describes what you think may happen."
+        },
+        {
+          "q": "Which prediction gives a reason?",
+          "choices": [
+            "Seeds may sprout faster in warmth because conditions affect growth.",
+            "It will happen because I say so.",
+            "The result is definitely yes.",
+            "I like the warm tray."
+          ],
+          "answer": "Seeds may sprout faster in warmth because conditions affect growth.",
+          "why": "It states an outcome and a possible scientific reason."
+        },
+        {
+          "q": "Can a prediction be incorrect?",
+          "choices": [
+            "Yes, evidence may show another result",
+            "No, never",
+            "Only in space",
+            "Only if repeated"
+          ],
+          "answer": "Yes, evidence may show another result",
+          "why": "An investigation tests a prediction rather than guaranteeing it."
+        },
+        {
+          "q": "Which question needs an opinion rather than a measurement?",
+          "choices": [
+            "Which animal is the cutest?",
+            "How long does a seed take to sprout?",
+            "How many leaves does a plant have?",
+            "What is the water temperature?"
+          ],
+          "answer": "Which animal is the cutest?",
+          "why": "Cutest is a personal judgement rather than a measurable property."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about testable questions and predictions. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-001"
+      ],
+      "next_lessons": [
+        "year-5-science-003"
+      ]
+    },
+    {
+      "id": "year-5-science-003",
+      "title": "Variables in a Fair Test",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 3,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key idea using scientific vocabulary.",
+        "Apply the idea when planning or interpreting an investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "The independent variable is deliberately changed. The dependent variable is measured. Controlled variables are kept the same so the effect of the changed factor can be compared fairly."
+        ],
+        [
+          "Explore the concept",
+          "The independent variable is deliberately changed. The dependent variable is measured. Controlled variables are kept the same so the effect of the changed factor can be compared fairly. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "To test light and plant growth, change light exposure, measure plant height, and keep plant type, soil, pot size and watering consistent.",
+      "quiz": [
+        {
+          "q": "In a light-and-growth test, what is changed?",
+          "choices": [
+            "Light exposure",
+            "Plant height",
+            "The ruler",
+            "The final graph"
+          ],
+          "answer": "Light exposure",
+          "why": "The independent variable is the factor deliberately changed."
+        },
+        {
+          "q": "What is measured?",
+          "choices": [
+            "Plant height",
+            "The amount of light selected",
+            "The pot label",
+            "The conclusion"
+          ],
+          "answer": "Plant height",
+          "why": "Plant height is the dependent variable."
+        },
+        {
+          "q": "Which is controlled?",
+          "choices": [
+            "Amount of water for each plant",
+            "The measured height",
+            "The chosen light exposure",
+            "The final result"
+          ],
+          "answer": "Amount of water for each plant",
+          "why": "Keeping water consistent prevents it confusing the comparison."
+        },
+        {
+          "q": "Why change one main factor?",
+          "choices": [
+            "To identify what may have caused a difference",
+            "To make all results identical",
+            "To avoid recording data",
+            "To shorten every investigation"
+          ],
+          "answer": "To identify what may have caused a difference",
+          "why": "Changing several factors makes cause and effect unclear."
+        },
+        {
+          "q": "A student changes light and water together. What is the problem?",
+          "choices": [
+            "It is unclear which change affected growth",
+            "The test has too many labels",
+            "Plants cannot grow",
+            "The result must be false"
+          ],
+          "answer": "It is unclear which change affected growth",
+          "why": "Two changed factors make the result difficult to interpret."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about variables in a fair test. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-002"
+      ],
+      "next_lessons": [
+        "year-5-science-004"
+      ]
+    },
+    {
+      "id": "year-5-science-004",
+      "title": "Repeating Tests and Reliability",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 4,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key idea using scientific vocabulary.",
+        "Apply the idea when planning or interpreting an investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A single result may be affected by chance or unusual conditions. Repeating tests or using several samples helps show whether results are consistent and makes comparisons more dependable."
+        ],
+        [
+          "Explore the concept",
+          "A single result may be affected by chance or unusual conditions. Repeating tests or using several samples helps show whether results are consistent and makes comparisons more dependable. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "Three seedlings grown under the same conditions increase by 4 cm, 5 cm and 4 cm. These results are close together, suggesting a consistent pattern.",
+      "quiz": [
+        {
+          "q": "Why repeat an investigation?",
+          "choices": [
+            "To check consistency",
+            "To hide unexpected results",
+            "To force a prediction",
+            "To avoid notes"
+          ],
+          "answer": "To check consistency",
+          "why": "Repeats help reveal whether a result is consistent."
+        },
+        {
+          "q": "Which results are most consistent?",
+          "choices": [
+            "6 cm, 6 cm, 7 cm",
+            "1 cm, 12 cm, 20 cm",
+            "2 cm, 9 cm, 15 cm",
+            "3 cm, 14 cm, 8 cm"
+          ],
+          "answer": "6 cm, 6 cm, 7 cm",
+          "why": "The values are close together."
+        },
+        {
+          "q": "What should happen to an unusual result?",
+          "choices": [
+            "Record it and consider possible reasons",
+            "Delete it automatically",
+            "Change it to match others",
+            "Ignore all data"
+          ],
+          "answer": "Record it and consider possible reasons",
+          "why": "Unexpected evidence should be examined honestly."
+        },
+        {
+          "q": "Reliability is about…",
+          "choices": [
+            "Consistency of repeated results",
+            "Colour of the report",
+            "Cost of equipment",
+            "Length of the title"
+          ],
+          "answer": "Consistency of repeated results",
+          "why": "Reliable methods tend to produce consistent results."
+        },
+        {
+          "q": "Repeated results differ greatly. What next?",
+          "choices": [
+            "Check the method and conditions",
+            "Choose the largest value",
+            "Stop recording",
+            "Claim the prediction is proven"
+          ],
+          "answer": "Check the method and conditions",
+          "why": "Differences may reveal measurement error or uncontrolled factors."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about repeating tests and reliability. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-003"
+      ],
+      "next_lessons": [
+        "year-5-science-005"
+      ]
+    },
+    {
+      "id": "year-5-science-005",
+      "title": "Measuring with Suitable Equipment",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 5,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key idea using scientific vocabulary.",
+        "Apply the idea when planning or interpreting an investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Choose tools that match the property being measured: a ruler for length, balance for mass, thermometer for temperature and measuring cylinder for liquid volume. Always record units."
+        ],
+        [
+          "Explore the concept",
+          "Choose tools that match the property being measured: a ruler for length, balance for mass, thermometer for temperature and measuring cylinder for liquid volume. Always record units. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "A string measures 12.5 cm on a ruler. Writing only “12.5” is incomplete because the unit is missing.",
+      "quiz": [
+        {
+          "q": "Which tool measures temperature?",
+          "choices": [
+            "Thermometer",
+            "Balance",
+            "Ruler",
+            "Measuring cylinder"
+          ],
+          "answer": "Thermometer",
+          "why": "A thermometer measures how hot or cold something is."
+        },
+        {
+          "q": "Which unit suits an apple's mass?",
+          "choices": [
+            "Grams",
+            "Centimetres",
+            "Millilitres",
+            "Degrees Celsius"
+          ],
+          "answer": "Grams",
+          "why": "Grams are a unit of mass."
+        },
+        {
+          "q": "A measuring cylinder measures…",
+          "choices": [
+            "Liquid volume",
+            "Sound",
+            "Length",
+            "Time"
+          ],
+          "answer": "Liquid volume",
+          "why": "Its scale is used to measure liquid volume."
+        },
+        {
+          "q": "Why include units?",
+          "choices": [
+            "They explain what numbers measure",
+            "They decorate a table",
+            "They make values larger",
+            "They replace headings"
+          ],
+          "answer": "They explain what numbers measure",
+          "why": "A number without a unit can be ambiguous."
+        },
+        {
+          "q": "How should you read a measuring scale?",
+          "choices": [
+            "At eye level",
+            "From far above",
+            "With eyes closed",
+            "From underneath the bench"
+          ],
+          "answer": "At eye level",
+          "why": "Eye-level reading helps reduce reading error."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about measuring with suitable equipment. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-004"
+      ],
+      "next_lessons": [
+        "year-5-science-006"
+      ]
+    },
+    {
+      "id": "year-5-science-006",
+      "title": "Observations and Inferences",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 6,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key idea using scientific vocabulary.",
+        "Apply the idea when planning or interpreting an investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "An observation is information gathered directly through senses or tools. An inference is an explanation based on observations and prior knowledge. Keeping them separate helps others judge the evidence."
+        ],
+        [
+          "Explore the concept",
+          "An observation is information gathered directly through senses or tools. An inference is an explanation based on observations and prior knowledge. Keeping them separate helps others judge the evidence. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "Observation: droplets appear on the outside of a cold glass. Inference: water vapour in the air cooled and condensed on the glass.",
+      "quiz": [
+        {
+          "q": "Which is an observation?",
+          "choices": [
+            "The thermometer reads 18°C.",
+            "The room is unlucky.",
+            "The liquid is magical.",
+            "The experiment is boring."
+          ],
+          "answer": "The thermometer reads 18°C.",
+          "why": "It is a direct measurement."
+        },
+        {
+          "q": "Which is an inference?",
+          "choices": [
+            "The plant may be wilting because its soil is dry.",
+            "The leaf has five spots.",
+            "The ruler reads 9 cm.",
+            "The liquid is blue."
+          ],
+          "answer": "The plant may be wilting because its soil is dry.",
+          "why": "It offers an explanation for an observation."
+        },
+        {
+          "q": "Why separate observations and inferences?",
+          "choices": [
+            "To distinguish evidence from explanations",
+            "To make reports confusing",
+            "To avoid tools",
+            "To remove ideas"
+          ],
+          "answer": "To distinguish evidence from explanations",
+          "why": "Readers can assess whether explanations are supported."
+        },
+        {
+          "q": "A spoon feels cool. Which is an inference?",
+          "choices": [
+            "It may have transferred heat from the hand.",
+            "It is made of metal.",
+            "It is on the desk.",
+            "It is 15 cm long."
+          ],
+          "answer": "It may have transferred heat from the hand.",
+          "why": "This explains the sensation rather than directly describing it."
+        },
+        {
+          "q": "Can one observation support different inferences?",
+          "choices": [
+            "Yes, several explanations may fit",
+            "No, never",
+            "Only in biology",
+            "Only with microscopes"
+          ],
+          "answer": "Yes, several explanations may fit",
+          "why": "Further tests may be needed to distinguish explanations."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about observations and inferences. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-005"
+      ],
+      "next_lessons": [
+        "year-5-science-007"
+      ]
+    },
+    {
+      "id": "year-5-science-007",
+      "title": "Recording Data in Tables",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 7,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key idea using scientific vocabulary.",
+        "Apply the idea when planning or interpreting an investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Tables organise results for comparison. Each column should have a clear heading and unit, while each row can represent a sample, trial or condition. Record measurements as they are collected."
+        ],
+        [
+          "Explore the concept",
+          "Tables organise results for comparison. Each column should have a clear heading and unit, while each row can represent a sample, trial or condition. Record measurements as they are collected. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "A melting investigation table could use columns labelled Ice sample, Room condition and Time to melt (minutes).",
+      "quiz": [
+        {
+          "q": "What belongs above a data column?",
+          "choices": [
+            "A clear heading",
+            "A random number",
+            "A conclusion",
+            "A prediction only"
+          ],
+          "answer": "A clear heading",
+          "why": "Headings explain what the entries represent."
+        },
+        {
+          "q": "Where should units appear?",
+          "choices": [
+            "In the column heading",
+            "Nowhere",
+            "Only in a story",
+            "Only in the conclusion"
+          ],
+          "answer": "In the column heading",
+          "why": "A heading such as Length (cm) identifies the unit."
+        },
+        {
+          "q": "Why use a table?",
+          "choices": [
+            "To organise and compare results",
+            "To hide differences",
+            "To replace the test",
+            "To guarantee a hypothesis"
+          ],
+          "answer": "To organise and compare results",
+          "why": "Tables make patterns easier to inspect."
+        },
+        {
+          "q": "When record measurements?",
+          "choices": [
+            "As they are collected",
+            "Only from memory later",
+            "Only if expected",
+            "After deleting unusual values"
+          ],
+          "answer": "As they are collected",
+          "why": "Immediate recording reduces memory errors."
+        },
+        {
+          "q": "A table gives plant height but no unit. What is missing?",
+          "choices": [
+            "The measurement unit",
+            "A decorative border",
+            "A second conclusion",
+            "The plant's opinion"
+          ],
+          "answer": "The measurement unit",
+          "why": "Readers need to know whether values are cm, mm or another unit."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about recording data in tables. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-006"
+      ],
+      "next_lessons": [
+        "year-5-science-008"
+      ]
+    },
+    {
+      "id": "year-5-science-008",
+      "title": "Graphs Show Patterns",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 8,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key idea using scientific vocabulary.",
+        "Apply the idea when planning or interpreting an investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Column graphs compare categories, while line graphs can show how a measurement changes over time. Axes need clear labels, units and even scales. Describe patterns using values from the graph."
+        ],
+        [
+          "Explore the concept",
+          "Column graphs compare categories, while line graphs can show how a measurement changes over time. Axes need clear labels, units and even scales. Describe patterns using values from the graph. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "A line graph of plant height measured each week can show whether growth becomes faster, slower or stays similar over time.",
+      "quiz": [
+        {
+          "q": "Which graph suits plant height across weeks?",
+          "choices": [
+            "Line graph",
+            "A map",
+            "A word cloud",
+            "A picture collage"
+          ],
+          "answer": "Line graph",
+          "why": "A line graph shows change over time."
+        },
+        {
+          "q": "What should an axis label include?",
+          "choices": [
+            "Quantity and unit",
+            "Only a picture",
+            "A prediction",
+            "The author's name"
+          ],
+          "answer": "Quantity and unit",
+          "why": "Labels explain what the scale measures."
+        },
+        {
+          "q": "An even scale means…",
+          "choices": [
+            "Equal steps represent equal amounts",
+            "Numbers are randomly spaced",
+            "Every bar is equal height",
+            "There are no labels"
+          ],
+          "answer": "Equal steps represent equal amounts",
+          "why": "Consistent spacing makes comparisons meaningful."
+        },
+        {
+          "q": "A graph shows 12 seeds in light and 5 in shade. What is supported?",
+          "choices": [
+            "More seeds germinated in light in this test",
+            "Light always helps every seed",
+            "Shade prevents all growth",
+            "The seeds were different species"
+          ],
+          "answer": "More seeds germinated in light in this test",
+          "why": "This describes the data without overgeneralising."
+        },
+        {
+          "q": "Why choose graph scales carefully?",
+          "choices": [
+            "To represent differences accurately",
+            "To make data dramatic",
+            "To remove units",
+            "To guarantee a straight line"
+          ],
+          "answer": "To represent differences accurately",
+          "why": "A misleading scale can distort the apparent size of differences."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about graphs show patterns. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-007"
+      ],
+      "next_lessons": [
+        "year-5-science-009"
+      ]
+    },
+    {
+      "id": "year-5-science-009",
+      "title": "Drawing Evidence-Based Conclusions",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 9,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key idea using scientific vocabulary.",
+        "Apply the idea when planning or interpreting an investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A conclusion answers the investigation question using results. It should refer to specific observations or measurements and recognise limits. If results differ from a prediction, report them honestly."
+        ],
+        [
+          "Explore the concept",
+          "A conclusion answers the investigation question using results. It should refer to specific observations or measurements and recognise limits. If results differ from a prediction, report them honestly. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "If seedlings with 6 hours of light grew an average of 5 cm and those with 2 hours grew 2 cm, the results suggest more light was associated with greater growth in this test.",
+      "quiz": [
+        {
+          "q": "What should a conclusion do?",
+          "choices": [
+            "Answer the question using results",
+            "Repeat the equipment list",
+            "Introduce unrelated facts",
+            "Guarantee future outcomes"
+          ],
+          "answer": "Answer the question using results",
+          "why": "A conclusion interprets evidence in relation to the question."
+        },
+        {
+          "q": "Which sentence uses evidence?",
+          "choices": [
+            "Group A averaged 8 cm while Group B averaged 5 cm.",
+            "The test was great.",
+            "I liked Group A.",
+            "Plants are always tall."
+          ],
+          "answer": "Group A averaged 8 cm while Group B averaged 5 cm.",
+          "why": "It gives measurable values from the investigation."
+        },
+        {
+          "q": "Why mention limitations?",
+          "choices": [
+            "To explain what the test cannot establish",
+            "To hide data",
+            "To prove the prediction",
+            "To make the report longer"
+          ],
+          "answer": "To explain what the test cannot establish",
+          "why": "Limitations help readers understand how widely results apply."
+        },
+        {
+          "q": "Results do not match the prediction. What should you do?",
+          "choices": [
+            "Report the results honestly",
+            "Change the measurements",
+            "Remove the conclusion",
+            "Pretend the test did not happen"
+          ],
+          "answer": "Report the results honestly",
+          "why": "Conclusions must follow evidence, not expectations."
+        },
+        {
+          "q": "Which is strongest?",
+          "choices": [
+            "In this test, plants in moist soil grew more than those in dry soil, based on measured averages.",
+            "The plants liked it.",
+            "Water is always the only factor.",
+            "The prediction was perfect."
+          ],
+          "answer": "In this test, plants in moist soil grew more than those in dry soil, based on measured averages.",
+          "why": "It uses evidence and limits the claim to this test."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about drawing evidence-based conclusions. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-008"
+      ],
+      "next_lessons": [
+        "year-5-science-010"
+      ]
+    },
+    {
+      "id": "year-5-science-010",
+      "title": "Scientific Safety and Responsibility",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 10,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key idea using scientific vocabulary.",
+        "Apply the idea when planning or interpreting an investigation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Identify hazards before beginning, follow instructions and use equipment as directed. Never taste or directly handle unknown substances. Responsible science also means caring for living things and recording results honestly."
+        ],
+        [
+          "Explore the concept",
+          "Identify hazards before beginning, follow instructions and use equipment as directed. Never taste or directly handle unknown substances. Responsible science also means caring for living things and recording results honestly. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "When investigating melting ice, use a stable tray, wipe spills promptly and follow instructions when handling warm water.",
+      "quiz": [
+        {
+          "q": "What should you do before using unfamiliar equipment?",
+          "choices": [
+            "Read instructions and ask for guidance",
+            "Guess how it works",
+            "Ignore labels",
+            "Use it quickly"
+          ],
+          "answer": "Read instructions and ask for guidance",
+          "why": "Understanding equipment reduces risk."
+        },
+        {
+          "q": "How should a small animal be studied?",
+          "choices": [
+            "Observe carefully and return it safely",
+            "Handle it roughly",
+            "Keep it without care",
+            "Feed it unknown food"
+          ],
+          "answer": "Observe carefully and return it safely",
+          "why": "Living things should be treated with care."
+        },
+        {
+          "q": "What should you do with an unknown liquid?",
+          "choices": [
+            "Do not touch or taste it; tell the teacher",
+            "Taste it",
+            "Mix it with another liquid",
+            "Smell it closely"
+          ],
+          "answer": "Do not touch or taste it; tell the teacher",
+          "why": "Unknown substances require proper supervision and handling."
+        },
+        {
+          "q": "Why clean spills promptly?",
+          "choices": [
+            "To keep the work area safe",
+            "To change results",
+            "To make measurements larger",
+            "To avoid notes"
+          ],
+          "answer": "To keep the work area safe",
+          "why": "Spills can cause slips or damage equipment."
+        },
+        {
+          "q": "Which action shows scientific honesty?",
+          "choices": [
+            "Record unexpected results accurately",
+            "Change data to fit a prediction",
+            "Leave out inconvenient measurements",
+            "Copy another group's results"
+          ],
+          "answer": "Record unexpected results accurately",
+          "why": "Honest records allow conclusions to be checked."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about scientific safety and responsibility. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-009"
+      ],
+      "next_lessons": [
+        "year-5-science-011"
+      ]
+    },
+    {
+      "id": "year-5-science-011",
+      "title": "Classifying Living Things",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 11,
+      "level": "Year 5",
+      "goals": [
+        "Describe the scientific concept and identify relevant examples.",
+        "Explain how organisms or environmental factors are connected."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Classification sorts organisms using shared characteristics. Useful features are observable and clearly defined, such as whether an organism has a backbone, feathers or leaves. The rule should be stated so others can repeat the grouping."
+        ],
+        [
+          "Explore the concept",
+          "Classification sorts organisms using shared characteristics. Useful features are observable and clearly defined, such as whether an organism has a backbone, feathers or leaves. The rule should be stated so others can repeat the grouping. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "A simple classification can first separate animals with backbones from those without, then divide each group using other visible features.",
+      "quiz": [
+        {
+          "q": "What is classification?",
+          "choices": [
+            "Sorting using shared features",
+            "Guessing age",
+            "Measuring only speed",
+            "Naming by colour preference"
+          ],
+          "answer": "Sorting using shared features",
+          "why": "Classification organises organisms by characteristics."
+        },
+        {
+          "q": "Which is an observable feature?",
+          "choices": [
+            "Has feathers",
+            "Is interesting",
+            "Is friendly",
+            "Is famous"
+          ],
+          "answer": "Has feathers",
+          "why": "Feathers can be directly observed."
+        },
+        {
+          "q": "Why state the grouping rule?",
+          "choices": [
+            "So others can repeat the classification",
+            "To keep groups secret",
+            "To make organisms identical",
+            "To avoid observing"
+          ],
+          "answer": "So others can repeat the classification",
+          "why": "A clear rule makes the method repeatable."
+        },
+        {
+          "q": "Grouping plants by leaf shape uses…",
+          "choices": [
+            "An observable characteristic",
+            "The plant's price",
+            "Its owner's name",
+            "A guess about height"
+          ],
+          "answer": "An observable characteristic",
+          "why": "Leaf shape is a feature that can be observed."
+        },
+        {
+          "q": "Can different features be used for different classification questions?",
+          "choices": [
+            "Yes, the useful feature depends on the question",
+            "No",
+            "Only if organisms change species",
+            "Only for tiny organisms"
+          ],
+          "answer": "Yes, the useful feature depends on the question",
+          "why": "Classification depends on the purpose of the grouping."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about classifying living things. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-010"
+      ],
+      "next_lessons": [
+        "year-5-science-012"
+      ]
+    },
+    {
+      "id": "year-5-science-012",
+      "title": "Using Simple Classification Keys",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 12,
+      "level": "Year 5",
+      "goals": [
+        "Describe the scientific concept and identify relevant examples.",
+        "Explain how organisms or environmental factors are connected."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A classification key uses a sequence of choices to identify an organism. Paired options should be clear, observable and non-overlapping. Each choice directs the user to another question or an identification."
+        ],
+        [
+          "Explore the concept",
+          "A classification key uses a sequence of choices to identify an organism. Paired options should be clear, observable and non-overlapping. Each choice directs the user to another question or an identification. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "A leaf key might first ask whether its edge is smooth or toothed, then whether its shape is long or rounded.",
+      "quiz": [
+        {
+          "q": "What is a classification key for?",
+          "choices": [
+            "Identifying an item through choices",
+            "Measuring mass",
+            "Predicting weather",
+            "Recording price"
+          ],
+          "answer": "Identifying an item through choices",
+          "why": "A key narrows down possibilities using features."
+        },
+        {
+          "q": "Which pair is clearest?",
+          "choices": [
+            "Has wings / does not have wings",
+            "Looks nice / boring",
+            "Big / interesting",
+            "Fast / beautiful"
+          ],
+          "answer": "Has wings / does not have wings",
+          "why": "The pair uses an observable feature and opposite options."
+        },
+        {
+          "q": "After choosing an option, what next?",
+          "choices": [
+            "Follow its direction",
+            "Start randomly",
+            "Ignore instructions",
+            "Choose a familiar organism"
+          ],
+          "answer": "Follow its direction",
+          "why": "Each choice directs the user through the key."
+        },
+        {
+          "q": "Why avoid overlapping options?",
+          "choices": [
+            "They can cause inconsistent decisions",
+            "They make the key colourful",
+            "They increase size",
+            "They remove evidence"
+          ],
+          "answer": "They can cause inconsistent decisions",
+          "why": "Clear options support consistent identification."
+        },
+        {
+          "q": "How improve a key asking whether a bird is 'large'?",
+          "choices": [
+            "Use a clearer measurable feature",
+            "Remove all questions",
+            "Ask if it is pretty",
+            "Use a secret code"
+          ],
+          "answer": "Use a clearer measurable feature",
+          "why": "Precise features are easier to apply consistently."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about using simple classification keys. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-011"
+      ],
+      "next_lessons": [
+        "year-5-science-013"
+      ]
+    },
+    {
+      "id": "year-5-science-013",
+      "title": "Habitats and Their Conditions",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 13,
+      "level": "Year 5",
+      "goals": [
+        "Describe the scientific concept and identify relevant examples.",
+        "Explain how organisms or environmental factors are connected."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A habitat is the place where an organism lives. It provides resources and conditions such as food, water, shelter, space, light and suitable temperature. Different organisms need different conditions."
+        ],
+        [
+          "Explore the concept",
+          "A habitat is the place where an organism lives. It provides resources and conditions such as food, water, shelter, space, light and suitable temperature. Different organisms need different conditions. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "A pond provides water, plants, insects and hiding places for organisms such as tadpoles and aquatic insects.",
+      "quiz": [
+        {
+          "q": "What is a habitat?",
+          "choices": [
+            "The place where an organism lives",
+            "Its scientific name",
+            "Weather only",
+            "A group of rocks"
+          ],
+          "answer": "The place where an organism lives",
+          "why": "A habitat is an organism's living environment."
+        },
+        {
+          "q": "Which is non-living?",
+          "choices": [
+            "Water",
+            "Fish",
+            "Tree",
+            "Worm"
+          ],
+          "answer": "Water",
+          "why": "Water is non-living but essential to many habitats."
+        },
+        {
+          "q": "Why might a frog live near a pond?",
+          "choices": [
+            "It can find water, food and shelter",
+            "It needs dry sand only",
+            "It cannot live near plants",
+            "It needs no habitat"
+          ],
+          "answer": "It can find water, food and shelter",
+          "why": "Pond edges can provide resources frogs need."
+        },
+        {
+          "q": "Which habitat may suit a cactus?",
+          "choices": [
+            "A dry environment",
+            "A flooded pond",
+            "A deep ocean",
+            "A dark cave without light"
+          ],
+          "answer": "A dry environment",
+          "why": "Many cacti have features that help them survive where water is scarce."
+        },
+        {
+          "q": "Can a rotting log be a habitat?",
+          "choices": [
+            "Yes, it can provide shelter and moisture",
+            "No, habitats must be forests",
+            "Only underwater",
+            "Only if it is alive"
+          ],
+          "answer": "Yes, it can provide shelter and moisture",
+          "why": "Small microhabitats can support many organisms."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about habitats and their conditions. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-012"
+      ],
+      "next_lessons": [
+        "year-5-science-014"
+      ]
+    },
+    {
+      "id": "year-5-science-014",
+      "title": "Living and Non-living Parts of Ecosystems",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 14,
+      "level": "Year 5",
+      "goals": [
+        "Describe the scientific concept and identify relevant examples.",
+        "Explain how organisms or environmental factors are connected."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "An ecosystem includes living organisms and non-living parts of their environment interacting in a place. Living components are biotic; non-living components are abiotic."
+        ],
+        [
+          "Explore the concept",
+          "An ecosystem includes living organisms and non-living parts of their environment interacting in a place. Living components are biotic; non-living components are abiotic. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "In a garden, grass, worms and birds are biotic. Sunlight, soil, air and water are abiotic.",
+      "quiz": [
+        {
+          "q": "Which is biotic?",
+          "choices": [
+            "A worm",
+            "Sunlight",
+            "A rock",
+            "Water"
+          ],
+          "answer": "A worm",
+          "why": "A worm is a living organism."
+        },
+        {
+          "q": "Which is abiotic?",
+          "choices": [
+            "Air",
+            "Mushroom",
+            "Grass",
+            "Ant"
+          ],
+          "answer": "Air",
+          "why": "Air is non-living."
+        },
+        {
+          "q": "What does an ecosystem include?",
+          "choices": [
+            "Living and non-living parts interacting",
+            "Only animals",
+            "Only plants",
+            "Only weather"
+          ],
+          "answer": "Living and non-living parts interacting",
+          "why": "Both components and their interactions are included."
+        },
+        {
+          "q": "How do plants interact with abiotic factors?",
+          "choices": [
+            "They use sunlight and water to grow",
+            "They turn rocks into animals",
+            "They do not need air",
+            "They create sunlight"
+          ],
+          "answer": "They use sunlight and water to grow",
+          "why": "Plants depend on non-living resources."
+        },
+        {
+          "q": "A drought reduces wetland water. What may happen?",
+          "choices": [
+            "Some organisms may lose needed resources",
+            "All organisms become plants",
+            "Food becomes unlimited",
+            "Nothing can be affected"
+          ],
+          "answer": "Some organisms may lose needed resources",
+          "why": "Water availability affects many wetland organisms."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about living and non-living parts of ecosystems. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-013"
+      ],
+      "next_lessons": [
+        "year-5-science-015"
+      ]
+    },
+    {
+      "id": "year-5-science-015",
+      "title": "Food Chains and Energy",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 15,
+      "level": "Year 5",
+      "goals": [
+        "Describe the scientific concept and identify relevant examples.",
+        "Explain how organisms or environmental factors are connected."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A food chain models how energy moves as organisms eat or are eaten. Most land food chains begin with producers such as green plants. Consumers obtain energy by eating plants or other animals. Arrows point from food to eater."
+        ],
+        [
+          "Explore the concept",
+          "A food chain models how energy moves as organisms eat or are eaten. Most land food chains begin with producers such as green plants. Consumers obtain energy by eating plants or other animals. Arrows point from food to eater. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "Grass → grasshopper → frog → snake. The arrows show energy moving from grass to grasshopper, then to frog and snake.",
+      "quiz": [
+        {
+          "q": "What is a producer?",
+          "choices": [
+            "An organism that makes its own food",
+            "An animal that hunts",
+            "A rock",
+            "A meat-eater"
+          ],
+          "answer": "An organism that makes its own food",
+          "why": "Green plants make food using light energy."
+        },
+        {
+          "q": "In grass → rabbit → fox, the rabbit is a…",
+          "choices": [
+            "Consumer",
+            "Producer",
+            "Abiotic factor",
+            "Decomposer only"
+          ],
+          "answer": "Consumer",
+          "why": "The rabbit gets energy by eating grass."
+        },
+        {
+          "q": "Which way does a food-chain arrow point?",
+          "choices": [
+            "From food to the organism eating it",
+            "From eater to food",
+            "Towards the Sun every time",
+            "Both directions"
+          ],
+          "answer": "From food to the organism eating it",
+          "why": "The arrow represents energy transfer."
+        },
+        {
+          "q": "Which organism can start a land food chain?",
+          "choices": [
+            "Grass",
+            "Fox",
+            "Eagle",
+            "Frog"
+          ],
+          "answer": "Grass",
+          "why": "Grass is a producer that captures light energy."
+        },
+        {
+          "q": "What does a food chain model?",
+          "choices": [
+            "Energy movement through feeding relationships",
+            "Rock formation",
+            "Weather changes",
+            "Organism names"
+          ],
+          "answer": "Energy movement through feeding relationships",
+          "why": "Food chains simplify feeding relationships and energy transfer."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about food chains and energy. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-014"
+      ],
+      "next_lessons": [
+        "year-5-science-016"
+      ]
+    },
+    {
+      "id": "year-5-science-016",
+      "title": "Food Webs and Interdependence",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 16,
+      "level": "Year 5",
+      "goals": [
+        "Describe the scientific concept and identify relevant examples.",
+        "Explain how organisms or environmental factors are connected."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A food web combines connected food chains. It is more realistic than a single chain because organisms often have several food sources or predators. A change in one population may affect others."
+        ],
+        [
+          "Explore the concept",
+          "A food web combines connected food chains. It is more realistic than a single chain because organisms often have several food sources or predators. A change in one population may affect others. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "If grass supports rabbits and grasshoppers, a decline in grass may affect both populations and the animals that eat them.",
+      "quiz": [
+        {
+          "q": "What is a food web?",
+          "choices": [
+            "Several connected food chains",
+            "A list of habitats",
+            "One animal's life cycle",
+            "A weather chart"
+          ],
+          "answer": "Several connected food chains",
+          "why": "A food web shows linked feeding relationships."
+        },
+        {
+          "q": "Why are food webs realistic?",
+          "choices": [
+            "Organisms can have several food sources and predators",
+            "They contain no producers",
+            "They show only one organism",
+            "They have no energy"
+          ],
+          "answer": "Organisms can have several food sources and predators",
+          "why": "Most ecosystems contain overlapping feeding relationships."
+        },
+        {
+          "q": "If a plant population falls, what may happen?",
+          "choices": [
+            "Some plant-eaters may also decline",
+            "All predators disappear immediately",
+            "Every animal becomes a producer",
+            "Nothing can change"
+          ],
+          "answer": "Some plant-eaters may also decline",
+          "why": "Herbivores may have less food."
+        },
+        {
+          "q": "What does an arrow show?",
+          "choices": [
+            "Energy transfer from food to consumer",
+            "Direction of travel",
+            "Age",
+            "Population size"
+          ],
+          "answer": "Energy transfer from food to consumer",
+          "why": "Arrows link food sources to organisms that eat them."
+        },
+        {
+          "q": "Why be cautious when predicting from a food web?",
+          "choices": [
+            "Ecosystems have many interacting factors",
+            "Arrows are decorative",
+            "There is no evidence",
+            "Populations never change"
+          ],
+          "answer": "Ecosystems have many interacting factors",
+          "why": "A simplified model cannot show every influence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about food webs and interdependence. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-015"
+      ],
+      "next_lessons": [
+        "year-5-science-017"
+      ]
+    },
+    {
+      "id": "year-5-science-017",
+      "title": "Adaptations for Survival",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 17,
+      "level": "Year 5",
+      "goals": [
+        "Describe the scientific concept and identify relevant examples.",
+        "Explain how organisms or environmental factors are connected."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "An adaptation is a feature or behaviour that helps an organism survive and reproduce in its environment. Structural adaptations are physical features; behavioural adaptations are actions. Their usefulness depends on conditions."
+        ],
+        [
+          "Explore the concept",
+          "An adaptation is a feature or behaviour that helps an organism survive and reproduce in its environment. Structural adaptations are physical features; behavioural adaptations are actions. Their usefulness depends on conditions. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "A duck's webbed feet help it push against water when swimming. This physical feature is useful in aquatic environments.",
+      "quiz": [
+        {
+          "q": "Which is structural?",
+          "choices": [
+            "A bird's beak shape",
+            "A lizard hiding",
+            "A bird migrating",
+            "A bear searching"
+          ],
+          "answer": "A bird's beak shape",
+          "why": "Beak shape is a physical feature."
+        },
+        {
+          "q": "Which is behavioural?",
+          "choices": [
+            "Being active at night",
+            "Thick fur",
+            "Webbed feet",
+            "A long root"
+          ],
+          "answer": "Being active at night",
+          "why": "It describes an action."
+        },
+        {
+          "q": "How do webbed feet help a duck?",
+          "choices": [
+            "They help push against water",
+            "They help it breathe underwater",
+            "They make it fly faster",
+            "They produce food"
+          ],
+          "answer": "They help push against water",
+          "why": "The broad surface helps movement through water."
+        },
+        {
+          "q": "Are adaptations useful in every environment?",
+          "choices": [
+            "No, usefulness depends on conditions",
+            "Yes, always",
+            "Only for plants",
+            "Only in winter"
+          ],
+          "answer": "No, usefulness depends on conditions",
+          "why": "A feature helpful in one setting may not help in another."
+        },
+        {
+          "q": "How may a waxy leaf surface help a desert plant?",
+          "choices": [
+            "Reduce water loss",
+            "Attract rain every day",
+            "Remove need for sunlight",
+            "Allow it to walk"
+          ],
+          "answer": "Reduce water loss",
+          "why": "A waxy surface can reduce evaporation."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about adaptations for survival. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-016"
+      ],
+      "next_lessons": [
+        "year-5-science-018"
+      ]
+    },
+    {
+      "id": "year-5-science-018",
+      "title": "Life Cycles and Growth",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 18,
+      "level": "Year 5",
+      "goals": [
+        "Describe the scientific concept and identify relevant examples.",
+        "Explain how organisms or environmental factors are connected."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A life cycle describes stages an organism passes through as it grows, develops and reproduces. Different species have different sequences and timings. Reproduction begins another generation."
+        ],
+        [
+          "Explore the concept",
+          "A life cycle describes stages an organism passes through as it grows, develops and reproduces. Different species have different sequences and timings. Reproduction begins another generation. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "Butterfly life cycle: egg → caterpillar (larva) → chrysalis (pupa) → adult butterfly.",
+      "quiz": [
+        {
+          "q": "What does a life cycle show?",
+          "choices": [
+            "Stages of growth and reproduction",
+            "Only diet",
+            "Daily weather",
+            "A habitat map"
+          ],
+          "answer": "Stages of growth and reproduction",
+          "why": "It follows developmental stages."
+        },
+        {
+          "q": "Which sequence is a butterfly's?",
+          "choices": [
+            "Egg, caterpillar, pupa, adult",
+            "Seed, root, flower, fruit",
+            "Chick, egg, pupa, adult",
+            "Larva, seed, adult, egg"
+          ],
+          "answer": "Egg, caterpillar, pupa, adult",
+          "why": "These are the four main stages of a butterfly's complete metamorphosis."
+        },
+        {
+          "q": "Do all organisms have identical life cycles?",
+          "choices": [
+            "No, they differ between species",
+            "Yes",
+            "Only plants differ",
+            "Only mammals have cycles"
+          ],
+          "answer": "No, they differ between species",
+          "why": "Different organisms develop in different ways."
+        },
+        {
+          "q": "What is reproduction's role?",
+          "choices": [
+            "It begins a new generation",
+            "It stops growth forever",
+            "It changes rocks into soil",
+            "It removes variation"
+          ],
+          "answer": "It begins a new generation",
+          "why": "Reproduction continues a species across generations."
+        },
+        {
+          "q": "Which statement is accurate?",
+          "choices": [
+            "A chicken develops through egg, chick and adult stages",
+            "Every insect has the same cycle",
+            "All plants begin as adults",
+            "A butterfly skips its larval stage"
+          ],
+          "answer": "A chicken develops through egg, chick and adult stages",
+          "why": "This is a simplified chicken development sequence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about life cycles and growth. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-017"
+      ],
+      "next_lessons": [
+        "year-5-science-019"
+      ]
+    },
+    {
+      "id": "year-5-science-019",
+      "title": "Plant Life Cycles and Reproduction",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 19,
+      "level": "Year 5",
+      "goals": [
+        "Describe the scientific concept and identify relevant examples.",
+        "Explain how organisms or environmental factors are connected."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A flowering plant can grow from a seed, develop roots and leaves, mature, flower and produce seeds. Pollination transfers pollen; fertilisation can lead to seed formation. Dispersal moves seeds away from the parent plant."
+        ],
+        [
+          "Explore the concept",
+          "A flowering plant can grow from a seed, develop roots and leaves, mature, flower and produce seeds. Pollination transfers pollen; fertilisation can lead to seed formation. Dispersal moves seeds away from the parent plant. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "A bee visits a flower and carries pollen to another flower. Later, seeds may form and be spread by wind or animals.",
+      "quiz": [
+        {
+          "q": "What is pollination?",
+          "choices": [
+            "Transfer of pollen to a flower's receptive part",
+            "Movement of soil",
+            "A seed sprouting",
+            "A plant absorbing light"
+          ],
+          "answer": "Transfer of pollen to a flower's receptive part",
+          "why": "Pollination is the transfer of pollen."
+        },
+        {
+          "q": "Which can pollinate flowers?",
+          "choices": [
+            "A bee carrying pollen",
+            "A stone",
+            "A cloud",
+            "A root"
+          ],
+          "answer": "A bee carrying pollen",
+          "why": "Bees can transfer pollen as they visit flowers."
+        },
+        {
+          "q": "What is seed dispersal?",
+          "choices": [
+            "Moving seeds away from the parent plant",
+            "Making sunlight",
+            "Turning leaves into roots",
+            "Removing all seeds"
+          ],
+          "answer": "Moving seeds away from the parent plant",
+          "why": "Dispersal spreads seeds to new locations."
+        },
+        {
+          "q": "Which can disperse seeds?",
+          "choices": [
+            "Wind",
+            "Sound only",
+            "Magnetism only",
+            "Moonlight only"
+          ],
+          "answer": "Wind",
+          "why": "Some seeds can be carried by wind."
+        },
+        {
+          "q": "Why can dispersal benefit plants?",
+          "choices": [
+            "It can reduce competition and spread plants to new places",
+            "It prevents all seeds growing",
+            "It makes seeds identical",
+            "It stops pollination"
+          ],
+          "answer": "It can reduce competition and spread plants to new places",
+          "why": "Seeds may reach places with space and resources."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about plant life cycles and reproduction. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-018"
+      ],
+      "next_lessons": [
+        "year-5-science-020"
+      ]
+    },
+    {
+      "id": "year-5-science-020",
+      "title": "Animal Life Cycles and Metamorphosis",
+      "module": "Module 1 — Scientific Investigation and Living Systems",
+      "sequence": 20,
+      "level": "Year 5",
+      "goals": [
+        "Describe the scientific concept and identify relevant examples.",
+        "Explain how organisms or environmental factors are connected."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Some animals undergo metamorphosis, a major change in body form. Complete metamorphosis includes egg, larva, pupa and adult. In incomplete metamorphosis, a nymph resembles a smaller adult and grows through moults."
+        ],
+        [
+          "Explore the concept",
+          "Some animals undergo metamorphosis, a major change in body form. Complete metamorphosis includes egg, larva, pupa and adult. In incomplete metamorphosis, a nymph resembles a smaller adult and grows through moults. Consider what evidence would help test or support this explanation, and distinguish what is directly observed from what is inferred."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Check that any conclusion follows from evidence and does not claim more than the information supports."
+        ]
+      ],
+      "example": "A grasshopper develops from egg to nymph to adult. A butterfly passes through larval and pupal stages before adulthood.",
+      "quiz": [
+        {
+          "q": "Which animal has complete metamorphosis?",
+          "choices": [
+            "Butterfly",
+            "Grasshopper",
+            "Human",
+            "Chicken"
+          ],
+          "answer": "Butterfly",
+          "why": "Butterflies pass through egg, larva, pupa and adult stages."
+        },
+        {
+          "q": "What is a nymph?",
+          "choices": [
+            "A young stage resembling a smaller adult",
+            "A plant seed",
+            "A butterfly pupa",
+            "An adult bird"
+          ],
+          "answer": "A young stage resembling a smaller adult",
+          "why": "Nymphs grow through moulting."
+        },
+        {
+          "q": "Which is a butterfly stage?",
+          "choices": [
+            "Pupa",
+            "Nymph",
+            "Tadpole",
+            "Chick"
+          ],
+          "answer": "Pupa",
+          "why": "The pupa stage occurs between larva and adult."
+        },
+        {
+          "q": "What happens during insect moulting?",
+          "choices": [
+            "It sheds an outer covering to grow",
+            "It becomes a seed",
+            "It stops needing food",
+            "It becomes a mammal"
+          ],
+          "answer": "It sheds an outer covering to grow",
+          "why": "The rigid outer covering must be shed as the insect grows."
+        },
+        {
+          "q": "Which sequence describes a grasshopper?",
+          "choices": [
+            "Egg, nymph, adult",
+            "Egg, larva, pupa, adult",
+            "Seed, sprout, flower",
+            "Chick, juvenile, pupa"
+          ],
+          "answer": "Egg, nymph, adult",
+          "why": "Grasshoppers undergo incomplete metamorphosis."
+        }
+      ],
+      "extension": "Challenge: Create a labelled model or plan a safe investigation about animal life cycles and metamorphosis. State the question, identify the evidence you would collect, and explain how that evidence could support a conclusion.",
+      "prerequisites": [
+        "year-5-science-019"
+      ],
+      "next_lessons": []
+    }
+  ]
+}
