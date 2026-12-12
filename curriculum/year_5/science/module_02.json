@@ -1,0 +1,1806 @@
+{
+  "year_level": "Year 5",
+  "subject": "Science",
+  "lessons": [
+    {
+      "id": "year-5-science-021",
+      "title": "Classifying Materials by Properties",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 21,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Materials are compared using hardness, flexibility, strength, absorbency, transparency and conductivity. Classification uses observable criteria."
+        ],
+        [
+          "Explore the concept",
+          "Materials are compared using hardness, flexibility, strength, absorbency, transparency and conductivity. Classification uses observable criteria. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A clear glass sheet is transparent; a sponge is absorbent.",
+      "quiz": [
+        {
+          "q": "What is the key idea in classifying materials by properties?",
+          "choices": [
+            "Absorbency",
+            "Favourite brand",
+            "Price tag",
+            "Owner's name"
+          ],
+          "answer": "Absorbency",
+          "why": "The concept is described by: Materials are compared using hardness, flexibility, strength, absorbency, transparency and conductivity."
+        },
+        {
+          "q": "Which statement best describes classifying materials by properties?",
+          "choices": [
+            "Materials are compared using hardness, flexibility, strength, absorbency, transparency and conductivity",
+            "Price tag",
+            "Owner's name",
+            "Favourite brand"
+          ],
+          "answer": "Materials are compared using hardness, flexibility, strength, absorbency, transparency and conductivity",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates classifying materials by properties?",
+          "choices": [
+            "A clear glass sheet is transparent; a sponge is absorbent.",
+            "Owner's name",
+            "Favourite brand",
+            "Price tag"
+          ],
+          "answer": "A clear glass sheet is transparent; a sponge is absorbent.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate classifying materials by properties?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Favourite brand",
+            "Price tag",
+            "Owner's name"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about classifying materials by properties be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Price tag",
+            "Owner's name",
+            "Favourite brand"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about classifying materials by properties. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-020"
+      ],
+      "next_lessons": [
+        "year-5-science-022"
+      ]
+    },
+    {
+      "id": "year-5-science-022",
+      "title": "Hardness, Strength and Flexibility",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 22,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Hardness is resistance to scratching; strength is resistance to force; flexibility is the ability to bend. They are different properties."
+        ],
+        [
+          "Explore the concept",
+          "Hardness is resistance to scratching; strength is resistance to force; flexibility is the ability to bend. They are different properties. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A steel ruler is hard and strong; a rubber strip is flexible.",
+      "quiz": [
+        {
+          "q": "What is the key idea in hardness, strength and flexibility?",
+          "choices": [
+            "Hardness",
+            "Absorbency",
+            "Transparency",
+            "Solubility"
+          ],
+          "answer": "Hardness",
+          "why": "The concept is described by: Hardness is resistance to scratching; strength is resistance to force; flexibility is the ability to bend."
+        },
+        {
+          "q": "Which statement best describes hardness, strength and flexibility?",
+          "choices": [
+            "Hardness is resistance to scratching; strength is resistance to force; flexibility is the ability to bend",
+            "Transparency",
+            "Solubility",
+            "Absorbency"
+          ],
+          "answer": "Hardness is resistance to scratching; strength is resistance to force; flexibility is the ability to bend",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates hardness, strength and flexibility?",
+          "choices": [
+            "A steel ruler is hard and strong; a rubber strip is flexible.",
+            "Solubility",
+            "Absorbency",
+            "Transparency"
+          ],
+          "answer": "A steel ruler is hard and strong; a rubber strip is flexible.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate hardness, strength and flexibility?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Absorbency",
+            "Transparency",
+            "Solubility"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about hardness, strength and flexibility be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Transparency",
+            "Solubility",
+            "Absorbency"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about hardness, strength and flexibility. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-021"
+      ],
+      "next_lessons": [
+        "year-5-science-023"
+      ]
+    },
+    {
+      "id": "year-5-science-023",
+      "title": "Absorbent and Waterproof Materials",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 23,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Absorbent materials take liquid in. Waterproof materials resist water passing through. Equal sample sizes make fair comparisons."
+        ],
+        [
+          "Explore the concept",
+          "Absorbent materials take liquid in. Waterproof materials resist water passing through. Equal sample sizes make fair comparisons. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "Paper towel absorbs water; a plastic sheet can keep a bag dry.",
+      "quiz": [
+        {
+          "q": "What is the key idea in absorbent and waterproof materials?",
+          "choices": [
+            "Resists water passing through",
+            "Soaks up all water",
+            "Dissolves in water",
+            "Turns water into ice"
+          ],
+          "answer": "Resists water passing through",
+          "why": "The concept is described by: Absorbent materials take liquid in."
+        },
+        {
+          "q": "Which statement best describes absorbent and waterproof materials?",
+          "choices": [
+            "Absorbent materials take liquid in",
+            "Dissolves in water",
+            "Turns water into ice",
+            "Soaks up all water"
+          ],
+          "answer": "Absorbent materials take liquid in",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates absorbent and waterproof materials?",
+          "choices": [
+            "Paper towel absorbs water; a plastic sheet can keep a bag dry.",
+            "Turns water into ice",
+            "Soaks up all water",
+            "Dissolves in water"
+          ],
+          "answer": "Paper towel absorbs water; a plastic sheet can keep a bag dry.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate absorbent and waterproof materials?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Soaks up all water",
+            "Dissolves in water",
+            "Turns water into ice"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about absorbent and waterproof materials be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Dissolves in water",
+            "Turns water into ice",
+            "Soaks up all water"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about absorbent and waterproof materials. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-022"
+      ],
+      "next_lessons": [
+        "year-5-science-024"
+      ]
+    },
+    {
+      "id": "year-5-science-024",
+      "title": "Thermal Conductors and Insulators",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 24,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Conductors transfer thermal energy readily. Insulators slow energy transfer. Metals are usually good conductors; foam and wool are insulators."
+        ],
+        [
+          "Explore the concept",
+          "Conductors transfer thermal energy readily. Insulators slow energy transfer. Metals are usually good conductors; foam and wool are insulators. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A saucepan base is metal; its handle may be insulating.",
+      "quiz": [
+        {
+          "q": "What is the key idea in thermal conductors and insulators?",
+          "choices": [
+            "Copper",
+            "Wool",
+            "Foam",
+            "Dry wood"
+          ],
+          "answer": "Copper",
+          "why": "The concept is described by: Conductors transfer thermal energy readily."
+        },
+        {
+          "q": "Which statement best describes thermal conductors and insulators?",
+          "choices": [
+            "Conductors transfer thermal energy readily",
+            "Foam",
+            "Dry wood",
+            "Wool"
+          ],
+          "answer": "Conductors transfer thermal energy readily",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates thermal conductors and insulators?",
+          "choices": [
+            "A saucepan base is metal; its handle may be insulating.",
+            "Dry wood",
+            "Wool",
+            "Foam"
+          ],
+          "answer": "A saucepan base is metal; its handle may be insulating.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate thermal conductors and insulators?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Wool",
+            "Foam",
+            "Dry wood"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about thermal conductors and insulators be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Foam",
+            "Dry wood",
+            "Wool"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about thermal conductors and insulators. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-023"
+      ],
+      "next_lessons": [
+        "year-5-science-025"
+      ]
+    },
+    {
+      "id": "year-5-science-025",
+      "title": "Electrical Conductors and Insulators",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 25,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Conductors allow charge to move; insulators resist charge movement. Many metals conduct; dry rubber and plastic insulate."
+        ],
+        [
+          "Explore the concept",
+          "Conductors allow charge to move; insulators resist charge movement. Many metals conduct; dry rubber and plastic insulate. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A wire's metal core conducts; its plastic coating insulates.",
+      "quiz": [
+        {
+          "q": "What is the key idea in electrical conductors and insulators?",
+          "choices": [
+            "Plastic acts as an electrical insulator",
+            "Plastic produces electricity",
+            "Plastic makes it magnetic",
+            "Plastic increases current"
+          ],
+          "answer": "Plastic acts as an electrical insulator",
+          "why": "The concept is described by: Conductors allow charge to move; insulators resist charge movement."
+        },
+        {
+          "q": "Which statement best describes electrical conductors and insulators?",
+          "choices": [
+            "Conductors allow charge to move; insulators resist charge movement",
+            "Plastic makes it magnetic",
+            "Plastic increases current",
+            "Plastic produces electricity"
+          ],
+          "answer": "Conductors allow charge to move; insulators resist charge movement",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates electrical conductors and insulators?",
+          "choices": [
+            "A wire's metal core conducts; its plastic coating insulates.",
+            "Plastic increases current",
+            "Plastic produces electricity",
+            "Plastic makes it magnetic"
+          ],
+          "answer": "A wire's metal core conducts; its plastic coating insulates.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate electrical conductors and insulators?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Plastic produces electricity",
+            "Plastic makes it magnetic",
+            "Plastic increases current"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about electrical conductors and insulators be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Plastic makes it magnetic",
+            "Plastic increases current",
+            "Plastic produces electricity"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about electrical conductors and insulators. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-024"
+      ],
+      "next_lessons": [
+        "year-5-science-026"
+      ]
+    },
+    {
+      "id": "year-5-science-026",
+      "title": "Magnetic and Non-magnetic Materials",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 26,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Magnets attract iron and many steels. Wood, plastic, glass and aluminium are not attracted like iron."
+        ],
+        [
+          "Explore the concept",
+          "Magnets attract iron and many steels. Wood, plastic, glass and aluminium are not attracted like iron. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A steel paper clip is attracted to a magnet; an aluminium can is not strongly attracted.",
+      "quiz": [
+        {
+          "q": "What is the key idea in magnetic and non-magnetic materials?",
+          "choices": [
+            "Iron",
+            "Wood",
+            "Glass",
+            "Plastic"
+          ],
+          "answer": "Iron",
+          "why": "The concept is described by: Magnets attract iron and many steels."
+        },
+        {
+          "q": "Which statement best describes magnetic and non-magnetic materials?",
+          "choices": [
+            "Magnets attract iron and many steels",
+            "Glass",
+            "Plastic",
+            "Wood"
+          ],
+          "answer": "Magnets attract iron and many steels",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates magnetic and non-magnetic materials?",
+          "choices": [
+            "A steel paper clip is attracted to a magnet; an aluminium can is not strongly attracted.",
+            "Plastic",
+            "Wood",
+            "Glass"
+          ],
+          "answer": "A steel paper clip is attracted to a magnet; an aluminium can is not strongly attracted.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate magnetic and non-magnetic materials?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Wood",
+            "Glass",
+            "Plastic"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about magnetic and non-magnetic materials be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Glass",
+            "Plastic",
+            "Wood"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about magnetic and non-magnetic materials. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-025"
+      ],
+      "next_lessons": [
+        "year-5-science-027"
+      ]
+    },
+    {
+      "id": "year-5-science-027",
+      "title": "Transparent, Translucent and Opaque Materials",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 27,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Transparent materials let light pass clearly; translucent materials scatter transmitted light; opaque materials block light."
+        ],
+        [
+          "Explore the concept",
+          "Transparent materials let light pass clearly; translucent materials scatter transmitted light; opaque materials block light. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "Clear glass is transparent, frosted glass translucent and cardboard opaque.",
+      "quiz": [
+        {
+          "q": "What is the key idea in transparent, translucent and opaque materials?",
+          "choices": [
+            "Frosted glass",
+            "Clear window glass",
+            "Thick cardboard",
+            "Wooden board"
+          ],
+          "answer": "Frosted glass",
+          "why": "The concept is described by: Transparent materials let light pass clearly; translucent materials scatter transmitted light; opaque materials block light."
+        },
+        {
+          "q": "Which statement best describes transparent, translucent and opaque materials?",
+          "choices": [
+            "Transparent materials let light pass clearly; translucent materials scatter transmitted light; opaque materials block light",
+            "Thick cardboard",
+            "Wooden board",
+            "Clear window glass"
+          ],
+          "answer": "Transparent materials let light pass clearly; translucent materials scatter transmitted light; opaque materials block light",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates transparent, translucent and opaque materials?",
+          "choices": [
+            "Clear glass is transparent, frosted glass translucent and cardboard opaque.",
+            "Wooden board",
+            "Clear window glass",
+            "Thick cardboard"
+          ],
+          "answer": "Clear glass is transparent, frosted glass translucent and cardboard opaque.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate transparent, translucent and opaque materials?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Clear window glass",
+            "Thick cardboard",
+            "Wooden board"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about transparent, translucent and opaque materials be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Thick cardboard",
+            "Wooden board",
+            "Clear window glass"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about transparent, translucent and opaque materials. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-026"
+      ],
+      "next_lessons": [
+        "year-5-science-028"
+      ]
+    },
+    {
+      "id": "year-5-science-028",
+      "title": "Choosing Materials for a Purpose",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 28,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Designers match material properties to a product's job, balancing strength, weight, flexibility, durability, cost and environmental impact."
+        ],
+        [
+          "Explore the concept",
+          "Designers match material properties to a product's job, balancing strength, weight, flexibility, durability, cost and environmental impact. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A bicycle frame needs strength and low weight; tyres need grip and flexibility.",
+      "quiz": [
+        {
+          "q": "What is the key idea in choosing materials for a purpose?",
+          "choices": [
+            "The properties needed for the product's job",
+            "The brightest colour only",
+            "A random selection",
+            "The oldest material"
+          ],
+          "answer": "The properties needed for the product's job",
+          "why": "The concept is described by: Designers match material properties to a product's job, balancing strength, weight, flexibility, durability, cost and environmental impact."
+        },
+        {
+          "q": "Which statement best describes choosing materials for a purpose?",
+          "choices": [
+            "Designers match material properties to a product's job, balancing strength, weight, flexibility, durability, cost and environmental impact",
+            "A random selection",
+            "The oldest material",
+            "The brightest colour only"
+          ],
+          "answer": "Designers match material properties to a product's job, balancing strength, weight, flexibility, durability, cost and environmental impact",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates choosing materials for a purpose?",
+          "choices": [
+            "A bicycle frame needs strength and low weight; tyres need grip and flexibility.",
+            "The oldest material",
+            "The brightest colour only",
+            "A random selection"
+          ],
+          "answer": "A bicycle frame needs strength and low weight; tyres need grip and flexibility.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate choosing materials for a purpose?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "The brightest colour only",
+            "A random selection",
+            "The oldest material"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about choosing materials for a purpose be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "A random selection",
+            "The oldest material",
+            "The brightest colour only"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about choosing materials for a purpose. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-027"
+      ],
+      "next_lessons": [
+        "year-5-science-029"
+      ]
+    },
+    {
+      "id": "year-5-science-029",
+      "title": "The Particle Model",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 29,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Matter is made of tiny particles. Solid particles vibrate in fixed positions; liquid particles move past each other; gas particles are far apart and move freely."
+        ],
+        [
+          "Explore the concept",
+          "Matter is made of tiny particles. Solid particles vibrate in fixed positions; liquid particles move past each other; gas particles are far apart and move freely. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "Ice particles vibrate in place; liquid water particles move past one another.",
+      "quiz": [
+        {
+          "q": "What is the key idea in the particle model?",
+          "choices": [
+            "Close together in fixed positions",
+            "Very far apart",
+            "Only at the surface",
+            "In a freely flowing stream"
+          ],
+          "answer": "Close together in fixed positions",
+          "why": "The concept is described by: Matter is made of tiny particles."
+        },
+        {
+          "q": "Which statement best describes the particle model?",
+          "choices": [
+            "Matter is made of tiny particles",
+            "Only at the surface",
+            "In a freely flowing stream",
+            "Very far apart"
+          ],
+          "answer": "Matter is made of tiny particles",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates the particle model?",
+          "choices": [
+            "Ice particles vibrate in place; liquid water particles move past one another.",
+            "In a freely flowing stream",
+            "Very far apart",
+            "Only at the surface"
+          ],
+          "answer": "Ice particles vibrate in place; liquid water particles move past one another.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate the particle model?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Very far apart",
+            "Only at the surface",
+            "In a freely flowing stream"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about the particle model be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Only at the surface",
+            "In a freely flowing stream",
+            "Very far apart"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about the particle model. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-028"
+      ],
+      "next_lessons": [
+        "year-5-science-030"
+      ]
+    },
+    {
+      "id": "year-5-science-030",
+      "title": "Properties of Solids, Liquids and Gases",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 30,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Solids keep shape and volume; liquids keep volume but take container shape; gases spread to fill available space and compress more easily."
+        ],
+        [
+          "Explore the concept",
+          "Solids keep shape and volume; liquids keep volume but take container shape; gases spread to fill available space and compress more easily. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "Water changes shape to fit a cup but keeps similar volume.",
+      "quiz": [
+        {
+          "q": "What is the key idea in properties of solids, liquids and gases?",
+          "choices": [
+            "Liquid",
+            "Solid",
+            "Gas",
+            "None"
+          ],
+          "answer": "Liquid",
+          "why": "The concept is described by: Solids keep shape and volume; liquids keep volume but take container shape; gases spread to fill available space and compress more easily."
+        },
+        {
+          "q": "Which statement best describes properties of solids, liquids and gases?",
+          "choices": [
+            "Solids keep shape and volume; liquids keep volume but take container shape; gases spread to fill available space and compress more easily",
+            "Gas",
+            "None",
+            "Solid"
+          ],
+          "answer": "Solids keep shape and volume; liquids keep volume but take container shape; gases spread to fill available space and compress more easily",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates properties of solids, liquids and gases?",
+          "choices": [
+            "Water changes shape to fit a cup but keeps similar volume.",
+            "None",
+            "Solid",
+            "Gas"
+          ],
+          "answer": "Water changes shape to fit a cup but keeps similar volume.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate properties of solids, liquids and gases?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Solid",
+            "Gas",
+            "None"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about properties of solids, liquids and gases be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Gas",
+            "None",
+            "Solid"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about properties of solids, liquids and gases. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-029"
+      ],
+      "next_lessons": [
+        "year-5-science-031"
+      ]
+    },
+    {
+      "id": "year-5-science-031",
+      "title": "Melting and Freezing",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 31,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Melting changes solid to liquid as it gains thermal energy. Freezing changes liquid to solid as it loses energy. The substance remains the same."
+        ],
+        [
+          "Explore the concept",
+          "Melting changes solid to liquid as it gains thermal energy. Freezing changes liquid to solid as it loses energy. The substance remains the same. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "Ice melts into water; water freezes into ice.",
+      "quiz": [
+        {
+          "q": "What is the key idea in melting and freezing?",
+          "choices": [
+            "A solid changing into a liquid",
+            "A liquid changing into gas",
+            "A gas changing into liquid",
+            "A liquid changing into solid"
+          ],
+          "answer": "A solid changing into a liquid",
+          "why": "The concept is described by: Melting changes solid to liquid as it gains thermal energy."
+        },
+        {
+          "q": "Which statement best describes melting and freezing?",
+          "choices": [
+            "Melting changes solid to liquid as it gains thermal energy",
+            "A gas changing into liquid",
+            "A liquid changing into solid",
+            "A liquid changing into gas"
+          ],
+          "answer": "Melting changes solid to liquid as it gains thermal energy",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates melting and freezing?",
+          "choices": [
+            "Ice melts into water; water freezes into ice.",
+            "A liquid changing into solid",
+            "A liquid changing into gas",
+            "A gas changing into liquid"
+          ],
+          "answer": "Ice melts into water; water freezes into ice.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate melting and freezing?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "A liquid changing into gas",
+            "A gas changing into liquid",
+            "A liquid changing into solid"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about melting and freezing be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "A gas changing into liquid",
+            "A liquid changing into solid",
+            "A liquid changing into gas"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about melting and freezing. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-030"
+      ],
+      "next_lessons": [
+        "year-5-science-032"
+      ]
+    },
+    {
+      "id": "year-5-science-032",
+      "title": "Evaporation and Condensation",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 32,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Evaporation occurs when surface particles enter the gas state. Condensation occurs when gas particles form liquid. Evaporation can occur below boiling point."
+        ],
+        [
+          "Explore the concept",
+          "Evaporation occurs when surface particles enter the gas state. Condensation occurs when gas particles form liquid. Evaporation can occur below boiling point. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A puddle evaporates; droplets form on a cold bottle by condensation.",
+      "quiz": [
+        {
+          "q": "What is the key idea in evaporation and condensation?",
+          "choices": [
+            "A gas changing into a liquid",
+            "A liquid freezing",
+            "A solid melting",
+            "A liquid disappearing"
+          ],
+          "answer": "A gas changing into a liquid",
+          "why": "The concept is described by: Evaporation occurs when surface particles enter the gas state."
+        },
+        {
+          "q": "Which statement best describes evaporation and condensation?",
+          "choices": [
+            "Evaporation occurs when surface particles enter the gas state",
+            "A solid melting",
+            "A liquid disappearing",
+            "A liquid freezing"
+          ],
+          "answer": "Evaporation occurs when surface particles enter the gas state",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates evaporation and condensation?",
+          "choices": [
+            "A puddle evaporates; droplets form on a cold bottle by condensation.",
+            "A liquid disappearing",
+            "A liquid freezing",
+            "A solid melting"
+          ],
+          "answer": "A puddle evaporates; droplets form on a cold bottle by condensation.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate evaporation and condensation?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "A liquid freezing",
+            "A solid melting",
+            "A liquid disappearing"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about evaporation and condensation be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "A solid melting",
+            "A liquid disappearing",
+            "A liquid freezing"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about evaporation and condensation. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-031"
+      ],
+      "next_lessons": [
+        "year-5-science-033"
+      ]
+    },
+    {
+      "id": "year-5-science-033",
+      "title": "The Water Cycle",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 33,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Solar energy supports evaporation; vapour cools and condenses; precipitation returns water to the surface. Water also flows and soaks into soil."
+        ],
+        [
+          "Explore the concept",
+          "Solar energy supports evaporation; vapour cools and condenses; precipitation returns water to the surface. Water also flows and soaks into soil. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "Ocean water evaporates, forms clouds and returns as rain.",
+      "quiz": [
+        {
+          "q": "What is the key idea in the water cycle?",
+          "choices": [
+            "Evaporation",
+            "Condensation",
+            "Precipitation",
+            "Freezing"
+          ],
+          "answer": "Evaporation",
+          "why": "The concept is described by: Solar energy supports evaporation; vapour cools and condenses; precipitation returns water to the surface."
+        },
+        {
+          "q": "Which statement best describes the water cycle?",
+          "choices": [
+            "Solar energy supports evaporation; vapour cools and condenses; precipitation returns water to the surface",
+            "Precipitation",
+            "Freezing",
+            "Condensation"
+          ],
+          "answer": "Solar energy supports evaporation; vapour cools and condenses; precipitation returns water to the surface",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates the water cycle?",
+          "choices": [
+            "Ocean water evaporates, forms clouds and returns as rain.",
+            "Freezing",
+            "Condensation",
+            "Precipitation"
+          ],
+          "answer": "Ocean water evaporates, forms clouds and returns as rain.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate the water cycle?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Condensation",
+            "Precipitation",
+            "Freezing"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about the water cycle be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Precipitation",
+            "Freezing",
+            "Condensation"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about the water cycle. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-032"
+      ],
+      "next_lessons": [
+        "year-5-science-034"
+      ]
+    },
+    {
+      "id": "year-5-science-034",
+      "title": "Dissolving Is Not Melting",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 34,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Melting is a state change. Dissolving spreads particles through another substance to form a solution. A dissolved solid has not vanished."
+        ],
+        [
+          "Explore the concept",
+          "Melting is a state change. Dissolving spreads particles through another substance to form a solution. A dissolved solid has not vanished. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "Ice melts; sugar dissolves in water.",
+      "quiz": [
+        {
+          "q": "What is the key idea in dissolving is not melting?",
+          "choices": [
+            "Dissolving",
+            "Melting",
+            "Freezing",
+            "Condensation"
+          ],
+          "answer": "Dissolving",
+          "why": "The concept is described by: Melting is a state change."
+        },
+        {
+          "q": "Which statement best describes dissolving is not melting?",
+          "choices": [
+            "Melting is a state change",
+            "Freezing",
+            "Condensation",
+            "Melting"
+          ],
+          "answer": "Melting is a state change",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates dissolving is not melting?",
+          "choices": [
+            "Ice melts; sugar dissolves in water.",
+            "Condensation",
+            "Melting",
+            "Freezing"
+          ],
+          "answer": "Ice melts; sugar dissolves in water.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate dissolving is not melting?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Melting",
+            "Freezing",
+            "Condensation"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about dissolving is not melting be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Freezing",
+            "Condensation",
+            "Melting"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about dissolving is not melting. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-033"
+      ],
+      "next_lessons": [
+        "year-5-science-035"
+      ]
+    },
+    {
+      "id": "year-5-science-035",
+      "title": "Solutes, Solvents and Solutions",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 35,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A solution forms when a solute dissolves in a solvent. The solute is dissolved; the solvent does the dissolving."
+        ],
+        [
+          "Explore the concept",
+          "A solution forms when a solute dissolves in a solvent. The solute is dissolved; the solvent does the dissolving. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "In sugar water, sugar is the solute and water is the solvent.",
+      "quiz": [
+        {
+          "q": "What is the key idea in solutes, solvents and solutions?",
+          "choices": [
+            "Sugar",
+            "Water",
+            "The cup",
+            "The spoon"
+          ],
+          "answer": "Sugar",
+          "why": "The concept is described by: A solution forms when a solute dissolves in a solvent."
+        },
+        {
+          "q": "Which statement best describes solutes, solvents and solutions?",
+          "choices": [
+            "A solution forms when a solute dissolves in a solvent",
+            "The cup",
+            "The spoon",
+            "Water"
+          ],
+          "answer": "A solution forms when a solute dissolves in a solvent",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates solutes, solvents and solutions?",
+          "choices": [
+            "In sugar water, sugar is the solute and water is the solvent.",
+            "The spoon",
+            "Water",
+            "The cup"
+          ],
+          "answer": "In sugar water, sugar is the solute and water is the solvent.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate solutes, solvents and solutions?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Water",
+            "The cup",
+            "The spoon"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about solutes, solvents and solutions be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "The cup",
+            "The spoon",
+            "Water"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about solutes, solvents and solutions. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-034"
+      ],
+      "next_lessons": [
+        "year-5-science-036"
+      ]
+    },
+    {
+      "id": "year-5-science-036",
+      "title": "Factors Affecting Dissolving Rate",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 36,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Stirring, warmer solvent and smaller pieces can often increase dissolving speed. A fair test changes one factor and controls the others."
+        ],
+        [
+          "Explore the concept",
+          "Stirring, warmer solvent and smaller pieces can often increase dissolving speed. A fair test changes one factor and controls the others. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "Granulated sugar often dissolves faster than a cube because it has more surface area.",
+      "quiz": [
+        {
+          "q": "What is the key idea in factors affecting dissolving rate?",
+          "choices": [
+            "Stirring the mixture",
+            "Using a larger lump",
+            "Removing the solvent",
+            "Keeping solid outside liquid"
+          ],
+          "answer": "Stirring the mixture",
+          "why": "The concept is described by: Stirring, warmer solvent and smaller pieces can often increase dissolving speed."
+        },
+        {
+          "q": "Which statement best describes factors affecting dissolving rate?",
+          "choices": [
+            "Stirring, warmer solvent and smaller pieces can often increase dissolving speed",
+            "Removing the solvent",
+            "Keeping solid outside liquid",
+            "Using a larger lump"
+          ],
+          "answer": "Stirring, warmer solvent and smaller pieces can often increase dissolving speed",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates factors affecting dissolving rate?",
+          "choices": [
+            "Granulated sugar often dissolves faster than a cube because it has more surface area.",
+            "Keeping solid outside liquid",
+            "Using a larger lump",
+            "Removing the solvent"
+          ],
+          "answer": "Granulated sugar often dissolves faster than a cube because it has more surface area.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate factors affecting dissolving rate?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Using a larger lump",
+            "Removing the solvent",
+            "Keeping solid outside liquid"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about factors affecting dissolving rate be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Removing the solvent",
+            "Keeping solid outside liquid",
+            "Using a larger lump"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about factors affecting dissolving rate. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-035"
+      ],
+      "next_lessons": [
+        "year-5-science-037"
+      ]
+    },
+    {
+      "id": "year-5-science-037",
+      "title": "Reversible Physical Changes",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 37,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A reversible physical change can be undone to recover the original material or state. Melting and freezing water are examples."
+        ],
+        [
+          "Explore the concept",
+          "A reversible physical change can be undone to recover the original material or state. Melting and freezing water are examples. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "Water freezes into ice and melts back into water.",
+      "quiz": [
+        {
+          "q": "What is the key idea in reversible physical changes?",
+          "choices": [
+            "Ice melting and refreezing",
+            "Paper burning",
+            "Iron rusting",
+            "An egg cooking"
+          ],
+          "answer": "Ice melting and refreezing",
+          "why": "The concept is described by: A reversible physical change can be undone to recover the original material or state."
+        },
+        {
+          "q": "Which statement best describes reversible physical changes?",
+          "choices": [
+            "A reversible physical change can be undone to recover the original material or state",
+            "Iron rusting",
+            "An egg cooking",
+            "Paper burning"
+          ],
+          "answer": "A reversible physical change can be undone to recover the original material or state",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates reversible physical changes?",
+          "choices": [
+            "Water freezes into ice and melts back into water.",
+            "An egg cooking",
+            "Paper burning",
+            "Iron rusting"
+          ],
+          "answer": "Water freezes into ice and melts back into water.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate reversible physical changes?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Paper burning",
+            "Iron rusting",
+            "An egg cooking"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about reversible physical changes be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Iron rusting",
+            "An egg cooking",
+            "Paper burning"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about reversible physical changes. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-036"
+      ],
+      "next_lessons": [
+        "year-5-science-038"
+      ]
+    },
+    {
+      "id": "year-5-science-038",
+      "title": "Irreversible Changes",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 38,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "An irreversible change is difficult or impossible to undo to recover the original material. Cooking, burning and rusting produce materials with different properties."
+        ],
+        [
+          "Explore the concept",
+          "An irreversible change is difficult or impossible to undo to recover the original material. Cooking, burning and rusting produce materials with different properties. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "A cooked egg does not become raw again when cooled.",
+      "quiz": [
+        {
+          "q": "What is the key idea in irreversible changes?",
+          "choices": [
+            "Cooking an egg",
+            "Freezing water",
+            "Melting wax",
+            "Dissolving salt"
+          ],
+          "answer": "Cooking an egg",
+          "why": "The concept is described by: An irreversible change is difficult or impossible to undo to recover the original material."
+        },
+        {
+          "q": "Which statement best describes irreversible changes?",
+          "choices": [
+            "An irreversible change is difficult or impossible to undo to recover the original material",
+            "Melting wax",
+            "Dissolving salt",
+            "Freezing water"
+          ],
+          "answer": "An irreversible change is difficult or impossible to undo to recover the original material",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates irreversible changes?",
+          "choices": [
+            "A cooked egg does not become raw again when cooled.",
+            "Dissolving salt",
+            "Freezing water",
+            "Melting wax"
+          ],
+          "answer": "A cooked egg does not become raw again when cooled.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate irreversible changes?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "Freezing water",
+            "Melting wax",
+            "Dissolving salt"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about irreversible changes be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "Melting wax",
+            "Dissolving salt",
+            "Freezing water"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about irreversible changes. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-037"
+      ],
+      "next_lessons": [
+        "year-5-science-039"
+      ]
+    },
+    {
+      "id": "year-5-science-039",
+      "title": "Physical Changes and Chemical Reactions",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 39,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A physical change alters form, size or state without making a different substance. A chemical reaction forms new substances."
+        ],
+        [
+          "Explore the concept",
+          "A physical change alters form, size or state without making a different substance. A chemical reaction forms new substances. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "Cutting paper is physical; vinegar and bicarbonate react to produce new substances.",
+      "quiz": [
+        {
+          "q": "What is the key idea in physical changes and chemical reactions?",
+          "choices": [
+            "One or more new substances form",
+            "An object changes location",
+            "A solid becomes smaller",
+            "A liquid changes container"
+          ],
+          "answer": "One or more new substances form",
+          "why": "The concept is described by: A physical change alters form, size or state without making a different substance."
+        },
+        {
+          "q": "Which statement best describes physical changes and chemical reactions?",
+          "choices": [
+            "A physical change alters form, size or state without making a different substance",
+            "A solid becomes smaller",
+            "A liquid changes container",
+            "An object changes location"
+          ],
+          "answer": "A physical change alters form, size or state without making a different substance",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates physical changes and chemical reactions?",
+          "choices": [
+            "Cutting paper is physical; vinegar and bicarbonate react to produce new substances.",
+            "A liquid changes container",
+            "An object changes location",
+            "A solid becomes smaller"
+          ],
+          "answer": "Cutting paper is physical; vinegar and bicarbonate react to produce new substances.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate physical changes and chemical reactions?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "An object changes location",
+            "A solid becomes smaller",
+            "A liquid changes container"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about physical changes and chemical reactions be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "A solid becomes smaller",
+            "A liquid changes container",
+            "An object changes location"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about physical changes and chemical reactions. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-038"
+      ],
+      "next_lessons": [
+        "year-5-science-040"
+      ]
+    },
+    {
+      "id": "year-5-science-040",
+      "title": "Tracking Matter Through Changes",
+      "module": "Module 2 — Materials and Changes",
+      "sequence": 40,
+      "level": "Year 5",
+      "goals": [
+        "Explain the scientific idea using accurate vocabulary.",
+        "Apply the idea to interpret observations and everyday examples."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Matter is not simply created or destroyed. It may change state, combine or spread into surroundings. Closed systems help track total mass."
+        ],
+        [
+          "Explore the concept",
+          "Matter is not simply created or destroyed. It may change state, combine or spread into surroundings. Closed systems help track total mass. Consider what can be observed or tested, and identify evidence that would support an explanation."
+        ],
+        [
+          "Apply and check",
+          "Use the example to explain the concept in a new situation. Separate direct observations from inferences and make sure conclusions are supported by evidence."
+        ]
+      ],
+      "example": "Gas escaping an open container can make the remaining contents seem lighter.",
+      "quiz": [
+        {
+          "q": "What is the key idea in tracking matter through changes?",
+          "choices": [
+            "It keeps matter within the measured system",
+            "It removes every particle",
+            "It stops reactions",
+            "It changes substances back"
+          ],
+          "answer": "It keeps matter within the measured system",
+          "why": "The concept is described by: Matter is not simply created or destroyed."
+        },
+        {
+          "q": "Which statement best describes tracking matter through changes?",
+          "choices": [
+            "Matter is not simply created or destroyed",
+            "It stops reactions",
+            "It changes substances back",
+            "It removes every particle"
+          ],
+          "answer": "Matter is not simply created or destroyed",
+          "why": "This is the central scientific principle for the topic."
+        },
+        {
+          "q": "Which example demonstrates tracking matter through changes?",
+          "choices": [
+            "Gas escaping an open container can make the remaining contents seem lighter.",
+            "It changes substances back",
+            "It removes every particle",
+            "It stops reactions"
+          ],
+          "answer": "Gas escaping an open container can make the remaining contents seem lighter.",
+          "why": "The example applies the idea to a familiar situation."
+        },
+        {
+          "q": "What should a student use to investigate tracking matter through changes?",
+          "choices": [
+            "Careful observations and recorded evidence",
+            "It removes every particle",
+            "It stops reactions",
+            "It changes substances back"
+          ],
+          "answer": "Careful observations and recorded evidence",
+          "why": "Scientific explanations should be based on observations and evidence."
+        },
+        {
+          "q": "How should a conclusion about tracking matter through changes be supported?",
+          "choices": [
+            "By evidence collected during the investigation",
+            "It stops reactions",
+            "It changes substances back",
+            "It removes every particle"
+          ],
+          "answer": "By evidence collected during the investigation",
+          "why": "A conclusion should be justified by relevant evidence."
+        }
+      ],
+      "extension": "Challenge: Create a labelled explanation or plan a safe investigation about tracking matter through changes. Identify the evidence you would collect and explain how it supports your conclusion.",
+      "prerequisites": [
+        "year-5-science-039"
+      ],
+      "next_lessons": [
+        "year-5-science-041"
+      ]
+    }
+  ]
+}
