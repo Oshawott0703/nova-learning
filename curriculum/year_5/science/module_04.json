@@ -27,61 +27,62 @@
           "A cross-section diagram labels the crust beneath continents and oceans, the thick mantle below it and the core at the centre."
         ]
       ],
-      "example": "Which layer is Earth's thin, solid outer surface?",
+      "example": "A cross-section diagram labels the crust beneath continents and oceans, the thick mantle below it and the core at the centre.",
       "quiz": [
         {
-          "q": "The crust",
+          "q": "What is the central scientific idea in earth's layers?",
           "choices": [
-            "A geologist studies earthquake waves to infer structures deep inside Earth. What is this an example of?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Earth has a crust, mantle and core. The crust is the thin, solid outer layer; the mantle is hot rock that can slowly flow; the core is mostly metal.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "A geologist studies earthquake waves to infer structures deep inside Earth. What is this an example of?",
-          "why": "A geologist studies earthquake waves to infer structures deep inside Earth. What is this an example of? is the key idea explained in this lesson: Earth has a crust, mantle and core. The crust is the thin, solid outer layer; the mantle is hot rock that can slowly flow; the core is mostly metal."
+          "answer": "Earth has a crust, mantle and core. The crust is the thin, solid outer layer; the mantle is hot rock that can slowly flow; the core is mostly metal.",
+          "why": "This lesson explains: Earth has a crust, mantle and core. The crust is the thin, solid outer layer; the mantle is hot rock that can slowly flow; the core is mostly metal."
         },
         {
-          "q": "Which example best applies the idea of earth's layers?",
+          "q": "Which example best represents earth's layers?",
           "choices": [
-            "Which layer is Earth's thin, solid outer surface?",
-            "A situation unrelated to earth's layers",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "A cross-section diagram labels the crust beneath continents and oceans, the thick mantle below it and the core at the centre.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "Which layer is Earth's thin, solid outer surface?",
-          "why": "The example demonstrates the concept in a familiar situation: Which layer is Earth's thin, solid outer surface?"
+          "answer": "A cross-section diagram labels the crust beneath continents and oceans, the thick mantle below it and the core at the centre.",
+          "why": "This example applies the idea: A cross-section diagram labels the crust beneath continents and oceans, the thick mantle below it and the core at the centre."
         },
         {
-          "q": "Using indirect evidence to investigate Earth's interior",
+          "q": "What important detail should be remembered about earth's layers?",
           "choices": [
-            "Confusing feature: the mantle is not a large ocean of liquid magma; most of it is solid rock that can slowly deform.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "The layers differ in temperature, composition and physical behaviour. Scientists use earthquake waves and other evidence to infer Earth's deep structure.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: the mantle is not a large ocean of liquid magma; most of it is solid rock that can slowly deform.",
-          "why": "Confusing feature: the mantle is not a large ocean of liquid magma; most of it is solid rock that can slowly deform. follows from the scientific explanation: The layers differ in temperature, composition and physical behaviour. Scientists use earthquake waves and other evidence to infer Earth's deep structure."
+          "answer": "The layers differ in temperature, composition and physical behaviour. Scientists use earthquake waves and other evidence to infer Earth's deep structure.",
+          "why": "The layers differ in temperature, composition and physical behaviour. Scientists use earthquake waves and other evidence to infer Earth's deep structure."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about earth's layers?",
+          "q": "Which statement is consistent with the lesson on earth's layers?",
           "choices": [
-            "A labelled model can show the order of layers, but it is not drawn to scale.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "Earth has a crust, mantle and core. The crust is the thin, solid outer layer; the mantle is hot rock that can slowly flow; the core is mostly metal.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "A labelled model can show the order of layers, but it is not drawn to scale.",
-          "why": "A labelled model can show the order of layers, but it is not drawn to scale."
+          "answer": "Earth has a crust, mantle and core. The crust is the thin, solid outer layer; the mantle is hot rock that can slowly flow; the core is mostly metal.",
+          "why": "The statement matches the scientific explanation: Earth has a crust, mantle and core. The crust is the thin, solid outer layer; the mantle is hot rock that can slowly flow; the core is mostly metal."
         },
         {
-          "q": "What would be a useful way to investigate or model earth's layers?",
+          "q": "How could a student investigate or model earth's layers?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. The layers differ in temperature, composition and physical behaviour. Scientists use earthquake waves and other evidence to infer Earth's deep structure."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about earth's layers. Explain what evidence would support your conclusion.",
@@ -116,61 +117,62 @@
           "A student compares two rocks by recording colour, visible grains, layering and how easily each is scratched in a safe classroom test."
         ]
       ],
-      "example": "Which observation describes a rock's texture?",
+      "example": "A student compares two rocks by recording colour, visible grains, layering and how easily each is scratched in a safe classroom test.",
       "quiz": [
         {
-          "q": "Whether its surface feels rough, smooth or grainy",
+          "q": "What is the central scientific idea in rocks and their properties?",
           "choices": [
-            "Why should the same test be used on two rock samples?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Rocks are natural mixtures of minerals. Their colour, grain size, layering, hardness and texture can help describe and compare them.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "Why should the same test be used on two rock samples?",
-          "why": "Why should the same test be used on two rock samples? is the key idea explained in this lesson: Rocks are natural mixtures of minerals. Their colour, grain size, layering, hardness and texture can help describe and compare them."
+          "answer": "Rocks are natural mixtures of minerals. Their colour, grain size, layering, hardness and texture can help describe and compare them.",
+          "why": "This lesson explains: Rocks are natural mixtures of minerals. Their colour, grain size, layering, hardness and texture can help describe and compare them."
         },
         {
-          "q": "Which example best applies the idea of rocks and their properties?",
+          "q": "Which example best represents rocks and their properties?",
           "choices": [
-            "Which observation describes a rock's texture?",
-            "A situation unrelated to rocks and their properties",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "A student compares two rocks by recording colour, visible grains, layering and how easily each is scratched in a safe classroom test.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "Which observation describes a rock's texture?",
-          "why": "The example demonstrates the concept in a familiar situation: Which observation describes a rock's texture?"
+          "answer": "A student compares two rocks by recording colour, visible grains, layering and how easily each is scratched in a safe classroom test.",
+          "why": "This example applies the idea: A student compares two rocks by recording colour, visible grains, layering and how easily each is scratched in a safe classroom test."
         },
         {
-          "q": "So their results can be compared fairly",
+          "q": "What important detail should be remembered about rocks and their properties?",
           "choices": [
-            "Confusing feature: colour alone is not enough to identify a rock because different rocks can look similar.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Different rocks form in different ways, so their properties vary. A fair comparison uses the same observations or tests for each sample.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: colour alone is not enough to identify a rock because different rocks can look similar.",
-          "why": "Confusing feature: colour alone is not enough to identify a rock because different rocks can look similar. follows from the scientific explanation: Different rocks form in different ways, so their properties vary. A fair comparison uses the same observations or tests for each sample."
+          "answer": "Different rocks form in different ways, so their properties vary. A fair comparison uses the same observations or tests for each sample.",
+          "why": "Different rocks form in different ways, so their properties vary. A fair comparison uses the same observations or tests for each sample."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about rocks and their properties?",
+          "q": "Which statement is consistent with the lesson on rocks and their properties?",
           "choices": [
-            "Record several properties rather than relying on one feature.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "Rocks are natural mixtures of minerals. Their colour, grain size, layering, hardness and texture can help describe and compare them.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Record several properties rather than relying on one feature.",
-          "why": "Record several properties rather than relying on one feature."
+          "answer": "Rocks are natural mixtures of minerals. Their colour, grain size, layering, hardness and texture can help describe and compare them.",
+          "why": "The statement matches the scientific explanation: Rocks are natural mixtures of minerals. Their colour, grain size, layering, hardness and texture can help describe and compare them."
         },
         {
-          "q": "What would be a useful way to investigate or model rocks and their properties?",
+          "q": "How could a student investigate or model rocks and their properties?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. Different rocks form in different ways, so their properties vary. A fair comparison uses the same observations or tests for each sample."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about rocks and their properties. Explain what evidence would support your conclusion.",
@@ -205,61 +207,62 @@
           "Weathered fragments may be carried by water, deposited in layers, compacted and cemented into sedimentary rock."
         ]
       ],
-      "example": "What forms when molten rock cools and solidifies?",
+      "example": "Weathered fragments may be carried by water, deposited in layers, compacted and cemented into sedimentary rock.",
       "quiz": [
         {
-          "q": "Igneous rock",
+          "q": "What is the central scientific idea in the rock cycle?",
           "choices": [
-            "What processes can change existing rock into metamorphic rock?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Rocks can change between igneous, sedimentary and metamorphic forms through processes such as cooling, weathering, burial, heat and pressure.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "What processes can change existing rock into metamorphic rock?",
-          "why": "What processes can change existing rock into metamorphic rock? is the key idea explained in this lesson: Rocks can change between igneous, sedimentary and metamorphic forms through processes such as cooling, weathering, burial, heat and pressure."
+          "answer": "Rocks can change between igneous, sedimentary and metamorphic forms through processes such as cooling, weathering, burial, heat and pressure.",
+          "why": "This lesson explains: Rocks can change between igneous, sedimentary and metamorphic forms through processes such as cooling, weathering, burial, heat and pressure."
         },
         {
-          "q": "Which example best applies the idea of the rock cycle?",
+          "q": "Which example best represents the rock cycle?",
           "choices": [
-            "What forms when molten rock cools and solidifies?",
-            "A situation unrelated to the rock cycle",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "Weathered fragments may be carried by water, deposited in layers, compacted and cemented into sedimentary rock.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "What forms when molten rock cools and solidifies?",
-          "why": "The example demonstrates the concept in a familiar situation: What forms when molten rock cools and solidifies?"
+          "answer": "Weathered fragments may be carried by water, deposited in layers, compacted and cemented into sedimentary rock.",
+          "why": "This example applies the idea: Weathered fragments may be carried by water, deposited in layers, compacted and cemented into sedimentary rock."
         },
         {
-          "q": "Heat and pressure",
+          "q": "What important detail should be remembered about the rock cycle?",
           "choices": [
-            "Confusing feature: a rock does not have to pass through every type in a fixed sequence.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "The rock cycle has no single starting point. A rock may be broken into sediment, compacted into rock, changed by heat and pressure, or melted and cooled.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: a rock does not have to pass through every type in a fixed sequence.",
-          "why": "Confusing feature: a rock does not have to pass through every type in a fixed sequence. follows from the scientific explanation: The rock cycle has no single starting point. A rock may be broken into sediment, compacted into rock, changed by heat and pressure, or melted and cooled."
+          "answer": "The rock cycle has no single starting point. A rock may be broken into sediment, compacted into rock, changed by heat and pressure, or melted and cooled.",
+          "why": "The rock cycle has no single starting point. A rock may be broken into sediment, compacted into rock, changed by heat and pressure, or melted and cooled."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about the rock cycle?",
+          "q": "Which statement is consistent with the lesson on the rock cycle?",
           "choices": [
-            "Use arrows to show several possible pathways in a rock-cycle model.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "Rocks can change between igneous, sedimentary and metamorphic forms through processes such as cooling, weathering, burial, heat and pressure.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Use arrows to show several possible pathways in a rock-cycle model.",
-          "why": "Use arrows to show several possible pathways in a rock-cycle model."
+          "answer": "Rocks can change between igneous, sedimentary and metamorphic forms through processes such as cooling, weathering, burial, heat and pressure.",
+          "why": "The statement matches the scientific explanation: Rocks can change between igneous, sedimentary and metamorphic forms through processes such as cooling, weathering, burial, heat and pressure."
         },
         {
-          "q": "What would be a useful way to investigate or model the rock cycle?",
+          "q": "How could a student investigate or model the rock cycle?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. The rock cycle has no single starting point. A rock may be broken into sediment, compacted into rock, changed by heat and pressure, or melted and cooled."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about the rock cycle. Explain what evidence would support your conclusion.",
@@ -294,61 +297,62 @@
           "Water entering a crack can freeze and expand, gradually widening the crack and breaking rock apart."
         ]
       ],
-      "example": "Does physical weathering necessarily change a rock's chemical composition?",
+      "example": "Water entering a crack can freeze and expand, gradually widening the crack and breaking rock apart.",
       "quiz": [
         {
-          "q": "No, it can break rock into pieces without changing its composition",
+          "q": "What is the central scientific idea in weathering breaks down rock?",
           "choices": [
-            "How can repeated freezing and thawing widen a crack?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Weathering breaks rock into smaller pieces or changes its minerals at or near Earth's surface. It can be physical or chemical.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "How can repeated freezing and thawing widen a crack?",
-          "why": "How can repeated freezing and thawing widen a crack? is the key idea explained in this lesson: Weathering breaks rock into smaller pieces or changes its minerals at or near Earth's surface. It can be physical or chemical."
+          "answer": "Weathering breaks rock into smaller pieces or changes its minerals at or near Earth's surface. It can be physical or chemical.",
+          "why": "This lesson explains: Weathering breaks rock into smaller pieces or changes its minerals at or near Earth's surface. It can be physical or chemical."
         },
         {
-          "q": "Which example best applies the idea of weathering breaks down rock?",
+          "q": "Which example best represents weathering breaks down rock?",
           "choices": [
-            "Does physical weathering necessarily change a rock's chemical composition?",
-            "A situation unrelated to weathering breaks down rock",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "Water entering a crack can freeze and expand, gradually widening the crack and breaking rock apart.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "Does physical weathering necessarily change a rock's chemical composition?",
-          "why": "The example demonstrates the concept in a familiar situation: Does physical weathering necessarily change a rock's chemical composition?"
+          "answer": "Water entering a crack can freeze and expand, gradually widening the crack and breaking rock apart.",
+          "why": "This example applies the idea: Water entering a crack can freeze and expand, gradually widening the crack and breaking rock apart."
         },
         {
-          "q": "Water freezes, expands and pushes against the crack",
+          "q": "What important detail should be remembered about weathering breaks down rock?",
           "choices": [
-            "Confusing feature: weathering happens where the rock is; erosion is the movement of the loosened material.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Physical weathering changes size or shape without changing the rock's chemical makeup. Chemical weathering changes minerals through reactions with substances such as water or weak acids.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: weathering happens where the rock is; erosion is the movement of the loosened material.",
-          "why": "Confusing feature: weathering happens where the rock is; erosion is the movement of the loosened material. follows from the scientific explanation: Physical weathering changes size or shape without changing the rock's chemical makeup. Chemical weathering changes minerals through reactions with substances such as water or weak acids."
+          "answer": "Physical weathering changes size or shape without changing the rock's chemical makeup. Chemical weathering changes minerals through reactions with substances such as water or weak acids.",
+          "why": "Physical weathering changes size or shape without changing the rock's chemical makeup. Chemical weathering changes minerals through reactions with substances such as water or weak acids."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about weathering breaks down rock?",
+          "q": "Which statement is consistent with the lesson on weathering breaks down rock?",
           "choices": [
-            "Compare a cracked rock with sediment carried away by a stream.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "Weathering breaks rock into smaller pieces or changes its minerals at or near Earth's surface. It can be physical or chemical.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Compare a cracked rock with sediment carried away by a stream.",
-          "why": "Compare a cracked rock with sediment carried away by a stream."
+          "answer": "Weathering breaks rock into smaller pieces or changes its minerals at or near Earth's surface. It can be physical or chemical.",
+          "why": "The statement matches the scientific explanation: Weathering breaks rock into smaller pieces or changes its minerals at or near Earth's surface. It can be physical or chemical."
         },
         {
-          "q": "What would be a useful way to investigate or model weathering breaks down rock?",
+          "q": "How could a student investigate or model weathering breaks down rock?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. Physical weathering changes size or shape without changing the rock's chemical makeup. Chemical weathering changes minerals through reactions with substances such as water or weak acids."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about weathering breaks down rock. Explain what evidence would support your conclusion.",
@@ -383,61 +387,62 @@
           "A fast stream carries sand and small stones; when the water slows, some sediment settles on the stream bed."
         ]
       ],
-      "example": "Which process moves sediment from one place to another?",
+      "example": "A fast stream carries sand and small stones; when the water slows, some sediment settles on the stream bed.",
       "quiz": [
         {
-          "q": "Erosion",
+          "q": "What is the central scientific idea in erosion and deposition?",
           "choices": [
-            "What is likely when a river slows and can no longer carry as much sediment?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Erosion moves weathered material from one place to another. Deposition happens when transported material is dropped.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "What is likely when a river slows and can no longer carry as much sediment?",
-          "why": "What is likely when a river slows and can no longer carry as much sediment? is the key idea explained in this lesson: Erosion moves weathered material from one place to another. Deposition happens when transported material is dropped."
+          "answer": "Erosion moves weathered material from one place to another. Deposition happens when transported material is dropped.",
+          "why": "This lesson explains: Erosion moves weathered material from one place to another. Deposition happens when transported material is dropped."
         },
         {
-          "q": "Which example best applies the idea of erosion and deposition?",
+          "q": "Which example best represents erosion and deposition?",
           "choices": [
-            "Which process moves sediment from one place to another?",
-            "A situation unrelated to erosion and deposition",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "A fast stream carries sand and small stones; when the water slows, some sediment settles on the stream bed.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "Which process moves sediment from one place to another?",
-          "why": "The example demonstrates the concept in a familiar situation: Which process moves sediment from one place to another?"
+          "answer": "A fast stream carries sand and small stones; when the water slows, some sediment settles on the stream bed.",
+          "why": "This example applies the idea: A fast stream carries sand and small stones; when the water slows, some sediment settles on the stream bed."
         },
         {
-          "q": "Deposition",
+          "q": "What important detail should be remembered about erosion and deposition?",
           "choices": [
-            "Confusing feature: weathering breaks material down; erosion transports it; deposition leaves it somewhere new.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Water, wind, ice and gravity can move sediment. The amount carried depends on factors such as flow speed, slope, particle size and vegetation.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: weathering breaks material down; erosion transports it; deposition leaves it somewhere new.",
-          "why": "Confusing feature: weathering breaks material down; erosion transports it; deposition leaves it somewhere new. follows from the scientific explanation: Water, wind, ice and gravity can move sediment. The amount carried depends on factors such as flow speed, slope, particle size and vegetation."
+          "answer": "Water, wind, ice and gravity can move sediment. The amount carried depends on factors such as flow speed, slope, particle size and vegetation.",
+          "why": "Water, wind, ice and gravity can move sediment. The amount carried depends on factors such as flow speed, slope, particle size and vegetation."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about erosion and deposition?",
+          "q": "Which statement is consistent with the lesson on erosion and deposition?",
           "choices": [
-            "Use a tray of sand and gently flowing water to observe where sediment moves and settles.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "Erosion moves weathered material from one place to another. Deposition happens when transported material is dropped.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Use a tray of sand and gently flowing water to observe where sediment moves and settles.",
-          "why": "Use a tray of sand and gently flowing water to observe where sediment moves and settles."
+          "answer": "Erosion moves weathered material from one place to another. Deposition happens when transported material is dropped.",
+          "why": "The statement matches the scientific explanation: Erosion moves weathered material from one place to another. Deposition happens when transported material is dropped."
         },
         {
-          "q": "What would be a useful way to investigate or model erosion and deposition?",
+          "q": "How could a student investigate or model erosion and deposition?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. Water, wind, ice and gravity can move sediment. The amount carried depends on factors such as flow speed, slope, particle size and vegetation."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about erosion and deposition. Explain what evidence would support your conclusion.",
@@ -472,61 +477,62 @@
           "A garden soil sample may contain sand grains, dark organic matter, tiny organisms, air spaces and moisture."
         ]
       ],
-      "example": "Which soil component comes from decayed plant and animal material?",
+      "example": "A garden soil sample may contain sand grains, dark organic matter, tiny organisms, air spaces and moisture.",
       "quiz": [
         {
-          "q": "Organic matter",
+          "q": "What is the central scientific idea in soil is a mixture?",
           "choices": [
-            "Why do air spaces matter in soil?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Soil commonly contains mineral particles, decaying organic matter, water, air and living organisms.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "Why do air spaces matter in soil?",
-          "why": "Why do air spaces matter in soil? is the key idea explained in this lesson: Soil commonly contains mineral particles, decaying organic matter, water, air and living organisms."
+          "answer": "Soil commonly contains mineral particles, decaying organic matter, water, air and living organisms.",
+          "why": "This lesson explains: Soil commonly contains mineral particles, decaying organic matter, water, air and living organisms."
         },
         {
-          "q": "Which example best applies the idea of soil is a mixture?",
+          "q": "Which example best represents soil is a mixture?",
           "choices": [
-            "Which soil component comes from decayed plant and animal material?",
-            "A situation unrelated to soil is a mixture",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "A garden soil sample may contain sand grains, dark organic matter, tiny organisms, air spaces and moisture.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "Which soil component comes from decayed plant and animal material?",
-          "why": "The example demonstrates the concept in a familiar situation: Which soil component comes from decayed plant and animal material?"
+          "answer": "A garden soil sample may contain sand grains, dark organic matter, tiny organisms, air spaces and moisture.",
+          "why": "This example applies the idea: A garden soil sample may contain sand grains, dark organic matter, tiny organisms, air spaces and moisture."
         },
         {
-          "q": "They allow air to reach plant roots and soil organisms",
+          "q": "What important detail should be remembered about soil is a mixture?",
           "choices": [
-            "Confusing feature: soil is not simply ground-up rock; it is a mixture that includes living and once-living material.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Soil properties such as particle size, drainage and nutrient content influence which plants can grow. Different soils contain different proportions of these components.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: soil is not simply ground-up rock; it is a mixture that includes living and once-living material.",
-          "why": "Confusing feature: soil is not simply ground-up rock; it is a mixture that includes living and once-living material. follows from the scientific explanation: Soil properties such as particle size, drainage and nutrient content influence which plants can grow. Different soils contain different proportions of these components."
+          "answer": "Soil properties such as particle size, drainage and nutrient content influence which plants can grow. Different soils contain different proportions of these components.",
+          "why": "Soil properties such as particle size, drainage and nutrient content influence which plants can grow. Different soils contain different proportions of these components."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about soil is a mixture?",
+          "q": "Which statement is consistent with the lesson on soil is a mixture?",
           "choices": [
-            "Compare how quickly equal amounts of water drain through different soil samples.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "Soil commonly contains mineral particles, decaying organic matter, water, air and living organisms.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Compare how quickly equal amounts of water drain through different soil samples.",
-          "why": "Compare how quickly equal amounts of water drain through different soil samples."
+          "answer": "Soil commonly contains mineral particles, decaying organic matter, water, air and living organisms.",
+          "why": "The statement matches the scientific explanation: Soil commonly contains mineral particles, decaying organic matter, water, air and living organisms."
         },
         {
-          "q": "What would be a useful way to investigate or model soil is a mixture?",
+          "q": "How could a student investigate or model soil is a mixture?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. Soil properties such as particle size, drainage and nutrient content influence which plants can grow. Different soils contain different proportions of these components."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about soil is a mixture. Explain what evidence would support your conclusion.",
@@ -561,61 +567,62 @@
           "A shell impression preserved in sedimentary rock can show that an area once had conditions where shell-producing organisms lived."
         ]
       ],
-      "example": "What can a fossil provide evidence about?",
+      "example": "A shell impression preserved in sedimentary rock can show that an area once had conditions where shell-producing organisms lived.",
       "quiz": [
         {
-          "q": "Organisms and environments from the past",
+          "q": "What is the central scientific idea in fossils provide evidence?",
           "choices": [
-            "Why might a fossil shell be found far from the modern ocean?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Fossils are preserved remains, traces or impressions of organisms from the past. They provide evidence about earlier life and environments.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "Why might a fossil shell be found far from the modern ocean?",
-          "why": "Why might a fossil shell be found far from the modern ocean? is the key idea explained in this lesson: Fossils are preserved remains, traces or impressions of organisms from the past. They provide evidence about earlier life and environments."
+          "answer": "Fossils are preserved remains, traces or impressions of organisms from the past. They provide evidence about earlier life and environments.",
+          "why": "This lesson explains: Fossils are preserved remains, traces or impressions of organisms from the past. They provide evidence about earlier life and environments."
         },
         {
-          "q": "Which example best applies the idea of fossils provide evidence?",
+          "q": "Which example best represents fossils provide evidence?",
           "choices": [
-            "What can a fossil provide evidence about?",
-            "A situation unrelated to fossils provide evidence",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "A shell impression preserved in sedimentary rock can show that an area once had conditions where shell-producing organisms lived.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "What can a fossil provide evidence about?",
-          "why": "The example demonstrates the concept in a familiar situation: What can a fossil provide evidence about?"
+          "answer": "A shell impression preserved in sedimentary rock can show that an area once had conditions where shell-producing organisms lived.",
+          "why": "This example applies the idea: A shell impression preserved in sedimentary rock can show that an area once had conditions where shell-producing organisms lived."
         },
         {
-          "q": "The area may have been underwater in the past or the fossil may have been transported",
+          "q": "What important detail should be remembered about fossils provide evidence?",
           "choices": [
-            "Confusing feature: a fossil is not always a complete body; footprints and burrows can also be fossils.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Many fossils form when remains or traces are buried by sediment and preserved over long periods. Fossils are more common in some sedimentary rocks than in many other rock types.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: a fossil is not always a complete body; footprints and burrows can also be fossils.",
-          "why": "Confusing feature: a fossil is not always a complete body; footprints and burrows can also be fossils. follows from the scientific explanation: Many fossils form when remains or traces are buried by sediment and preserved over long periods. Fossils are more common in some sedimentary rocks than in many other rock types."
+          "answer": "Many fossils form when remains or traces are buried by sediment and preserved over long periods. Fossils are more common in some sedimentary rocks than in many other rock types.",
+          "why": "Many fossils form when remains or traces are buried by sediment and preserved over long periods. Fossils are more common in some sedimentary rocks than in many other rock types."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about fossils provide evidence?",
+          "q": "Which statement is consistent with the lesson on fossils provide evidence?",
           "choices": [
-            "Compare fossil evidence with observations of organisms living in an environment today.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "Fossils are preserved remains, traces or impressions of organisms from the past. They provide evidence about earlier life and environments.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Compare fossil evidence with observations of organisms living in an environment today.",
-          "why": "Compare fossil evidence with observations of organisms living in an environment today."
+          "answer": "Fossils are preserved remains, traces or impressions of organisms from the past. They provide evidence about earlier life and environments.",
+          "why": "The statement matches the scientific explanation: Fossils are preserved remains, traces or impressions of organisms from the past. They provide evidence about earlier life and environments."
         },
         {
-          "q": "What would be a useful way to investigate or model fossils provide evidence?",
+          "q": "How could a student investigate or model fossils provide evidence?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. Many fossils form when remains or traces are buried by sediment and preserved over long periods. Fossils are more common in some sedimentary rocks than in many other rock types."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about fossils provide evidence. Explain what evidence would support your conclusion.",
@@ -650,61 +657,62 @@
           "A seismograph records ground vibrations so scientists can study the waves produced by an earthquake."
         ]
       ],
-      "example": "What is a fault in Earth's crust?",
+      "example": "A seismograph records ground vibrations so scientists can study the waves produced by an earthquake.",
       "quiz": [
         {
-          "q": "A break or fracture along which rocks can move",
+          "q": "What is the central scientific idea in earthquakes and ground movement?",
           "choices": [
-            "What does a seismograph record?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "An earthquake occurs when stored energy is released as rocks suddenly move along a fault, producing vibrations that travel through Earth.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "What does a seismograph record?",
-          "why": "What does a seismograph record? is the key idea explained in this lesson: An earthquake occurs when stored energy is released as rocks suddenly move along a fault, producing vibrations that travel through Earth."
+          "answer": "An earthquake occurs when stored energy is released as rocks suddenly move along a fault, producing vibrations that travel through Earth.",
+          "why": "This lesson explains: An earthquake occurs when stored energy is released as rocks suddenly move along a fault, producing vibrations that travel through Earth."
         },
         {
-          "q": "Which example best applies the idea of earthquakes and ground movement?",
+          "q": "Which example best represents earthquakes and ground movement?",
           "choices": [
-            "What is a fault in Earth's crust?",
-            "A situation unrelated to earthquakes and ground movement",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "A seismograph records ground vibrations so scientists can study the waves produced by an earthquake.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "What is a fault in Earth's crust?",
-          "why": "The example demonstrates the concept in a familiar situation: What is a fault in Earth's crust?"
+          "answer": "A seismograph records ground vibrations so scientists can study the waves produced by an earthquake.",
+          "why": "This example applies the idea: A seismograph records ground vibrations so scientists can study the waves produced by an earthquake."
         },
         {
-          "q": "Ground vibrations from seismic waves",
+          "q": "What important detail should be remembered about earthquakes and ground movement?",
           "choices": [
-            "Confusing feature: not every earthquake causes major damage; effects depend on many conditions, including depth, distance and building design.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Earth's outer shell is divided into moving plates. Stress can build where rocks resist movement and then be released suddenly. Earthquake strength and effects vary.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: not every earthquake causes major damage; effects depend on many conditions, including depth, distance and building design.",
-          "why": "Confusing feature: not every earthquake causes major damage; effects depend on many conditions, including depth, distance and building design. follows from the scientific explanation: Earth's outer shell is divided into moving plates. Stress can build where rocks resist movement and then be released suddenly. Earthquake strength and effects vary."
+          "answer": "Earth's outer shell is divided into moving plates. Stress can build where rocks resist movement and then be released suddenly. Earthquake strength and effects vary.",
+          "why": "Earth's outer shell is divided into moving plates. Stress can build where rocks resist movement and then be released suddenly. Earthquake strength and effects vary."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about earthquakes and ground movement?",
+          "q": "Which statement is consistent with the lesson on earthquakes and ground movement?",
           "choices": [
-            "Use a simple spring model to represent how stored energy can be released as movement.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "An earthquake occurs when stored energy is released as rocks suddenly move along a fault, producing vibrations that travel through Earth.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Use a simple spring model to represent how stored energy can be released as movement.",
-          "why": "Use a simple spring model to represent how stored energy can be released as movement."
+          "answer": "An earthquake occurs when stored energy is released as rocks suddenly move along a fault, producing vibrations that travel through Earth.",
+          "why": "The statement matches the scientific explanation: An earthquake occurs when stored energy is released as rocks suddenly move along a fault, producing vibrations that travel through Earth."
         },
         {
-          "q": "What would be a useful way to investigate or model earthquakes and ground movement?",
+          "q": "How could a student investigate or model earthquakes and ground movement?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. Earth's outer shell is divided into moving plates. Stress can build where rocks resist movement and then be released suddenly. Earthquake strength and effects vary."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about earthquakes and ground movement. Explain what evidence would support your conclusion.",
@@ -739,61 +747,62 @@
           "When magma reaches the surface during an eruption, it is called lava and may cool to form igneous rock."
         ]
       ],
-      "example": "What is molten rock called while it is underground?",
+      "example": "When magma reaches the surface during an eruption, it is called lava and may cool to form igneous rock.",
       "quiz": [
         {
-          "q": "Magma",
+          "q": "What is the central scientific idea in volcanoes and magma?",
           "choices": [
-            "What does magma become when it reaches Earth's surface?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "A volcano is an opening or landform through which molten rock, gases and ash can reach Earth's surface. Molten rock underground is called magma; at the surface it is lava.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "What does magma become when it reaches Earth's surface?",
-          "why": "What does magma become when it reaches Earth's surface? is the key idea explained in this lesson: A volcano is an opening or landform through which molten rock, gases and ash can reach Earth's surface. Molten rock underground is called magma; at the surface it is lava."
+          "answer": "A volcano is an opening or landform through which molten rock, gases and ash can reach Earth's surface. Molten rock underground is called magma; at the surface it is lava.",
+          "why": "This lesson explains: A volcano is an opening or landform through which molten rock, gases and ash can reach Earth's surface. Molten rock underground is called magma; at the surface it is lava."
         },
         {
-          "q": "Which example best applies the idea of volcanoes and magma?",
+          "q": "Which example best represents volcanoes and magma?",
           "choices": [
-            "What is molten rock called while it is underground?",
-            "A situation unrelated to volcanoes and magma",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "When magma reaches the surface during an eruption, it is called lava and may cool to form igneous rock.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "What is molten rock called while it is underground?",
-          "why": "The example demonstrates the concept in a familiar situation: What is molten rock called while it is underground?"
+          "answer": "When magma reaches the surface during an eruption, it is called lava and may cool to form igneous rock.",
+          "why": "This example applies the idea: When magma reaches the surface during an eruption, it is called lava and may cool to form igneous rock."
         },
         {
-          "q": "Lava",
+          "q": "What important detail should be remembered about volcanoes and magma?",
           "choices": [
-            "Confusing feature: magma and lava describe molten rock in different locations.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Volcanoes are often found near plate boundaries, although some occur over hot spots. Eruptions differ, and scientists monitor signs such as earthquakes and gas changes.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: magma and lava describe molten rock in different locations.",
-          "why": "Confusing feature: magma and lava describe molten rock in different locations. follows from the scientific explanation: Volcanoes are often found near plate boundaries, although some occur over hot spots. Eruptions differ, and scientists monitor signs such as earthquakes and gas changes."
+          "answer": "Volcanoes are often found near plate boundaries, although some occur over hot spots. Eruptions differ, and scientists monitor signs such as earthquakes and gas changes.",
+          "why": "Volcanoes are often found near plate boundaries, although some occur over hot spots. Eruptions differ, and scientists monitor signs such as earthquakes and gas changes."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about volcanoes and magma?",
+          "q": "Which statement is consistent with the lesson on volcanoes and magma?",
           "choices": [
-            "Label a volcano diagram with magma, vent, crater and lava.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "A volcano is an opening or landform through which molten rock, gases and ash can reach Earth's surface. Molten rock underground is called magma; at the surface it is lava.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Label a volcano diagram with magma, vent, crater and lava.",
-          "why": "Label a volcano diagram with magma, vent, crater and lava."
+          "answer": "A volcano is an opening or landform through which molten rock, gases and ash can reach Earth's surface. Molten rock underground is called magma; at the surface it is lava.",
+          "why": "The statement matches the scientific explanation: A volcano is an opening or landform through which molten rock, gases and ash can reach Earth's surface. Molten rock underground is called magma; at the surface it is lava."
         },
         {
-          "q": "What would be a useful way to investigate or model volcanoes and magma?",
+          "q": "How could a student investigate or model volcanoes and magma?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. Volcanoes are often found near plate boundaries, although some occur over hot spots. Eruptions differ, and scientists monitor signs such as earthquakes and gas changes."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about volcanoes and magma. Explain what evidence would support your conclusion.",
@@ -828,61 +837,62 @@
           "A school emergency plan identifies safe meeting points, communication steps and ways to follow official instructions."
         ]
       ],
-      "example": "Which action helps a community prepare for a natural hazard?",
+      "example": "A school emergency plan identifies safe meeting points, communication steps and ways to follow official instructions.",
       "quiz": [
         {
-          "q": "Practising an emergency plan and following official advice",
+          "q": "What is the central scientific idea in natural hazards and preparedness?",
           "choices": [
-            "Why can the same hazard affect two communities differently?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Natural hazards are events or processes that can threaten people or places. Risk depends on the hazard, exposure and how prepared a community is.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "Why can the same hazard affect two communities differently?",
-          "why": "Why can the same hazard affect two communities differently? is the key idea explained in this lesson: Natural hazards are events or processes that can threaten people or places. Risk depends on the hazard, exposure and how prepared a community is."
+          "answer": "Natural hazards are events or processes that can threaten people or places. Risk depends on the hazard, exposure and how prepared a community is.",
+          "why": "This lesson explains: Natural hazards are events or processes that can threaten people or places. Risk depends on the hazard, exposure and how prepared a community is."
         },
         {
-          "q": "Which example best applies the idea of natural hazards and preparedness?",
+          "q": "Which example best represents natural hazards and preparedness?",
           "choices": [
-            "Which action helps a community prepare for a natural hazard?",
-            "A situation unrelated to natural hazards and preparedness",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "A school emergency plan identifies safe meeting points, communication steps and ways to follow official instructions.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "Which action helps a community prepare for a natural hazard?",
-          "why": "The example demonstrates the concept in a familiar situation: Which action helps a community prepare for a natural hazard?"
+          "answer": "A school emergency plan identifies safe meeting points, communication steps and ways to follow official instructions.",
+          "why": "This example applies the idea: A school emergency plan identifies safe meeting points, communication steps and ways to follow official instructions."
         },
         {
-          "q": "Their exposure, buildings, resources and preparedness may differ",
+          "q": "What important detail should be remembered about natural hazards and preparedness?",
           "choices": [
-            "Confusing feature: people cannot prevent every natural hazard, but preparation can reduce risk.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Earthquakes, floods, bushfires, storms and volcanic activity are examples. Planning, warnings, safer buildings and practiced response plans can reduce harm.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: people cannot prevent every natural hazard, but preparation can reduce risk.",
-          "why": "Confusing feature: people cannot prevent every natural hazard, but preparation can reduce risk. follows from the scientific explanation: Earthquakes, floods, bushfires, storms and volcanic activity are examples. Planning, warnings, safer buildings and practiced response plans can reduce harm."
+          "answer": "Earthquakes, floods, bushfires, storms and volcanic activity are examples. Planning, warnings, safer buildings and practiced response plans can reduce harm.",
+          "why": "Earthquakes, floods, bushfires, storms and volcanic activity are examples. Planning, warnings, safer buildings and practiced response plans can reduce harm."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about natural hazards and preparedness?",
+          "q": "Which statement is consistent with the lesson on natural hazards and preparedness?",
           "choices": [
-            "Evaluate whether an emergency plan gives clear roles and reliable communication.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "Natural hazards are events or processes that can threaten people or places. Risk depends on the hazard, exposure and how prepared a community is.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Evaluate whether an emergency plan gives clear roles and reliable communication.",
-          "why": "Evaluate whether an emergency plan gives clear roles and reliable communication."
+          "answer": "Natural hazards are events or processes that can threaten people or places. Risk depends on the hazard, exposure and how prepared a community is.",
+          "why": "The statement matches the scientific explanation: Natural hazards are events or processes that can threaten people or places. Risk depends on the hazard, exposure and how prepared a community is."
         },
         {
-          "q": "What would be a useful way to investigate or model natural hazards and preparedness?",
+          "q": "How could a student investigate or model natural hazards and preparedness?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. Earthquakes, floods, bushfires, storms and volcanic activity are examples. Planning, warnings, safer buildings and practiced response plans can reduce harm."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about natural hazards and preparedness. Explain what evidence would support your conclusion.",
@@ -917,61 +927,62 @@
           "Earth is a planet that orbits the Sun; the Moon is a natural satellite that orbits Earth."
         ]
       ],
-      "example": "What is at the centre of our Solar System?",
+      "example": "Earth is a planet that orbits the Sun; the Moon is a natural satellite that orbits Earth.",
       "quiz": [
         {
-          "q": "The Sun",
+          "q": "What is the central scientific idea in the solar system?",
           "choices": [
-            "Which statement correctly describes the Moon?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "The Solar System contains the Sun, eight planets and many smaller objects, including dwarf planets, moons, asteroids and comets.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "Which statement correctly describes the Moon?",
-          "why": "Which statement correctly describes the Moon? is the key idea explained in this lesson: The Solar System contains the Sun, eight planets and many smaller objects, including dwarf planets, moons, asteroids and comets."
+          "answer": "The Solar System contains the Sun, eight planets and many smaller objects, including dwarf planets, moons, asteroids and comets.",
+          "why": "This lesson explains: The Solar System contains the Sun, eight planets and many smaller objects, including dwarf planets, moons, asteroids and comets."
         },
         {
-          "q": "Which example best applies the idea of the solar system?",
+          "q": "Which example best represents the solar system?",
           "choices": [
-            "What is at the centre of our Solar System?",
-            "A situation unrelated to the solar system",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "Earth is a planet that orbits the Sun; the Moon is a natural satellite that orbits Earth.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "What is at the centre of our Solar System?",
-          "why": "The example demonstrates the concept in a familiar situation: What is at the centre of our Solar System?"
+          "answer": "Earth is a planet that orbits the Sun; the Moon is a natural satellite that orbits Earth.",
+          "why": "This example applies the idea: Earth is a planet that orbits the Sun; the Moon is a natural satellite that orbits Earth."
         },
         {
-          "q": "It is a natural satellite that orbits Earth",
+          "q": "What important detail should be remembered about the solar system?",
           "choices": [
-            "Confusing feature: the Sun is a star, not a planet.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "The Sun is a star at the centre of the Solar System. Planets orbit the Sun, while many moons orbit planets. The objects differ greatly in size and composition.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: the Sun is a star, not a planet.",
-          "why": "Confusing feature: the Sun is a star, not a planet. follows from the scientific explanation: The Sun is a star at the centre of the Solar System. Planets orbit the Sun, while many moons orbit planets. The objects differ greatly in size and composition."
+          "answer": "The Sun is a star at the centre of the Solar System. Planets orbit the Sun, while many moons orbit planets. The objects differ greatly in size and composition.",
+          "why": "The Sun is a star at the centre of the Solar System. Planets orbit the Sun, while many moons orbit planets. The objects differ greatly in size and composition."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about the solar system?",
+          "q": "Which statement is consistent with the lesson on the solar system?",
           "choices": [
-            "Create a scale-aware diagram and explain why distances are difficult to show accurately on one page.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "The Solar System contains the Sun, eight planets and many smaller objects, including dwarf planets, moons, asteroids and comets.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Create a scale-aware diagram and explain why distances are difficult to show accurately on one page.",
-          "why": "Create a scale-aware diagram and explain why distances are difficult to show accurately on one page."
+          "answer": "The Solar System contains the Sun, eight planets and many smaller objects, including dwarf planets, moons, asteroids and comets.",
+          "why": "The statement matches the scientific explanation: The Solar System contains the Sun, eight planets and many smaller objects, including dwarf planets, moons, asteroids and comets."
         },
         {
-          "q": "What would be a useful way to investigate or model the solar system?",
+          "q": "How could a student investigate or model the solar system?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. The Sun is a star at the centre of the Solar System. Planets orbit the Sun, while many moons orbit planets. The objects differ greatly in size and composition."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about the solar system. Explain what evidence would support your conclusion.",
@@ -1006,61 +1017,62 @@
           "Earth and Mars are rocky inner planets, while Jupiter and Saturn are large outer planets."
         ]
       ],
-      "example": "Which group contains only inner planets?",
+      "example": "Earth and Mars are rocky inner planets, while Jupiter and Saturn are large outer planets.",
       "quiz": [
         {
-          "q": "Mercury, Venus, Earth and Mars",
+          "q": "What is the central scientific idea in the inner and outer planets?",
           "choices": [
-            "What is a broad difference between inner and outer planets?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "The four inner planets are Mercury, Venus, Earth and Mars. The outer planets are Jupiter, Saturn, Uranus and Neptune.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "What is a broad difference between inner and outer planets?",
-          "why": "What is a broad difference between inner and outer planets? is the key idea explained in this lesson: The four inner planets are Mercury, Venus, Earth and Mars. The outer planets are Jupiter, Saturn, Uranus and Neptune."
+          "answer": "The four inner planets are Mercury, Venus, Earth and Mars. The outer planets are Jupiter, Saturn, Uranus and Neptune.",
+          "why": "This lesson explains: The four inner planets are Mercury, Venus, Earth and Mars. The outer planets are Jupiter, Saturn, Uranus and Neptune."
         },
         {
-          "q": "Which example best applies the idea of the inner and outer planets?",
+          "q": "Which example best represents the inner and outer planets?",
           "choices": [
-            "Which group contains only inner planets?",
-            "A situation unrelated to the inner and outer planets",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "Earth and Mars are rocky inner planets, while Jupiter and Saturn are large outer planets.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "Which group contains only inner planets?",
-          "why": "The example demonstrates the concept in a familiar situation: Which group contains only inner planets?"
+          "answer": "Earth and Mars are rocky inner planets, while Jupiter and Saturn are large outer planets.",
+          "why": "This example applies the idea: Earth and Mars are rocky inner planets, while Jupiter and Saturn are large outer planets."
         },
         {
-          "q": "Inner planets are rocky; outer planets are much larger gas or ice giants",
+          "q": "What important detail should be remembered about the inner and outer planets?",
           "choices": [
-            "Confusing feature: Pluto is classified as a dwarf planet, not one of the eight planets.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Inner planets are relatively small and rocky. The outer planets are much larger and are mainly gas or ice giants, with rings and many moons among them.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: Pluto is classified as a dwarf planet, not one of the eight planets.",
-          "why": "Confusing feature: Pluto is classified as a dwarf planet, not one of the eight planets. follows from the scientific explanation: Inner planets are relatively small and rocky. The outer planets are much larger and are mainly gas or ice giants, with rings and many moons among them."
+          "answer": "Inner planets are relatively small and rocky. The outer planets are much larger and are mainly gas or ice giants, with rings and many moons among them.",
+          "why": "Inner planets are relatively small and rocky. The outer planets are much larger and are mainly gas or ice giants, with rings and many moons among them."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about the inner and outer planets?",
+          "q": "Which statement is consistent with the lesson on the inner and outer planets?",
           "choices": [
-            "Sort planet information cards by location and broad composition.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "The four inner planets are Mercury, Venus, Earth and Mars. The outer planets are Jupiter, Saturn, Uranus and Neptune.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Sort planet information cards by location and broad composition.",
-          "why": "Sort planet information cards by location and broad composition."
+          "answer": "The four inner planets are Mercury, Venus, Earth and Mars. The outer planets are Jupiter, Saturn, Uranus and Neptune.",
+          "why": "The statement matches the scientific explanation: The four inner planets are Mercury, Venus, Earth and Mars. The outer planets are Jupiter, Saturn, Uranus and Neptune."
         },
         {
-          "q": "What would be a useful way to investigate or model the inner and outer planets?",
+          "q": "How could a student investigate or model the inner and outer planets?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. Inner planets are relatively small and rocky. The outer planets are much larger and are mainly gas or ice giants, with rings and many moons among them."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about the inner and outer planets. Explain what evidence would support your conclusion.",
@@ -1095,61 +1107,62 @@
           "A globe lit by a lamp shows that only the half facing the lamp is illuminated at one time."
         ]
       ],
-      "example": "What causes the regular cycle of day and night?",
+      "example": "A globe lit by a lamp shows that only the half facing the lamp is illuminated at one time.",
       "quiz": [
         {
-          "q": "Earth rotating on its axis",
+          "q": "What is the central scientific idea in day and night?",
           "choices": [
-            "If a place is turned away from the Sun, what does it experience?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Earth rotates on its axis. The side facing the Sun experiences day, while the side turned away experiences night.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "If a place is turned away from the Sun, what does it experience?",
-          "why": "If a place is turned away from the Sun, what does it experience? is the key idea explained in this lesson: Earth rotates on its axis. The side facing the Sun experiences day, while the side turned away experiences night."
+          "answer": "Earth rotates on its axis. The side facing the Sun experiences day, while the side turned away experiences night.",
+          "why": "This lesson explains: Earth rotates on its axis. The side facing the Sun experiences day, while the side turned away experiences night."
         },
         {
-          "q": "Which example best applies the idea of day and night?",
+          "q": "Which example best represents day and night?",
           "choices": [
-            "What causes the regular cycle of day and night?",
-            "A situation unrelated to day and night",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "A globe lit by a lamp shows that only the half facing the lamp is illuminated at one time.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "What causes the regular cycle of day and night?",
-          "why": "The example demonstrates the concept in a familiar situation: What causes the regular cycle of day and night?"
+          "answer": "A globe lit by a lamp shows that only the half facing the lamp is illuminated at one time.",
+          "why": "This example applies the idea: A globe lit by a lamp shows that only the half facing the lamp is illuminated at one time."
         },
         {
-          "q": "Night",
+          "q": "What important detail should be remembered about day and night?",
           "choices": [
-            "Confusing feature: Earth's daily rotation is different from its yearly orbit around the Sun.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "One complete rotation takes about 24 hours. The Sun appears to move across the sky because Earth rotates, not because the Sun travels around Earth each day.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: Earth's daily rotation is different from its yearly orbit around the Sun.",
-          "why": "Confusing feature: Earth's daily rotation is different from its yearly orbit around the Sun. follows from the scientific explanation: One complete rotation takes about 24 hours. The Sun appears to move across the sky because Earth rotates, not because the Sun travels around Earth each day."
+          "answer": "One complete rotation takes about 24 hours. The Sun appears to move across the sky because Earth rotates, not because the Sun travels around Earth each day.",
+          "why": "One complete rotation takes about 24 hours. The Sun appears to move across the sky because Earth rotates, not because the Sun travels around Earth each day."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about day and night?",
+          "q": "Which statement is consistent with the lesson on day and night?",
           "choices": [
-            "Use a globe and lamp to model the changing illuminated side as Earth rotates.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "Earth rotates on its axis. The side facing the Sun experiences day, while the side turned away experiences night.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Use a globe and lamp to model the changing illuminated side as Earth rotates.",
-          "why": "Use a globe and lamp to model the changing illuminated side as Earth rotates."
+          "answer": "Earth rotates on its axis. The side facing the Sun experiences day, while the side turned away experiences night.",
+          "why": "The statement matches the scientific explanation: Earth rotates on its axis. The side facing the Sun experiences day, while the side turned away experiences night."
         },
         {
-          "q": "What would be a useful way to investigate or model day and night?",
+          "q": "How could a student investigate or model day and night?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. One complete rotation takes about 24 hours. The Sun appears to move across the sky because Earth rotates, not because the Sun travels around Earth each day."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about day and night. Explain what evidence would support your conclusion.",
@@ -1184,61 +1197,62 @@
           "A calendar year is adjusted over time because Earth's orbital period is slightly longer than 365 days."
         ]
       ],
-      "example": "What does one Earth orbit around the Sun represent?",
+      "example": "A calendar year is adjusted over time because Earth's orbital period is slightly longer than 365 days.",
       "quiz": [
         {
-          "q": "One year",
+          "q": "What is the central scientific idea in earth's orbit and a year?",
           "choices": [
-            "Why are leap years needed?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Earth travels around the Sun in an orbit. One complete orbit takes about 365 and one-quarter days, which is why calendars include leap years.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "Why are leap years needed?",
-          "why": "Why are leap years needed? is the key idea explained in this lesson: Earth travels around the Sun in an orbit. One complete orbit takes about 365 and one-quarter days, which is why calendars include leap years."
+          "answer": "Earth travels around the Sun in an orbit. One complete orbit takes about 365 and one-quarter days, which is why calendars include leap years.",
+          "why": "This lesson explains: Earth travels around the Sun in an orbit. One complete orbit takes about 365 and one-quarter days, which is why calendars include leap years."
         },
         {
-          "q": "Which example best applies the idea of earth's orbit and a year?",
+          "q": "Which example best represents earth's orbit and a year?",
           "choices": [
-            "What does one Earth orbit around the Sun represent?",
-            "A situation unrelated to earth's orbit and a year",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "A calendar year is adjusted over time because Earth's orbital period is slightly longer than 365 days.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "What does one Earth orbit around the Sun represent?",
-          "why": "The example demonstrates the concept in a familiar situation: What does one Earth orbit around the Sun represent?"
+          "answer": "A calendar year is adjusted over time because Earth's orbital period is slightly longer than 365 days.",
+          "why": "This example applies the idea: A calendar year is adjusted over time because Earth's orbital period is slightly longer than 365 days."
         },
         {
-          "q": "To keep the calendar aligned with Earth's extra quarter-day each year",
+          "q": "What important detail should be remembered about earth's orbit and a year?",
           "choices": [
-            "Confusing feature: Earth's orbit causes the year, while Earth's rotation causes the day-and-night cycle.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Earth's axis remains tilted as Earth orbits the Sun. The orbit together with the tilt helps produce the seasons; distance from the Sun is not the main cause.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: Earth's orbit causes the year, while Earth's rotation causes the day-and-night cycle.",
-          "why": "Confusing feature: Earth's orbit causes the year, while Earth's rotation causes the day-and-night cycle. follows from the scientific explanation: Earth's axis remains tilted as Earth orbits the Sun. The orbit together with the tilt helps produce the seasons; distance from the Sun is not the main cause."
+          "answer": "Earth's axis remains tilted as Earth orbits the Sun. The orbit together with the tilt helps produce the seasons; distance from the Sun is not the main cause.",
+          "why": "Earth's axis remains tilted as Earth orbits the Sun. The orbit together with the tilt helps produce the seasons; distance from the Sun is not the main cause."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about earth's orbit and a year?",
+          "q": "Which statement is consistent with the lesson on earth's orbit and a year?",
           "choices": [
-            "Build a model that distinguishes rotation from revolution.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "Earth travels around the Sun in an orbit. One complete orbit takes about 365 and one-quarter days, which is why calendars include leap years.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Build a model that distinguishes rotation from revolution.",
-          "why": "Build a model that distinguishes rotation from revolution."
+          "answer": "Earth travels around the Sun in an orbit. One complete orbit takes about 365 and one-quarter days, which is why calendars include leap years.",
+          "why": "The statement matches the scientific explanation: Earth travels around the Sun in an orbit. One complete orbit takes about 365 and one-quarter days, which is why calendars include leap years."
         },
         {
-          "q": "What would be a useful way to investigate or model earth's orbit and a year?",
+          "q": "How could a student investigate or model earth's orbit and a year?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. Earth's axis remains tilted as Earth orbits the Sun. The orbit together with the tilt helps produce the seasons; distance from the Sun is not the main cause."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about earth's orbit and a year. Explain what evidence would support your conclusion.",
@@ -1273,61 +1287,62 @@
           "A model with a lamp, ball and observer can show why the visible sunlit portion of the Moon changes during an orbit."
         ]
       ],
-      "example": "Does the Moon make its own visible light?",
+      "example": "A model with a lamp, ball and observer can show why the visible sunlit portion of the Moon changes during an orbit.",
       "quiz": [
         {
-          "q": "No, it reflects sunlight",
+          "q": "What is the central scientific idea in the moon's orbit?",
           "choices": [
-            "What causes the Moon's phases as seen from Earth?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "The Moon orbits Earth and takes about a month to complete a cycle relative to the stars. It also rotates, keeping nearly the same side facing Earth.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "What causes the Moon's phases as seen from Earth?",
-          "why": "What causes the Moon's phases as seen from Earth? is the key idea explained in this lesson: The Moon orbits Earth and takes about a month to complete a cycle relative to the stars. It also rotates, keeping nearly the same side facing Earth."
+          "answer": "The Moon orbits Earth and takes about a month to complete a cycle relative to the stars. It also rotates, keeping nearly the same side facing Earth.",
+          "why": "This lesson explains: The Moon orbits Earth and takes about a month to complete a cycle relative to the stars. It also rotates, keeping nearly the same side facing Earth."
         },
         {
-          "q": "Which example best applies the idea of the moon's orbit?",
+          "q": "Which example best represents the moon's orbit?",
           "choices": [
-            "Does the Moon make its own visible light?",
-            "A situation unrelated to the moon's orbit",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "A model with a lamp, ball and observer can show why the visible sunlit portion of the Moon changes during an orbit.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "Does the Moon make its own visible light?",
-          "why": "The example demonstrates the concept in a familiar situation: Does the Moon make its own visible light?"
+          "answer": "A model with a lamp, ball and observer can show why the visible sunlit portion of the Moon changes during an orbit.",
+          "why": "This example applies the idea: A model with a lamp, ball and observer can show why the visible sunlit portion of the Moon changes during an orbit."
         },
         {
-          "q": "The changing view of its sunlit half as it orbits Earth",
+          "q": "What important detail should be remembered about the moon's orbit?",
           "choices": [
-            "Confusing feature: Earth's shadow is not responsible for the normal monthly phases; it causes a lunar eclipse.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "The Moon does not produce its own visible light. It reflects sunlight, and its changing position causes the phases we observe from Earth.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: Earth's shadow is not responsible for the normal monthly phases; it causes a lunar eclipse.",
-          "why": "Confusing feature: Earth's shadow is not responsible for the normal monthly phases; it causes a lunar eclipse. follows from the scientific explanation: The Moon does not produce its own visible light. It reflects sunlight, and its changing position causes the phases we observe from Earth."
+          "answer": "The Moon does not produce its own visible light. It reflects sunlight, and its changing position causes the phases we observe from Earth.",
+          "why": "The Moon does not produce its own visible light. It reflects sunlight, and its changing position causes the phases we observe from Earth."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about the moon's orbit?",
+          "q": "Which statement is consistent with the lesson on the moon's orbit?",
           "choices": [
-            "Use a lamp and ball to model several Moon positions and sketch the visible shape.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "The Moon orbits Earth and takes about a month to complete a cycle relative to the stars. It also rotates, keeping nearly the same side facing Earth.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Use a lamp and ball to model several Moon positions and sketch the visible shape.",
-          "why": "Use a lamp and ball to model several Moon positions and sketch the visible shape."
+          "answer": "The Moon orbits Earth and takes about a month to complete a cycle relative to the stars. It also rotates, keeping nearly the same side facing Earth.",
+          "why": "The statement matches the scientific explanation: The Moon orbits Earth and takes about a month to complete a cycle relative to the stars. It also rotates, keeping nearly the same side facing Earth."
         },
         {
-          "q": "What would be a useful way to investigate or model the moon's orbit?",
+          "q": "How could a student investigate or model the moon's orbit?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. The Moon does not produce its own visible light. It reflects sunlight, and its changing position causes the phases we observe from Earth."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about the moon's orbit. Explain what evidence would support your conclusion.",
@@ -1362,61 +1377,62 @@
           "The Southern Cross is a familiar constellation used as a sky landmark in the Southern Hemisphere."
         ]
       ],
-      "example": "Why do stars appear to move across the night sky?",
+      "example": "The Southern Cross is a familiar constellation used as a sky landmark in the Southern Hemisphere.",
       "quiz": [
         {
-          "q": "Earth rotates",
+          "q": "What is the central scientific idea in patterns in the night sky?",
           "choices": [
-            "What is a constellation?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Stars and constellations appear to change position across the night because Earth rotates. Different constellations are visible at different times of year.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "What is a constellation?",
-          "why": "What is a constellation? is the key idea explained in this lesson: Stars and constellations appear to change position across the night because Earth rotates. Different constellations are visible at different times of year."
+          "answer": "Stars and constellations appear to change position across the night because Earth rotates. Different constellations are visible at different times of year.",
+          "why": "This lesson explains: Stars and constellations appear to change position across the night because Earth rotates. Different constellations are visible at different times of year."
         },
         {
-          "q": "Which example best applies the idea of patterns in the night sky?",
+          "q": "Which example best represents patterns in the night sky?",
           "choices": [
-            "Why do stars appear to move across the night sky?",
-            "A situation unrelated to patterns in the night sky",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "The Southern Cross is a familiar constellation used as a sky landmark in the Southern Hemisphere.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "Why do stars appear to move across the night sky?",
-          "why": "The example demonstrates the concept in a familiar situation: Why do stars appear to move across the night sky?"
+          "answer": "The Southern Cross is a familiar constellation used as a sky landmark in the Southern Hemisphere.",
+          "why": "This example applies the idea: The Southern Cross is a familiar constellation used as a sky landmark in the Southern Hemisphere."
         },
         {
-          "q": "A recognised pattern of stars seen from Earth",
+          "q": "What important detail should be remembered about patterns in the night sky?",
           "choices": [
-            "Confusing feature: stars in a constellation only appear close together in the sky; they may be far apart in space.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "A constellation is a recognised pattern of stars as seen from Earth. The stars in a pattern can be at very different distances from one another.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: stars in a constellation only appear close together in the sky; they may be far apart in space.",
-          "why": "Confusing feature: stars in a constellation only appear close together in the sky; they may be far apart in space. follows from the scientific explanation: A constellation is a recognised pattern of stars as seen from Earth. The stars in a pattern can be at very different distances from one another."
+          "answer": "A constellation is a recognised pattern of stars as seen from Earth. The stars in a pattern can be at very different distances from one another.",
+          "why": "A constellation is a recognised pattern of stars as seen from Earth. The stars in a pattern can be at very different distances from one another."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about patterns in the night sky?",
+          "q": "Which statement is consistent with the lesson on patterns in the night sky?",
           "choices": [
-            "Record the position of a bright star pattern at different times, with adult guidance and safe viewing.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "Stars and constellations appear to change position across the night because Earth rotates. Different constellations are visible at different times of year.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Record the position of a bright star pattern at different times, with adult guidance and safe viewing.",
-          "why": "Record the position of a bright star pattern at different times, with adult guidance and safe viewing."
+          "answer": "Stars and constellations appear to change position across the night because Earth rotates. Different constellations are visible at different times of year.",
+          "why": "The statement matches the scientific explanation: Stars and constellations appear to change position across the night because Earth rotates. Different constellations are visible at different times of year."
         },
         {
-          "q": "What would be a useful way to investigate or model patterns in the night sky?",
+          "q": "How could a student investigate or model patterns in the night sky?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. A constellation is a recognised pattern of stars as seen from Earth. The stars in a pattern can be at very different distances from one another."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about patterns in the night sky. Explain what evidence would support your conclusion.",
@@ -1451,61 +1467,62 @@
           "A forecast describes expected weather this week, while climate data describe typical seasonal rainfall over decades."
         ]
       ],
-      "example": "Which term describes conditions over a short period?",
+      "example": "A forecast describes expected weather this week, while climate data describe typical seasonal rainfall over decades.",
       "quiz": [
         {
-          "q": "Weather",
+          "q": "What is the central scientific idea in weather and climate?",
           "choices": [
-            "Why is one hot day not enough to prove a place has a hot climate?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Weather describes short-term atmospheric conditions, such as temperature, rainfall, wind and cloud. Climate describes long-term patterns in a region.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "Why is one hot day not enough to prove a place has a hot climate?",
-          "why": "Why is one hot day not enough to prove a place has a hot climate? is the key idea explained in this lesson: Weather describes short-term atmospheric conditions, such as temperature, rainfall, wind and cloud. Climate describes long-term patterns in a region."
+          "answer": "Weather describes short-term atmospheric conditions, such as temperature, rainfall, wind and cloud. Climate describes long-term patterns in a region.",
+          "why": "This lesson explains: Weather describes short-term atmospheric conditions, such as temperature, rainfall, wind and cloud. Climate describes long-term patterns in a region."
         },
         {
-          "q": "Which example best applies the idea of weather and climate?",
+          "q": "Which example best represents weather and climate?",
           "choices": [
-            "Which term describes conditions over a short period?",
-            "A situation unrelated to weather and climate",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "A forecast describes expected weather this week, while climate data describe typical seasonal rainfall over decades.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "Which term describes conditions over a short period?",
-          "why": "The example demonstrates the concept in a familiar situation: Which term describes conditions over a short period?"
+          "answer": "A forecast describes expected weather this week, while climate data describe typical seasonal rainfall over decades.",
+          "why": "This example applies the idea: A forecast describes expected weather this week, while climate data describe typical seasonal rainfall over decades."
         },
         {
-          "q": "Climate is based on patterns measured over many years",
+          "q": "What important detail should be remembered about weather and climate?",
           "choices": [
-            "Confusing feature: weather and climate are related but are not interchangeable.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "A single rainy day does not define a climate. Climate patterns are studied using observations collected over many years.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: weather and climate are related but are not interchangeable.",
-          "why": "Confusing feature: weather and climate are related but are not interchangeable. follows from the scientific explanation: A single rainy day does not define a climate. Climate patterns are studied using observations collected over many years."
+          "answer": "A single rainy day does not define a climate. Climate patterns are studied using observations collected over many years.",
+          "why": "A single rainy day does not define a climate. Climate patterns are studied using observations collected over many years."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about weather and climate?",
+          "q": "Which statement is consistent with the lesson on weather and climate?",
           "choices": [
-            "Sort statements into short-term weather observations and long-term climate descriptions.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "Weather describes short-term atmospheric conditions, such as temperature, rainfall, wind and cloud. Climate describes long-term patterns in a region.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Sort statements into short-term weather observations and long-term climate descriptions.",
-          "why": "Sort statements into short-term weather observations and long-term climate descriptions."
+          "answer": "Weather describes short-term atmospheric conditions, such as temperature, rainfall, wind and cloud. Climate describes long-term patterns in a region.",
+          "why": "The statement matches the scientific explanation: Weather describes short-term atmospheric conditions, such as temperature, rainfall, wind and cloud. Climate describes long-term patterns in a region."
         },
         {
-          "q": "What would be a useful way to investigate or model weather and climate?",
+          "q": "How could a student investigate or model weather and climate?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. A single rainy day does not define a climate. Climate patterns are studied using observations collected over many years."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about weather and climate. Explain what evidence would support your conclusion.",
@@ -1540,61 +1557,62 @@
           "A weather station records temperature, rainfall, wind speed and direction at regular times."
         ]
       ],
-      "example": "Which instrument measures rainfall?",
+      "example": "A weather station records temperature, rainfall, wind speed and direction at regular times.",
       "quiz": [
         {
-          "q": "A rain gauge",
+          "q": "What is the central scientific idea in measuring weather?",
           "choices": [
-            "Which instrument measures wind speed?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Weather instruments measure different atmospheric conditions. A thermometer measures temperature, a rain gauge measures rainfall and an anemometer measures wind speed.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "Which instrument measures wind speed?",
-          "why": "Which instrument measures wind speed? is the key idea explained in this lesson: Weather instruments measure different atmospheric conditions. A thermometer measures temperature, a rain gauge measures rainfall and an anemometer measures wind speed."
+          "answer": "Weather instruments measure different atmospheric conditions. A thermometer measures temperature, a rain gauge measures rainfall and an anemometer measures wind speed.",
+          "why": "This lesson explains: Weather instruments measure different atmospheric conditions. A thermometer measures temperature, a rain gauge measures rainfall and an anemometer measures wind speed."
         },
         {
-          "q": "Which example best applies the idea of measuring weather?",
+          "q": "Which example best represents measuring weather?",
           "choices": [
-            "Which instrument measures rainfall?",
-            "A situation unrelated to measuring weather",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "A weather station records temperature, rainfall, wind speed and direction at regular times.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "Which instrument measures rainfall?",
-          "why": "The example demonstrates the concept in a familiar situation: Which instrument measures rainfall?"
+          "answer": "A weather station records temperature, rainfall, wind speed and direction at regular times.",
+          "why": "This example applies the idea: A weather station records temperature, rainfall, wind speed and direction at regular times."
         },
         {
-          "q": "An anemometer",
+          "q": "What important detail should be remembered about measuring weather?",
           "choices": [
-            "Confusing feature: a wind vane shows direction, not speed.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "A wind vane shows wind direction, while a barometer measures air pressure. Consistent methods and units make observations easier to compare.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: a wind vane shows direction, not speed.",
-          "why": "Confusing feature: a wind vane shows direction, not speed. follows from the scientific explanation: A wind vane shows wind direction, while a barometer measures air pressure. Consistent methods and units make observations easier to compare."
+          "answer": "A wind vane shows wind direction, while a barometer measures air pressure. Consistent methods and units make observations easier to compare.",
+          "why": "A wind vane shows wind direction, while a barometer measures air pressure. Consistent methods and units make observations easier to compare."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about measuring weather?",
+          "q": "Which statement is consistent with the lesson on measuring weather?",
           "choices": [
-            "Plan a weather log that records the same measurements at the same times each day.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "Weather instruments measure different atmospheric conditions. A thermometer measures temperature, a rain gauge measures rainfall and an anemometer measures wind speed.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Plan a weather log that records the same measurements at the same times each day.",
-          "why": "Plan a weather log that records the same measurements at the same times each day."
+          "answer": "Weather instruments measure different atmospheric conditions. A thermometer measures temperature, a rain gauge measures rainfall and an anemometer measures wind speed.",
+          "why": "The statement matches the scientific explanation: Weather instruments measure different atmospheric conditions. A thermometer measures temperature, a rain gauge measures rainfall and an anemometer measures wind speed."
         },
         {
-          "q": "What would be a useful way to investigate or model measuring weather?",
+          "q": "How could a student investigate or model measuring weather?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. A wind vane shows wind direction, while a barometer measures air pressure. Consistent methods and units make observations easier to compare."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about measuring weather. Explain what evidence would support your conclusion.",
@@ -1629,61 +1647,62 @@
           "After rain, water may flow into rivers, soak into soil or evaporate back into the atmosphere."
         ]
       ],
-      "example": "Which process changes liquid water into water vapour?",
+      "example": "After rain, water may flow into rivers, soak into soil or evaporate back into the atmosphere.",
       "quiz": [
         {
-          "q": "Evaporation",
+          "q": "What is the central scientific idea in the water cycle and weather?",
           "choices": [
-            "What happens during condensation?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Water moves continuously between Earth's surface and atmosphere through evaporation, condensation, precipitation and collection.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "What happens during condensation?",
-          "why": "What happens during condensation? is the key idea explained in this lesson: Water moves continuously between Earth's surface and atmosphere through evaporation, condensation, precipitation and collection."
+          "answer": "Water moves continuously between Earth's surface and atmosphere through evaporation, condensation, precipitation and collection.",
+          "why": "This lesson explains: Water moves continuously between Earth's surface and atmosphere through evaporation, condensation, precipitation and collection."
         },
         {
-          "q": "Which example best applies the idea of the water cycle and weather?",
+          "q": "Which example best represents the water cycle and weather?",
           "choices": [
-            "Which process changes liquid water into water vapour?",
-            "A situation unrelated to the water cycle and weather",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "After rain, water may flow into rivers, soak into soil or evaporate back into the atmosphere.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "Which process changes liquid water into water vapour?",
-          "why": "The example demonstrates the concept in a familiar situation: Which process changes liquid water into water vapour?"
+          "answer": "After rain, water may flow into rivers, soak into soil or evaporate back into the atmosphere.",
+          "why": "This example applies the idea: After rain, water may flow into rivers, soak into soil or evaporate back into the atmosphere."
         },
         {
-          "q": "Water vapour cools and forms liquid droplets",
+          "q": "What important detail should be remembered about the water cycle and weather?",
           "choices": [
-            "Confusing feature: clouds are made of tiny water droplets or ice crystals, not simply invisible water vapour.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "The Sun provides energy for evaporation. Water vapour cools and condenses into droplets that form clouds; precipitation returns water to the surface.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: clouds are made of tiny water droplets or ice crystals, not simply invisible water vapour.",
-          "why": "Confusing feature: clouds are made of tiny water droplets or ice crystals, not simply invisible water vapour. follows from the scientific explanation: The Sun provides energy for evaporation. Water vapour cools and condenses into droplets that form clouds; precipitation returns water to the surface."
+          "answer": "The Sun provides energy for evaporation. Water vapour cools and condenses into droplets that form clouds; precipitation returns water to the surface.",
+          "why": "The Sun provides energy for evaporation. Water vapour cools and condenses into droplets that form clouds; precipitation returns water to the surface."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about the water cycle and weather?",
+          "q": "Which statement is consistent with the lesson on the water cycle and weather?",
           "choices": [
-            "Draw arrows on a water-cycle diagram and label the processes.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "Water moves continuously between Earth's surface and atmosphere through evaporation, condensation, precipitation and collection.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Draw arrows on a water-cycle diagram and label the processes.",
-          "why": "Draw arrows on a water-cycle diagram and label the processes."
+          "answer": "Water moves continuously between Earth's surface and atmosphere through evaporation, condensation, precipitation and collection.",
+          "why": "The statement matches the scientific explanation: Water moves continuously between Earth's surface and atmosphere through evaporation, condensation, precipitation and collection."
         },
         {
-          "q": "What would be a useful way to investigate or model the water cycle and weather?",
+          "q": "How could a student investigate or model the water cycle and weather?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. The Sun provides energy for evaporation. Water vapour cools and condenses into droplets that form clouds; precipitation returns water to the surface."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about the water cycle and weather. Explain what evidence would support your conclusion.",
@@ -1718,61 +1737,62 @@
           "Removing vegetation beside a stream can increase erosion and reduce shelter for animals."
         ]
       ],
-      "example": "How can clearing vegetation beside a stream affect the environment?",
+      "example": "Removing vegetation beside a stream can increase erosion and reduce shelter for animals.",
       "quiz": [
         {
-          "q": "It can increase erosion and reduce habitat",
+          "q": "What is the central scientific idea in human effects on environments?",
           "choices": [
-            "What makes a resource use sustainable?",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Human activities can change environments through land clearing, pollution, resource use and introduced species. People can also protect environments through restoration and sustainable choices.",
+            "It describes a sound being reflected by a wall.",
+            "It explains how a material conducts electricity only.",
+            "It is a type of plant life cycle."
           ],
-          "answer": "What makes a resource use sustainable?",
-          "why": "What makes a resource use sustainable? is the key idea explained in this lesson: Human activities can change environments through land clearing, pollution, resource use and introduced species. People can also protect environments through restoration and sustainable choices."
+          "answer": "Human activities can change environments through land clearing, pollution, resource use and introduced species. People can also protect environments through restoration and sustainable choices.",
+          "why": "This lesson explains: Human activities can change environments through land clearing, pollution, resource use and introduced species. People can also protect environments through restoration and sustainable choices."
         },
         {
-          "q": "Which example best applies the idea of human effects on environments?",
+          "q": "Which example best represents human effects on environments?",
           "choices": [
-            "How can clearing vegetation beside a stream affect the environment?",
-            "A situation unrelated to human effects on environments",
-            "An observation with no connection to the concept",
-            "A claim that contradicts the lesson"
+            "Removing vegetation beside a stream can increase erosion and reduce shelter for animals.",
+            "A completely unrelated event with no connection to the lesson.",
+            "An example that contradicts the scientific explanation.",
+            "A statement that cannot be observed or modelled."
           ],
-          "answer": "How can clearing vegetation beside a stream affect the environment?",
-          "why": "The example demonstrates the concept in a familiar situation: How can clearing vegetation beside a stream affect the environment?"
+          "answer": "Removing vegetation beside a stream can increase erosion and reduce shelter for animals.",
+          "why": "This example applies the idea: Removing vegetation beside a stream can increase erosion and reduce shelter for animals."
         },
         {
-          "q": "It meets current needs while protecting the ability of future generations to meet theirs",
+          "q": "What important detail should be remembered about human effects on environments?",
           "choices": [
-            "Confusing feature: an environmental change can have several connected effects, not just one.",
-            "It happens only when an object is touched",
-            "It is caused by sound waves",
-            "It always changes an object's colour"
+            "Environmental changes can affect habitats, food webs, soil and water quality. Good decisions use evidence about both short-term and long-term effects.",
+            "It means observations are unnecessary.",
+            "It proves that every situation has exactly the same result.",
+            "It is unrelated to the scientific idea."
           ],
-          "answer": "Confusing feature: an environmental change can have several connected effects, not just one.",
-          "why": "Confusing feature: an environmental change can have several connected effects, not just one. follows from the scientific explanation: Environmental changes can affect habitats, food webs, soil and water quality. Good decisions use evidence about both short-term and long-term effects."
+          "answer": "Environmental changes can affect habitats, food webs, soil and water quality. Good decisions use evidence about both short-term and long-term effects.",
+          "why": "Environmental changes can affect habitats, food webs, soil and water quality. Good decisions use evidence about both short-term and long-term effects."
         },
         {
-          "q": "Which statement avoids a common misunderstanding about human effects on environments?",
+          "q": "Which statement is consistent with the lesson on human effects on environments?",
           "choices": [
-            "Create a cause-and-effect map linking one human activity to changes in a local habitat.",
-            "The topic has no real-world examples",
-            "A single observation proves every possible case",
-            "Scientific evidence is never needed"
+            "Human activities can change environments through land clearing, pollution, resource use and introduced species. People can also protect environments through restoration and sustainable choices.",
+            "The topic has no effect outside a laboratory.",
+            "A single guess is stronger than collected evidence.",
+            "The idea cannot be represented with a model."
           ],
-          "answer": "Create a cause-and-effect map linking one human activity to changes in a local habitat.",
-          "why": "Create a cause-and-effect map linking one human activity to changes in a local habitat."
+          "answer": "Human activities can change environments through land clearing, pollution, resource use and introduced species. People can also protect environments through restoration and sustainable choices.",
+          "why": "The statement matches the scientific explanation: Human activities can change environments through land clearing, pollution, resource use and introduced species. People can also protect environments through restoration and sustainable choices."
         },
         {
-          "q": "What would be a useful way to investigate or model human effects on environments?",
+          "q": "How could a student investigate or model human effects on environments?",
           "choices": [
-            null,
-            "Change several conditions at once and record nothing",
-            "Guess the result without observing",
-            "Ignore measurements and evidence"
+            "Use a labelled model or collect observations that directly test the idea.",
+            "Change several variables at once and keep no records.",
+            "Choose a result before making observations.",
+            "Ignore evidence that does not match the prediction."
           ],
-          "why": "A useful investigation uses a model or observations that connect directly to the concept. undefined"
+          "answer": "Use a labelled model or collect observations that directly test the idea.",
+          "why": "A useful investigation connects evidence to the concept. Environmental changes can affect habitats, food webs, soil and water quality. Good decisions use evidence about both short-term and long-term effects."
         }
       ],
       "extension": "Challenge: Create a labelled model or plan a fair investigation about human effects on environments. Explain what evidence would support your conclusion.",
