@@ -1,0 +1,1807 @@
+{
+  "year_level": "Year 5",
+  "subject": "Science",
+  "module": "Module 6 — Resources and Sustainability",
+  "lessons": [
+    {
+      "id": "year-5-science-101",
+      "title": "Natural resources around us",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 101,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in natural resources around us.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A natural resource is something from the environment that people use, such as water, soil, timber, sunlight or minerals. Resources can be grouped by where they come from and how people use them. Some are used directly, while others are processed into materials or energy. Using a resource can affect the places and living things it comes from."
+        ],
+        [
+          "Explore the concept",
+          "Resources can be grouped by where they come from and how people use them. Some are used directly, while others are processed into materials or energy. Using a resource can affect the places and living things it comes from. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A school uses sunlight for daylight, rainwater for gardens, timber in furniture and minerals in electronic devices. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A school uses sunlight for daylight, rainwater for gardens, timber in furniture and minerals in electronic devices.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Natural resources around us\"?",
+          "choices": [
+            "A natural resource is something from the environment that people use.",
+            "A plastic ruler may contain material made from fossil fuels.",
+            "A cotton shirt comes from a plant resource.",
+            "Natural resources are materials or features from the environment that people use."
+          ],
+          "answer": "Natural resources are materials or features from the environment that people use.",
+          "why": "This is correct because a natural resource is something from the environment that people use, such as water, soil, timber, sunlight or minerals."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "A plastic ruler may contain material made from fossil fuels.",
+            "A cotton shirt comes from a plant resource.",
+            "Natural resources are materials or features from the environment that people use.",
+            "A natural resource is something from the environment that people use."
+          ],
+          "answer": "Natural resources are materials or features from the environment that people use.",
+          "why": "This matches the scientific idea: A natural resource is something from the environment that people use, such as water, soil, timber, sunlight or minerals."
+        },
+        {
+          "q": "Which example best applies the idea from \"Natural resources around us\"?",
+          "choices": [
+            "A cotton shirt comes from a plant resource.",
+            "Natural resources are materials or features from the environment that people use.",
+            "A natural resource is something from the environment that people use.",
+            "A plastic ruler may contain material made from fossil fuels."
+          ],
+          "answer": "Natural resources are materials or features from the environment that people use.",
+          "why": "The example follows the principle that a natural resource is something from the environment that people use, such as water, soil, timber, sunlight or minerals."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Natural resources are materials or features from the environment that people use.",
+            "A natural resource is something from the environment that people use.",
+            "A plastic ruler may contain material made from fossil fuels.",
+            "A cotton shirt comes from a plant resource."
+          ],
+          "answer": "Natural resources are materials or features from the environment that people use.",
+          "why": "The lesson explains that A natural resource is something from the environment that people use, such as water, soil, timber, sunlight or minerals."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Natural resources around us\"?",
+          "choices": [
+            "A natural resource is something from the environment that people use.",
+            "A plastic ruler may contain material made from fossil fuels.",
+            "A cotton shirt comes from a plant resource.",
+            "Natural resources are materials or features from the environment that people use."
+          ],
+          "answer": "Natural resources are materials or features from the environment that people use.",
+          "why": "Remember that a natural resource is something from the environment that people use, such as water, soil, timber, sunlight or minerals."
+        }
+      ],
+      "extension": "Make a resource map of an everyday object. Trace its materials back to the natural resources they came from.",
+      "prerequisites": [
+        "year-5-science-100"
+      ],
+      "next_lessons": [
+        "year-5-science-102"
+      ]
+    },
+    {
+      "id": "year-5-science-102",
+      "title": "Renewable and non-renewable resources",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 102,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in renewable and non-renewable resources.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Renewable resources are replaced naturally on a human timescale, while non-renewable resources form so slowly that supplies can run out. Sunlight, wind and flowing water are renewable energy resources. Coal, oil and natural gas are non-renewable because they take millions of years to form. Renewable does not mean impact-free: equipment and land use still matter."
+        ],
+        [
+          "Explore the concept",
+          "Sunlight, wind and flowing water are renewable energy resources. Coal, oil and natural gas are non-renewable because they take millions of years to form. Renewable does not mean impact-free: equipment and land use still matter. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A solar panel uses sunlight, while a power station burning coal uses a non-renewable fuel. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A solar panel uses sunlight, while a power station burning coal uses a non-renewable fuel.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Renewable and non-renewable resources\"?",
+          "choices": [
+            "Wind is renewable because moving air is continually produced by natural processes.",
+            "Coal is non-renewable because it forms extremely slowly.",
+            "Coal, oil and natural gas are non-renewable fuels because they form over millions of years.",
+            "A renewable resource is replenished naturally on a human timescale."
+          ],
+          "answer": "Coal, oil and natural gas are non-renewable fuels because they form over millions of years.",
+          "why": "This is correct because renewable resources are replaced naturally on a human timescale, while non-renewable resources form so slowly that supplies can run out."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Coal is non-renewable because it forms extremely slowly.",
+            "Coal, oil and natural gas are non-renewable fuels because they form over millions of years.",
+            "A renewable resource is replenished naturally on a human timescale.",
+            "Wind is renewable because moving air is continually produced by natural processes."
+          ],
+          "answer": "Coal, oil and natural gas are non-renewable fuels because they form over millions of years.",
+          "why": "This matches the scientific idea: Renewable resources are replaced naturally on a human timescale, while non-renewable resources form so slowly that supplies can run out."
+        },
+        {
+          "q": "Which example best applies the idea from \"Renewable and non-renewable resources\"?",
+          "choices": [
+            "Coal, oil and natural gas are non-renewable fuels because they form over millions of years.",
+            "A renewable resource is replenished naturally on a human timescale.",
+            "Wind is renewable because moving air is continually produced by natural processes.",
+            "Coal is non-renewable because it forms extremely slowly."
+          ],
+          "answer": "Coal, oil and natural gas are non-renewable fuels because they form over millions of years.",
+          "why": "The example follows the principle that renewable resources are replaced naturally on a human timescale, while non-renewable resources form so slowly that supplies can run out."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "A renewable resource is replenished naturally on a human timescale.",
+            "Wind is renewable because moving air is continually produced by natural processes.",
+            "Coal is non-renewable because it forms extremely slowly.",
+            "Coal, oil and natural gas are non-renewable fuels because they form over millions of years."
+          ],
+          "answer": "Coal, oil and natural gas are non-renewable fuels because they form over millions of years.",
+          "why": "The lesson explains that Renewable resources are replaced naturally on a human timescale, while non-renewable resources form so slowly that supplies can run out."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Renewable and non-renewable resources\"?",
+          "choices": [
+            "Wind is renewable because moving air is continually produced by natural processes.",
+            "Coal is non-renewable because it forms extremely slowly.",
+            "Coal, oil and natural gas are non-renewable fuels because they form over millions of years.",
+            "A renewable resource is replenished naturally on a human timescale."
+          ],
+          "answer": "Coal, oil and natural gas are non-renewable fuels because they form over millions of years.",
+          "why": "Remember that renewable resources are replaced naturally on a human timescale, while non-renewable resources form so slowly that supplies can run out."
+        }
+      ],
+      "extension": "Compare two energy choices by considering supply, reliability, materials and effects on habitats.",
+      "prerequisites": [
+        "year-5-science-101"
+      ],
+      "next_lessons": [
+        "year-5-science-103"
+      ]
+    },
+    {
+      "id": "year-5-science-103",
+      "title": "Using resources carefully",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 103,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in using resources carefully.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Resource conservation means using materials and energy thoughtfully so less is wasted and natural systems can continue to support life. Conservation can include repairing objects, choosing durable products, saving water, reducing unnecessary packaging and sharing equipment. Small actions matter most when they become consistent habits across a community."
+        ],
+        [
+          "Explore the concept",
+          "Conservation can include repairing objects, choosing durable products, saving water, reducing unnecessary packaging and sharing equipment. Small actions matter most when they become consistent habits across a community. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A classroom can reduce paper use by planning print jobs and using both sides of each sheet. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A classroom can reduce paper use by planning print jobs and using both sides of each sheet.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Using resources carefully\"?",
+          "choices": [
+            "Leaving taps running wastes treated water.",
+            "Conservation means reducing waste and using resources thoughtfully.",
+            "Resource conservation means using resources carefully to reduce waste and pressure on the environment.",
+            "Repairing a chair can conserve resources by avoiding a replacement."
+          ],
+          "answer": "Conservation means reducing waste and using resources thoughtfully.",
+          "why": "This is correct because resource conservation means using materials and energy thoughtfully so less is wasted and natural systems can continue to support life."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Conservation means reducing waste and using resources thoughtfully.",
+            "Resource conservation means using resources carefully to reduce waste and pressure on the environment.",
+            "Repairing a chair can conserve resources by avoiding a replacement.",
+            "Leaving taps running wastes treated water."
+          ],
+          "answer": "Conservation means reducing waste and using resources thoughtfully.",
+          "why": "This matches the scientific idea: Resource conservation means using materials and energy thoughtfully so less is wasted and natural systems can continue to support life."
+        },
+        {
+          "q": "Which example best applies the idea from \"Using resources carefully\"?",
+          "choices": [
+            "Resource conservation means using resources carefully to reduce waste and pressure on the environment.",
+            "Repairing a chair can conserve resources by avoiding a replacement.",
+            "Leaving taps running wastes treated water.",
+            "Conservation means reducing waste and using resources thoughtfully."
+          ],
+          "answer": "Conservation means reducing waste and using resources thoughtfully.",
+          "why": "The example follows the principle that resource conservation means using materials and energy thoughtfully so less is wasted and natural systems can continue to support life."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Repairing a chair can conserve resources by avoiding a replacement.",
+            "Leaving taps running wastes treated water.",
+            "Conservation means reducing waste and using resources thoughtfully.",
+            "Resource conservation means using resources carefully to reduce waste and pressure on the environment."
+          ],
+          "answer": "Conservation means reducing waste and using resources thoughtfully.",
+          "why": "The lesson explains that Resource conservation means using materials and energy thoughtfully so less is wasted and natural systems can continue to support life."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Using resources carefully\"?",
+          "choices": [
+            "Leaving taps running wastes treated water.",
+            "Conservation means reducing waste and using resources thoughtfully.",
+            "Resource conservation means using resources carefully to reduce waste and pressure on the environment.",
+            "Repairing a chair can conserve resources by avoiding a replacement."
+          ],
+          "answer": "Conservation means reducing waste and using resources thoughtfully.",
+          "why": "Remember that resource conservation means using materials and energy thoughtfully so less is wasted and natural systems can continue to support life."
+        }
+      ],
+      "extension": "Design a class resource audit: record what is used, identify avoidable waste and suggest a measurable improvement.",
+      "prerequisites": [
+        "year-5-science-102"
+      ],
+      "next_lessons": [
+        "year-5-science-104"
+      ]
+    },
+    {
+      "id": "year-5-science-104",
+      "title": "The three waste choices",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 104,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in the three waste choices.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "The waste hierarchy places avoiding and reducing waste ahead of reusing and recycling materials. The familiar three Rs are reduce, reuse and recycle. Reducing prevents waste from being created. Reusing gives an item another purpose. Recycling processes materials into new products, but it still uses energy and resources."
+        ],
+        [
+          "Explore the concept",
+          "The familiar three Rs are reduce, reuse and recycle. Reducing prevents waste from being created. Reusing gives an item another purpose. Recycling processes materials into new products, but it still uses energy and resources. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A reusable lunch container avoids many single-use wrappers; a clean paper sheet can be reused for rough work. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A reusable lunch container avoids many single-use wrappers; a clean paper sheet can be reused for rough work.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"The three waste choices\"?",
+          "choices": [
+            "Reducing waste at the source is usually better than dealing with it after it is created.",
+            "Which action prevents waste from being created in the first place?",
+            "Reusing an item gives it another purpose without first processing it into raw material.",
+            "Recycling can turn suitable used materials into new products."
+          ],
+          "answer": "Reducing waste at the source is usually better than dealing with it after it is created.",
+          "why": "This is correct because the waste hierarchy places avoiding and reducing waste ahead of reusing and recycling materials."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Which action prevents waste from being created in the first place?",
+            "Reusing an item gives it another purpose without first processing it into raw material.",
+            "Recycling can turn suitable used materials into new products.",
+            "Reducing waste at the source is usually better than dealing with it after it is created."
+          ],
+          "answer": "Reducing waste at the source is usually better than dealing with it after it is created.",
+          "why": "This matches the scientific idea: The waste hierarchy places avoiding and reducing waste ahead of reusing and recycling materials."
+        },
+        {
+          "q": "Which example best applies the idea from \"The three waste choices\"?",
+          "choices": [
+            "Reusing an item gives it another purpose without first processing it into raw material.",
+            "Recycling can turn suitable used materials into new products.",
+            "Reducing waste at the source is usually better than dealing with it after it is created.",
+            "Which action prevents waste from being created in the first place?"
+          ],
+          "answer": "Reducing waste at the source is usually better than dealing with it after it is created.",
+          "why": "The example follows the principle that the waste hierarchy places avoiding and reducing waste ahead of reusing and recycling materials."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Recycling can turn suitable used materials into new products.",
+            "Reducing waste at the source is usually better than dealing with it after it is created.",
+            "Which action prevents waste from being created in the first place?",
+            "Reusing an item gives it another purpose without first processing it into raw material."
+          ],
+          "answer": "Reducing waste at the source is usually better than dealing with it after it is created.",
+          "why": "The lesson explains that The waste hierarchy places avoiding and reducing waste ahead of reusing and recycling materials."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"The three waste choices\"?",
+          "choices": [
+            "Reducing waste at the source is usually better than dealing with it after it is created.",
+            "Which action prevents waste from being created in the first place?",
+            "Reusing an item gives it another purpose without first processing it into raw material.",
+            "Recycling can turn suitable used materials into new products."
+          ],
+          "answer": "Reducing waste at the source is usually better than dealing with it after it is created.",
+          "why": "Remember that the waste hierarchy places avoiding and reducing waste ahead of reusing and recycling materials."
+        }
+      ],
+      "extension": "For an item you throw away, suggest one way to avoid it, one way to reuse it and one way to recycle it correctly.",
+      "prerequisites": [
+        "year-5-science-103"
+      ],
+      "next_lessons": [
+        "year-5-science-105"
+      ]
+    },
+    {
+      "id": "year-5-science-105",
+      "title": "Sorting materials for recycling",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 105,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in sorting materials for recycling.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Recycling systems separate materials so they can be processed into useful raw materials again. Paper, cardboard, glass, metals and some plastics may be recyclable, but local rules differ. Food, liquids and mixed materials can contaminate a recycling load. A recycling symbol does not guarantee that an item is accepted in every local collection."
+        ],
+        [
+          "Explore the concept",
+          "Paper, cardboard, glass, metals and some plastics may be recyclable, but local rules differ. Food, liquids and mixed materials can contaminate a recycling load. A recycling symbol does not guarantee that an item is accepted in every local collection. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "An empty, accepted metal drink can can be sorted with metal recyclables where local rules allow. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "An empty, accepted metal drink can can be sorted with metal recyclables where local rules allow.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Sorting materials for recycling\"?",
+          "choices": [
+            "Why do recycling systems ask people to keep food scraps out of many recycling bins?",
+            "Food can contaminate other materials and make them harder to process.",
+            "Different materials need different processing methods.",
+            "Recycling works best when materials are sorted according to local collection rules and kept free of contamination."
+          ],
+          "answer": "Recycling works best when materials are sorted according to local collection rules and kept free of contamination.",
+          "why": "This is correct because recycling systems separate materials so they can be processed into useful raw materials again."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Food can contaminate other materials and make them harder to process.",
+            "Different materials need different processing methods.",
+            "Recycling works best when materials are sorted according to local collection rules and kept free of contamination.",
+            "Why do recycling systems ask people to keep food scraps out of many recycling bins?"
+          ],
+          "answer": "Recycling works best when materials are sorted according to local collection rules and kept free of contamination.",
+          "why": "This matches the scientific idea: Recycling systems separate materials so they can be processed into useful raw materials again."
+        },
+        {
+          "q": "Which example best applies the idea from \"Sorting materials for recycling\"?",
+          "choices": [
+            "Different materials need different processing methods.",
+            "Recycling works best when materials are sorted according to local collection rules and kept free of contamination.",
+            "Why do recycling systems ask people to keep food scraps out of many recycling bins?",
+            "Food can contaminate other materials and make them harder to process."
+          ],
+          "answer": "Recycling works best when materials are sorted according to local collection rules and kept free of contamination.",
+          "why": "The example follows the principle that recycling systems separate materials so they can be processed into useful raw materials again."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Recycling works best when materials are sorted according to local collection rules and kept free of contamination.",
+            "Why do recycling systems ask people to keep food scraps out of many recycling bins?",
+            "Food can contaminate other materials and make them harder to process.",
+            "Different materials need different processing methods."
+          ],
+          "answer": "Recycling works best when materials are sorted according to local collection rules and kept free of contamination.",
+          "why": "The lesson explains that Recycling systems separate materials so they can be processed into useful raw materials again."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Sorting materials for recycling\"?",
+          "choices": [
+            "Why do recycling systems ask people to keep food scraps out of many recycling bins?",
+            "Food can contaminate other materials and make them harder to process.",
+            "Different materials need different processing methods.",
+            "Recycling works best when materials are sorted according to local collection rules and kept free of contamination."
+          ],
+          "answer": "Recycling works best when materials are sorted according to local collection rules and kept free of contamination.",
+          "why": "Remember that recycling systems separate materials so they can be processed into useful raw materials again."
+        }
+      ],
+      "extension": "Create a sorting guide using your council's current rules. Explain why rinsing containers and keeping food scraps out can matter.",
+      "prerequisites": [
+        "year-5-science-104"
+      ],
+      "next_lessons": [
+        "year-5-science-106"
+      ]
+    },
+    {
+      "id": "year-5-science-106",
+      "title": "Composting organic waste",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 106,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in composting organic waste.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Composting is the controlled breakdown of organic material into a dark, crumbly soil improver. Decomposers such as fungi and bacteria break down leaves and food scraps. Composting needs a suitable balance of materials, moisture and air. Finished compost adds organic matter to soil; it is not the same as putting every type of rubbish into a pile."
+        ],
+        [
+          "Explore the concept",
+          "Decomposers such as fungi and bacteria break down leaves and food scraps. Composting needs a suitable balance of materials, moisture and air. Finished compost adds organic matter to soil; it is not the same as putting every type of rubbish into a pile. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A garden compost system can turn vegetable peelings and dry leaves into material that improves garden soil. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A garden compost system can turn vegetable peelings and dry leaves into material that improves garden soil.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Composting organic waste\"?",
+          "choices": [
+            "Fungi and bacteria are decomposers that break down organic material.",
+            "Plastic packaging does not become compost in an ordinary garden compost system.",
+            "Decomposers break down organic matter and help return nutrients to soil.",
+            "Which organisms help break down organic matter in compost?"
+          ],
+          "answer": "Decomposers break down organic matter and help return nutrients to soil.",
+          "why": "This is correct because composting is the controlled breakdown of organic material into a dark, crumbly soil improver."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Plastic packaging does not become compost in an ordinary garden compost system.",
+            "Decomposers break down organic matter and help return nutrients to soil.",
+            "Which organisms help break down organic matter in compost?",
+            "Fungi and bacteria are decomposers that break down organic material."
+          ],
+          "answer": "Decomposers break down organic matter and help return nutrients to soil.",
+          "why": "This matches the scientific idea: Composting is the controlled breakdown of organic material into a dark, crumbly soil improver."
+        },
+        {
+          "q": "Which example best applies the idea from \"Composting organic waste\"?",
+          "choices": [
+            "Decomposers break down organic matter and help return nutrients to soil.",
+            "Which organisms help break down organic matter in compost?",
+            "Fungi and bacteria are decomposers that break down organic material.",
+            "Plastic packaging does not become compost in an ordinary garden compost system."
+          ],
+          "answer": "Decomposers break down organic matter and help return nutrients to soil.",
+          "why": "The example follows the principle that composting is the controlled breakdown of organic material into a dark, crumbly soil improver."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Which organisms help break down organic matter in compost?",
+            "Fungi and bacteria are decomposers that break down organic material.",
+            "Plastic packaging does not become compost in an ordinary garden compost system.",
+            "Decomposers break down organic matter and help return nutrients to soil."
+          ],
+          "answer": "Decomposers break down organic matter and help return nutrients to soil.",
+          "why": "The lesson explains that Composting is the controlled breakdown of organic material into a dark, crumbly soil improver."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Composting organic waste\"?",
+          "choices": [
+            "Fungi and bacteria are decomposers that break down organic material.",
+            "Plastic packaging does not become compost in an ordinary garden compost system.",
+            "Decomposers break down organic matter and help return nutrients to soil.",
+            "Which organisms help break down organic matter in compost?"
+          ],
+          "answer": "Decomposers break down organic matter and help return nutrients to soil.",
+          "why": "Remember that composting is the controlled breakdown of organic material into a dark, crumbly soil improver."
+        }
+      ],
+      "extension": "Observe a compost system over several weeks and record changes in texture, smell and volume without disturbing it unnecessarily.",
+      "prerequisites": [
+        "year-5-science-105"
+      ],
+      "next_lessons": [
+        "year-5-science-107"
+      ]
+    },
+    {
+      "id": "year-5-science-107",
+      "title": "Water as a shared resource",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 107,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in water as a shared resource.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Fresh water is essential for living things, but accessible fresh water is limited and must be managed carefully. Most of Earth's water is salty. Fresh water is stored in rivers, lakes, groundwater, ice and the atmosphere. People, farms and ecosystems all depend on reliable supplies, so drought, pollution and high demand can create pressure."
+        ],
+        [
+          "Explore the concept",
+          "Most of Earth's water is salty. Fresh water is stored in rivers, lakes, groundwater, ice and the atmosphere. People, farms and ecosystems all depend on reliable supplies, so drought, pollution and high demand can create pressure. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A town may store treated water in reservoirs so households have a reliable supply during dry periods. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A town may store treated water in reservoirs so households have a reliable supply during dry periods.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Water as a shared resource\"?",
+          "choices": [
+            "Fresh water must be clean and available in the right place.",
+            "Only a small proportion of Earth's water is readily available fresh water.",
+            "Why is Earth's total amount of water not the same as the amount people can easily use?",
+            "Most water is salty or stored in places such as ice, so accessible fresh water is limited."
+          ],
+          "answer": "Only a small proportion of Earth's water is readily available fresh water.",
+          "why": "This is correct because fresh water is essential for living things, but accessible fresh water is limited and must be managed carefully."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Only a small proportion of Earth's water is readily available fresh water.",
+            "Why is Earth's total amount of water not the same as the amount people can easily use?",
+            "Most water is salty or stored in places such as ice, so accessible fresh water is limited.",
+            "Fresh water must be clean and available in the right place."
+          ],
+          "answer": "Only a small proportion of Earth's water is readily available fresh water.",
+          "why": "This matches the scientific idea: Fresh water is essential for living things, but accessible fresh water is limited and must be managed carefully."
+        },
+        {
+          "q": "Which example best applies the idea from \"Water as a shared resource\"?",
+          "choices": [
+            "Why is Earth's total amount of water not the same as the amount people can easily use?",
+            "Most water is salty or stored in places such as ice, so accessible fresh water is limited.",
+            "Fresh water must be clean and available in the right place.",
+            "Only a small proportion of Earth's water is readily available fresh water."
+          ],
+          "answer": "Only a small proportion of Earth's water is readily available fresh water.",
+          "why": "The example follows the principle that fresh water is essential for living things, but accessible fresh water is limited and must be managed carefully."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Most water is salty or stored in places such as ice, so accessible fresh water is limited.",
+            "Fresh water must be clean and available in the right place.",
+            "Only a small proportion of Earth's water is readily available fresh water.",
+            "Why is Earth's total amount of water not the same as the amount people can easily use?"
+          ],
+          "answer": "Only a small proportion of Earth's water is readily available fresh water.",
+          "why": "The lesson explains that Fresh water is essential for living things, but accessible fresh water is limited and must be managed carefully."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Water as a shared resource\"?",
+          "choices": [
+            "Fresh water must be clean and available in the right place.",
+            "Only a small proportion of Earth's water is readily available fresh water.",
+            "Why is Earth's total amount of water not the same as the amount people can easily use?",
+            "Most water is salty or stored in places such as ice, so accessible fresh water is limited."
+          ],
+          "answer": "Only a small proportion of Earth's water is readily available fresh water.",
+          "why": "Remember that fresh water is essential for living things, but accessible fresh water is limited and must be managed carefully."
+        }
+      ],
+      "extension": "Compare ways a community could reduce water demand while protecting the needs of farms, households and habitats.",
+      "prerequisites": [
+        "year-5-science-106"
+      ],
+      "next_lessons": [
+        "year-5-science-108"
+      ]
+    },
+    {
+      "id": "year-5-science-108",
+      "title": "How drinking water is treated",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 108,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in how drinking water is treated.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Water treatment removes or reduces unwanted particles and microorganisms so water is suitable for its intended use. Treatment may involve screening, settling, filtration and disinfection. Different systems use different stages depending on the source water. Clear-looking water is not automatically safe to drink, because some contaminants cannot be seen."
+        ],
+        [
+          "Explore the concept",
+          "Treatment may involve screening, settling, filtration and disinfection. Different systems use different stages depending on the source water. Clear-looking water is not automatically safe to drink, because some contaminants cannot be seen. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A treatment plant may allow particles to settle, filter the water and then disinfect it before distribution. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A treatment plant may allow particles to settle, filter the water and then disinfect it before distribution.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"How drinking water is treated\"?",
+          "choices": [
+            "Filtration removes many particles, while disinfection targets harmful microorganisms.",
+            "Why might a water treatment plant disinfect water after filtering it?",
+            "Filtration removes particles, but disinfection helps deal with microorganisms that may remain.",
+            "Water that looks clear is not necessarily safe to drink."
+          ],
+          "answer": "Filtration removes many particles, while disinfection targets harmful microorganisms.",
+          "why": "This is correct because water treatment removes or reduces unwanted particles and microorganisms so water is suitable for its intended use."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Why might a water treatment plant disinfect water after filtering it?",
+            "Filtration removes particles, but disinfection helps deal with microorganisms that may remain.",
+            "Water that looks clear is not necessarily safe to drink.",
+            "Filtration removes many particles, while disinfection targets harmful microorganisms."
+          ],
+          "answer": "Filtration removes many particles, while disinfection targets harmful microorganisms.",
+          "why": "This matches the scientific idea: Water treatment removes or reduces unwanted particles and microorganisms so water is suitable for its intended use."
+        },
+        {
+          "q": "Which example best applies the idea from \"How drinking water is treated\"?",
+          "choices": [
+            "Filtration removes particles, but disinfection helps deal with microorganisms that may remain.",
+            "Water that looks clear is not necessarily safe to drink.",
+            "Filtration removes many particles, while disinfection targets harmful microorganisms.",
+            "Why might a water treatment plant disinfect water after filtering it?"
+          ],
+          "answer": "Filtration removes many particles, while disinfection targets harmful microorganisms.",
+          "why": "The example follows the principle that water treatment removes or reduces unwanted particles and microorganisms so water is suitable for its intended use."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Water that looks clear is not necessarily safe to drink.",
+            "Filtration removes many particles, while disinfection targets harmful microorganisms.",
+            "Why might a water treatment plant disinfect water after filtering it?",
+            "Filtration removes particles, but disinfection helps deal with microorganisms that may remain."
+          ],
+          "answer": "Filtration removes many particles, while disinfection targets harmful microorganisms.",
+          "why": "The lesson explains that Water treatment removes or reduces unwanted particles and microorganisms so water is suitable for its intended use."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"How drinking water is treated\"?",
+          "choices": [
+            "Filtration removes many particles, while disinfection targets harmful microorganisms.",
+            "Why might a water treatment plant disinfect water after filtering it?",
+            "Filtration removes particles, but disinfection helps deal with microorganisms that may remain.",
+            "Water that looks clear is not necessarily safe to drink."
+          ],
+          "answer": "Filtration removes many particles, while disinfection targets harmful microorganisms.",
+          "why": "Remember that water treatment removes or reduces unwanted particles and microorganisms so water is suitable for its intended use."
+        }
+      ],
+      "extension": "Draw a flow diagram showing why several treatment stages may be more reliable than relying on appearance alone.",
+      "prerequisites": [
+        "year-5-science-107"
+      ],
+      "next_lessons": [
+        "year-5-science-109"
+      ]
+    },
+    {
+      "id": "year-5-science-109",
+      "title": "Where wastewater goes",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 109,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in where wastewater goes.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Wastewater is used water from homes, schools and businesses that needs treatment before it is released or reused. Wastewater can contain dirt, food scraps, detergents and microorganisms. Treatment plants use physical and biological processes to remove many pollutants. Proper treatment helps protect rivers, beaches and aquatic ecosystems."
+        ],
+        [
+          "Explore the concept",
+          "Wastewater can contain dirt, food scraps, detergents and microorganisms. Treatment plants use physical and biological processes to remove many pollutants. Proper treatment helps protect rivers, beaches and aquatic ecosystems. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "Water from a household sink travels through pipes to a treatment facility rather than directly into a river. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "Water from a household sink travels through pipes to a treatment facility rather than directly into a river.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Where wastewater goes\"?",
+          "choices": [
+            "What is the main purpose of treating wastewater before it enters the environment?",
+            "Treatment removes or reduces pollutants that could harm people and ecosystems.",
+            "Untreated wastewater can carry pollutants and microorganisms.",
+            "Wastewater treatment reduces pollutants before water is returned to the environment or reused."
+          ],
+          "answer": "Wastewater treatment reduces pollutants before water is returned to the environment or reused.",
+          "why": "This is correct because wastewater is used water from homes, schools and businesses that needs treatment before it is released or reused."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Treatment removes or reduces pollutants that could harm people and ecosystems.",
+            "Untreated wastewater can carry pollutants and microorganisms.",
+            "Wastewater treatment reduces pollutants before water is returned to the environment or reused.",
+            "What is the main purpose of treating wastewater before it enters the environment?"
+          ],
+          "answer": "Wastewater treatment reduces pollutants before water is returned to the environment or reused.",
+          "why": "This matches the scientific idea: Wastewater is used water from homes, schools and businesses that needs treatment before it is released or reused."
+        },
+        {
+          "q": "Which example best applies the idea from \"Where wastewater goes\"?",
+          "choices": [
+            "Untreated wastewater can carry pollutants and microorganisms.",
+            "Wastewater treatment reduces pollutants before water is returned to the environment or reused.",
+            "What is the main purpose of treating wastewater before it enters the environment?",
+            "Treatment removes or reduces pollutants that could harm people and ecosystems."
+          ],
+          "answer": "Wastewater treatment reduces pollutants before water is returned to the environment or reused.",
+          "why": "The example follows the principle that wastewater is used water from homes, schools and businesses that needs treatment before it is released or reused."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Wastewater treatment reduces pollutants before water is returned to the environment or reused.",
+            "What is the main purpose of treating wastewater before it enters the environment?",
+            "Treatment removes or reduces pollutants that could harm people and ecosystems.",
+            "Untreated wastewater can carry pollutants and microorganisms."
+          ],
+          "answer": "Wastewater treatment reduces pollutants before water is returned to the environment or reused.",
+          "why": "The lesson explains that Wastewater is used water from homes, schools and businesses that needs treatment before it is released or reused."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Where wastewater goes\"?",
+          "choices": [
+            "What is the main purpose of treating wastewater before it enters the environment?",
+            "Treatment removes or reduces pollutants that could harm people and ecosystems.",
+            "Untreated wastewater can carry pollutants and microorganisms.",
+            "Wastewater treatment reduces pollutants before water is returned to the environment or reused."
+          ],
+          "answer": "Wastewater treatment reduces pollutants before water is returned to the environment or reused.",
+          "why": "Remember that wastewater is used water from homes, schools and businesses that needs treatment before it is released or reused."
+        }
+      ],
+      "extension": "Make a labelled journey map of wastewater from a home to a treatment plant and then to its approved destination.",
+      "prerequisites": [
+        "year-5-science-108"
+      ],
+      "next_lessons": [
+        "year-5-science-110"
+      ]
+    },
+    {
+      "id": "year-5-science-110",
+      "title": "Air pollution and its sources",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 110,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in air pollution and its sources.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Air pollution occurs when gases or particles enter the air at levels that can harm living things or the environment. Sources include vehicle exhaust, smoke from burning materials, some industrial processes and dust. Wind can move pollutants away from their source. Monitoring helps scientists compare air quality over time and identify patterns."
+        ],
+        [
+          "Explore the concept",
+          "Sources include vehicle exhaust, smoke from burning materials, some industrial processes and dust. Wind can move pollutants away from their source. Monitoring helps scientists compare air quality over time and identify patterns. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A busy road may have more vehicle-related pollution during periods of heavy traffic. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A busy road may have more vehicle-related pollution during periods of heavy traffic.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Air pollution and its sources\"?",
+          "choices": [
+            "A higher volume of vehicles can release more exhaust into the surrounding air.",
+            "Air quality can change with weather and the movement of air.",
+            "Air pollution can come from both human activities and natural events such as bushfire smoke or dust storms.",
+            "Which observation could help explain higher traffic-related air pollution near a road?"
+          ],
+          "answer": "Air pollution can come from both human activities and natural events such as bushfire smoke or dust storms.",
+          "why": "This is correct because air pollution occurs when gases or particles enter the air at levels that can harm living things or the environment."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Air quality can change with weather and the movement of air.",
+            "Air pollution can come from both human activities and natural events such as bushfire smoke or dust storms.",
+            "Which observation could help explain higher traffic-related air pollution near a road?",
+            "A higher volume of vehicles can release more exhaust into the surrounding air."
+          ],
+          "answer": "Air pollution can come from both human activities and natural events such as bushfire smoke or dust storms.",
+          "why": "This matches the scientific idea: Air pollution occurs when gases or particles enter the air at levels that can harm living things or the environment."
+        },
+        {
+          "q": "Which example best applies the idea from \"Air pollution and its sources\"?",
+          "choices": [
+            "Air pollution can come from both human activities and natural events such as bushfire smoke or dust storms.",
+            "Which observation could help explain higher traffic-related air pollution near a road?",
+            "A higher volume of vehicles can release more exhaust into the surrounding air.",
+            "Air quality can change with weather and the movement of air."
+          ],
+          "answer": "Air pollution can come from both human activities and natural events such as bushfire smoke or dust storms.",
+          "why": "The example follows the principle that air pollution occurs when gases or particles enter the air at levels that can harm living things or the environment."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Which observation could help explain higher traffic-related air pollution near a road?",
+            "A higher volume of vehicles can release more exhaust into the surrounding air.",
+            "Air quality can change with weather and the movement of air.",
+            "Air pollution can come from both human activities and natural events such as bushfire smoke or dust storms."
+          ],
+          "answer": "Air pollution can come from both human activities and natural events such as bushfire smoke or dust storms.",
+          "why": "The lesson explains that Air pollution occurs when gases or particles enter the air at levels that can harm living things or the environment."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Air pollution and its sources\"?",
+          "choices": [
+            "A higher volume of vehicles can release more exhaust into the surrounding air.",
+            "Air quality can change with weather and the movement of air.",
+            "Air pollution can come from both human activities and natural events such as bushfire smoke or dust storms.",
+            "Which observation could help explain higher traffic-related air pollution near a road?"
+          ],
+          "answer": "Air pollution can come from both human activities and natural events such as bushfire smoke or dust storms.",
+          "why": "Remember that air pollution occurs when gases or particles enter the air at levels that can harm living things or the environment."
+        }
+      ],
+      "extension": "Compare air-quality observations from two places and consider traffic, weather and nearby activities before drawing a conclusion.",
+      "prerequisites": [
+        "year-5-science-109"
+      ],
+      "next_lessons": [
+        "year-5-science-111"
+      ]
+    },
+    {
+      "id": "year-5-science-111",
+      "title": "Water pollution and waterways",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 111,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in water pollution and waterways.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Water pollution happens when unwanted substances enter rivers, lakes, wetlands or oceans and change water quality. Pollutants include litter, excess nutrients, oil and some chemicals. Stormwater can carry material from streets into waterways. Pollution may affect organisms directly or change habitats, oxygen levels and food webs."
+        ],
+        [
+          "Explore the concept",
+          "Pollutants include litter, excess nutrients, oil and some chemicals. Stormwater can carry material from streets into waterways. Pollution may affect organisms directly or change habitats, oxygen levels and food webs. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "Fertiliser washed from a garden into a creek can add excess nutrients and encourage algal growth. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "Fertiliser washed from a garden into a creek can add excess nutrients and encourage algal growth.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Water pollution and waterways\"?",
+          "choices": [
+            "Stormwater drains often carry runoff toward local waterways.",
+            "Preventing pollutants from entering drains is often more effective than trying to remove them later.",
+            "How can rain carry pollution from a street into a creek?",
+            "Runoff can wash litter, oil and other substances into stormwater drains that lead to waterways."
+          ],
+          "answer": "Preventing pollutants from entering drains is often more effective than trying to remove them later.",
+          "why": "This is correct because water pollution happens when unwanted substances enter rivers, lakes, wetlands or oceans and change water quality."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Preventing pollutants from entering drains is often more effective than trying to remove them later.",
+            "How can rain carry pollution from a street into a creek?",
+            "Runoff can wash litter, oil and other substances into stormwater drains that lead to waterways.",
+            "Stormwater drains often carry runoff toward local waterways."
+          ],
+          "answer": "Preventing pollutants from entering drains is often more effective than trying to remove them later.",
+          "why": "This matches the scientific idea: Water pollution happens when unwanted substances enter rivers, lakes, wetlands or oceans and change water quality."
+        },
+        {
+          "q": "Which example best applies the idea from \"Water pollution and waterways\"?",
+          "choices": [
+            "How can rain carry pollution from a street into a creek?",
+            "Runoff can wash litter, oil and other substances into stormwater drains that lead to waterways.",
+            "Stormwater drains often carry runoff toward local waterways.",
+            "Preventing pollutants from entering drains is often more effective than trying to remove them later."
+          ],
+          "answer": "Preventing pollutants from entering drains is often more effective than trying to remove them later.",
+          "why": "The example follows the principle that water pollution happens when unwanted substances enter rivers, lakes, wetlands or oceans and change water quality."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Runoff can wash litter, oil and other substances into stormwater drains that lead to waterways.",
+            "Stormwater drains often carry runoff toward local waterways.",
+            "Preventing pollutants from entering drains is often more effective than trying to remove them later.",
+            "How can rain carry pollution from a street into a creek?"
+          ],
+          "answer": "Preventing pollutants from entering drains is often more effective than trying to remove them later.",
+          "why": "The lesson explains that Water pollution happens when unwanted substances enter rivers, lakes, wetlands or oceans and change water quality."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Water pollution and waterways\"?",
+          "choices": [
+            "Stormwater drains often carry runoff toward local waterways.",
+            "Preventing pollutants from entering drains is often more effective than trying to remove them later.",
+            "How can rain carry pollution from a street into a creek?",
+            "Runoff can wash litter, oil and other substances into stormwater drains that lead to waterways."
+          ],
+          "answer": "Preventing pollutants from entering drains is often more effective than trying to remove them later.",
+          "why": "Remember that water pollution happens when unwanted substances enter rivers, lakes, wetlands or oceans and change water quality."
+        }
+      ],
+      "extension": "Trace a possible pollution pathway from a street drain to a creek and identify where prevention could happen.",
+      "prerequisites": [
+        "year-5-science-110"
+      ],
+      "next_lessons": [
+        "year-5-science-112"
+      ]
+    },
+    {
+      "id": "year-5-science-112",
+      "title": "Plastic waste in the environment",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 112,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in plastic waste in the environment.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Plastic is useful because it is durable, but that same durability means discarded plastic can remain in the environment for a long time. Larger plastic objects can break into smaller pieces called microplastics. Animals may become entangled in plastic or mistake it for food. Preventing litter and reducing unnecessary single-use items can lower the amount entering habitats."
+        ],
+        [
+          "Explore the concept",
+          "Larger plastic objects can break into smaller pieces called microplastics. Animals may become entangled in plastic or mistake it for food. Preventing litter and reducing unnecessary single-use items can lower the amount entering habitats. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A lightweight wrapper dropped outdoors can be carried by wind or rain into a drain and eventually a waterway. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A lightweight wrapper dropped outdoors can be carried by wind or rain into a drain and eventually a waterway.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Plastic waste in the environment\"?",
+          "choices": [
+            "Microplastics are tiny plastic pieces that form as larger plastics break apart or enter the environment in small particles.",
+            "What are microplastics?",
+            "They are very small plastic particles or fragments found in the environment.",
+            "Plastic litter can travel from streets into waterways."
+          ],
+          "answer": "Microplastics are tiny plastic pieces that form as larger plastics break apart or enter the environment in small particles.",
+          "why": "This is correct because plastic is useful because it is durable, but that same durability means discarded plastic can remain in the environment for a long time."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "What are microplastics?",
+            "They are very small plastic particles or fragments found in the environment.",
+            "Plastic litter can travel from streets into waterways.",
+            "Microplastics are tiny plastic pieces that form as larger plastics break apart or enter the environment in small particles."
+          ],
+          "answer": "Microplastics are tiny plastic pieces that form as larger plastics break apart or enter the environment in small particles.",
+          "why": "This matches the scientific idea: Plastic is useful because it is durable, but that same durability means discarded plastic can remain in the environment for a long time."
+        },
+        {
+          "q": "Which example best applies the idea from \"Plastic waste in the environment\"?",
+          "choices": [
+            "They are very small plastic particles or fragments found in the environment.",
+            "Plastic litter can travel from streets into waterways.",
+            "Microplastics are tiny plastic pieces that form as larger plastics break apart or enter the environment in small particles.",
+            "What are microplastics?"
+          ],
+          "answer": "Microplastics are tiny plastic pieces that form as larger plastics break apart or enter the environment in small particles.",
+          "why": "The example follows the principle that plastic is useful because it is durable, but that same durability means discarded plastic can remain in the environment for a long time."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Plastic litter can travel from streets into waterways.",
+            "Microplastics are tiny plastic pieces that form as larger plastics break apart or enter the environment in small particles.",
+            "What are microplastics?",
+            "They are very small plastic particles or fragments found in the environment."
+          ],
+          "answer": "Microplastics are tiny plastic pieces that form as larger plastics break apart or enter the environment in small particles.",
+          "why": "The lesson explains that Plastic is useful because it is durable, but that same durability means discarded plastic can remain in the environment for a long time."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Plastic waste in the environment\"?",
+          "choices": [
+            "Microplastics are tiny plastic pieces that form as larger plastics break apart or enter the environment in small particles.",
+            "What are microplastics?",
+            "They are very small plastic particles or fragments found in the environment.",
+            "Plastic litter can travel from streets into waterways."
+          ],
+          "answer": "Microplastics are tiny plastic pieces that form as larger plastics break apart or enter the environment in small particles.",
+          "why": "Remember that plastic is useful because it is durable, but that same durability means discarded plastic can remain in the environment for a long time."
+        }
+      ],
+      "extension": "Design a litter-prevention message that explains a pathway from a local area to a water habitat.",
+      "prerequisites": [
+        "year-5-science-111"
+      ],
+      "next_lessons": [
+        "year-5-science-113"
+      ]
+    },
+    {
+      "id": "year-5-science-113",
+      "title": "Energy from sunlight",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 113,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in energy from sunlight.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Solar energy systems use sunlight to provide heat or generate electricity. Solar thermal systems capture heat from sunlight. Photovoltaic panels convert light energy into electrical energy. Output changes with sunlight, shade, panel direction and weather, and electricity may be stored or supplied through a grid."
+        ],
+        [
+          "Explore the concept",
+          "Solar thermal systems capture heat from sunlight. Photovoltaic panels convert light energy into electrical energy. Output changes with sunlight, shade, panel direction and weather, and electricity may be stored or supplied through a grid. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A rooftop photovoltaic system can generate electricity during daylight and reduce the amount needed from another source. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A rooftop photovoltaic system can generate electricity during daylight and reduce the amount needed from another source.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Energy from sunlight\"?",
+          "choices": [
+            "What energy conversion happens in a photovoltaic solar panel?",
+            "Light energy is converted into electrical energy.",
+            "A solar hot-water system uses sunlight mainly to heat water.",
+            "Photovoltaic cells convert light energy into electrical energy."
+          ],
+          "answer": "Photovoltaic cells convert light energy into electrical energy.",
+          "why": "This is correct because solar energy systems use sunlight to provide heat or generate electricity."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Light energy is converted into electrical energy.",
+            "A solar hot-water system uses sunlight mainly to heat water.",
+            "Photovoltaic cells convert light energy into electrical energy.",
+            "What energy conversion happens in a photovoltaic solar panel?"
+          ],
+          "answer": "Photovoltaic cells convert light energy into electrical energy.",
+          "why": "This matches the scientific idea: Solar energy systems use sunlight to provide heat or generate electricity."
+        },
+        {
+          "q": "Which example best applies the idea from \"Energy from sunlight\"?",
+          "choices": [
+            "A solar hot-water system uses sunlight mainly to heat water.",
+            "Photovoltaic cells convert light energy into electrical energy.",
+            "What energy conversion happens in a photovoltaic solar panel?",
+            "Light energy is converted into electrical energy."
+          ],
+          "answer": "Photovoltaic cells convert light energy into electrical energy.",
+          "why": "The example follows the principle that solar energy systems use sunlight to provide heat or generate electricity."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Photovoltaic cells convert light energy into electrical energy.",
+            "What energy conversion happens in a photovoltaic solar panel?",
+            "Light energy is converted into electrical energy.",
+            "A solar hot-water system uses sunlight mainly to heat water."
+          ],
+          "answer": "Photovoltaic cells convert light energy into electrical energy.",
+          "why": "The lesson explains that Solar energy systems use sunlight to provide heat or generate electricity."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Energy from sunlight\"?",
+          "choices": [
+            "What energy conversion happens in a photovoltaic solar panel?",
+            "Light energy is converted into electrical energy.",
+            "A solar hot-water system uses sunlight mainly to heat water.",
+            "Photovoltaic cells convert light energy into electrical energy."
+          ],
+          "answer": "Photovoltaic cells convert light energy into electrical energy.",
+          "why": "Remember that solar energy systems use sunlight to provide heat or generate electricity."
+        }
+      ],
+      "extension": "Plan a fair comparison of sunlight at two possible panel locations, recording shade and time of day.",
+      "prerequisites": [
+        "year-5-science-112"
+      ],
+      "next_lessons": [
+        "year-5-science-114"
+      ]
+    },
+    {
+      "id": "year-5-science-114",
+      "title": "Energy from wind and moving water",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 114,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in energy from wind and moving water.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Wind turbines and hydroelectric systems use moving air or water to turn machinery connected to generators. A turbine's blades rotate when moving air or water transfers energy to them. The generator converts movement into electrical energy. Location matters because wind and water flow vary, and projects can affect habitats and landscapes."
+        ],
+        [
+          "Explore the concept",
+          "A turbine's blades rotate when moving air or water transfers energy to them. The generator converts movement into electrical energy. Location matters because wind and water flow vary, and projects can affect habitats and landscapes. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A wind farm is often located where winds are sufficiently strong and consistent. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A wind farm is often located where winds are sufficiently strong and consistent.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Energy from wind and moving water\"?",
+          "choices": [
+            "Moving air transfers energy to the blades and makes them turn.",
+            "A hydroelectric generator uses moving water to turn a turbine.",
+            "Generators convert movement into electrical energy; turbines help provide the movement.",
+            "What makes the blades of a wind turbine rotate?"
+          ],
+          "answer": "Generators convert movement into electrical energy; turbines help provide the movement.",
+          "why": "This is correct because wind turbines and hydroelectric systems use moving air or water to turn machinery connected to generators."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "A hydroelectric generator uses moving water to turn a turbine.",
+            "Generators convert movement into electrical energy; turbines help provide the movement.",
+            "What makes the blades of a wind turbine rotate?",
+            "Moving air transfers energy to the blades and makes them turn."
+          ],
+          "answer": "Generators convert movement into electrical energy; turbines help provide the movement.",
+          "why": "This matches the scientific idea: Wind turbines and hydroelectric systems use moving air or water to turn machinery connected to generators."
+        },
+        {
+          "q": "Which example best applies the idea from \"Energy from wind and moving water\"?",
+          "choices": [
+            "Generators convert movement into electrical energy; turbines help provide the movement.",
+            "What makes the blades of a wind turbine rotate?",
+            "Moving air transfers energy to the blades and makes them turn.",
+            "A hydroelectric generator uses moving water to turn a turbine."
+          ],
+          "answer": "Generators convert movement into electrical energy; turbines help provide the movement.",
+          "why": "The example follows the principle that wind turbines and hydroelectric systems use moving air or water to turn machinery connected to generators."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "What makes the blades of a wind turbine rotate?",
+            "Moving air transfers energy to the blades and makes them turn.",
+            "A hydroelectric generator uses moving water to turn a turbine.",
+            "Generators convert movement into electrical energy; turbines help provide the movement."
+          ],
+          "answer": "Generators convert movement into electrical energy; turbines help provide the movement.",
+          "why": "The lesson explains that Wind turbines and hydroelectric systems use moving air or water to turn machinery connected to generators."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Energy from wind and moving water\"?",
+          "choices": [
+            "Moving air transfers energy to the blades and makes them turn.",
+            "A hydroelectric generator uses moving water to turn a turbine.",
+            "Generators convert movement into electrical energy; turbines help provide the movement.",
+            "What makes the blades of a wind turbine rotate?"
+          ],
+          "answer": "Generators convert movement into electrical energy; turbines help provide the movement.",
+          "why": "Remember that wind turbines and hydroelectric systems use moving air or water to turn machinery connected to generators."
+        }
+      ],
+      "extension": "Compare a windy coastal site with a sheltered inland site, considering energy output and possible environmental effects.",
+      "prerequisites": [
+        "year-5-science-113"
+      ],
+      "next_lessons": [
+        "year-5-science-115"
+      ]
+    },
+    {
+      "id": "year-5-science-115",
+      "title": "Other sources of energy",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 115,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in other sources of energy.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Communities use a mix of energy sources, each with benefits, limits and environmental considerations. Geothermal systems use heat from within Earth. Biomass uses recently living organic material. Tidal systems use the movement of ocean water. The suitability of each source depends on geography, technology, cost and possible effects on ecosystems."
+        ],
+        [
+          "Explore the concept",
+          "Geothermal systems use heat from within Earth. Biomass uses recently living organic material. Tidal systems use the movement of ocean water. The suitability of each source depends on geography, technology, cost and possible effects on ecosystems. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A geothermal power station is more practical in places where underground heat is accessible. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A geothermal power station is more practical in places where underground heat is accessible.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Other sources of energy\"?",
+          "choices": [
+            "Tidal energy uses the movement of ocean water.",
+            "No energy source is suitable in every location; local conditions influence the choice.",
+            "Which energy source uses heat from inside Earth?",
+            "Geothermal energy uses heat from within Earth."
+          ],
+          "answer": "No energy source is suitable in every location; local conditions influence the choice.",
+          "why": "This is correct because communities use a mix of energy sources, each with benefits, limits and environmental considerations."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "No energy source is suitable in every location; local conditions influence the choice.",
+            "Which energy source uses heat from inside Earth?",
+            "Geothermal energy uses heat from within Earth.",
+            "Tidal energy uses the movement of ocean water."
+          ],
+          "answer": "No energy source is suitable in every location; local conditions influence the choice.",
+          "why": "This matches the scientific idea: Communities use a mix of energy sources, each with benefits, limits and environmental considerations."
+        },
+        {
+          "q": "Which example best applies the idea from \"Other sources of energy\"?",
+          "choices": [
+            "Which energy source uses heat from inside Earth?",
+            "Geothermal energy uses heat from within Earth.",
+            "Tidal energy uses the movement of ocean water.",
+            "No energy source is suitable in every location; local conditions influence the choice."
+          ],
+          "answer": "No energy source is suitable in every location; local conditions influence the choice.",
+          "why": "The example follows the principle that communities use a mix of energy sources, each with benefits, limits and environmental considerations."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Geothermal energy uses heat from within Earth.",
+            "Tidal energy uses the movement of ocean water.",
+            "No energy source is suitable in every location; local conditions influence the choice.",
+            "Which energy source uses heat from inside Earth?"
+          ],
+          "answer": "No energy source is suitable in every location; local conditions influence the choice.",
+          "why": "The lesson explains that Communities use a mix of energy sources, each with benefits, limits and environmental considerations."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Other sources of energy\"?",
+          "choices": [
+            "Tidal energy uses the movement of ocean water.",
+            "No energy source is suitable in every location; local conditions influence the choice.",
+            "Which energy source uses heat from inside Earth?",
+            "Geothermal energy uses heat from within Earth."
+          ],
+          "answer": "No energy source is suitable in every location; local conditions influence the choice.",
+          "why": "Remember that communities use a mix of energy sources, each with benefits, limits and environmental considerations."
+        }
+      ],
+      "extension": "Make a comparison chart for two energy sources, including where each could work and one possible limitation.",
+      "prerequisites": [
+        "year-5-science-114"
+      ],
+      "next_lessons": [
+        "year-5-science-116"
+      ]
+    },
+    {
+      "id": "year-5-science-116",
+      "title": "Electricity and energy choices",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 116,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in electricity and energy choices.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Electricity is an energy carrier that can be generated from different sources and used in homes, schools and industry. A power system includes generation, transmission and use. The environmental impact of electricity depends partly on how it is generated and how efficiently it is used. Saving electricity can reduce demand regardless of the source."
+        ],
+        [
+          "Explore the concept",
+          "A power system includes generation, transmission and use. The environmental impact of electricity depends partly on how it is generated and how efficiently it is used. Saving electricity can reduce demand regardless of the source. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "Switching off unused classroom lights reduces demand for electricity. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "Switching off unused classroom lights reduces demand for electricity.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Electricity and energy choices\"?",
+          "choices": [
+            "Using less electricity can reduce demand on the whole power system.",
+            "Why is electricity described as an energy carrier?",
+            "It transfers energy from where it is generated to places where devices use it.",
+            "The environmental impact of electricity depends partly on its generation source."
+          ],
+          "answer": "Using less electricity can reduce demand on the whole power system.",
+          "why": "This is correct because electricity is an energy carrier that can be generated from different sources and used in homes, schools and industry."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Why is electricity described as an energy carrier?",
+            "It transfers energy from where it is generated to places where devices use it.",
+            "The environmental impact of electricity depends partly on its generation source.",
+            "Using less electricity can reduce demand on the whole power system."
+          ],
+          "answer": "Using less electricity can reduce demand on the whole power system.",
+          "why": "This matches the scientific idea: Electricity is an energy carrier that can be generated from different sources and used in homes, schools and industry."
+        },
+        {
+          "q": "Which example best applies the idea from \"Electricity and energy choices\"?",
+          "choices": [
+            "It transfers energy from where it is generated to places where devices use it.",
+            "The environmental impact of electricity depends partly on its generation source.",
+            "Using less electricity can reduce demand on the whole power system.",
+            "Why is electricity described as an energy carrier?"
+          ],
+          "answer": "Using less electricity can reduce demand on the whole power system.",
+          "why": "The example follows the principle that electricity is an energy carrier that can be generated from different sources and used in homes, schools and industry."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "The environmental impact of electricity depends partly on its generation source.",
+            "Using less electricity can reduce demand on the whole power system.",
+            "Why is electricity described as an energy carrier?",
+            "It transfers energy from where it is generated to places where devices use it."
+          ],
+          "answer": "Using less electricity can reduce demand on the whole power system.",
+          "why": "The lesson explains that Electricity is an energy carrier that can be generated from different sources and used in homes, schools and industry."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Electricity and energy choices\"?",
+          "choices": [
+            "Using less electricity can reduce demand on the whole power system.",
+            "Why is electricity described as an energy carrier?",
+            "It transfers energy from where it is generated to places where devices use it.",
+            "The environmental impact of electricity depends partly on its generation source."
+          ],
+          "answer": "Using less electricity can reduce demand on the whole power system.",
+          "why": "Remember that electricity is an energy carrier that can be generated from different sources and used in homes, schools and industry."
+        }
+      ],
+      "extension": "Trace electricity from a generating station to a classroom and identify where energy is transferred or used.",
+      "prerequisites": [
+        "year-5-science-115"
+      ],
+      "next_lessons": [
+        "year-5-science-117"
+      ]
+    },
+    {
+      "id": "year-5-science-117",
+      "title": "Energy efficiency at school",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 117,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in energy efficiency at school.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Energy efficiency means providing the same useful service while using less energy. Efficient lighting, insulation, well-maintained equipment and sensible heating or cooling settings can reduce energy use. Measuring before and after a change helps determine whether it worked."
+        ],
+        [
+          "Explore the concept",
+          "Efficient lighting, insulation, well-maintained equipment and sensible heating or cooling settings can reduce energy use. Measuring before and after a change helps determine whether it worked. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A school can compare electricity meter readings before and after replacing older lights with efficient ones. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A school can compare electricity meter readings before and after replacing older lights with efficient ones.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Energy efficiency at school\"?",
+          "choices": [
+            "What would provide evidence that a school energy-saving change worked?",
+            "A measured reduction in energy use while the same service is provided.",
+            "Turning off equipment when it is not needed can reduce wasted energy.",
+            "An energy-saving idea should be checked with evidence rather than assumed to work."
+          ],
+          "answer": "An energy-saving idea should be checked with evidence rather than assumed to work.",
+          "why": "This is correct because energy efficiency means providing the same useful service while using less energy."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "A measured reduction in energy use while the same service is provided.",
+            "Turning off equipment when it is not needed can reduce wasted energy.",
+            "An energy-saving idea should be checked with evidence rather than assumed to work.",
+            "What would provide evidence that a school energy-saving change worked?"
+          ],
+          "answer": "An energy-saving idea should be checked with evidence rather than assumed to work.",
+          "why": "This matches the scientific idea: Energy efficiency means providing the same useful service while using less energy."
+        },
+        {
+          "q": "Which example best applies the idea from \"Energy efficiency at school\"?",
+          "choices": [
+            "Turning off equipment when it is not needed can reduce wasted energy.",
+            "An energy-saving idea should be checked with evidence rather than assumed to work.",
+            "What would provide evidence that a school energy-saving change worked?",
+            "A measured reduction in energy use while the same service is provided."
+          ],
+          "answer": "An energy-saving idea should be checked with evidence rather than assumed to work.",
+          "why": "The example follows the principle that energy efficiency means providing the same useful service while using less energy."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "An energy-saving idea should be checked with evidence rather than assumed to work.",
+            "What would provide evidence that a school energy-saving change worked?",
+            "A measured reduction in energy use while the same service is provided.",
+            "Turning off equipment when it is not needed can reduce wasted energy."
+          ],
+          "answer": "An energy-saving idea should be checked with evidence rather than assumed to work.",
+          "why": "The lesson explains that Energy efficiency means providing the same useful service while using less energy."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Energy efficiency at school\"?",
+          "choices": [
+            "What would provide evidence that a school energy-saving change worked?",
+            "A measured reduction in energy use while the same service is provided.",
+            "Turning off equipment when it is not needed can reduce wasted energy.",
+            "An energy-saving idea should be checked with evidence rather than assumed to work."
+          ],
+          "answer": "An energy-saving idea should be checked with evidence rather than assumed to work.",
+          "why": "Remember that energy efficiency means providing the same useful service while using less energy."
+        }
+      ],
+      "extension": "Propose one school improvement and state what measurement would show whether it reduced energy use.",
+      "prerequisites": [
+        "year-5-science-116"
+      ],
+      "next_lessons": [
+        "year-5-science-118"
+      ]
+    },
+    {
+      "id": "year-5-science-118",
+      "title": "A product's life cycle",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 118,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in a product's life cycle.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A product life cycle includes the stages from obtaining raw materials to making, transporting, using and disposing of the product. Each stage can use energy and water or create waste. A product that lasts longer or can be repaired may have a different overall impact from a disposable alternative. Scientists and designers examine the whole life cycle rather than only the packaging."
+        ],
+        [
+          "Explore the concept",
+          "Each stage can use energy and water or create waste. A product that lasts longer or can be repaired may have a different overall impact from a disposable alternative. Scientists and designers examine the whole life cycle rather than only the packaging. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A reusable drink bottle requires materials to make, but it can replace many disposable bottles over time. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A reusable drink bottle requires materials to make, but it can replace many disposable bottles over time.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"A product's life cycle\"?",
+          "choices": [
+            "Its impacts can occur during material extraction, manufacture, transport, use and disposal.",
+            "A durable product may reduce the need for frequent replacements.",
+            "Life-cycle thinking helps avoid solving one problem while creating another elsewhere.",
+            "Why should a product be assessed across its whole life cycle?"
+          ],
+          "answer": "Life-cycle thinking helps avoid solving one problem while creating another elsewhere.",
+          "why": "This is correct because a product life cycle includes the stages from obtaining raw materials to making, transporting, using and disposing of the product."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "A durable product may reduce the need for frequent replacements.",
+            "Life-cycle thinking helps avoid solving one problem while creating another elsewhere.",
+            "Why should a product be assessed across its whole life cycle?",
+            "Its impacts can occur during material extraction, manufacture, transport, use and disposal."
+          ],
+          "answer": "Life-cycle thinking helps avoid solving one problem while creating another elsewhere.",
+          "why": "This matches the scientific idea: A product life cycle includes the stages from obtaining raw materials to making, transporting, using and disposing of the product."
+        },
+        {
+          "q": "Which example best applies the idea from \"A product's life cycle\"?",
+          "choices": [
+            "Life-cycle thinking helps avoid solving one problem while creating another elsewhere.",
+            "Why should a product be assessed across its whole life cycle?",
+            "Its impacts can occur during material extraction, manufacture, transport, use and disposal.",
+            "A durable product may reduce the need for frequent replacements."
+          ],
+          "answer": "Life-cycle thinking helps avoid solving one problem while creating another elsewhere.",
+          "why": "The example follows the principle that a product life cycle includes the stages from obtaining raw materials to making, transporting, using and disposing of the product."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Why should a product be assessed across its whole life cycle?",
+            "Its impacts can occur during material extraction, manufacture, transport, use and disposal.",
+            "A durable product may reduce the need for frequent replacements.",
+            "Life-cycle thinking helps avoid solving one problem while creating another elsewhere."
+          ],
+          "answer": "Life-cycle thinking helps avoid solving one problem while creating another elsewhere.",
+          "why": "The lesson explains that A product life cycle includes the stages from obtaining raw materials to making, transporting, using and disposing of the product."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"A product's life cycle\"?",
+          "choices": [
+            "Its impacts can occur during material extraction, manufacture, transport, use and disposal.",
+            "A durable product may reduce the need for frequent replacements.",
+            "Life-cycle thinking helps avoid solving one problem while creating another elsewhere.",
+            "Why should a product be assessed across its whole life cycle?"
+          ],
+          "answer": "Life-cycle thinking helps avoid solving one problem while creating another elsewhere.",
+          "why": "Remember that a product life cycle includes the stages from obtaining raw materials to making, transporting, using and disposing of the product."
+        }
+      ],
+      "extension": "Compare two products by listing impacts at the material, manufacturing, transport, use and end-of-life stages.",
+      "prerequisites": [
+        "year-5-science-117"
+      ],
+      "next_lessons": [
+        "year-5-science-119"
+      ]
+    },
+    {
+      "id": "year-5-science-119",
+      "title": "Designing for sustainability",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 119,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in designing for sustainability.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Sustainable design aims to meet people's needs while reducing harm to ecosystems and conserving resources over time. Designers can choose durable or recycled materials, reduce packaging, make objects repairable and consider energy use. A design must still work safely and effectively for the people who use it."
+        ],
+        [
+          "Explore the concept",
+          "Designers can choose durable or recycled materials, reduce packaging, make objects repairable and consider energy use. A design must still work safely and effectively for the people who use it. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A lunch container designed to be durable, washable and easy to repair can reduce disposable packaging. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A lunch container designed to be durable, washable and easy to repair can reduce disposable packaging.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Designing for sustainability\"?",
+          "choices": [
+            "A design should be evaluated against its purpose as well as its environmental impact.",
+            "A strong design balances usefulness, safety, resource use and environmental impact.",
+            "Which feature is an example of sustainable product design?",
+            "Making a product durable and repairable can reduce replacement waste."
+          ],
+          "answer": "A strong design balances usefulness, safety, resource use and environmental impact.",
+          "why": "This is correct because sustainable design aims to meet people's needs while reducing harm to ecosystems and conserving resources over time."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "A strong design balances usefulness, safety, resource use and environmental impact.",
+            "Which feature is an example of sustainable product design?",
+            "Making a product durable and repairable can reduce replacement waste.",
+            "A design should be evaluated against its purpose as well as its environmental impact."
+          ],
+          "answer": "A strong design balances usefulness, safety, resource use and environmental impact.",
+          "why": "This matches the scientific idea: Sustainable design aims to meet people's needs while reducing harm to ecosystems and conserving resources over time."
+        },
+        {
+          "q": "Which example best applies the idea from \"Designing for sustainability\"?",
+          "choices": [
+            "Which feature is an example of sustainable product design?",
+            "Making a product durable and repairable can reduce replacement waste.",
+            "A design should be evaluated against its purpose as well as its environmental impact.",
+            "A strong design balances usefulness, safety, resource use and environmental impact."
+          ],
+          "answer": "A strong design balances usefulness, safety, resource use and environmental impact.",
+          "why": "The example follows the principle that sustainable design aims to meet people's needs while reducing harm to ecosystems and conserving resources over time."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Making a product durable and repairable can reduce replacement waste.",
+            "A design should be evaluated against its purpose as well as its environmental impact.",
+            "A strong design balances usefulness, safety, resource use and environmental impact.",
+            "Which feature is an example of sustainable product design?"
+          ],
+          "answer": "A strong design balances usefulness, safety, resource use and environmental impact.",
+          "why": "The lesson explains that Sustainable design aims to meet people's needs while reducing harm to ecosystems and conserving resources over time."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Designing for sustainability\"?",
+          "choices": [
+            "A design should be evaluated against its purpose as well as its environmental impact.",
+            "A strong design balances usefulness, safety, resource use and environmental impact.",
+            "Which feature is an example of sustainable product design?",
+            "Making a product durable and repairable can reduce replacement waste."
+          ],
+          "answer": "A strong design balances usefulness, safety, resource use and environmental impact.",
+          "why": "Remember that sustainable design aims to meet people's needs while reducing harm to ecosystems and conserving resources over time."
+        }
+      ],
+      "extension": "Create a design brief for a school item. Include its purpose, material choices, durability and how it will be reused or recycled.",
+      "prerequisites": [
+        "year-5-science-118"
+      ],
+      "next_lessons": [
+        "year-5-science-120"
+      ]
+    },
+    {
+      "id": "year-5-science-120",
+      "title": "Caring for Country and place",
+      "module": "Module 6 — Resources and Sustainability",
+      "sequence": 120,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in caring for country and place.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "People care for places through knowledge, observation and practices that support healthy lands and waters. Aboriginal and Torres Strait Islander Peoples hold diverse, continuing knowledge systems and connections to Country and Place. Caring practices vary between communities and environments and should be learned from appropriate knowledge holders. Scientific observation can complement local and Indigenous knowledge."
+        ],
+        [
+          "Explore the concept",
+          "Aboriginal and Torres Strait Islander Peoples hold diverse, continuing knowledge systems and connections to Country and Place. Caring practices vary between communities and environments and should be learned from appropriate knowledge holders. Scientific observation can complement local and Indigenous knowledge. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A local land-care project may combine ecological monitoring with guidance from Traditional Owners about caring for a particular place. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A local land-care project may combine ecological monitoring with guidance from Traditional Owners about caring for a particular place.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Caring for Country and place\"?",
+          "choices": [
+            "Knowledge about caring for Country is diverse, place-specific and continuing.",
+            "Why is it important not to describe all Aboriginal and Torres Strait Islander land-care practices as identical?",
+            "Knowledge and practices are diverse and connected to particular Countries, communities and contexts.",
+            "Learning from Traditional Owners should respect permissions and community authority."
+          ],
+          "answer": "Knowledge about caring for Country is diverse, place-specific and continuing.",
+          "why": "This is correct because people care for places through knowledge, observation and practices that support healthy lands and waters."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Why is it important not to describe all Aboriginal and Torres Strait Islander land-care practices as identical?",
+            "Knowledge and practices are diverse and connected to particular Countries, communities and contexts.",
+            "Learning from Traditional Owners should respect permissions and community authority.",
+            "Knowledge about caring for Country is diverse, place-specific and continuing."
+          ],
+          "answer": "Knowledge about caring for Country is diverse, place-specific and continuing.",
+          "why": "This matches the scientific idea: People care for places through knowledge, observation and practices that support healthy lands and waters."
+        },
+        {
+          "q": "Which example best applies the idea from \"Caring for Country and place\"?",
+          "choices": [
+            "Knowledge and practices are diverse and connected to particular Countries, communities and contexts.",
+            "Learning from Traditional Owners should respect permissions and community authority.",
+            "Knowledge about caring for Country is diverse, place-specific and continuing.",
+            "Why is it important not to describe all Aboriginal and Torres Strait Islander land-care practices as identical?"
+          ],
+          "answer": "Knowledge about caring for Country is diverse, place-specific and continuing.",
+          "why": "The example follows the principle that people care for places through knowledge, observation and practices that support healthy lands and waters."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Learning from Traditional Owners should respect permissions and community authority.",
+            "Knowledge about caring for Country is diverse, place-specific and continuing.",
+            "Why is it important not to describe all Aboriginal and Torres Strait Islander land-care practices as identical?",
+            "Knowledge and practices are diverse and connected to particular Countries, communities and contexts."
+          ],
+          "answer": "Knowledge about caring for Country is diverse, place-specific and continuing.",
+          "why": "The lesson explains that People care for places through knowledge, observation and practices that support healthy lands and waters."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Caring for Country and place\"?",
+          "choices": [
+            "Knowledge about caring for Country is diverse, place-specific and continuing.",
+            "Why is it important not to describe all Aboriginal and Torres Strait Islander land-care practices as identical?",
+            "Knowledge and practices are diverse and connected to particular Countries, communities and contexts.",
+            "Learning from Traditional Owners should respect permissions and community authority."
+          ],
+          "answer": "Knowledge about caring for Country is diverse, place-specific and continuing.",
+          "why": "Remember that people care for places through knowledge, observation and practices that support healthy lands and waters."
+        }
+      ],
+      "extension": "Investigate a local place using reliable sources and, where appropriate, community-approved information. Avoid treating all communities or practices as the same.",
+      "prerequisites": [
+        "year-5-science-119"
+      ],
+      "next_lessons": [
+        "year-5-science-121"
+      ]
+    }
+  ]
+}
