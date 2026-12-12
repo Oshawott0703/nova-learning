@@ -1,0 +1,1805 @@
+{
+  "year_level": "Year 5",
+  "subject": "Science",
+  "module": "Module 7 — Science, Evidence and Innovation",
+  "lessons": [
+    {
+      "id": "year-5-science-121",
+      "title": "Restoring damaged habitats",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 121,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in restoring damaged habitats.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Habitat restoration aims to help an area recover ecological features such as native plants, healthy soil and suitable shelter for animals. Restoration may involve removing invasive plants, stabilising soil, replanting local native species and monitoring recovery. A restored site may take years to develop, and success is judged by evidence rather than by planting alone."
+        ],
+        [
+          "Explore the concept",
+          "Restoration may involve removing invasive plants, stabilising soil, replanting local native species and monitoring recovery. A restored site may take years to develop, and success is judged by evidence rather than by planting alone. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A creek restoration project may replant native vegetation along the banks to provide shade and habitat. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A creek restoration project may replant native vegetation along the banks to provide shade and habitat.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Restoring damaged habitats\"?",
+          "choices": [
+            "Why should a habitat restoration project be monitored over several years?",
+            "Recovery takes time, and monitoring shows whether the changes are helping the ecosystem.",
+            "Native vegetation can provide food, shelter and stabilise soil.",
+            "Restoration requires long-term monitoring because ecosystems change gradually."
+          ],
+          "answer": "Restoration requires long-term monitoring because ecosystems change gradually.",
+          "why": "This is correct because habitat restoration aims to help an area recover ecological features such as native plants, healthy soil and suitable shelter for animals."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Recovery takes time, and monitoring shows whether the changes are helping the ecosystem.",
+            "Native vegetation can provide food, shelter and stabilise soil.",
+            "Restoration requires long-term monitoring because ecosystems change gradually.",
+            "Why should a habitat restoration project be monitored over several years?"
+          ],
+          "answer": "Restoration requires long-term monitoring because ecosystems change gradually.",
+          "why": "This matches the scientific idea: Habitat restoration aims to help an area recover ecological features such as native plants, healthy soil and suitable shelter for animals."
+        },
+        {
+          "q": "Which example best applies the idea from \"Restoring damaged habitats\"?",
+          "choices": [
+            "Native vegetation can provide food, shelter and stabilise soil.",
+            "Restoration requires long-term monitoring because ecosystems change gradually.",
+            "Why should a habitat restoration project be monitored over several years?",
+            "Recovery takes time, and monitoring shows whether the changes are helping the ecosystem."
+          ],
+          "answer": "Restoration requires long-term monitoring because ecosystems change gradually.",
+          "why": "The example follows the principle that habitat restoration aims to help an area recover ecological features such as native plants, healthy soil and suitable shelter for animals."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Restoration requires long-term monitoring because ecosystems change gradually.",
+            "Why should a habitat restoration project be monitored over several years?",
+            "Recovery takes time, and monitoring shows whether the changes are helping the ecosystem.",
+            "Native vegetation can provide food, shelter and stabilise soil."
+          ],
+          "answer": "Restoration requires long-term monitoring because ecosystems change gradually.",
+          "why": "The lesson explains that Habitat restoration aims to help an area recover ecological features such as native plants, healthy soil and suitable shelter for animals."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Restoring damaged habitats\"?",
+          "choices": [
+            "Why should a habitat restoration project be monitored over several years?",
+            "Recovery takes time, and monitoring shows whether the changes are helping the ecosystem.",
+            "Native vegetation can provide food, shelter and stabilise soil.",
+            "Restoration requires long-term monitoring because ecosystems change gradually."
+          ],
+          "answer": "Restoration requires long-term monitoring because ecosystems change gradually.",
+          "why": "Remember that habitat restoration aims to help an area recover ecological features such as native plants, healthy soil and suitable shelter for animals."
+        }
+      ],
+      "extension": "Choose two indicators—such as native plant survival and animal observations—to monitor a restoration project over time.",
+      "prerequisites": [
+        "year-5-science-120"
+      ],
+      "next_lessons": [
+        "year-5-science-122"
+      ]
+    },
+    {
+      "id": "year-5-science-122",
+      "title": "Threatened species and biodiversity",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 122,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in threatened species and biodiversity.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Biodiversity is the variety of living things in an area, and threatened species face a risk of disappearing from the wild. Species can become threatened through habitat loss, invasive species, pollution, changing conditions and other pressures. Conservation plans use evidence to identify threats and protect important habitats. Biodiversity supports connected ecosystems."
+        ],
+        [
+          "Explore the concept",
+          "Species can become threatened through habitat loss, invasive species, pollution, changing conditions and other pressures. Conservation plans use evidence to identify threats and protect important habitats. Biodiversity supports connected ecosystems. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A conservation project may protect nesting habitat and reduce disturbance for a threatened bird. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A conservation project may protect nesting habitat and reduce disturbance for a threatened bird.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Threatened species and biodiversity\"?",
+          "choices": [
+            "The variety of living things in a place or across the planet.",
+            "Habitat protection can support several connected species at once.",
+            "Protecting habitat can benefit many species, not only the one that first attracted attention.",
+            "What does biodiversity describe?"
+          ],
+          "answer": "Protecting habitat can benefit many species, not only the one that first attracted attention.",
+          "why": "This is correct because biodiversity is the variety of living things in an area, and threatened species face a risk of disappearing from the wild."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Habitat protection can support several connected species at once.",
+            "Protecting habitat can benefit many species, not only the one that first attracted attention.",
+            "What does biodiversity describe?",
+            "The variety of living things in a place or across the planet."
+          ],
+          "answer": "Protecting habitat can benefit many species, not only the one that first attracted attention.",
+          "why": "This matches the scientific idea: Biodiversity is the variety of living things in an area, and threatened species face a risk of disappearing from the wild."
+        },
+        {
+          "q": "Which example best applies the idea from \"Threatened species and biodiversity\"?",
+          "choices": [
+            "Protecting habitat can benefit many species, not only the one that first attracted attention.",
+            "What does biodiversity describe?",
+            "The variety of living things in a place or across the planet.",
+            "Habitat protection can support several connected species at once."
+          ],
+          "answer": "Protecting habitat can benefit many species, not only the one that first attracted attention.",
+          "why": "The example follows the principle that biodiversity is the variety of living things in an area, and threatened species face a risk of disappearing from the wild."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "What does biodiversity describe?",
+            "The variety of living things in a place or across the planet.",
+            "Habitat protection can support several connected species at once.",
+            "Protecting habitat can benefit many species, not only the one that first attracted attention."
+          ],
+          "answer": "Protecting habitat can benefit many species, not only the one that first attracted attention.",
+          "why": "The lesson explains that Biodiversity is the variety of living things in an area, and threatened species face a risk of disappearing from the wild."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Threatened species and biodiversity\"?",
+          "choices": [
+            "The variety of living things in a place or across the planet.",
+            "Habitat protection can support several connected species at once.",
+            "Protecting habitat can benefit many species, not only the one that first attracted attention.",
+            "What does biodiversity describe?"
+          ],
+          "answer": "Protecting habitat can benefit many species, not only the one that first attracted attention.",
+          "why": "Remember that biodiversity is the variety of living things in an area, and threatened species face a risk of disappearing from the wild."
+        }
+      ],
+      "extension": "Use a simple cause-and-effect diagram to show how habitat loss can affect a species and other organisms in its food web.",
+      "prerequisites": [
+        "year-5-science-121"
+      ],
+      "next_lessons": [
+        "year-5-science-123"
+      ]
+    },
+    {
+      "id": "year-5-science-123",
+      "title": "Citizen science projects",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 123,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in citizen science projects.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Citizen science involves members of the public helping collect or analyse information for scientific projects. Participants may record bird sightings, rainfall, flowering times or litter counts using agreed methods. Consistent instructions and accurate records help make observations useful. Scientists check data quality before drawing conclusions."
+        ],
+        [
+          "Explore the concept",
+          "Participants may record bird sightings, rainfall, flowering times or litter counts using agreed methods. Consistent instructions and accurate records help make observations useful. Scientists check data quality before drawing conclusions. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A class can record the dates when local trees first flower and compare observations across seasons. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A class can record the dates when local trees first flower and compare observations across seasons.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Citizen science projects\"?",
+          "choices": [
+            "A date and location help give an observation useful context.",
+            "Citizen science is most useful when many people follow a consistent method.",
+            "Why should citizen scientists use the same recording method?",
+            "Consistent methods make observations easier to compare."
+          ],
+          "answer": "Citizen science is most useful when many people follow a consistent method.",
+          "why": "This is correct because citizen science involves members of the public helping collect or analyse information for scientific projects."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Citizen science is most useful when many people follow a consistent method.",
+            "Why should citizen scientists use the same recording method?",
+            "Consistent methods make observations easier to compare.",
+            "A date and location help give an observation useful context."
+          ],
+          "answer": "Citizen science is most useful when many people follow a consistent method.",
+          "why": "This matches the scientific idea: Citizen science involves members of the public helping collect or analyse information for scientific projects."
+        },
+        {
+          "q": "Which example best applies the idea from \"Citizen science projects\"?",
+          "choices": [
+            "Why should citizen scientists use the same recording method?",
+            "Consistent methods make observations easier to compare.",
+            "A date and location help give an observation useful context.",
+            "Citizen science is most useful when many people follow a consistent method."
+          ],
+          "answer": "Citizen science is most useful when many people follow a consistent method.",
+          "why": "The example follows the principle that citizen science involves members of the public helping collect or analyse information for scientific projects."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Consistent methods make observations easier to compare.",
+            "A date and location help give an observation useful context.",
+            "Citizen science is most useful when many people follow a consistent method.",
+            "Why should citizen scientists use the same recording method?"
+          ],
+          "answer": "Citizen science is most useful when many people follow a consistent method.",
+          "why": "The lesson explains that Citizen science involves members of the public helping collect or analyse information for scientific projects."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Citizen science projects\"?",
+          "choices": [
+            "A date and location help give an observation useful context.",
+            "Citizen science is most useful when many people follow a consistent method.",
+            "Why should citizen scientists use the same recording method?",
+            "Consistent methods make observations easier to compare."
+          ],
+          "answer": "Citizen science is most useful when many people follow a consistent method.",
+          "why": "Remember that citizen science involves members of the public helping collect or analyse information for scientific projects."
+        }
+      ],
+      "extension": "Design a simple observation sheet with a date, location, method and clear category choices.",
+      "prerequisites": [
+        "year-5-science-122"
+      ],
+      "next_lessons": [
+        "year-5-science-124"
+      ]
+    },
+    {
+      "id": "year-5-science-124",
+      "title": "Planning a fair test",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 124,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in planning a fair test.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A fair test changes one factor at a time while keeping other important conditions the same. The factor deliberately changed is the independent variable. The measured outcome is the dependent variable. Controlled variables are kept as similar as possible so the test can help identify what caused a difference."
+        ],
+        [
+          "Explore the concept",
+          "The factor deliberately changed is the independent variable. The measured outcome is the dependent variable. Controlled variables are kept as similar as possible so the test can help identify what caused a difference. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "To test how ramp height affects a toy car's travel distance, change ramp height and keep the car and surface the same. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "To test how ramp height affects a toy car's travel distance, change ramp height and keep the car and surface the same.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Planning a fair test\"?",
+          "choices": [
+            "A fair test helps isolate the effect of the factor being investigated.",
+            "In a test of how ramp height affects travel distance, what is the dependent variable?",
+            "The distance travelled by the toy car is measured, so it is the dependent variable.",
+            "Ramp height is the factor deliberately changed."
+          ],
+          "answer": "A fair test helps isolate the effect of the factor being investigated.",
+          "why": "This is correct because a fair test changes one factor at a time while keeping other important conditions the same."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "In a test of how ramp height affects travel distance, what is the dependent variable?",
+            "The distance travelled by the toy car is measured, so it is the dependent variable.",
+            "Ramp height is the factor deliberately changed.",
+            "A fair test helps isolate the effect of the factor being investigated."
+          ],
+          "answer": "A fair test helps isolate the effect of the factor being investigated.",
+          "why": "This matches the scientific idea: A fair test changes one factor at a time while keeping other important conditions the same."
+        },
+        {
+          "q": "Which example best applies the idea from \"Planning a fair test\"?",
+          "choices": [
+            "The distance travelled by the toy car is measured, so it is the dependent variable.",
+            "Ramp height is the factor deliberately changed.",
+            "A fair test helps isolate the effect of the factor being investigated.",
+            "In a test of how ramp height affects travel distance, what is the dependent variable?"
+          ],
+          "answer": "A fair test helps isolate the effect of the factor being investigated.",
+          "why": "The example follows the principle that a fair test changes one factor at a time while keeping other important conditions the same."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Ramp height is the factor deliberately changed.",
+            "A fair test helps isolate the effect of the factor being investigated.",
+            "In a test of how ramp height affects travel distance, what is the dependent variable?",
+            "The distance travelled by the toy car is measured, so it is the dependent variable."
+          ],
+          "answer": "A fair test helps isolate the effect of the factor being investigated.",
+          "why": "The lesson explains that A fair test changes one factor at a time while keeping other important conditions the same."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Planning a fair test\"?",
+          "choices": [
+            "A fair test helps isolate the effect of the factor being investigated.",
+            "In a test of how ramp height affects travel distance, what is the dependent variable?",
+            "The distance travelled by the toy car is measured, so it is the dependent variable.",
+            "Ramp height is the factor deliberately changed."
+          ],
+          "answer": "A fair test helps isolate the effect of the factor being investigated.",
+          "why": "Remember that a fair test changes one factor at a time while keeping other important conditions the same."
+        }
+      ],
+      "extension": "Identify the independent, dependent and controlled variables in a test you could conduct safely in class.",
+      "prerequisites": [
+        "year-5-science-123"
+      ],
+      "next_lessons": [
+        "year-5-science-125"
+      ]
+    },
+    {
+      "id": "year-5-science-125",
+      "title": "Repeating tests and reliability",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 125,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in repeating tests and reliability.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Repeating measurements helps scientists notice variation and decide whether a result is consistent. A single result may be unusual because of measurement error or chance. Repeats allow a scientist to compare results and calculate a mean when appropriate. A result that differs greatly should be checked rather than automatically discarded."
+        ],
+        [
+          "Explore the concept",
+          "A single result may be unusual because of measurement error or chance. Repeats allow a scientist to compare results and calculate a mean when appropriate. A result that differs greatly should be checked rather than automatically discarded. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "If a paper helicopter's flight time is measured five times, the results can be compared for consistency. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "If a paper helicopter's flight time is measured five times, the results can be compared for consistency.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Repeating tests and reliability\"?",
+          "choices": [
+            "Why is repeating a measurement useful?",
+            "It shows how consistent the results are and helps identify unusual readings.",
+            "A mean can summarise repeated numerical measurements.",
+            "Repeated results provide stronger evidence than relying on one measurement."
+          ],
+          "answer": "Repeated results provide stronger evidence than relying on one measurement.",
+          "why": "This is correct because repeating measurements helps scientists notice variation and decide whether a result is consistent."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "It shows how consistent the results are and helps identify unusual readings.",
+            "A mean can summarise repeated numerical measurements.",
+            "Repeated results provide stronger evidence than relying on one measurement.",
+            "Why is repeating a measurement useful?"
+          ],
+          "answer": "Repeated results provide stronger evidence than relying on one measurement.",
+          "why": "This matches the scientific idea: Repeating measurements helps scientists notice variation and decide whether a result is consistent."
+        },
+        {
+          "q": "Which example best applies the idea from \"Repeating tests and reliability\"?",
+          "choices": [
+            "A mean can summarise repeated numerical measurements.",
+            "Repeated results provide stronger evidence than relying on one measurement.",
+            "Why is repeating a measurement useful?",
+            "It shows how consistent the results are and helps identify unusual readings."
+          ],
+          "answer": "Repeated results provide stronger evidence than relying on one measurement.",
+          "why": "The example follows the principle that repeating measurements helps scientists notice variation and decide whether a result is consistent."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Repeated results provide stronger evidence than relying on one measurement.",
+            "Why is repeating a measurement useful?",
+            "It shows how consistent the results are and helps identify unusual readings.",
+            "A mean can summarise repeated numerical measurements."
+          ],
+          "answer": "Repeated results provide stronger evidence than relying on one measurement.",
+          "why": "The lesson explains that Repeating measurements helps scientists notice variation and decide whether a result is consistent."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Repeating tests and reliability\"?",
+          "choices": [
+            "Why is repeating a measurement useful?",
+            "It shows how consistent the results are and helps identify unusual readings.",
+            "A mean can summarise repeated numerical measurements.",
+            "Repeated results provide stronger evidence than relying on one measurement."
+          ],
+          "answer": "Repeated results provide stronger evidence than relying on one measurement.",
+          "why": "Remember that repeating measurements helps scientists notice variation and decide whether a result is consistent."
+        }
+      ],
+      "extension": "Plan how many repeats are practical and explain how you would handle a result that is very different from the others.",
+      "prerequisites": [
+        "year-5-science-124"
+      ],
+      "next_lessons": [
+        "year-5-science-126"
+      ]
+    },
+    {
+      "id": "year-5-science-126",
+      "title": "Choosing measuring tools",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 126,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in choosing measuring tools.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Scientists select measuring tools that match the quantity and precision needed for an investigation. A ruler measures length, a balance measures mass, a thermometer measures temperature and a measuring cylinder measures liquid volume. Using the wrong tool can produce misleading results, even when the reading is recorded carefully."
+        ],
+        [
+          "Explore the concept",
+          "A ruler measures length, a balance measures mass, a thermometer measures temperature and a measuring cylinder measures liquid volume. Using the wrong tool can produce misleading results, even when the reading is recorded carefully. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A measuring cylinder is more suitable than a drinking cup when comparing liquid volumes. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A measuring cylinder is more suitable than a drinking cup when comparing liquid volumes.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Choosing measuring tools\"?",
+          "choices": [
+            "A measuring cylinder is designed to measure liquid volume.",
+            "A balance measures mass, not volume.",
+            "A useful measurement includes a number and an appropriate unit.",
+            "Which tool is best for measuring the volume of a liquid accurately in a classroom investigation?"
+          ],
+          "answer": "A useful measurement includes a number and an appropriate unit.",
+          "why": "This is correct because scientists select measuring tools that match the quantity and precision needed for an investigation."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "A balance measures mass, not volume.",
+            "A useful measurement includes a number and an appropriate unit.",
+            "Which tool is best for measuring the volume of a liquid accurately in a classroom investigation?",
+            "A measuring cylinder is designed to measure liquid volume."
+          ],
+          "answer": "A useful measurement includes a number and an appropriate unit.",
+          "why": "This matches the scientific idea: Scientists select measuring tools that match the quantity and precision needed for an investigation."
+        },
+        {
+          "q": "Which example best applies the idea from \"Choosing measuring tools\"?",
+          "choices": [
+            "A useful measurement includes a number and an appropriate unit.",
+            "Which tool is best for measuring the volume of a liquid accurately in a classroom investigation?",
+            "A measuring cylinder is designed to measure liquid volume.",
+            "A balance measures mass, not volume."
+          ],
+          "answer": "A useful measurement includes a number and an appropriate unit.",
+          "why": "The example follows the principle that scientists select measuring tools that match the quantity and precision needed for an investigation."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Which tool is best for measuring the volume of a liquid accurately in a classroom investigation?",
+            "A measuring cylinder is designed to measure liquid volume.",
+            "A balance measures mass, not volume.",
+            "A useful measurement includes a number and an appropriate unit."
+          ],
+          "answer": "A useful measurement includes a number and an appropriate unit.",
+          "why": "The lesson explains that Scientists select measuring tools that match the quantity and precision needed for an investigation."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Choosing measuring tools\"?",
+          "choices": [
+            "A measuring cylinder is designed to measure liquid volume.",
+            "A balance measures mass, not volume.",
+            "A useful measurement includes a number and an appropriate unit.",
+            "Which tool is best for measuring the volume of a liquid accurately in a classroom investigation?"
+          ],
+          "answer": "A useful measurement includes a number and an appropriate unit.",
+          "why": "Remember that scientists select measuring tools that match the quantity and precision needed for an investigation."
+        }
+      ],
+      "extension": "Choose tools for measuring the length, mass, temperature and volume of classroom objects or materials.",
+      "prerequisites": [
+        "year-5-science-125"
+      ],
+      "next_lessons": [
+        "year-5-science-127"
+      ]
+    },
+    {
+      "id": "year-5-science-127",
+      "title": "Accuracy, precision and estimation",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 127,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in accuracy, precision and estimation.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Accuracy describes closeness to an accepted value, while precision describes how closely repeated measurements agree with one another. Measurements can be precise but inaccurate if a tool is incorrectly calibrated. Estimation is useful for checking whether a result is sensible. Recording units and reading scales carefully supports better measurements."
+        ],
+        [
+          "Explore the concept",
+          "Measurements can be precise but inaccurate if a tool is incorrectly calibrated. Estimation is useful for checking whether a result is sensible. Recording units and reading scales carefully supports better measurements. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A scale that is always 2 grams too high may give repeated readings close together but not close to the true mass. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A scale that is always 2 grams too high may give repeated readings close together but not close to the true mass.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Accuracy, precision and estimation\"?",
+          "choices": [
+            "Estimation can help identify a result that seems unreasonable.",
+            "Careful measurement includes checking both the instrument and the method.",
+            "Can repeated measurements be precise but inaccurate?",
+            "Yes. They can agree closely with each other while all being offset from the accepted value."
+          ],
+          "answer": "Careful measurement includes checking both the instrument and the method.",
+          "why": "This is correct because accuracy describes closeness to an accepted value, while precision describes how closely repeated measurements agree with one another."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Careful measurement includes checking both the instrument and the method.",
+            "Can repeated measurements be precise but inaccurate?",
+            "Yes. They can agree closely with each other while all being offset from the accepted value.",
+            "Estimation can help identify a result that seems unreasonable."
+          ],
+          "answer": "Careful measurement includes checking both the instrument and the method.",
+          "why": "This matches the scientific idea: Accuracy describes closeness to an accepted value, while precision describes how closely repeated measurements agree with one another."
+        },
+        {
+          "q": "Which example best applies the idea from \"Accuracy, precision and estimation\"?",
+          "choices": [
+            "Can repeated measurements be precise but inaccurate?",
+            "Yes. They can agree closely with each other while all being offset from the accepted value.",
+            "Estimation can help identify a result that seems unreasonable.",
+            "Careful measurement includes checking both the instrument and the method."
+          ],
+          "answer": "Careful measurement includes checking both the instrument and the method.",
+          "why": "The example follows the principle that accuracy describes closeness to an accepted value, while precision describes how closely repeated measurements agree with one another."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Yes. They can agree closely with each other while all being offset from the accepted value.",
+            "Estimation can help identify a result that seems unreasonable.",
+            "Careful measurement includes checking both the instrument and the method.",
+            "Can repeated measurements be precise but inaccurate?"
+          ],
+          "answer": "Careful measurement includes checking both the instrument and the method.",
+          "why": "The lesson explains that Accuracy describes closeness to an accepted value, while precision describes how closely repeated measurements agree with one another."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Accuracy, precision and estimation\"?",
+          "choices": [
+            "Estimation can help identify a result that seems unreasonable.",
+            "Careful measurement includes checking both the instrument and the method.",
+            "Can repeated measurements be precise but inaccurate?",
+            "Yes. They can agree closely with each other while all being offset from the accepted value."
+          ],
+          "answer": "Careful measurement includes checking both the instrument and the method.",
+          "why": "Remember that accuracy describes closeness to an accepted value, while precision describes how closely repeated measurements agree with one another."
+        }
+      ],
+      "extension": "Compare a set of repeated measurements and decide whether they appear consistent and whether a known reference suggests a bias.",
+      "prerequisites": [
+        "year-5-science-126"
+      ],
+      "next_lessons": [
+        "year-5-science-128"
+      ]
+    },
+    {
+      "id": "year-5-science-128",
+      "title": "Reading tables and graphs",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 128,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in reading tables and graphs.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Tables organise observations, while graphs make patterns and comparisons easier to see. A title and labelled axes explain what a graph shows. Bar graphs compare categories, while line graphs are often useful for showing change over time. Scales should be even and chosen so that differences are not misleading."
+        ],
+        [
+          "Explore the concept",
+          "A title and labelled axes explain what a graph shows. Bar graphs compare categories, while line graphs are often useful for showing change over time. Scales should be even and chosen so that differences are not misleading. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A line graph can show how the temperature outside changes across a school day. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A line graph can show how the temperature outside changes across a school day.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Reading tables and graphs\"?",
+          "choices": [
+            "A graph should make the evidence clearer, not exaggerate a pattern.",
+            "Which graph is usually suitable for showing temperature changes across a day?",
+            "A line graph shows how a numerical measurement changes over time.",
+            "A bar graph is useful for comparing separate categories."
+          ],
+          "answer": "A graph should make the evidence clearer, not exaggerate a pattern.",
+          "why": "This is correct because tables organise observations, while graphs make patterns and comparisons easier to see."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Which graph is usually suitable for showing temperature changes across a day?",
+            "A line graph shows how a numerical measurement changes over time.",
+            "A bar graph is useful for comparing separate categories.",
+            "A graph should make the evidence clearer, not exaggerate a pattern."
+          ],
+          "answer": "A graph should make the evidence clearer, not exaggerate a pattern.",
+          "why": "This matches the scientific idea: Tables organise observations, while graphs make patterns and comparisons easier to see."
+        },
+        {
+          "q": "Which example best applies the idea from \"Reading tables and graphs\"?",
+          "choices": [
+            "A line graph shows how a numerical measurement changes over time.",
+            "A bar graph is useful for comparing separate categories.",
+            "A graph should make the evidence clearer, not exaggerate a pattern.",
+            "Which graph is usually suitable for showing temperature changes across a day?"
+          ],
+          "answer": "A graph should make the evidence clearer, not exaggerate a pattern.",
+          "why": "The example follows the principle that tables organise observations, while graphs make patterns and comparisons easier to see."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "A bar graph is useful for comparing separate categories.",
+            "A graph should make the evidence clearer, not exaggerate a pattern.",
+            "Which graph is usually suitable for showing temperature changes across a day?",
+            "A line graph shows how a numerical measurement changes over time."
+          ],
+          "answer": "A graph should make the evidence clearer, not exaggerate a pattern.",
+          "why": "The lesson explains that Tables organise observations, while graphs make patterns and comparisons easier to see."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Reading tables and graphs\"?",
+          "choices": [
+            "A graph should make the evidence clearer, not exaggerate a pattern.",
+            "Which graph is usually suitable for showing temperature changes across a day?",
+            "A line graph shows how a numerical measurement changes over time.",
+            "A bar graph is useful for comparing separate categories."
+          ],
+          "answer": "A graph should make the evidence clearer, not exaggerate a pattern.",
+          "why": "Remember that tables organise observations, while graphs make patterns and comparisons easier to see."
+        }
+      ],
+      "extension": "Choose a graph type for three different data sets and explain why each type suits the question.",
+      "prerequisites": [
+        "year-5-science-127"
+      ],
+      "next_lessons": [
+        "year-5-science-129"
+      ]
+    },
+    {
+      "id": "year-5-science-129",
+      "title": "Patterns, anomalies and conclusions",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 129,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in patterns, anomalies and conclusions.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Scientists look for patterns in data, check unusual results and make conclusions that match the evidence. A pattern is a repeated relationship or trend. An anomaly is a result that differs from the general pattern. Conclusions should answer the investigation question and avoid claiming more than the data supports."
+        ],
+        [
+          "Explore the concept",
+          "A pattern is a repeated relationship or trend. An anomaly is a result that differs from the general pattern. Conclusions should answer the investigation question and avoid claiming more than the data supports. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "If most seedlings grow taller in brighter conditions but one measurement is unusually low, the method and seedling should be checked. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "If most seedlings grow taller in brighter conditions but one measurement is unusually low, the method and seedling should be checked.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Patterns, anomalies and conclusions\"?",
+          "choices": [
+            "What is an anomaly in a data set?",
+            "A result that differs noticeably from the general pattern.",
+            "A conclusion should be linked to recorded evidence.",
+            "A conclusion should describe what the evidence supports, not what someone hoped to find."
+          ],
+          "answer": "A conclusion should describe what the evidence supports, not what someone hoped to find.",
+          "why": "This is correct because scientists look for patterns in data, check unusual results and make conclusions that match the evidence."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "A result that differs noticeably from the general pattern.",
+            "A conclusion should be linked to recorded evidence.",
+            "A conclusion should describe what the evidence supports, not what someone hoped to find.",
+            "What is an anomaly in a data set?"
+          ],
+          "answer": "A conclusion should describe what the evidence supports, not what someone hoped to find.",
+          "why": "This matches the scientific idea: Scientists look for patterns in data, check unusual results and make conclusions that match the evidence."
+        },
+        {
+          "q": "Which example best applies the idea from \"Patterns, anomalies and conclusions\"?",
+          "choices": [
+            "A conclusion should be linked to recorded evidence.",
+            "A conclusion should describe what the evidence supports, not what someone hoped to find.",
+            "What is an anomaly in a data set?",
+            "A result that differs noticeably from the general pattern."
+          ],
+          "answer": "A conclusion should describe what the evidence supports, not what someone hoped to find.",
+          "why": "The example follows the principle that scientists look for patterns in data, check unusual results and make conclusions that match the evidence."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "A conclusion should describe what the evidence supports, not what someone hoped to find.",
+            "What is an anomaly in a data set?",
+            "A result that differs noticeably from the general pattern.",
+            "A conclusion should be linked to recorded evidence."
+          ],
+          "answer": "A conclusion should describe what the evidence supports, not what someone hoped to find.",
+          "why": "The lesson explains that Scientists look for patterns in data, check unusual results and make conclusions that match the evidence."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Patterns, anomalies and conclusions\"?",
+          "choices": [
+            "What is an anomaly in a data set?",
+            "A result that differs noticeably from the general pattern.",
+            "A conclusion should be linked to recorded evidence.",
+            "A conclusion should describe what the evidence supports, not what someone hoped to find."
+          ],
+          "answer": "A conclusion should describe what the evidence supports, not what someone hoped to find.",
+          "why": "Remember that scientists look for patterns in data, check unusual results and make conclusions that match the evidence."
+        }
+      ],
+      "extension": "Write a conclusion that includes the observed pattern, evidence and one limitation of the investigation.",
+      "prerequisites": [
+        "year-5-science-128"
+      ],
+      "next_lessons": [
+        "year-5-science-130"
+      ]
+    },
+    {
+      "id": "year-5-science-130",
+      "title": "Scientific models and their limits",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 130,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in scientific models and their limits.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A scientific model is a representation used to explain or explore something that may be too large, small, complex or distant to study directly. Models can be physical, diagram-based or computer-based. Every model leaves out some details. A useful model makes an idea easier to understand, but it should not be mistaken for the real object or system."
+        ],
+        [
+          "Explore the concept",
+          "Models can be physical, diagram-based or computer-based. Every model leaves out some details. A useful model makes an idea easier to understand, but it should not be mistaken for the real object or system. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A globe models Earth's shape and major surface features, but it does not show every mountain or building. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A globe models Earth's shape and major surface features, but it does not show every mountain or building.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Scientific models and their limits\"?",
+          "choices": [
+            "It represents selected features of Earth but leaves out many details and is not full-sized.",
+            "A model can help explain something difficult to observe directly.",
+            "Models are useful tools, but their limitations must be considered when interpreting them.",
+            "Why is a globe a model rather than an exact copy of Earth?"
+          ],
+          "answer": "Models are useful tools, but their limitations must be considered when interpreting them.",
+          "why": "This is correct because a scientific model is a representation used to explain or explore something that may be too large, small, complex or distant to study directly."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "A model can help explain something difficult to observe directly.",
+            "Models are useful tools, but their limitations must be considered when interpreting them.",
+            "Why is a globe a model rather than an exact copy of Earth?",
+            "It represents selected features of Earth but leaves out many details and is not full-sized."
+          ],
+          "answer": "Models are useful tools, but their limitations must be considered when interpreting them.",
+          "why": "This matches the scientific idea: A scientific model is a representation used to explain or explore something that may be too large, small, complex or distant to study directly."
+        },
+        {
+          "q": "Which example best applies the idea from \"Scientific models and their limits\"?",
+          "choices": [
+            "Models are useful tools, but their limitations must be considered when interpreting them.",
+            "Why is a globe a model rather than an exact copy of Earth?",
+            "It represents selected features of Earth but leaves out many details and is not full-sized.",
+            "A model can help explain something difficult to observe directly."
+          ],
+          "answer": "Models are useful tools, but their limitations must be considered when interpreting them.",
+          "why": "The example follows the principle that a scientific model is a representation used to explain or explore something that may be too large, small, complex or distant to study directly."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Why is a globe a model rather than an exact copy of Earth?",
+            "It represents selected features of Earth but leaves out many details and is not full-sized.",
+            "A model can help explain something difficult to observe directly.",
+            "Models are useful tools, but their limitations must be considered when interpreting them."
+          ],
+          "answer": "Models are useful tools, but their limitations must be considered when interpreting them.",
+          "why": "The lesson explains that A scientific model is a representation used to explain or explore something that may be too large, small, complex or distant to study directly."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Scientific models and their limits\"?",
+          "choices": [
+            "It represents selected features of Earth but leaves out many details and is not full-sized.",
+            "A model can help explain something difficult to observe directly.",
+            "Models are useful tools, but their limitations must be considered when interpreting them.",
+            "Why is a globe a model rather than an exact copy of Earth?"
+          ],
+          "answer": "Models are useful tools, but their limitations must be considered when interpreting them.",
+          "why": "Remember that a scientific model is a representation used to explain or explore something that may be too large, small, complex or distant to study directly."
+        }
+      ],
+      "extension": "Choose a model you know and identify both what it represents well and what it leaves out.",
+      "prerequisites": [
+        "year-5-science-129"
+      ],
+      "next_lessons": [
+        "year-5-science-131"
+      ]
+    },
+    {
+      "id": "year-5-science-131",
+      "title": "Designing and improving a solution",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 131,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in designing and improving a solution.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Engineering design uses a cycle of identifying a problem, planning, building, testing and improving a solution. Designers set criteria for success and constraints such as available materials, time or size. Test results guide improvements. A first attempt is a starting point, not necessarily the best final design."
+        ],
+        [
+          "Explore the concept",
+          "Designers set criteria for success and constraints such as available materials, time or size. Test results guide improvements. A first attempt is a starting point, not necessarily the best final design. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A paper bridge can be tested with a standard load, then redesigned to support more weight using the same amount of paper. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A paper bridge can be tested with a standard load, then redesigned to support more weight using the same amount of paper.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Designing and improving a solution\"?",
+          "choices": [
+            "A constraint is a limit, such as time, materials or size.",
+            "Testing against clear criteria makes design improvements more purposeful.",
+            "What is a design criterion?",
+            "A feature or requirement used to judge whether a solution works well."
+          ],
+          "answer": "Testing against clear criteria makes design improvements more purposeful.",
+          "why": "This is correct because engineering design uses a cycle of identifying a problem, planning, building, testing and improving a solution."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Testing against clear criteria makes design improvements more purposeful.",
+            "What is a design criterion?",
+            "A feature or requirement used to judge whether a solution works well.",
+            "A constraint is a limit, such as time, materials or size."
+          ],
+          "answer": "Testing against clear criteria makes design improvements more purposeful.",
+          "why": "This matches the scientific idea: Engineering design uses a cycle of identifying a problem, planning, building, testing and improving a solution."
+        },
+        {
+          "q": "Which example best applies the idea from \"Designing and improving a solution\"?",
+          "choices": [
+            "What is a design criterion?",
+            "A feature or requirement used to judge whether a solution works well.",
+            "A constraint is a limit, such as time, materials or size.",
+            "Testing against clear criteria makes design improvements more purposeful."
+          ],
+          "answer": "Testing against clear criteria makes design improvements more purposeful.",
+          "why": "The example follows the principle that engineering design uses a cycle of identifying a problem, planning, building, testing and improving a solution."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "A feature or requirement used to judge whether a solution works well.",
+            "A constraint is a limit, such as time, materials or size.",
+            "Testing against clear criteria makes design improvements more purposeful.",
+            "What is a design criterion?"
+          ],
+          "answer": "Testing against clear criteria makes design improvements more purposeful.",
+          "why": "The lesson explains that Engineering design uses a cycle of identifying a problem, planning, building, testing and improving a solution."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Designing and improving a solution\"?",
+          "choices": [
+            "A constraint is a limit, such as time, materials or size.",
+            "Testing against clear criteria makes design improvements more purposeful.",
+            "What is a design criterion?",
+            "A feature or requirement used to judge whether a solution works well."
+          ],
+          "answer": "Testing against clear criteria makes design improvements more purposeful.",
+          "why": "Remember that engineering design uses a cycle of identifying a problem, planning, building, testing and improving a solution."
+        }
+      ],
+      "extension": "Write one success criterion and one constraint for a classroom design challenge.",
+      "prerequisites": [
+        "year-5-science-130"
+      ],
+      "next_lessons": [
+        "year-5-science-132"
+      ]
+    },
+    {
+      "id": "year-5-science-132",
+      "title": "Sensors collect information",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 132,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in sensors collect information.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A sensor detects a physical condition and produces information that a device can use. Common sensors detect light, temperature, sound, movement or distance. A sensor does not understand the world like a person; it responds to a particular input within its design limits. Readings can be affected by placement and conditions."
+        ],
+        [
+          "Explore the concept",
+          "Common sensors detect light, temperature, sound, movement or distance. A sensor does not understand the world like a person; it responds to a particular input within its design limits. Readings can be affected by placement and conditions. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A light sensor can help an automatic lamp switch on when a room becomes dim. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A light sensor can help an automatic lamp switch on when a room becomes dim.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Sensors collect information\"?",
+          "choices": [
+            "Sensors are useful only when their readings are interpreted with attention to context and limitations.",
+            "What does a light sensor detect?",
+            "It detects the level of light reaching it.",
+            "Sensor readings can be affected by where and how the sensor is placed."
+          ],
+          "answer": "Sensors are useful only when their readings are interpreted with attention to context and limitations.",
+          "why": "This is correct because a sensor detects a physical condition and produces information that a device can use."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "What does a light sensor detect?",
+            "It detects the level of light reaching it.",
+            "Sensor readings can be affected by where and how the sensor is placed.",
+            "Sensors are useful only when their readings are interpreted with attention to context and limitations."
+          ],
+          "answer": "Sensors are useful only when their readings are interpreted with attention to context and limitations.",
+          "why": "This matches the scientific idea: A sensor detects a physical condition and produces information that a device can use."
+        },
+        {
+          "q": "Which example best applies the idea from \"Sensors collect information\"?",
+          "choices": [
+            "It detects the level of light reaching it.",
+            "Sensor readings can be affected by where and how the sensor is placed.",
+            "Sensors are useful only when their readings are interpreted with attention to context and limitations.",
+            "What does a light sensor detect?"
+          ],
+          "answer": "Sensors are useful only when their readings are interpreted with attention to context and limitations.",
+          "why": "The example follows the principle that a sensor detects a physical condition and produces information that a device can use."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Sensor readings can be affected by where and how the sensor is placed.",
+            "Sensors are useful only when their readings are interpreted with attention to context and limitations.",
+            "What does a light sensor detect?",
+            "It detects the level of light reaching it."
+          ],
+          "answer": "Sensors are useful only when their readings are interpreted with attention to context and limitations.",
+          "why": "The lesson explains that A sensor detects a physical condition and produces information that a device can use."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Sensors collect information\"?",
+          "choices": [
+            "Sensors are useful only when their readings are interpreted with attention to context and limitations.",
+            "What does a light sensor detect?",
+            "It detects the level of light reaching it.",
+            "Sensor readings can be affected by where and how the sensor is placed."
+          ],
+          "answer": "Sensors are useful only when their readings are interpreted with attention to context and limitations.",
+          "why": "Remember that a sensor detects a physical condition and produces information that a device can use."
+        }
+      ],
+      "extension": "Plan where to place a temperature sensor so readings are comparable across several locations.",
+      "prerequisites": [
+        "year-5-science-131"
+      ],
+      "next_lessons": [
+        "year-5-science-133"
+      ]
+    },
+    {
+      "id": "year-5-science-133",
+      "title": "Robots respond to their surroundings",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 133,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in robots respond to their surroundings.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "A robot can use sensors, programmed instructions and output devices to respond to its surroundings. A simple robot system receives information through sensors, follows programmed rules and produces an action through motors, lights or sounds. Robots work best when instructions and sensor readings are appropriate for the task."
+        ],
+        [
+          "Explore the concept",
+          "A simple robot system receives information through sensors, follows programmed rules and produces an action through motors, lights or sounds. Robots work best when instructions and sensor readings are appropriate for the task. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A classroom robot might use a distance sensor to detect an obstacle and then stop or turn. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A classroom robot might use a distance sensor to detect an obstacle and then stop or turn.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Robots respond to their surroundings\"?",
+          "choices": [
+            "In a robot system, what is an example of an input?",
+            "A distance sensor detecting an obstacle is an input.",
+            "A motor turning a wheel is an output.",
+            "A robot's response depends on its sensors and the instructions it has been given."
+          ],
+          "answer": "A robot's response depends on its sensors and the instructions it has been given.",
+          "why": "This is correct because a robot can use sensors, programmed instructions and output devices to respond to its surroundings."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "A distance sensor detecting an obstacle is an input.",
+            "A motor turning a wheel is an output.",
+            "A robot's response depends on its sensors and the instructions it has been given.",
+            "In a robot system, what is an example of an input?"
+          ],
+          "answer": "A robot's response depends on its sensors and the instructions it has been given.",
+          "why": "This matches the scientific idea: A robot can use sensors, programmed instructions and output devices to respond to its surroundings."
+        },
+        {
+          "q": "Which example best applies the idea from \"Robots respond to their surroundings\"?",
+          "choices": [
+            "A motor turning a wheel is an output.",
+            "A robot's response depends on its sensors and the instructions it has been given.",
+            "In a robot system, what is an example of an input?",
+            "A distance sensor detecting an obstacle is an input."
+          ],
+          "answer": "A robot's response depends on its sensors and the instructions it has been given.",
+          "why": "The example follows the principle that a robot can use sensors, programmed instructions and output devices to respond to its surroundings."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "A robot's response depends on its sensors and the instructions it has been given.",
+            "In a robot system, what is an example of an input?",
+            "A distance sensor detecting an obstacle is an input.",
+            "A motor turning a wheel is an output."
+          ],
+          "answer": "A robot's response depends on its sensors and the instructions it has been given.",
+          "why": "The lesson explains that A robot can use sensors, programmed instructions and output devices to respond to its surroundings."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Robots respond to their surroundings\"?",
+          "choices": [
+            "In a robot system, what is an example of an input?",
+            "A distance sensor detecting an obstacle is an input.",
+            "A motor turning a wheel is an output.",
+            "A robot's response depends on its sensors and the instructions it has been given."
+          ],
+          "answer": "A robot's response depends on its sensors and the instructions it has been given.",
+          "why": "Remember that a robot can use sensors, programmed instructions and output devices to respond to its surroundings."
+        }
+      ],
+      "extension": "Describe the input, decision and output in a robot that follows a line on the floor.",
+      "prerequisites": [
+        "year-5-science-132"
+      ],
+      "next_lessons": [
+        "year-5-science-134"
+      ]
+    },
+    {
+      "id": "year-5-science-134",
+      "title": "Food changes during cooking",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 134,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in food changes during cooking.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Cooking changes the properties of food through processes such as heating, mixing, dissolving and browning. Heat can soften plant tissues, change proteins and cause water to evaporate. Some changes are difficult to reverse. Different foods respond differently, so time, temperature and ingredients affect the result."
+        ],
+        [
+          "Explore the concept",
+          "Heat can soften plant tissues, change proteins and cause water to evaporate. Some changes are difficult to reverse. Different foods respond differently, so time, temperature and ingredients affect the result. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "Heating an egg changes its proteins so the cooked egg does not return to its raw form by cooling. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "Heating an egg changes its proteins so the cooked egg does not return to its raw form by cooling.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Food changes during cooking\"?",
+          "choices": [
+            "Heating changes the egg's proteins in ways that are not reversed by cooling.",
+            "Evaporation can remove water from food during heating.",
+            "Food preparation can involve several physical and chemical changes at once.",
+            "Why does a cooked egg not become raw again simply by cooling?"
+          ],
+          "answer": "Food preparation can involve several physical and chemical changes at once.",
+          "why": "This is correct because cooking changes the properties of food through processes such as heating, mixing, dissolving and browning."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Evaporation can remove water from food during heating.",
+            "Food preparation can involve several physical and chemical changes at once.",
+            "Why does a cooked egg not become raw again simply by cooling?",
+            "Heating changes the egg's proteins in ways that are not reversed by cooling."
+          ],
+          "answer": "Food preparation can involve several physical and chemical changes at once.",
+          "why": "This matches the scientific idea: Cooking changes the properties of food through processes such as heating, mixing, dissolving and browning."
+        },
+        {
+          "q": "Which example best applies the idea from \"Food changes during cooking\"?",
+          "choices": [
+            "Food preparation can involve several physical and chemical changes at once.",
+            "Why does a cooked egg not become raw again simply by cooling?",
+            "Heating changes the egg's proteins in ways that are not reversed by cooling.",
+            "Evaporation can remove water from food during heating."
+          ],
+          "answer": "Food preparation can involve several physical and chemical changes at once.",
+          "why": "The example follows the principle that cooking changes the properties of food through processes such as heating, mixing, dissolving and browning."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Why does a cooked egg not become raw again simply by cooling?",
+            "Heating changes the egg's proteins in ways that are not reversed by cooling.",
+            "Evaporation can remove water from food during heating.",
+            "Food preparation can involve several physical and chemical changes at once."
+          ],
+          "answer": "Food preparation can involve several physical and chemical changes at once.",
+          "why": "The lesson explains that Cooking changes the properties of food through processes such as heating, mixing, dissolving and browning."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Food changes during cooking\"?",
+          "choices": [
+            "Heating changes the egg's proteins in ways that are not reversed by cooling.",
+            "Evaporation can remove water from food during heating.",
+            "Food preparation can involve several physical and chemical changes at once.",
+            "Why does a cooked egg not become raw again simply by cooling?"
+          ],
+          "answer": "Food preparation can involve several physical and chemical changes at once.",
+          "why": "Remember that cooking changes the properties of food through processes such as heating, mixing, dissolving and browning."
+        }
+      ],
+      "extension": "Compare observations of a food before and after a supervised classroom demonstration, focusing on texture, colour and state.",
+      "prerequisites": [
+        "year-5-science-133"
+      ],
+      "next_lessons": [
+        "year-5-science-135"
+      ]
+    },
+    {
+      "id": "year-5-science-135",
+      "title": "Microorganisms in everyday life",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 135,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in microorganisms in everyday life.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Microorganisms are tiny living things, including many bacteria and fungi, that are too small to see clearly without magnification. Some microorganisms help make foods, decompose waste or support ecosystems. Others can cause food spoilage or illness. Their effects depend on the organism and conditions, so it is incorrect to describe all microorganisms as harmful."
+        ],
+        [
+          "Explore the concept",
+          "Some microorganisms help make foods, decompose waste or support ecosystems. Others can cause food spoilage or illness. Their effects depend on the organism and conditions, so it is incorrect to describe all microorganisms as harmful. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "Yeast is a microorganism used in bread-making because it produces gas that helps dough rise. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "Yeast is a microorganism used in bread-making because it produces gas that helps dough rise.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Microorganisms in everyday life\"?",
+          "choices": [
+            "Decomposer microorganisms help break down dead organic matter.",
+            "Microorganisms are diverse; many are useful and only some cause disease.",
+            "Which microorganism is commonly used to help bread dough rise?",
+            "Yeast is a fungus that produces gas during fermentation."
+          ],
+          "answer": "Microorganisms are diverse; many are useful and only some cause disease.",
+          "why": "This is correct because microorganisms are tiny living things, including many bacteria and fungi, that are too small to see clearly without magnification."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Microorganisms are diverse; many are useful and only some cause disease.",
+            "Which microorganism is commonly used to help bread dough rise?",
+            "Yeast is a fungus that produces gas during fermentation.",
+            "Decomposer microorganisms help break down dead organic matter."
+          ],
+          "answer": "Microorganisms are diverse; many are useful and only some cause disease.",
+          "why": "This matches the scientific idea: Microorganisms are tiny living things, including many bacteria and fungi, that are too small to see clearly without magnification."
+        },
+        {
+          "q": "Which example best applies the idea from \"Microorganisms in everyday life\"?",
+          "choices": [
+            "Which microorganism is commonly used to help bread dough rise?",
+            "Yeast is a fungus that produces gas during fermentation.",
+            "Decomposer microorganisms help break down dead organic matter.",
+            "Microorganisms are diverse; many are useful and only some cause disease."
+          ],
+          "answer": "Microorganisms are diverse; many are useful and only some cause disease.",
+          "why": "The example follows the principle that microorganisms are tiny living things, including many bacteria and fungi, that are too small to see clearly without magnification."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Yeast is a fungus that produces gas during fermentation.",
+            "Decomposer microorganisms help break down dead organic matter.",
+            "Microorganisms are diverse; many are useful and only some cause disease.",
+            "Which microorganism is commonly used to help bread dough rise?"
+          ],
+          "answer": "Microorganisms are diverse; many are useful and only some cause disease.",
+          "why": "The lesson explains that Microorganisms are tiny living things, including many bacteria and fungi, that are too small to see clearly without magnification."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Microorganisms in everyday life\"?",
+          "choices": [
+            "Decomposer microorganisms help break down dead organic matter.",
+            "Microorganisms are diverse; many are useful and only some cause disease.",
+            "Which microorganism is commonly used to help bread dough rise?",
+            "Yeast is a fungus that produces gas during fermentation."
+          ],
+          "answer": "Microorganisms are diverse; many are useful and only some cause disease.",
+          "why": "Remember that microorganisms are tiny living things, including many bacteria and fungi, that are too small to see clearly without magnification."
+        }
+      ],
+      "extension": "Sort examples of microorganisms into helpful roles and possible harmful effects, using reliable science sources.",
+      "prerequisites": [
+        "year-5-science-134"
+      ],
+      "next_lessons": [
+        "year-5-science-136"
+      ]
+    },
+    {
+      "id": "year-5-science-136",
+      "title": "Fermentation and food production",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 136,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in fermentation and food production.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Fermentation is a process in which microorganisms transform substances, often producing acids or gases. Yeast fermentation can release carbon dioxide, which makes bread dough rise. Certain bacteria help produce yoghurt by changing milk sugars into lactic acid. Temperature and cleanliness affect food-making processes."
+        ],
+        [
+          "Explore the concept",
+          "Yeast fermentation can release carbon dioxide, which makes bread dough rise. Certain bacteria help produce yoghurt by changing milk sugars into lactic acid. Temperature and cleanliness affect food-making processes. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "In bread dough, carbon dioxide bubbles become trapped in the dough and help it expand. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "In bread dough, carbon dioxide bubbles become trapped in the dough and help it expand.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Fermentation and food production\"?",
+          "choices": [
+            "Fermentation is a useful example of people working with microorganisms in food production.",
+            "What gas produced by yeast helps bread dough rise?",
+            "Carbon dioxide forms bubbles that expand the dough.",
+            "Some bacteria produce lactic acid during yoghurt-making."
+          ],
+          "answer": "Fermentation is a useful example of people working with microorganisms in food production.",
+          "why": "This is correct because fermentation is a process in which microorganisms transform substances, often producing acids or gases."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "What gas produced by yeast helps bread dough rise?",
+            "Carbon dioxide forms bubbles that expand the dough.",
+            "Some bacteria produce lactic acid during yoghurt-making.",
+            "Fermentation is a useful example of people working with microorganisms in food production."
+          ],
+          "answer": "Fermentation is a useful example of people working with microorganisms in food production.",
+          "why": "This matches the scientific idea: Fermentation is a process in which microorganisms transform substances, often producing acids or gases."
+        },
+        {
+          "q": "Which example best applies the idea from \"Fermentation and food production\"?",
+          "choices": [
+            "Carbon dioxide forms bubbles that expand the dough.",
+            "Some bacteria produce lactic acid during yoghurt-making.",
+            "Fermentation is a useful example of people working with microorganisms in food production.",
+            "What gas produced by yeast helps bread dough rise?"
+          ],
+          "answer": "Fermentation is a useful example of people working with microorganisms in food production.",
+          "why": "The example follows the principle that fermentation is a process in which microorganisms transform substances, often producing acids or gases."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Some bacteria produce lactic acid during yoghurt-making.",
+            "Fermentation is a useful example of people working with microorganisms in food production.",
+            "What gas produced by yeast helps bread dough rise?",
+            "Carbon dioxide forms bubbles that expand the dough."
+          ],
+          "answer": "Fermentation is a useful example of people working with microorganisms in food production.",
+          "why": "The lesson explains that Fermentation is a process in which microorganisms transform substances, often producing acids or gases."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Fermentation and food production\"?",
+          "choices": [
+            "Fermentation is a useful example of people working with microorganisms in food production.",
+            "What gas produced by yeast helps bread dough rise?",
+            "Carbon dioxide forms bubbles that expand the dough.",
+            "Some bacteria produce lactic acid during yoghurt-making."
+          ],
+          "answer": "Fermentation is a useful example of people working with microorganisms in food production.",
+          "why": "Remember that fermentation is a process in which microorganisms transform substances, often producing acids or gases."
+        }
+      ],
+      "extension": "Explain how a microorganism can change a food's texture or taste during fermentation.",
+      "prerequisites": [
+        "year-5-science-135"
+      ],
+      "next_lessons": [
+        "year-5-science-137"
+      ]
+    },
+    {
+      "id": "year-5-science-137",
+      "title": "Food chains in changing environments",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 137,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in food chains in changing environments.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Food chains can change when populations or environmental conditions change. If one population increases or decreases, organisms connected to it may also be affected. Seasonal changes, drought, habitat loss and the arrival of invasive species can alter food availability and relationships."
+        ],
+        [
+          "Explore the concept",
+          "If one population increases or decreases, organisms connected to it may also be affected. Seasonal changes, drought, habitat loss and the arrival of invasive species can alter food availability and relationships. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "If a drought reduces grass, grass-eating insects may have less food, which can affect animals that eat those insects. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "If a drought reduces grass, grass-eating insects may have less food, which can affect animals that eat those insects.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Food chains in changing environments\"?",
+          "choices": [
+            "If grass becomes scarce, what might happen to animals that rely on it for food?",
+            "Their populations may decrease or they may need to find another food source.",
+            "A change in one population can affect other organisms in the food web.",
+            "Food chains are connected parts of wider food webs, so changes can spread through an ecosystem."
+          ],
+          "answer": "Food chains are connected parts of wider food webs, so changes can spread through an ecosystem.",
+          "why": "This is correct because food chains can change when populations or environmental conditions change."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Their populations may decrease or they may need to find another food source.",
+            "A change in one population can affect other organisms in the food web.",
+            "Food chains are connected parts of wider food webs, so changes can spread through an ecosystem.",
+            "If grass becomes scarce, what might happen to animals that rely on it for food?"
+          ],
+          "answer": "Food chains are connected parts of wider food webs, so changes can spread through an ecosystem.",
+          "why": "This matches the scientific idea: Food chains can change when populations or environmental conditions change."
+        },
+        {
+          "q": "Which example best applies the idea from \"Food chains in changing environments\"?",
+          "choices": [
+            "A change in one population can affect other organisms in the food web.",
+            "Food chains are connected parts of wider food webs, so changes can spread through an ecosystem.",
+            "If grass becomes scarce, what might happen to animals that rely on it for food?",
+            "Their populations may decrease or they may need to find another food source."
+          ],
+          "answer": "Food chains are connected parts of wider food webs, so changes can spread through an ecosystem.",
+          "why": "The example follows the principle that food chains can change when populations or environmental conditions change."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "Food chains are connected parts of wider food webs, so changes can spread through an ecosystem.",
+            "If grass becomes scarce, what might happen to animals that rely on it for food?",
+            "Their populations may decrease or they may need to find another food source.",
+            "A change in one population can affect other organisms in the food web."
+          ],
+          "answer": "Food chains are connected parts of wider food webs, so changes can spread through an ecosystem.",
+          "why": "The lesson explains that Food chains can change when populations or environmental conditions change."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Food chains in changing environments\"?",
+          "choices": [
+            "If grass becomes scarce, what might happen to animals that rely on it for food?",
+            "Their populations may decrease or they may need to find another food source.",
+            "A change in one population can affect other organisms in the food web.",
+            "Food chains are connected parts of wider food webs, so changes can spread through an ecosystem."
+          ],
+          "answer": "Food chains are connected parts of wider food webs, so changes can spread through an ecosystem.",
+          "why": "Remember that food chains can change when populations or environmental conditions change."
+        }
+      ],
+      "extension": "Predict two possible effects of a change to one population in a food chain and explain the links.",
+      "prerequisites": [
+        "year-5-science-136"
+      ],
+      "next_lessons": [
+        "year-5-science-138"
+      ]
+    },
+    {
+      "id": "year-5-science-138",
+      "title": "Plant growth investigations",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 138,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in plant growth investigations.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Plant growth can be investigated by changing one condition and measuring how plants respond over time. Light, water, temperature, soil conditions and space can influence plant growth. A fair investigation changes one factor while keeping other conditions as consistent as possible. Plant health should be measured with a clear method."
+        ],
+        [
+          "Explore the concept",
+          "Light, water, temperature, soil conditions and space can influence plant growth. A fair investigation changes one factor while keeping other conditions as consistent as possible. Plant health should be measured with a clear method. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "To investigate light, seedlings could be grown with different light exposure while receiving the same amount of water. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "To investigate light, seedlings could be grown with different light exposure while receiving the same amount of water.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Plant growth investigations\"?",
+          "choices": [
+            "Other important conditions, such as water, seed type and container size, should be kept consistent.",
+            "The amount of light is the factor being changed.",
+            "A clear measurement method makes plant-growth results easier to compare.",
+            "In an investigation of how light affects seedling growth, what should be kept the same?"
+          ],
+          "answer": "A clear measurement method makes plant-growth results easier to compare.",
+          "why": "This is correct because plant growth can be investigated by changing one condition and measuring how plants respond over time."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "The amount of light is the factor being changed.",
+            "A clear measurement method makes plant-growth results easier to compare.",
+            "In an investigation of how light affects seedling growth, what should be kept the same?",
+            "Other important conditions, such as water, seed type and container size, should be kept consistent."
+          ],
+          "answer": "A clear measurement method makes plant-growth results easier to compare.",
+          "why": "This matches the scientific idea: Plant growth can be investigated by changing one condition and measuring how plants respond over time."
+        },
+        {
+          "q": "Which example best applies the idea from \"Plant growth investigations\"?",
+          "choices": [
+            "A clear measurement method makes plant-growth results easier to compare.",
+            "In an investigation of how light affects seedling growth, what should be kept the same?",
+            "Other important conditions, such as water, seed type and container size, should be kept consistent.",
+            "The amount of light is the factor being changed."
+          ],
+          "answer": "A clear measurement method makes plant-growth results easier to compare.",
+          "why": "The example follows the principle that plant growth can be investigated by changing one condition and measuring how plants respond over time."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "In an investigation of how light affects seedling growth, what should be kept the same?",
+            "Other important conditions, such as water, seed type and container size, should be kept consistent.",
+            "The amount of light is the factor being changed.",
+            "A clear measurement method makes plant-growth results easier to compare."
+          ],
+          "answer": "A clear measurement method makes plant-growth results easier to compare.",
+          "why": "The lesson explains that Plant growth can be investigated by changing one condition and measuring how plants respond over time."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Plant growth investigations\"?",
+          "choices": [
+            "Other important conditions, such as water, seed type and container size, should be kept consistent.",
+            "The amount of light is the factor being changed.",
+            "A clear measurement method makes plant-growth results easier to compare.",
+            "In an investigation of how light affects seedling growth, what should be kept the same?"
+          ],
+          "answer": "A clear measurement method makes plant-growth results easier to compare.",
+          "why": "Remember that plant growth can be investigated by changing one condition and measuring how plants respond over time."
+        }
+      ],
+      "extension": "Plan a safe seedling investigation and decide whether height, leaf number or another measurement best answers the question.",
+      "prerequisites": [
+        "year-5-science-137"
+      ],
+      "next_lessons": [
+        "year-5-science-139"
+      ]
+    },
+    {
+      "id": "year-5-science-139",
+      "title": "Pollination and plant reproduction",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 139,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in pollination and plant reproduction.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Pollination is the transfer of pollen from an anther to a stigma in a flower, and it can lead to seed formation. Wind, insects, birds and other animals can transfer pollen in different plant species. After successful fertilisation, seeds can develop. Flowers vary in structure, colour and scent in ways that can relate to their pollination method."
+        ],
+        [
+          "Explore the concept",
+          "Wind, insects, birds and other animals can transfer pollen in different plant species. After successful fertilisation, seeds can develop. Flowers vary in structure, colour and scent in ways that can relate to their pollination method. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A bee visiting flowers may carry pollen between flowers of the same plant species. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A bee visiting flowers may carry pollen between flowers of the same plant species.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Pollination and plant reproduction\"?",
+          "choices": [
+            "Seed dispersal moves seeds away from the parent plant.",
+            "Pollination is not the same as seed dispersal: pollination moves pollen, while dispersal moves seeds.",
+            "What is pollination?",
+            "The transfer of pollen from an anther to a stigma."
+          ],
+          "answer": "Pollination is not the same as seed dispersal: pollination moves pollen, while dispersal moves seeds.",
+          "why": "This is correct because pollination is the transfer of pollen from an anther to a stigma in a flower, and it can lead to seed formation."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Pollination is not the same as seed dispersal: pollination moves pollen, while dispersal moves seeds.",
+            "What is pollination?",
+            "The transfer of pollen from an anther to a stigma.",
+            "Seed dispersal moves seeds away from the parent plant."
+          ],
+          "answer": "Pollination is not the same as seed dispersal: pollination moves pollen, while dispersal moves seeds.",
+          "why": "This matches the scientific idea: Pollination is the transfer of pollen from an anther to a stigma in a flower, and it can lead to seed formation."
+        },
+        {
+          "q": "Which example best applies the idea from \"Pollination and plant reproduction\"?",
+          "choices": [
+            "What is pollination?",
+            "The transfer of pollen from an anther to a stigma.",
+            "Seed dispersal moves seeds away from the parent plant.",
+            "Pollination is not the same as seed dispersal: pollination moves pollen, while dispersal moves seeds."
+          ],
+          "answer": "Pollination is not the same as seed dispersal: pollination moves pollen, while dispersal moves seeds.",
+          "why": "The example follows the principle that pollination is the transfer of pollen from an anther to a stigma in a flower, and it can lead to seed formation."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "The transfer of pollen from an anther to a stigma.",
+            "Seed dispersal moves seeds away from the parent plant.",
+            "Pollination is not the same as seed dispersal: pollination moves pollen, while dispersal moves seeds.",
+            "What is pollination?"
+          ],
+          "answer": "Pollination is not the same as seed dispersal: pollination moves pollen, while dispersal moves seeds.",
+          "why": "The lesson explains that Pollination is the transfer of pollen from an anther to a stigma in a flower, and it can lead to seed formation."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Pollination and plant reproduction\"?",
+          "choices": [
+            "Seed dispersal moves seeds away from the parent plant.",
+            "Pollination is not the same as seed dispersal: pollination moves pollen, while dispersal moves seeds.",
+            "What is pollination?",
+            "The transfer of pollen from an anther to a stigma."
+          ],
+          "answer": "Pollination is not the same as seed dispersal: pollination moves pollen, while dispersal moves seeds.",
+          "why": "Remember that pollination is the transfer of pollen from an anther to a stigma in a flower, and it can lead to seed formation."
+        }
+      ],
+      "extension": "Compare two flower examples and suggest how their structures may help pollen move.",
+      "prerequisites": [
+        "year-5-science-138"
+      ],
+      "next_lessons": [
+        "year-5-science-140"
+      ]
+    },
+    {
+      "id": "year-5-science-140",
+      "title": "Scientific communication and evidence",
+      "module": "Module 7 — Science, Evidence and Innovation",
+      "sequence": 140,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas involved in scientific communication and evidence.",
+        "Use examples and evidence to apply the science idea to a familiar situation."
+      ],
+      "sections": [
+        [
+          "Understand the idea",
+          "Scientists communicate methods, observations and conclusions so other people can understand and evaluate their work. A clear scientific report includes a question, method, results and evidence-based conclusion. Labels, units and accurate diagrams help readers. Sharing limitations makes the work more transparent and helps others decide what could be improved."
+        ],
+        [
+          "Explore the concept",
+          "A clear scientific report includes a question, method, results and evidence-based conclusion. Labels, units and accurate diagrams help readers. Sharing limitations makes the work more transparent and helps others decide what could be improved. Scientists use careful observations and clear explanations to understand how this idea works in real situations."
+        ],
+        [
+          "Apply and connect",
+          "A class report can include a labelled graph and explain how the measurements were collected. Think about what evidence you would collect, what variables or conditions might matter, and how the result could be communicated clearly."
+        ]
+      ],
+      "example": "A class report can include a labelled graph and explain how the measurements were collected.",
+      "quiz": [
+        {
+          "q": "Which statement best explains the main idea in \"Scientific communication and evidence\"?",
+          "choices": [
+            "Clear communication allows scientific ideas and results to be checked and built upon.",
+            "Which part of a scientific report explains what was measured or observed?",
+            "The results section presents the measurements or observations collected.",
+            "A method explains how an investigation was carried out."
+          ],
+          "answer": "Clear communication allows scientific ideas and results to be checked and built upon.",
+          "why": "This is correct because scientists communicate methods, observations and conclusions so other people can understand and evaluate their work."
+        },
+        {
+          "q": "A student is investigating this topic. Which statement is scientifically sound?",
+          "choices": [
+            "Which part of a scientific report explains what was measured or observed?",
+            "The results section presents the measurements or observations collected.",
+            "A method explains how an investigation was carried out.",
+            "Clear communication allows scientific ideas and results to be checked and built upon."
+          ],
+          "answer": "Clear communication allows scientific ideas and results to be checked and built upon.",
+          "why": "This matches the scientific idea: Scientists communicate methods, observations and conclusions so other people can understand and evaluate their work."
+        },
+        {
+          "q": "Which example best applies the idea from \"Scientific communication and evidence\"?",
+          "choices": [
+            "The results section presents the measurements or observations collected.",
+            "A method explains how an investigation was carried out.",
+            "Clear communication allows scientific ideas and results to be checked and built upon.",
+            "Which part of a scientific report explains what was measured or observed?"
+          ],
+          "answer": "Clear communication allows scientific ideas and results to be checked and built upon.",
+          "why": "The example follows the principle that scientists communicate methods, observations and conclusions so other people can understand and evaluate their work."
+        },
+        {
+          "q": "Which conclusion is best supported by the information in this lesson?",
+          "choices": [
+            "A method explains how an investigation was carried out.",
+            "Clear communication allows scientific ideas and results to be checked and built upon.",
+            "Which part of a scientific report explains what was measured or observed?",
+            "The results section presents the measurements or observations collected."
+          ],
+          "answer": "Clear communication allows scientific ideas and results to be checked and built upon.",
+          "why": "The lesson explains that Scientists communicate methods, observations and conclusions so other people can understand and evaluate their work."
+        },
+        {
+          "q": "What should a Year 5 scientist remember about \"Scientific communication and evidence\"?",
+          "choices": [
+            "Clear communication allows scientific ideas and results to be checked and built upon.",
+            "Which part of a scientific report explains what was measured or observed?",
+            "The results section presents the measurements or observations collected.",
+            "A method explains how an investigation was carried out."
+          ],
+          "answer": "Clear communication allows scientific ideas and results to be checked and built upon.",
+          "why": "Remember that scientists communicate methods, observations and conclusions so other people can understand and evaluate their work."
+        }
+      ],
+      "extension": "Prepare a short report about an investigation, making sure another student could understand what was done and what the evidence showed.",
+      "prerequisites": [
+        "year-5-science-139"
+      ],
+      "next_lessons": []
+    }
+  ]
+}
