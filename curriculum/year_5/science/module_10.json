@@ -1,0 +1,1825 @@
+{
+  "year_level": "Year 5",
+  "subject": "Science",
+  "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+  "lessons": [
+    {
+      "id": "year-5-science-181",
+      "title": "Testing Materials for a Purpose",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 181,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in testing materials for a purpose.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "Start with the job",
+          "A material should be chosen for the job it needs to do. A raincoat needs to resist water, a window needs to let light through, and a lunch container needs to be strong enough for everyday use."
+        ],
+        [
+          "Test relevant properties",
+          "Scientists and designers test properties such as strength, flexibility, absorbency, transparency and heat transfer. The best test depends on the question being asked."
+        ],
+        [
+          "Compare fairly",
+          "Use samples of similar size and apply the same method to each. Record measurements and observations rather than relying only on what a material looks or feels like."
+        ]
+      ],
+      "example": "A class compares paper, fabric and plastic for a reusable book cover. They test water resistance and tear strength because both properties matter for the job.",
+      "quiz": [
+        {
+          "q": "What should guide the choice of a material?",
+          "choices": [
+            "The job it needs to do",
+            "Its name only",
+            "The colour of its packaging",
+            "The place where it was purchased"
+          ],
+          "answer": "The job it needs to do",
+          "why": "Material choice should match the properties needed for the intended job."
+        },
+        {
+          "q": "Which property matters for a raincoat?",
+          "choices": [
+            "Water resistance",
+            "Magnetism",
+            "Electrical conductivity",
+            "Transparency only"
+          ],
+          "answer": "Water resistance",
+          "why": "A raincoat needs to resist water to help keep the wearer dry."
+        },
+        {
+          "q": "Why use similar-sized samples?",
+          "choices": [
+            "To make the comparison fairer",
+            "To make every material identical",
+            "To avoid recording results",
+            "To change the property being tested"
+          ],
+          "answer": "To make the comparison fairer",
+          "why": "Sample size can affect results, so similar samples improve fairness."
+        },
+        {
+          "q": "Which is a useful material test for a window?",
+          "choices": [
+            "How much light passes through",
+            "How well it absorbs cooking oil",
+            "How strongly it attracts iron",
+            "How quickly it dissolves in water"
+          ],
+          "answer": "How much light passes through",
+          "why": "A window needs to allow light through, so transparency is relevant."
+        },
+        {
+          "q": "What should be recorded during a test?",
+          "choices": [
+            "Observations and measurements",
+            "Only a guess",
+            "Only the material's price",
+            "A result chosen in advance"
+          ],
+          "answer": "Observations and measurements",
+          "why": "Recording actual evidence helps support a fair conclusion."
+        }
+      ],
+      "extension": "Choose a material for a reusable drink bottle sleeve. Name two properties to test and explain how you would compare samples fairly.",
+      "prerequisites": [
+        "year-5-science-180"
+      ],
+      "next_lessons": [
+        "year-5-science-182"
+      ]
+    },
+    {
+      "id": "year-5-science-182",
+      "title": "Combining Materials to Make Composites",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 182,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in combining materials to make composites.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "Materials can work together",
+          "A composite combines two or more materials to make something with useful properties. The materials remain important parts of the finished material, even though they work together."
+        ],
+        [
+          "Different parts have different jobs",
+          "In some composites, one material provides strength while another holds the structure together or protects it. Reinforced concrete and fibreglass are examples used in construction and products."
+        ],
+        [
+          "Design involves trade-offs",
+          "Combining materials can improve performance, but it may make an object harder to repair or recycle. Designers consider the whole life of a product, not only its strength."
+        ]
+      ],
+      "example": "A bicycle helmet uses layers and materials designed to help manage forces during an impact. Each part has a different role in the overall design.",
+      "quiz": [
+        {
+          "q": "What is a composite?",
+          "choices": [
+            "A material made by combining two or more materials",
+            "A pure element",
+            "A liquid that cannot be measured",
+            "A type of weather"
+          ],
+          "answer": "A material made by combining two or more materials",
+          "why": "A composite combines materials so they work together."
+        },
+        {
+          "q": "What might one material do in a composite?",
+          "choices": [
+            "Provide strength",
+            "Change the laws of gravity",
+            "Stop all heat transfer",
+            "Make every part magnetic"
+          ],
+          "answer": "Provide strength",
+          "why": "Different materials can contribute different useful properties."
+        },
+        {
+          "q": "Which is an example of a composite?",
+          "choices": [
+            "Fibreglass",
+            "Pure copper",
+            "Distilled water",
+            "Oxygen gas"
+          ],
+          "answer": "Fibreglass",
+          "why": "Fibreglass combines glass fibres with a surrounding material."
+        },
+        {
+          "q": "What is one possible challenge with composites?",
+          "choices": [
+            "They can be harder to separate for recycling",
+            "They always dissolve in rain",
+            "They cannot be made strong",
+            "They contain only one material"
+          ],
+          "answer": "They can be harder to separate for recycling",
+          "why": "Combining materials can make later separation and recycling more difficult."
+        },
+        {
+          "q": "Why consider a product's whole life?",
+          "choices": [
+            "It includes making, using, repairing and disposing of it",
+            "Only its first day matters",
+            "It removes the need for testing",
+            "It guarantees zero waste"
+          ],
+          "answer": "It includes making, using, repairing and disposing of it",
+          "why": "A product's impacts occur across its life, not only during use."
+        }
+      ],
+      "extension": "Describe a simple composite you could design for a classroom object. Explain what each material contributes and one challenge for recycling it.",
+      "prerequisites": [
+        "year-5-science-181"
+      ],
+      "next_lessons": [
+        "year-5-science-183"
+      ]
+    },
+    {
+      "id": "year-5-science-183",
+      "title": "Why Some Materials Rust or Corrode",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 183,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in why some materials rust or corrode.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "Corrosion changes materials",
+          "Corrosion is the gradual damage of a material through reactions with its surroundings. Rust is a familiar type of corrosion that forms on iron and steel when water and oxygen are present."
+        ],
+        [
+          "Conditions affect rusting",
+          "Moisture and oxygen are important conditions for ordinary iron rusting. Salt water can make corrosion happen faster because it helps electrical charges move through the moisture."
+        ],
+        [
+          "Observe changes over time",
+          "A fair investigation can compare similar iron objects in different conditions. Record the starting appearance and check the samples at regular intervals without touching or tasting any substances."
+        ]
+      ],
+      "example": "An iron nail left in a damp place may develop reddish-brown rust. A dry nail stored away from moisture is less likely to rust quickly.",
+      "quiz": [
+        {
+          "q": "What is corrosion?",
+          "choices": [
+            "Gradual damage through reactions with surroundings",
+            "A type of measurement",
+            "A way to sort seeds",
+            "The freezing of water"
+          ],
+          "answer": "Gradual damage through reactions with surroundings",
+          "why": "Corrosion is the gradual deterioration of a material through chemical reactions."
+        },
+        {
+          "q": "What is rust?",
+          "choices": [
+            "A form of corrosion affecting iron and steel",
+            "A type of plastic",
+            "A magnetic field",
+            "A mineral used in pencils"
+          ],
+          "answer": "A form of corrosion affecting iron and steel",
+          "why": "Rust forms when iron reacts with oxygen and water."
+        },
+        {
+          "q": "Which conditions help ordinary iron rust?",
+          "choices": [
+            "Water and oxygen",
+            "Darkness and sound",
+            "Only dry air",
+            "Sugar and paper"
+          ],
+          "answer": "Water and oxygen",
+          "why": "Moisture and oxygen are important for ordinary iron rusting."
+        },
+        {
+          "q": "Why can salt water speed up corrosion?",
+          "choices": [
+            "It helps electrical charges move through moisture",
+            "It removes all oxygen",
+            "It turns iron into plastic",
+            "It freezes the metal"
+          ],
+          "answer": "It helps electrical charges move through moisture",
+          "why": "Salt water can make corrosion reactions occur more readily."
+        },
+        {
+          "q": "What makes a comparison of rusting fair?",
+          "choices": [
+            "Using similar iron samples and controlled conditions",
+            "Using different metals and different times",
+            "Changing every condition together",
+            "Checking only one sample once"
+          ],
+          "answer": "Using similar iron samples and controlled conditions",
+          "why": "Similar samples and controlled conditions help isolate the factor being tested."
+        }
+      ],
+      "extension": "Plan a safe classroom investigation about conditions that affect rusting. Identify what changes, what stays the same and what you would record.",
+      "prerequisites": [
+        "year-5-science-182"
+      ],
+      "next_lessons": [
+        "year-5-science-184"
+      ]
+    },
+    {
+      "id": "year-5-science-184",
+      "title": "Protective Coatings and Material Care",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 184,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in protective coatings and material care.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "A coating forms a barrier",
+          "Paint, oil, plastic layers and other coatings can protect materials by limiting contact with water, oxygen or damaging substances. The coating must suit the object and its use."
+        ],
+        [
+          "Coatings need maintenance",
+          "A scratch or worn patch can expose the material underneath. A coating may also wear away because of sunlight, movement or weather, so objects sometimes need inspection and repair."
+        ],
+        [
+          "Choose a suitable protection",
+          "A coating for an outdoor gate must cope with rain and sunlight. A coating for a food-contact surface must also be appropriate for that purpose and used according to instructions."
+        ]
+      ],
+      "example": "A painted steel fence is less exposed to water and oxygen than bare steel. If paint chips away, the exposed area may begin to corrode.",
+      "quiz": [
+        {
+          "q": "How can paint protect metal?",
+          "choices": [
+            "It forms a barrier against the surroundings",
+            "It makes metal edible",
+            "It removes the metal",
+            "It changes iron into wood"
+          ],
+          "answer": "It forms a barrier against the surroundings",
+          "why": "Paint can limit contact between metal and water or oxygen."
+        },
+        {
+          "q": "What can happen if a coating is scratched?",
+          "choices": [
+            "The material underneath may be exposed",
+            "The object becomes waterproof forever",
+            "The coating repairs itself every time",
+            "The object loses all mass"
+          ],
+          "answer": "The material underneath may be exposed",
+          "why": "A scratch can expose the surface and allow corrosion to begin."
+        },
+        {
+          "q": "Which condition can wear down an outdoor coating?",
+          "choices": [
+            "Weather and sunlight",
+            "A ruler's markings",
+            "A paper label indoors",
+            "The object's name"
+          ],
+          "answer": "Weather and sunlight",
+          "why": "Weather and sunlight can damage coatings over time."
+        },
+        {
+          "q": "Why inspect protective coatings?",
+          "choices": [
+            "To find worn or damaged areas",
+            "To make the object heavier",
+            "To stop all chemical reactions everywhere",
+            "To change its colour automatically"
+          ],
+          "answer": "To find worn or damaged areas",
+          "why": "Inspection can identify places where protection needs repair."
+        },
+        {
+          "q": "What should guide the choice of a coating?",
+          "choices": [
+            "The material and how the object will be used",
+            "Only the container shape",
+            "A random choice",
+            "The colour of nearby plants"
+          ],
+          "answer": "The material and how the object will be used",
+          "why": "A suitable coating must match the object's material and conditions of use."
+        }
+      ],
+      "extension": "Compare two ways to protect an outdoor metal object. Explain how each forms a barrier and what might cause it to stop working.",
+      "prerequisites": [
+        "year-5-science-183"
+      ],
+      "next_lessons": [
+        "year-5-science-185"
+      ]
+    },
+    {
+      "id": "year-5-science-185",
+      "title": "Separating Mixtures by Hand and Sieving",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 185,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in separating mixtures by hand and sieving.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "Mixtures contain different substances",
+          "A mixture contains two or more substances together without all of them becoming a new substance. Some mixtures have visible parts that can be separated physically."
+        ],
+        [
+          "Hand sorting and sieving",
+          "Hand sorting works when pieces are large enough to identify and pick apart. Sieving separates solids with different particle sizes by allowing smaller pieces to pass through holes."
+        ],
+        [
+          "Choose a method for the mixture",
+          "The method depends on the properties of the materials. Sieving is useful for separating gravel from sand, but it cannot separate two powders with almost identical particle sizes."
+        ]
+      ],
+      "example": "A mixture of large pebbles and fine sand can be poured through a suitable sieve. The sand passes through while the larger pebbles remain.",
+      "quiz": [
+        {
+          "q": "What is a mixture?",
+          "choices": [
+            "Two or more substances together",
+            "A single pure substance only",
+            "A new planet",
+            "A type of force"
+          ],
+          "answer": "Two or more substances together",
+          "why": "A mixture contains more than one substance together."
+        },
+        {
+          "q": "When is hand sorting useful?",
+          "choices": [
+            "When pieces are large enough to identify and pick apart",
+            "When all particles are invisible",
+            "When substances are gases",
+            "When materials have dissolved completely"
+          ],
+          "answer": "When pieces are large enough to identify and pick apart",
+          "why": "Hand sorting works when mixture parts can be recognised and separated by hand."
+        },
+        {
+          "q": "What does a sieve separate?",
+          "choices": [
+            "Solids with different particle sizes",
+            "Liquids with different colours only",
+            "Dissolved salt from water",
+            "All metals from all plastics"
+          ],
+          "answer": "Solids with different particle sizes",
+          "why": "A sieve allows smaller particles through while retaining larger ones."
+        },
+        {
+          "q": "Which mixture could be separated with a sieve?",
+          "choices": [
+            "Gravel and sand",
+            "Salt dissolved in water",
+            "Two fully mixed gases",
+            "Sugar dissolved in tea"
+          ],
+          "answer": "Gravel and sand",
+          "why": "Gravel and sand have different particle sizes."
+        },
+        {
+          "q": "Why might sieving not separate two powders?",
+          "choices": [
+            "Their particle sizes may be too similar",
+            "Sieves attract every material",
+            "Powders cannot be solids",
+            "The sieve changes the substances"
+          ],
+          "answer": "Their particle sizes may be too similar",
+          "why": "If particle sizes are similar, both materials may pass through or remain together."
+        }
+      ],
+      "extension": "Design a separation method for a mixture of dry beans and rice. Explain why your chosen method works and one limitation.",
+      "prerequisites": [
+        "year-5-science-184"
+      ],
+      "next_lessons": [
+        "year-5-science-186"
+      ]
+    },
+    {
+      "id": "year-5-science-186",
+      "title": "Using Magnets to Separate Materials",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 186,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in using magnets to separate materials.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "Magnets attract some materials",
+          "Magnets attract materials such as iron and many types of steel. They do not attract every metal; aluminium and copper are examples of metals that are not strongly attracted by an ordinary magnet."
+        ],
+        [
+          "Magnetic separation",
+          "A magnet can help separate magnetic material from a mixture when the other parts are not attracted. The method is useful in some recycling and sorting processes."
+        ],
+        [
+          "Check the result",
+          "A magnet may attract only part of a mixture. Test a small sample first and consider whether coatings, shapes or other materials could affect the separation."
+        ]
+      ],
+      "example": "A mixture of iron filings and dry sand can be separated because a magnet attracts the iron but not the sand. The magnet can be covered with paper to help remove the filings.",
+      "quiz": [
+        {
+          "q": "Which material is attracted to an ordinary magnet?",
+          "choices": [
+            "Iron",
+            "Copper",
+            "Aluminium",
+            "Wood"
+          ],
+          "answer": "Iron",
+          "why": "Iron is strongly attracted to magnets."
+        },
+        {
+          "q": "Does a magnet attract every metal?",
+          "choices": [
+            "No, metals such as copper are not strongly attracted",
+            "Yes, every metal is magnetic",
+            "Only gold is attracted",
+            "No metal is ever attracted"
+          ],
+          "answer": "No, metals such as copper are not strongly attracted",
+          "why": "Only some materials, including iron and many steels, are attracted strongly."
+        },
+        {
+          "q": "What is magnetic separation useful for?",
+          "choices": [
+            "Separating magnetic material from a mixture",
+            "Separating all liquids",
+            "Measuring temperature",
+            "Changing particle size"
+          ],
+          "answer": "Separating magnetic material from a mixture",
+          "why": "A magnet can remove magnetic parts from a mixture when other parts are not attracted."
+        },
+        {
+          "q": "Why test a small sample first?",
+          "choices": [
+            "To check whether the method will work",
+            "To make the whole mixture disappear",
+            "To guarantee every object is iron",
+            "To change the magnet's poles"
+          ],
+          "answer": "To check whether the method will work",
+          "why": "A small test gives information before separating the full mixture."
+        },
+        {
+          "q": "What does magnetic attraction alone not prove?",
+          "choices": [
+            "Every property or exact identity of an object",
+            "That a magnet can attract iron",
+            "That the object was tested",
+            "That some materials are magnetic"
+          ],
+          "answer": "Every property or exact identity of an object",
+          "why": "Magnetic attraction is one property and does not identify every feature of an object."
+        }
+      ],
+      "extension": "Suggest a way to check whether a mystery metal object is attracted to a magnet. Explain why attraction alone does not identify every property of the object.",
+      "prerequisites": [
+        "year-5-science-185"
+      ],
+      "next_lessons": [
+        "year-5-science-187"
+      ]
+    },
+    {
+      "id": "year-5-science-187",
+      "title": "Filtering Mixtures: What Filters Can Do",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 187,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in filtering mixtures: what filters can do.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "A filter traps some particles",
+          "Filtering separates some solid particles from a fluid by passing the mixture through a material with small openings. The liquid passes through while particles that are too large may be trapped."
+        ],
+        [
+          "Filters have limits",
+          "A filter does not necessarily remove dissolved substances, very tiny particles or microorganisms. Clear-looking water is not automatically safe to drink."
+        ],
+        [
+          "Use the right filter for the job",
+          "Filter materials have different pore sizes and purposes. A classroom demonstration can show separation of visible solids, but it is not a method for making unsafe water safe to drink."
+        ]
+      ],
+      "example": "A paper filter can separate visible sand from water. Dissolved salt passes through with the water because it is present as tiny dissolved particles.",
+      "quiz": [
+        {
+          "q": "What does filtering separate?",
+          "choices": [
+            "Some solid particles from a fluid",
+            "Every dissolved substance",
+            "All gases from air",
+            "All microorganisms in every case"
+          ],
+          "answer": "Some solid particles from a fluid",
+          "why": "Filtering traps particles that are too large to pass through the filter."
+        },
+        {
+          "q": "What happens to water in a simple sand filter?",
+          "choices": [
+            "It can pass through while larger sand particles are trapped",
+            "It always turns into ice",
+            "It becomes pure salt",
+            "It disappears"
+          ],
+          "answer": "It can pass through while larger sand particles are trapped",
+          "why": "The filter allows liquid to pass while trapping some solid particles."
+        },
+        {
+          "q": "Can a simple filter remove dissolved salt?",
+          "choices": [
+            "No, dissolved salt can pass through with the water",
+            "Yes, every filter traps all dissolved material",
+            "Only if the water is blue",
+            "No, because salt is magnetic"
+          ],
+          "answer": "No, dissolved salt can pass through with the water",
+          "why": "Dissolved salt is spread through the water and passes through a simple particle filter."
+        },
+        {
+          "q": "Does clear-looking water prove it is safe to drink?",
+          "choices": [
+            "No, tiny particles or microorganisms may remain",
+            "Yes, clear water is always safe",
+            "Only if it is cold",
+            "Only if it has no smell"
+          ],
+          "answer": "No, tiny particles or microorganisms may remain",
+          "why": "Appearance alone cannot show that water is free of harmful microorganisms or dissolved substances."
+        },
+        {
+          "q": "What should a classroom filter demonstration be used for?",
+          "choices": [
+            "Showing separation of visible solids",
+            "Making unsafe water safe to drink",
+            "Removing every chemical",
+            "Replacing water treatment systems"
+          ],
+          "answer": "Showing separation of visible solids",
+          "why": "A demonstration illustrates a separation process, not drinking-water safety."
+        }
+      ],
+      "extension": "Explain why filtering muddy water may make it look clearer but does not prove that it is safe to drink.",
+      "prerequisites": [
+        "year-5-science-186"
+      ],
+      "next_lessons": [
+        "year-5-science-188"
+      ]
+    },
+    {
+      "id": "year-5-science-188",
+      "title": "Evaporation and Recovering Dissolved Solids",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 188,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in evaporation and recovering dissolved solids.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "Dissolved solids are still present",
+          "When salt dissolves in water, it spreads through the liquid and is no longer visible as separate grains. The salt has not vanished; it remains in the solution."
+        ],
+        [
+          "Evaporation removes water",
+          "If water evaporates from a salt solution, the water becomes water vapour and the dissolved salt can remain behind as solid crystals. This is one way to recover a dissolved solid."
+        ],
+        [
+          "Consider the whole process",
+          "Evaporation may take time and may not suit substances that change when heated. Scientists choose a separation method based on the properties of the materials."
+        ]
+      ],
+      "example": "A small amount of salt water left in a suitable shallow dish may leave salt crystals after the water evaporates. This demonstrates that dissolved salt was still present.",
+      "quiz": [
+        {
+          "q": "When salt dissolves, has it vanished?",
+          "choices": [
+            "No, it remains in the solution",
+            "Yes, it is destroyed",
+            "It becomes air immediately",
+            "It changes into water"
+          ],
+          "answer": "No, it remains in the solution",
+          "why": "Dissolved salt remains in the solution even when it cannot be seen."
+        },
+        {
+          "q": "What happens during evaporation?",
+          "choices": [
+            "Liquid changes into gas",
+            "Gas changes into solid",
+            "Solid changes into liquid only",
+            "A mixture becomes a magnet"
+          ],
+          "answer": "Liquid changes into gas",
+          "why": "Evaporation is the change from liquid to gas."
+        },
+        {
+          "q": "What may remain after salt water evaporates?",
+          "choices": [
+            "Salt crystals",
+            "Only empty air",
+            "New plastic",
+            "Iron filings"
+          ],
+          "answer": "Salt crystals",
+          "why": "Water evaporates while the dissolved salt can remain as a solid."
+        },
+        {
+          "q": "Why can evaporation recover dissolved salt?",
+          "choices": [
+            "The water leaves but the salt remains",
+            "Salt always evaporates first",
+            "Salt turns into sunlight",
+            "The dish attracts salt magnetically"
+          ],
+          "answer": "The water leaves but the salt remains",
+          "why": "Evaporation removes water and leaves the dissolved solid behind."
+        },
+        {
+          "q": "Why choose a separation method carefully?",
+          "choices": [
+            "Some substances may change when heated",
+            "Every substance behaves identically",
+            "All methods are equally safe",
+            "The method does not affect the result"
+          ],
+          "answer": "Some substances may change when heated",
+          "why": "The properties of the materials determine which separation method is suitable."
+        }
+      ],
+      "extension": "Describe how you could show that dissolved salt remains in a solution. Include the evidence you would look for and one safety consideration.",
+      "prerequisites": [
+        "year-5-science-187"
+      ],
+      "next_lessons": [
+        "year-5-science-189"
+      ]
+    },
+    {
+      "id": "year-5-science-189",
+      "title": "Biodegradable and Non-Biodegradable Materials",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 189,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in biodegradable and non-biodegradable materials.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "Materials break down differently",
+          "A biodegradable material can be broken down by microorganisms under suitable environmental conditions. The speed and completeness of breakdown depend on the material and conditions."
+        ],
+        [
+          "Not all waste disappears quickly",
+          "Some plastics can remain in the environment for a long time. A product labelled compostable may need specific conditions in an industrial composting facility rather than a home compost bin."
+        ],
+        [
+          "Choose disposal methods carefully",
+          "Follow local waste guidance and product instructions. Reusing an item can avoid waste before recycling or composting is considered."
+        ]
+      ],
+      "example": "A paper towel may break down under suitable composting conditions, while a conventional plastic wrapper may remain for much longer. The exact time depends on the environment.",
+      "quiz": [
+        {
+          "q": "What does biodegradable mean?",
+          "choices": [
+            "Able to be broken down by microorganisms under suitable conditions",
+            "Able to attract magnets",
+            "Unable to change at all",
+            "Made only of metal"
+          ],
+          "answer": "Able to be broken down by microorganisms under suitable conditions",
+          "why": "Biodegradable materials can be broken down by microorganisms in suitable conditions."
+        },
+        {
+          "q": "Does every compostable product break down in a home compost bin?",
+          "choices": [
+            "No, some need specific industrial conditions",
+            "Yes, all compostable products break down anywhere",
+            "Only if placed in water",
+            "No compostable material can break down"
+          ],
+          "answer": "No, some need specific industrial conditions",
+          "why": "Some compostable products need controlled industrial composting conditions."
+        },
+        {
+          "q": "Which can affect how quickly a material breaks down?",
+          "choices": [
+            "Environmental conditions",
+            "The colour of its label only",
+            "The name of the shop",
+            "The shape of the bin handle"
+          ],
+          "answer": "Environmental conditions",
+          "why": "Temperature, moisture and microorganisms can affect breakdown."
+        },
+        {
+          "q": "What should you follow when disposing of a product?",
+          "choices": [
+            "Local waste guidance and product instructions",
+            "A random guess",
+            "Only the colour of the packaging",
+            "No instructions at all"
+          ],
+          "answer": "Local waste guidance and product instructions",
+          "why": "Disposal options differ, so local guidance and product instructions matter."
+        },
+        {
+          "q": "What can reduce waste before recycling?",
+          "choices": [
+            "Reusing a suitable item",
+            "Buying extra single-use items",
+            "Throwing away reusable containers",
+            "Mixing every material together"
+          ],
+          "answer": "Reusing a suitable item",
+          "why": "Reuse can avoid creating waste in the first place."
+        }
+      ],
+      "extension": "Compare a paper item and a plastic item. Explain why it is inaccurate to assume that every item labelled compostable will break down in any place.",
+      "prerequisites": [
+        "year-5-science-188"
+      ],
+      "next_lessons": [
+        "year-5-science-190"
+      ]
+    },
+    {
+      "id": "year-5-science-190",
+      "title": "What Happens to Plastic Litter",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 190,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in what happens to plastic litter.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "Plastic litter can travel",
+          "Light plastic litter can be moved by wind, stormwater and rivers. It may reach beaches, wetlands or oceans far from where it was dropped."
+        ],
+        [
+          "Wildlife can be affected",
+          "Animals may become tangled in litter or mistake small pieces for food. Litter can also damage habitats and create problems for people who use natural places."
+        ],
+        [
+          "Prevention is important",
+          "Using fewer unnecessary single-use items, reusing suitable products and placing waste in the correct bin can reduce litter. Clean-ups help, but preventing litter is better than allowing it to spread."
+        ]
+      ],
+      "example": "A plastic wrapper left near a stormwater drain may be carried into a creek after rain. Keeping rubbish secured and using bins helps prevent this journey.",
+      "quiz": [
+        {
+          "q": "How can plastic litter move into waterways?",
+          "choices": [
+            "Wind and stormwater can carry it",
+            "It always grows roots",
+            "It turns into rain",
+            "It sinks directly through solid rock"
+          ],
+          "answer": "Wind and stormwater can carry it",
+          "why": "Wind and runoff can move lightweight litter into drains and waterways."
+        },
+        {
+          "q": "Which animal impact can litter cause?",
+          "choices": [
+            "Entanglement or mistaken ingestion",
+            "It gives every animal extra food",
+            "It makes all animals migrate",
+            "It changes every animal's colour"
+          ],
+          "answer": "Entanglement or mistaken ingestion",
+          "why": "Animals can become tangled in litter or mistake small pieces for food."
+        },
+        {
+          "q": "What is better than relying only on clean-ups?",
+          "choices": [
+            "Preventing litter from spreading",
+            "Leaving rubbish near drains",
+            "Using more disposable packaging",
+            "Ignoring waste bins"
+          ],
+          "answer": "Preventing litter from spreading",
+          "why": "Preventing litter reduces the chance it reaches natural environments."
+        },
+        {
+          "q": "Where might stormwater carry litter?",
+          "choices": [
+            "Into creeks and rivers",
+            "Into the centre of the Sun",
+            "Only into dry mountains",
+            "Straight into outer space"
+          ],
+          "answer": "Into creeks and rivers",
+          "why": "Stormwater drains can carry rubbish into creeks and other waterways."
+        },
+        {
+          "q": "Which action helps prevent litter?",
+          "choices": [
+            "Secure waste and use the correct bin",
+            "Drop wrappers beside drains",
+            "Leave bags open in wind",
+            "Put rubbish into streams"
+          ],
+          "answer": "Secure waste and use the correct bin",
+          "why": "Securing waste and using bins reduces the chance of litter escaping."
+        }
+      ],
+      "extension": "Map a possible route for litter from a schoolyard to a waterway. Identify two points where the litter could be stopped.",
+      "prerequisites": [
+        "year-5-science-189"
+      ],
+      "next_lessons": [
+        "year-5-science-191"
+      ]
+    },
+    {
+      "id": "year-5-science-191",
+      "title": "Microplastics in Water and Soil",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 191,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in microplastics in water and soil.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "Tiny plastic pieces",
+          "Microplastics are very small plastic pieces, often defined as smaller than five millimetres. They can form when larger plastic items break into smaller fragments or come from products and materials."
+        ],
+        [
+          "Movement through environments",
+          "Microplastics have been found in water, soil and many environments. They can be difficult to remove because of their small size and widespread distribution."
+        ],
+        [
+          "Reduce sources and measure carefully",
+          "Reducing plastic litter and managing waste can help limit some sources. Scientists use specialised sampling and equipment because tiny particles can be difficult to identify and may contaminate samples."
+        ]
+      ],
+      "example": "A plastic item exposed to sunlight and weather may gradually fragment into smaller pieces. The pieces remain plastic even when they are difficult to see.",
+      "quiz": [
+        {
+          "q": "What are microplastics?",
+          "choices": [
+            "Very small pieces of plastic",
+            "Tiny living insects",
+            "Small grains of salt",
+            "A type of natural fibre"
+          ],
+          "answer": "Very small pieces of plastic",
+          "why": "Microplastics are small plastic particles, often defined as under five millimetres."
+        },
+        {
+          "q": "How can microplastics form?",
+          "choices": [
+            "Larger plastic items can fragment",
+            "They grow from plant roots",
+            "They form only inside magnets",
+            "They are made by rainfall"
+          ],
+          "answer": "Larger plastic items can fragment",
+          "why": "Weathering and sunlight can break larger plastic items into smaller pieces."
+        },
+        {
+          "q": "Where have microplastics been found?",
+          "choices": [
+            "Water and soil",
+            "Only in outer space",
+            "Only inside metal tools",
+            "Nowhere in nature"
+          ],
+          "answer": "Water and soil",
+          "why": "Microplastics have been detected in many environmental settings, including water and soil."
+        },
+        {
+          "q": "Why are microplastics difficult to sample?",
+          "choices": [
+            "They are tiny and samples can become contaminated",
+            "They are always magnetic",
+            "They are larger than buildings",
+            "They disappear in every filter"
+          ],
+          "answer": "They are tiny and samples can become contaminated",
+          "why": "Small particles can be hard to identify and samples can be contaminated during collection."
+        },
+        {
+          "q": "What can reduce one source of microplastics?",
+          "choices": [
+            "Reducing plastic litter and managing waste",
+            "Adding more plastic to waterways",
+            "Breaking plastic into smaller pieces",
+            "Leaving packaging outdoors"
+          ],
+          "answer": "Reducing plastic litter and managing waste",
+          "why": "Reducing litter helps limit plastic entering the environment and fragmenting."
+        }
+      ],
+      "extension": "Explain why a water sample that looks clear might still contain tiny plastic particles. Describe one challenge scientists face when sampling them.",
+      "prerequisites": [
+        "year-5-science-190"
+      ],
+      "next_lessons": [
+        "year-5-science-192"
+      ]
+    },
+    {
+      "id": "year-5-science-192",
+      "title": "Packaging That Protects with Less Waste",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 192,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in packaging that protects with less waste.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "Packaging has a job",
+          "Packaging can protect food and other products from damage, moisture or contamination during storage and transport. Good packaging uses enough material to do its job without unnecessary excess."
+        ],
+        [
+          "Compare packaging choices",
+          "A packaging choice can be compared by its strength, weight, reusability, recyclability and the resources used to make it. No single feature tells the whole story."
+        ],
+        [
+          "Design for the product and place",
+          "Packaging should suit the product, transport conditions and local recycling systems. A material that is recyclable in one area may not be accepted in another."
+        ]
+      ],
+      "example": "A sturdy reusable container may protect lunch food over many uses. Its benefit depends on being used repeatedly and cleaned appropriately.",
+      "quiz": [
+        {
+          "q": "What is one purpose of packaging?",
+          "choices": [
+            "Protecting a product during storage and transport",
+            "Making every product heavier",
+            "Changing the product's ingredients",
+            "Removing the need for storage"
+          ],
+          "answer": "Protecting a product during storage and transport",
+          "why": "Packaging can protect products from damage and contamination."
+        },
+        {
+          "q": "Which is one factor for comparing packaging?",
+          "choices": [
+            "Reusability",
+            "The shop's music",
+            "The colour of the floor",
+            "The number of signs outside"
+          ],
+          "answer": "Reusability",
+          "why": "Reusability helps show whether packaging can serve more than one use."
+        },
+        {
+          "q": "Is recyclable packaging accepted everywhere?",
+          "choices": [
+            "No, local recycling systems differ",
+            "Yes, every place accepts every material",
+            "Only metal is ever recyclable",
+            "No packaging can be recycled"
+          ],
+          "answer": "No, local recycling systems differ",
+          "why": "Local facilities and rules determine which materials are accepted."
+        },
+        {
+          "q": "What is excess packaging?",
+          "choices": [
+            "More material than needed for the product's purpose",
+            "Packaging that protects a product",
+            "A reusable container",
+            "A label with instructions"
+          ],
+          "answer": "More material than needed for the product's purpose",
+          "why": "Excess packaging uses additional material without providing a necessary benefit."
+        },
+        {
+          "q": "What should a packaging design balance?",
+          "choices": [
+            "Protection and responsible material use",
+            "Only appearance",
+            "Maximum weight",
+            "The largest possible amount of material"
+          ],
+          "answer": "Protection and responsible material use",
+          "why": "Good packaging protects the product while avoiding unnecessary material."
+        }
+      ],
+      "extension": "Design packaging for a fragile classroom model. Explain how you would protect it while reducing unnecessary material.",
+      "prerequisites": [
+        "year-5-science-191"
+      ],
+      "next_lessons": [
+        "year-5-science-193"
+      ]
+    },
+    {
+      "id": "year-5-science-193",
+      "title": "Designing a Fair Material Comparison",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 193,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in designing a fair material comparison.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "A comparison begins with a question",
+          "A fair material comparison asks a clear question, such as which fabric absorbs the most water. Decide exactly what property will be measured before starting."
+        ],
+        [
+          "Keep conditions consistent",
+          "Use samples with the same dimensions, the same amount of water and the same time period. If several conditions change, it becomes difficult to tell what caused the result."
+        ],
+        [
+          "Repeat and record",
+          "Repeat each test where possible and record results in a table with units. Repeated results help reveal variation and make the comparison more reliable."
+        ]
+      ],
+      "example": "To compare absorbency, a class places equal-sized fabric samples in the same volume of water for the same time, then measures how much water each holds.",
+      "quiz": [
+        {
+          "q": "What is the first step in a fair material comparison?",
+          "choices": [
+            "Ask a clear testable question",
+            "Choose the result before testing",
+            "Change every condition",
+            "Ignore the material properties"
+          ],
+          "answer": "Ask a clear testable question",
+          "why": "A clear question identifies what property is being investigated."
+        },
+        {
+          "q": "Why keep sample sizes consistent?",
+          "choices": [
+            "Size can affect the result",
+            "It makes the materials identical",
+            "It removes the need for a method",
+            "It changes the weather"
+          ],
+          "answer": "Size can affect the result",
+          "why": "Consistent sample size helps make the comparison fair."
+        },
+        {
+          "q": "Why repeat a test?",
+          "choices": [
+            "To see variation and improve confidence in the result",
+            "To force all results to match",
+            "To remove unusual data",
+            "To avoid recording measurements"
+          ],
+          "answer": "To see variation and improve confidence in the result",
+          "why": "Repeated tests help show whether a result is consistent."
+        },
+        {
+          "q": "What belongs in a results table?",
+          "choices": [
+            "Measurements with units",
+            "Only a drawing of the equipment",
+            "A prediction written as a result",
+            "A conclusion with no data"
+          ],
+          "answer": "Measurements with units",
+          "why": "A results table records what was measured and the units used."
+        },
+        {
+          "q": "What should change in a fair test?",
+          "choices": [
+            "The factor being investigated",
+            "Every factor at once",
+            "The measuring tool each time",
+            "The sample size without recording it"
+          ],
+          "answer": "The factor being investigated",
+          "why": "A fair test changes the independent variable while controlling other relevant conditions."
+        }
+      ],
+      "extension": "Write a fair-test plan comparing two materials for absorbency. Identify the changed factor, measured result and three controlled conditions.",
+      "prerequisites": [
+        "year-5-science-192"
+      ],
+      "next_lessons": [
+        "year-5-science-194"
+      ]
+    },
+    {
+      "id": "year-5-science-194",
+      "title": "Engineering Criteria and Constraints",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 194,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in engineering criteria and constraints.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "Designers work towards criteria",
+          "Criteria describe what a successful design needs to do. A lunch bag might need to keep food together, resist small spills and be easy to carry."
+        ],
+        [
+          "Constraints set limits",
+          "Constraints are limits such as available time, cost, size, tools or materials. A design must work within its constraints as well as meet its criteria."
+        ],
+        [
+          "Make the goal measurable",
+          "A criterion is more useful when it can be checked. For example, a bridge model may need to span a stated distance and hold a set number of identical weights."
+        ]
+      ],
+      "example": "A paper tower challenge may have a height goal and a limit on the number of paper sheets. Both criteria and constraints guide the design.",
+      "quiz": [
+        {
+          "q": "What are design criteria?",
+          "choices": [
+            "Features a successful solution needs to meet",
+            "Limits on the weather",
+            "A list of unrelated facts",
+            "The names of materials only"
+          ],
+          "answer": "Features a successful solution needs to meet",
+          "why": "Criteria describe what the design should achieve."
+        },
+        {
+          "q": "What are constraints?",
+          "choices": [
+            "Limits such as time, cost or available materials",
+            "The colour of a prototype",
+            "The final test result only",
+            "The design's title"
+          ],
+          "answer": "Limits such as time, cost or available materials",
+          "why": "Constraints are limits that affect what can be designed or built."
+        },
+        {
+          "q": "Which is a measurable criterion?",
+          "choices": [
+            "A model bridge spans 20 centimetres",
+            "The bridge looks amazing",
+            "The bridge is the best",
+            "The bridge feels exciting"
+          ],
+          "answer": "A model bridge spans 20 centimetres",
+          "why": "A stated span can be measured and checked."
+        },
+        {
+          "q": "Why identify constraints early?",
+          "choices": [
+            "They help keep the design realistic",
+            "They guarantee the design succeeds",
+            "They remove the need for testing",
+            "They make criteria unnecessary"
+          ],
+          "answer": "They help keep the design realistic",
+          "why": "Knowing constraints helps designers plan within available resources."
+        },
+        {
+          "q": "What should a strong design brief include?",
+          "choices": [
+            "A need, criteria and constraints",
+            "Only a product name",
+            "Only a colour choice",
+            "A result that has not been tested"
+          ],
+          "answer": "A need, criteria and constraints",
+          "why": "A design brief explains the problem and what the solution must meet."
+        }
+      ],
+      "extension": "Write two measurable criteria and two constraints for a device that protects an egg-sized model during a short drop test. Do not carry out a real drop with fragile objects.",
+      "prerequisites": [
+        "year-5-science-193"
+      ],
+      "next_lessons": [
+        "year-5-science-195"
+      ]
+    },
+    {
+      "id": "year-5-science-195",
+      "title": "Building and Testing a Prototype",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 195,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in building and testing a prototype.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "A prototype is a test version",
+          "A prototype is an early model of a product or solution. It helps designers explore whether an idea works before spending time and materials on a finished version."
+        ],
+        [
+          "Test against the criteria",
+          "A prototype should be tested in a consistent way that matches the design goal. Record what happened, including unexpected results and parts that did not work as intended."
+        ],
+        [
+          "Improve in stages",
+          "After testing, change one or a small number of features and test again. Keeping notes helps show which changes made a difference."
+        ]
+      ],
+      "example": "A paper bridge prototype can be tested using identical counters added one at a time. The designer records the load and the point where the bridge bends.",
+      "quiz": [
+        {
+          "q": "What is a prototype?",
+          "choices": [
+            "An early model used to test an idea",
+            "A final product that can never change",
+            "A scientific law",
+            "A type of material property"
+          ],
+          "answer": "An early model used to test an idea",
+          "why": "A prototype is a test version that helps evaluate a design."
+        },
+        {
+          "q": "Why test a prototype against criteria?",
+          "choices": [
+            "To check whether it meets the design goal",
+            "To make it look finished only",
+            "To avoid collecting evidence",
+            "To guarantee every result"
+          ],
+          "answer": "To check whether it meets the design goal",
+          "why": "Testing shows how well the prototype performs against its intended requirements."
+        },
+        {
+          "q": "What should be recorded during a test?",
+          "choices": [
+            "What happened, including unexpected results",
+            "Only successful outcomes",
+            "Only the designer's favourite part",
+            "Nothing until the final product"
+          ],
+          "answer": "What happened, including unexpected results",
+          "why": "Recording all results helps guide fair decisions and improvements."
+        },
+        {
+          "q": "Why use the same test method each time?",
+          "choices": [
+            "To compare prototypes fairly",
+            "To make the test unpredictable",
+            "To remove all measurements",
+            "To change the criteria"
+          ],
+          "answer": "To compare prototypes fairly",
+          "why": "A consistent method makes comparisons between versions more meaningful."
+        },
+        {
+          "q": "What is a benefit of prototyping?",
+          "choices": [
+            "Problems can be found before making the final version",
+            "It guarantees a perfect product",
+            "It removes all material costs",
+            "It means no testing is needed"
+          ],
+          "answer": "Problems can be found before making the final version",
+          "why": "Prototypes allow designers to identify issues and improve a design early."
+        }
+      ],
+      "extension": "Describe a prototype for a desk organiser. State what you would test and how you would record whether it meets the design criteria.",
+      "prerequisites": [
+        "year-5-science-194"
+      ],
+      "next_lessons": [
+        "year-5-science-196"
+      ]
+    },
+    {
+      "id": "year-5-science-196",
+      "title": "Using Test Results to Improve a Design",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 196,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in using test results to improve a design.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "Results guide improvement",
+          "A test result provides evidence about how well a design works. Designers compare results with their criteria and decide which part needs improvement."
+        ],
+        [
+          "Change carefully",
+          "If several design features are changed at once, it may be difficult to know which change helped. Changing one feature at a time can make the effect easier to investigate."
+        ],
+        [
+          "Retest after changes",
+          "An improved design needs another test using the same method. A design is not automatically better just because it looks different."
+        ]
+      ],
+      "example": "A paper plane travels a shorter distance than expected. The designer changes the wing fold, keeps the launch method consistent and measures the new flight distance.",
+      "quiz": [
+        {
+          "q": "What should guide a design improvement?",
+          "choices": [
+            "Evidence from testing",
+            "Only a guess",
+            "The colour of the prototype",
+            "A random change"
+          ],
+          "answer": "Evidence from testing",
+          "why": "Test results show which parts of a design may need improvement."
+        },
+        {
+          "q": "Why change one feature at a time when possible?",
+          "choices": [
+            "It helps identify which change affected the result",
+            "It guarantees no variation",
+            "It makes the prototype identical",
+            "It removes the need for retesting"
+          ],
+          "answer": "It helps identify which change affected the result",
+          "why": "Changing one feature at a time makes cause and effect easier to interpret."
+        },
+        {
+          "q": "What should happen after a design change?",
+          "choices": [
+            "Retest using the same method",
+            "Assume it is better",
+            "Delete the earlier results",
+            "Change all criteria"
+          ],
+          "answer": "Retest using the same method",
+          "why": "Retesting checks whether the change improved performance."
+        },
+        {
+          "q": "Does a different-looking design automatically work better?",
+          "choices": [
+            "No, it needs evidence from testing",
+            "Yes, appearance proves performance",
+            "Only if it is larger",
+            "Only if it is more colourful"
+          ],
+          "answer": "No, it needs evidence from testing",
+          "why": "A design needs to be judged against its criteria using evidence."
+        },
+        {
+          "q": "Why keep design notes?",
+          "choices": [
+            "To track changes and their effects",
+            "To hide unsuccessful tests",
+            "To replace measurements",
+            "To avoid explaining the design"
+          ],
+          "answer": "To track changes and their effects",
+          "why": "Notes show what was changed and how results responded."
+        }
+      ],
+      "extension": "Explain how you would improve a model that fails one criterion. Include the evidence you would use and how you would make the retest fair.",
+      "prerequisites": [
+        "year-5-science-195"
+      ],
+      "next_lessons": [
+        "year-5-science-197"
+      ]
+    },
+    {
+      "id": "year-5-science-197",
+      "title": "Scientific Claims and Reliable Evidence",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 197,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in scientific claims and reliable evidence.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "A scientific claim needs support",
+          "A scientific claim is an explanation or statement that can be checked using evidence. A strong claim is supported by relevant observations, measurements or reliable research."
+        ],
+        [
+          "Check where information comes from",
+          "Consider who produced the information, what evidence is shown, when it was collected and whether other reliable sources agree. A confident statement is not automatically a reliable one."
+        ],
+        [
+          "Match the claim to the evidence",
+          "Evidence should directly relate to the claim. A single example may suggest an idea but may not be enough to show that it is always true."
+        ]
+      ],
+      "example": "A claim that one fabric is more absorbent should be supported by a fair comparison of measured water amounts, not simply by saying it feels softer.",
+      "quiz": [
+        {
+          "q": "What supports a scientific claim?",
+          "choices": [
+            "Relevant evidence",
+            "Confidence alone",
+            "A colourful poster",
+            "A famous person's opinion only"
+          ],
+          "answer": "Relevant evidence",
+          "why": "Scientific claims should be supported by relevant observations, measurements or research."
+        },
+        {
+          "q": "What should you check about a source?",
+          "choices": [
+            "Who produced it and what evidence it provides",
+            "Only its font size",
+            "The number of pictures",
+            "The colour of the website"
+          ],
+          "answer": "Who produced it and what evidence it provides",
+          "why": "Source authorship and evidence help judge reliability."
+        },
+        {
+          "q": "Does one example prove a statement is always true?",
+          "choices": [
+            "No, more evidence may be needed",
+            "Yes, every example proves a universal rule",
+            "Only if the example is recent",
+            "Yes, if it is easy to understand"
+          ],
+          "answer": "No, more evidence may be needed",
+          "why": "One example may support an idea but is rarely enough to establish a general rule."
+        },
+        {
+          "q": "What is a relevant piece of evidence?",
+          "choices": [
+            "A measurement directly related to the claim",
+            "An unrelated story",
+            "A guess about a different material",
+            "A decorative image"
+          ],
+          "answer": "A measurement directly related to the claim",
+          "why": "Relevant evidence directly addresses the claim being considered."
+        },
+        {
+          "q": "What should a conclusion do?",
+          "choices": [
+            "Match the strength and limits of the evidence",
+            "Claim more than the data show",
+            "Ignore inconsistent results",
+            "Replace evidence with opinion"
+          ],
+          "answer": "Match the strength and limits of the evidence",
+          "why": "A sound conclusion does not go beyond what the collected evidence supports."
+        }
+      ],
+      "extension": "Read a science claim about a material and list three questions you would ask before deciding whether the evidence supports it.",
+      "prerequisites": [
+        "year-5-science-196"
+      ],
+      "next_lessons": [
+        "year-5-science-198"
+      ]
+    },
+    {
+      "id": "year-5-science-198",
+      "title": "Reading the Scale and Units Correctly",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 198,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in reading the scale and units correctly.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "Measurements need units",
+          "A measurement includes a number and a unit. Units explain what the number means, such as centimetres for length, grams for mass or seconds for time."
+        ],
+        [
+          "Read scales carefully",
+          "When using a measuring tool, check the scale markings and start point. Read from the correct position and record the precision the tool allows."
+        ],
+        [
+          "Choose sensible units",
+          "Use units that suit the size of the object. Measuring a desk in millimetres may be possible but centimetres or metres may be more convenient."
+        ]
+      ],
+      "example": "A ruler marked in centimetres and millimetres can measure a pencil's length. Recording only '14' is incomplete unless the unit is included.",
+      "quiz": [
+        {
+          "q": "What two parts make a complete measurement?",
+          "choices": [
+            "A number and a unit",
+            "A colour and a shape",
+            "A name and a picture",
+            "A guess and a prediction"
+          ],
+          "answer": "A number and a unit",
+          "why": "A measurement needs a value and a unit to communicate what was measured."
+        },
+        {
+          "q": "Which unit suits the length of a classroom?",
+          "choices": [
+            "Metres",
+            "Milligrams",
+            "Seconds",
+            "Degrees Celsius"
+          ],
+          "answer": "Metres",
+          "why": "Metres are suitable for measuring a room's length."
+        },
+        {
+          "q": "Which unit measures mass?",
+          "choices": [
+            "Grams",
+            "Centimetres",
+            "Seconds",
+            "Litres per minute"
+          ],
+          "answer": "Grams",
+          "why": "Grams are units of mass."
+        },
+        {
+          "q": "Why check the zero point on a ruler?",
+          "choices": [
+            "To measure from the correct starting position",
+            "To change the object's length",
+            "To make the scale disappear",
+            "To avoid using units"
+          ],
+          "answer": "To measure from the correct starting position",
+          "why": "Starting at the correct point helps prevent measurement error."
+        },
+        {
+          "q": "What should you do when a scale has small markings?",
+          "choices": [
+            "Read the markings carefully and record suitable precision",
+            "Guess between any numbers",
+            "Ignore the units",
+            "Write more decimal places than the tool supports"
+          ],
+          "answer": "Read the markings carefully and record suitable precision",
+          "why": "Record only the precision supported by the measuring tool."
+        }
+      ],
+      "extension": "Choose suitable units for measuring the length of a classroom, the mass of an apple and the time for a toy car to travel a track.",
+      "prerequisites": [
+        "year-5-science-197"
+      ],
+      "next_lessons": [
+        "year-5-science-199"
+      ]
+    },
+    {
+      "id": "year-5-science-199",
+      "title": "Explaining Unexpected Results",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 199,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in explaining unexpected results.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "Unexpected results are useful clues",
+          "An unexpected result is a measurement or observation that does not fit the pattern you expected. It may be caused by natural variation, a measurement error or an unrecognised factor."
+        ],
+        [
+          "Do not erase inconvenient data",
+          "Record what happened and check the method. If a result seems unusual, repeat the measurement when appropriate and investigate possible explanations."
+        ],
+        [
+          "Conclusions should be cautious",
+          "A conclusion should match the evidence collected. If the data are limited or inconsistent, explain the uncertainty rather than claiming more than the results show."
+        ]
+      ],
+      "example": "Three material samples absorb similar amounts of water, but one reading is much higher. The class checks whether that sample was measured with the same method and repeats the test.",
+      "quiz": [
+        {
+          "q": "What is an unexpected result?",
+          "choices": [
+            "A result that does not fit the expected pattern",
+            "A result that must be deleted",
+            "A result that proves the test failed",
+            "A result with no measurement"
+          ],
+          "answer": "A result that does not fit the expected pattern",
+          "why": "Unexpected results differ from what was predicted or from the pattern in the data."
+        },
+        {
+          "q": "What should you do with an unusual measurement?",
+          "choices": [
+            "Record it and check the method",
+            "Erase it immediately",
+            "Change it to match the others",
+            "Hide it from the table"
+          ],
+          "answer": "Record it and check the method",
+          "why": "Keeping the original result allows it to be investigated honestly."
+        },
+        {
+          "q": "Why repeat a measurement?",
+          "choices": [
+            "To check whether the unusual result happens again",
+            "To guarantee a preferred answer",
+            "To avoid explaining it",
+            "To change the original observation"
+          ],
+          "answer": "To check whether the unusual result happens again",
+          "why": "Repeating can help determine whether the result is consistent or may involve an error."
+        },
+        {
+          "q": "What is a cautious conclusion?",
+          "choices": [
+            "One that explains what the evidence can and cannot show",
+            "One that claims certainty without data",
+            "One that ignores variation",
+            "One that changes the results"
+          ],
+          "answer": "One that explains what the evidence can and cannot show",
+          "why": "A cautious conclusion matches the strength and limitations of the evidence."
+        },
+        {
+          "q": "Which could explain an unusual result?",
+          "choices": [
+            "A measurement error or natural variation",
+            "The spelling of the table title",
+            "The colour of the notebook",
+            "A distant planet's name"
+          ],
+          "answer": "A measurement error or natural variation",
+          "why": "Measurement error and natural variation are possible explanations to investigate."
+        }
+      ],
+      "extension": "Explain how you would respond to one unexpected result in an investigation. Include how to check the result without hiding or changing the original record.",
+      "prerequisites": [
+        "year-5-science-198"
+      ],
+      "next_lessons": [
+        "year-5-science-200"
+      ]
+    },
+    {
+      "id": "year-5-science-200",
+      "title": "The Year 5 Science Design Challenge",
+      "module": "Module 10 — Materials, Design and Scientific Problem Solving",
+      "sequence": 200,
+      "level": "Year 5",
+      "goals": [
+        "Explain the key ideas in the year 5 science design challenge.",
+        "Use observations and measurements to support a scientific explanation.",
+        "Apply the idea to a practical investigation or design problem."
+      ],
+      "sections": [
+        [
+          "Combine science and design",
+          "A design challenge uses scientific knowledge to solve a practical problem. It begins with a clear need, research, criteria and constraints, then moves through planning and testing."
+        ],
+        [
+          "Use evidence at each stage",
+          "Observations help identify the problem, material tests guide choices and prototype results show whether the solution works. A good design process records both successes and limitations."
+        ],
+        [
+          "Communicate the solution",
+          "A final explanation describes the problem, chosen design, tests, results and possible improvements. Diagrams and labelled tables can make the reasoning easier to understand."
+        ]
+      ],
+      "example": "A class designs a reusable book cover. They identify the need, compare materials, make a prototype, test water resistance and revise the design using their results.",
+      "quiz": [
+        {
+          "q": "What does a design challenge combine?",
+          "choices": [
+            "Science knowledge and a practical solution",
+            "Only decoration",
+            "Only memorised definitions",
+            "A random collection of objects"
+          ],
+          "answer": "Science knowledge and a practical solution",
+          "why": "Design challenges use scientific understanding to solve a defined problem."
+        },
+        {
+          "q": "What guides material choice in a challenge?",
+          "choices": [
+            "Test evidence and design requirements",
+            "A guess made before testing",
+            "The most expensive option only",
+            "The material's name"
+          ],
+          "answer": "Test evidence and design requirements",
+          "why": "Evidence about material properties helps designers choose suitable materials."
+        },
+        {
+          "q": "What should a final explanation include?",
+          "choices": [
+            "The problem, design, tests and results",
+            "Only the finished object's colour",
+            "Only a slogan",
+            "A claim without evidence"
+          ],
+          "answer": "The problem, design, tests and results",
+          "why": "Communicating the process explains how evidence informed the solution."
+        },
+        {
+          "q": "Why include limitations in a report?",
+          "choices": [
+            "They show what the test did not establish",
+            "They make the project invalid",
+            "They replace the results",
+            "They guarantee a perfect design"
+          ],
+          "answer": "They show what the test did not establish",
+          "why": "Limitations help readers understand how far the findings can be applied."
+        },
+        {
+          "q": "What is a useful next step after a design test?",
+          "choices": [
+            "Suggest an improvement based on evidence",
+            "Ignore all results",
+            "Change the goal to claim success",
+            "Stop recording information"
+          ],
+          "answer": "Suggest an improvement based on evidence",
+          "why": "An evidence-based improvement uses the test results to guide the next version."
+        }
+      ],
+      "extension": "Create a one-page plan for a simple classroom design challenge. Include the problem, criteria, constraints, material tests, prototype test and how you will report results.",
+      "prerequisites": [
+        "year-5-science-199"
+      ],
+      "next_lessons": []
+    }
+  ]
+}
