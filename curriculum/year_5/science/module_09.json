@@ -1,0 +1,1825 @@
+{
+  "year_level": "Year 5",
+  "subject": "Science",
+  "module": "Module 9 — Ecosystems, Habitats and Conservation",
+  "lessons": [
+    {
+      "id": "year-5-science-161",
+      "title": "Habitats Have Many Layers",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 161,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about habitats have many layers.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "Habitats are more than a place",
+          "A habitat is the place where an organism lives and finds the resources it needs. A habitat includes living parts, such as plants and animals, and non-living conditions, such as light, water, soil and temperature."
+        ],
+        [
+          "Different layers provide different spaces",
+          "A woodland may have a canopy of tall trees, a lower layer of shrubs, a ground layer of grasses and leaf litter, and spaces beneath logs or rocks. Different organisms use different parts of this habitat."
+        ],
+        [
+          "Many needs in one area",
+          "Food, shelter, nesting places and suitable conditions all help determine which organisms can live in a habitat. A change to one layer can affect organisms that depend on it."
+        ]
+      ],
+      "example": "In a woodland, birds may feed in the canopy while insects live beneath bark and small reptiles shelter among leaf litter. One area provides several different living spaces.",
+      "quiz": [
+        {
+          "q": "What is a habitat?",
+          "choices": [
+            "The place where an organism lives and finds resources",
+            "Only the animal's nest",
+            "A list of every species on Earth",
+            "A type of weather instrument"
+          ],
+          "answer": "The place where an organism lives and finds resources",
+          "why": "A habitat is the place and conditions where an organism lives."
+        },
+        {
+          "q": "Which is a non-living part of a habitat?",
+          "choices": [
+            "Sunlight",
+            "A grasshopper",
+            "A fungus",
+            "A tree"
+          ],
+          "answer": "Sunlight",
+          "why": "Sunlight is a non-living environmental condition."
+        },
+        {
+          "q": "What is a canopy?",
+          "choices": [
+            "The upper layer formed by tree crowns",
+            "The soil beneath roots",
+            "A pool of underground water",
+            "A group of burrowing animals"
+          ],
+          "answer": "The upper layer formed by tree crowns",
+          "why": "The canopy is the upper layer formed by the crowns of trees."
+        },
+        {
+          "q": "Why can different habitat layers support different organisms?",
+          "choices": [
+            "They provide different conditions and resources",
+            "Every layer has exactly the same conditions",
+            "Organisms do not need shelter",
+            "Only the ground layer receives sunlight"
+          ],
+          "answer": "They provide different conditions and resources",
+          "why": "Layers can differ in light, shelter, food and moisture."
+        },
+        {
+          "q": "What might happen if a habitat layer is removed?",
+          "choices": [
+            "Organisms that depend on it may be affected",
+            "All organisms instantly move to the ocean",
+            "The weather stops changing",
+            "Every species becomes identical"
+          ],
+          "answer": "Organisms that depend on it may be affected",
+          "why": "Removing a layer can remove food or shelter used by some organisms."
+        }
+      ],
+      "extension": "Draw a side view of a local habitat and label three layers. Suggest one organism that might use each layer and explain what it finds there.",
+      "prerequisites": [
+        "year-5-science-160"
+      ],
+      "next_lessons": [
+        "year-5-science-162"
+      ]
+    },
+    {
+      "id": "year-5-science-162",
+      "title": "Microhabitats and Small-Scale Conditions",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 162,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about microhabitats and small-scale conditions.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "A habitat within a habitat",
+          "A microhabitat is a small area with its own conditions. The underside of a rock, a damp patch beneath leaves and a hollow in a tree can each provide different shelter, moisture or temperature."
+        ],
+        [
+          "Conditions can change over short distances",
+          "A sunny rock surface may be warmer and drier than the shaded soil beside it. Small differences can affect which organisms are active or able to survive in each spot."
+        ],
+        [
+          "Observe without damaging",
+          "Scientists can compare microhabitats by recording visible conditions and organisms. Rocks and logs should be replaced carefully after observation because animals may use them for shelter."
+        ]
+      ],
+      "example": "After rain, a damp patch under leaf litter may contain more small invertebrates than an exposed dry path nearby. The two places are close together but have different conditions.",
+      "quiz": [
+        {
+          "q": "What is a microhabitat?",
+          "choices": [
+            "A small area with its own local conditions",
+            "The largest ecosystem on Earth",
+            "A type of planet",
+            "A whole continent"
+          ],
+          "answer": "A small area with its own local conditions",
+          "why": "A microhabitat is a small part of a habitat with particular conditions."
+        },
+        {
+          "q": "Which is an example of a microhabitat?",
+          "choices": [
+            "Damp soil beneath a log",
+            "The entire Pacific Ocean",
+            "The whole Australian continent",
+            "The atmosphere around Earth"
+          ],
+          "answer": "Damp soil beneath a log",
+          "why": "The area beneath a log can have distinct moisture and shelter conditions."
+        },
+        {
+          "q": "Why might the underside of a rock be cooler?",
+          "choices": [
+            "It is shaded from direct sunlight",
+            "It receives more sunlight",
+            "It has no contact with the ground",
+            "It is always made of ice"
+          ],
+          "answer": "It is shaded from direct sunlight",
+          "why": "Shade can reduce heating from direct sunlight."
+        },
+        {
+          "q": "Why replace a log after observing beneath it?",
+          "choices": [
+            "Organisms may use it for shelter",
+            "Logs must be kept in the sun",
+            "It changes the species name",
+            "It makes the soil disappear"
+          ],
+          "answer": "Organisms may use it for shelter",
+          "why": "Replacing the log helps restore the shelter that organisms were using."
+        },
+        {
+          "q": "What makes a comparison of two microhabitats more useful?",
+          "choices": [
+            "Recording conditions using the same method",
+            "Changing the method at each site",
+            "Disturbing every organism",
+            "Guessing without observations"
+          ],
+          "answer": "Recording conditions using the same method",
+          "why": "Consistent methods make observations easier to compare."
+        }
+      ],
+      "extension": "Plan a respectful comparison of two microhabitats. Choose two conditions to record and explain how you would avoid disturbing organisms.",
+      "prerequisites": [
+        "year-5-science-161"
+      ],
+      "next_lessons": [
+        "year-5-science-163"
+      ]
+    },
+    {
+      "id": "year-5-science-163",
+      "title": "Adaptations for Survival in Australian Habitats",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 163,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about adaptations for survival in australian habitats.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "Adaptations suit particular conditions",
+          "An adaptation is a feature or behaviour that helps an organism survive and reproduce in its environment. Adaptations can involve body structures, internal processes or behaviour."
+        ],
+        [
+          "Australian examples",
+          "A bilby's large ears help it lose heat, while its strong forelimbs help it dig. Some desert plants have features that reduce water loss, and some animals are active during cooler parts of the day."
+        ],
+        [
+          "Adaptations have limits",
+          "A feature that is useful in one environment may be less useful in another. Adaptations do not mean an organism can survive every condition or every rapid environmental change."
+        ]
+      ],
+      "example": "A plant with a waxy leaf surface may lose less water than a plant with a thin, soft leaf in a dry environment. The feature can be helpful where water is limited.",
+      "quiz": [
+        {
+          "q": "What is an adaptation?",
+          "choices": [
+            "A feature or behaviour that helps survival and reproduction",
+            "A tool used only by scientists",
+            "A sudden choice made by an animal",
+            "A type of habitat map"
+          ],
+          "answer": "A feature or behaviour that helps survival and reproduction",
+          "why": "Adaptations are features or behaviours that can help organisms survive and reproduce."
+        },
+        {
+          "q": "Which is a structural adaptation?",
+          "choices": [
+            "A bilby's large ears",
+            "A bird moving at dawn",
+            "A lizard hiding at midday",
+            "A possum searching at night"
+          ],
+          "answer": "A bilby's large ears",
+          "why": "Large ears are a physical body feature."
+        },
+        {
+          "q": "Why might an animal be active during cooler hours?",
+          "choices": [
+            "To avoid some heat of the day",
+            "To stop needing water",
+            "To change its species",
+            "To make sunlight disappear"
+          ],
+          "answer": "To avoid some heat of the day",
+          "why": "Activity at cooler times can help some animals avoid extreme daytime heat."
+        },
+        {
+          "q": "Are adaptations useful in every possible environment?",
+          "choices": [
+            "No, a feature may suit some conditions better than others",
+            "Yes, every adaptation works everywhere",
+            "Only for plants",
+            "Only when an organism is young"
+          ],
+          "answer": "No, a feature may suit some conditions better than others",
+          "why": "Adaptations are related to particular environmental conditions and have limits."
+        },
+        {
+          "q": "Which statement about adaptation is accurate?",
+          "choices": [
+            "Adaptations can include structures and behaviours",
+            "Adaptations are always learned in one day",
+            "All organisms have identical adaptations",
+            "Adaptations remove every environmental challenge"
+          ],
+          "answer": "Adaptations can include structures and behaviours",
+          "why": "Adaptations include physical features, internal processes and behaviours."
+        }
+      ],
+      "extension": "Choose an Australian organism and describe one structural or behavioural adaptation. Link the feature to a specific environmental challenge.",
+      "prerequisites": [
+        "year-5-science-162"
+      ],
+      "next_lessons": [
+        "year-5-science-164"
+      ]
+    },
+    {
+      "id": "year-5-science-164",
+      "title": "Native and Introduced Species",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 164,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about native and introduced species.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "Species occur in different places",
+          "A native species occurs naturally in a region. An introduced species has been moved by people, deliberately or accidentally, beyond its natural range. Introduced species are not all harmful."
+        ],
+        [
+          "Look at effects, not labels",
+          "Some introduced species become invasive when they spread and cause environmental, economic or other harm. Their effects depend on the species and the ecosystem it enters."
+        ],
+        [
+          "Evidence matters",
+          "Scientists investigate where a species occurs, how quickly it spreads and how it affects other organisms. Correct identification is important before deciding what action is suitable."
+        ]
+      ],
+      "example": "A garden plant brought from another country may grow only in a garden. Another introduced plant may spread into bushland and crowd out native plants. Their effects are different.",
+      "quiz": [
+        {
+          "q": "What is a native species?",
+          "choices": [
+            "A species that occurs naturally in a region",
+            "Any species kept in a zoo",
+            "A species that arrived yesterday",
+            "A species that lives only in a garden"
+          ],
+          "answer": "A species that occurs naturally in a region",
+          "why": "Native species occur naturally in the region being discussed."
+        },
+        {
+          "q": "What is an introduced species?",
+          "choices": [
+            "A species moved beyond its natural range by people",
+            "A species that is always harmful",
+            "A species that cannot reproduce",
+            "A species found only in fossils"
+          ],
+          "answer": "A species moved beyond its natural range by people",
+          "why": "Introduced species have been moved beyond their natural range, intentionally or accidentally."
+        },
+        {
+          "q": "Are all introduced species invasive?",
+          "choices": [
+            "No, only some spread and cause harm",
+            "Yes, every introduced species is harmful",
+            "Only plants can be introduced",
+            "No introduced species can survive"
+          ],
+          "answer": "No, only some spread and cause harm",
+          "why": "An introduced species is considered invasive when it spreads and causes harm."
+        },
+        {
+          "q": "Why is identification important?",
+          "choices": [
+            "Different species can have different effects and management needs",
+            "All species need the same response",
+            "Names determine rainfall",
+            "Identification replaces observation"
+          ],
+          "answer": "Different species can have different effects and management needs",
+          "why": "Correct identification helps people understand impacts and choose suitable responses."
+        },
+        {
+          "q": "Which evidence could help study a species' spread?",
+          "choices": [
+            "Repeated records of where it is found",
+            "The colour of a nearby sign",
+            "One unrelated weather report",
+            "A guess about its size"
+          ],
+          "answer": "Repeated records of where it is found",
+          "why": "Location records collected over time can show changes in distribution."
+        }
+      ],
+      "extension": "Explain the difference between introduced and invasive. Give an example scenario showing why the two terms should not be treated as identical.",
+      "prerequisites": [
+        "year-5-science-163"
+      ],
+      "next_lessons": [
+        "year-5-science-165"
+      ]
+    },
+    {
+      "id": "year-5-science-165",
+      "title": "How Invasive Species Change Ecosystems",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 165,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about how invasive species change ecosystems.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "What makes a species invasive?",
+          "An invasive species is an introduced organism that spreads and causes harm. It may compete with native organisms, change habitats, spread disease or alter food webs."
+        ],
+        [
+          "Ecosystem effects",
+          "An invasive plant may form dense growth that changes the light available to other plants. An invasive predator may eat native animals that have few ways to avoid it."
+        ],
+        [
+          "Management needs planning",
+          "Managing invasive species requires accurate identification, monitoring and methods suited to the location. Actions should avoid unnecessary harm to native species and other parts of the ecosystem."
+        ]
+      ],
+      "example": "If an introduced plant spreads across a creek bank, it may shade smaller native plants and change shelter available to insects. Monitoring helps show whether the problem is increasing.",
+      "quiz": [
+        {
+          "q": "What describes an invasive species?",
+          "choices": [
+            "An introduced species that spreads and causes harm",
+            "Every native plant",
+            "Any animal that moves",
+            "A species that is rare but harmless"
+          ],
+          "answer": "An introduced species that spreads and causes harm",
+          "why": "Invasive species are introduced organisms that spread and cause harm."
+        },
+        {
+          "q": "How might an invasive plant affect native plants?",
+          "choices": [
+            "By competing for light, space or water",
+            "By creating extra sunlight",
+            "By stopping all rainfall",
+            "By changing the Moon's orbit"
+          ],
+          "answer": "By competing for light, space or water",
+          "why": "Dense invasive growth can compete with native plants for resources."
+        },
+        {
+          "q": "Why can an invasive predator be a problem?",
+          "choices": [
+            "Native prey may have few ways to avoid it",
+            "It always eats only weeds",
+            "It cannot affect food webs",
+            "It makes every prey animal larger"
+          ],
+          "answer": "Native prey may have few ways to avoid it",
+          "why": "Some native prey may not have effective defences against a new predator."
+        },
+        {
+          "q": "What should happen before choosing a control method?",
+          "choices": [
+            "Identify the species and understand the location",
+            "Remove every plant nearby",
+            "Assume all similar organisms are harmful",
+            "Ignore possible effects on native species"
+          ],
+          "answer": "Identify the species and understand the location",
+          "why": "Accurate identification and local information help avoid unnecessary harm."
+        },
+        {
+          "q": "Why monitor after management?",
+          "choices": [
+            "To check whether spread or impacts have changed",
+            "To guarantee no future work is needed",
+            "To avoid collecting evidence",
+            "To make the species native"
+          ],
+          "answer": "To check whether spread or impacts have changed",
+          "why": "Monitoring checks whether actions have achieved the intended result."
+        }
+      ],
+      "extension": "Create a simple evidence plan for investigating a suspected invasive plant. Include where it is found, how its spread could be measured and what other evidence is needed.",
+      "prerequisites": [
+        "year-5-science-164"
+      ],
+      "next_lessons": [
+        "year-5-science-166"
+      ]
+    },
+    {
+      "id": "year-5-science-166",
+      "title": "Predator, Prey and Population Balance",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 166,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about predator, prey and population balance.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "Predators and prey are connected",
+          "A predator hunts and eats other organisms called prey. Predation transfers energy through a food web and can affect the numbers and behaviour of both predator and prey populations."
+        ],
+        [
+          "Population changes are linked",
+          "If prey becomes more common, predators may have more food. If predator numbers increase, prey numbers may later change. Real ecosystems are influenced by many factors, so these patterns are not always simple."
+        ],
+        [
+          "Food webs provide context",
+          "A predator may eat several prey species, and a prey species may be eaten by several predators. A food web helps show these connections more accurately than one food chain."
+        ]
+      ],
+      "example": "If rabbits become more common in an area, a predator that eats rabbits may have more available food. Other factors, such as disease and shelter, also affect both populations.",
+      "quiz": [
+        {
+          "q": "What is a predator?",
+          "choices": [
+            "An organism that hunts and eats another organism",
+            "An organism that makes sunlight",
+            "A plant root",
+            "A non-living habitat feature"
+          ],
+          "answer": "An organism that hunts and eats another organism",
+          "why": "A predator obtains food by hunting and eating prey."
+        },
+        {
+          "q": "What is prey?",
+          "choices": [
+            "An organism eaten by a predator",
+            "The place where rain forms",
+            "A type of soil",
+            "A food label"
+          ],
+          "answer": "An organism eaten by a predator",
+          "why": "Prey is the organism that a predator hunts and eats."
+        },
+        {
+          "q": "What do arrows in a food web usually show?",
+          "choices": [
+            "The direction energy moves",
+            "The direction animals walk",
+            "The size of each organism",
+            "The age of each species"
+          ],
+          "answer": "The direction energy moves",
+          "why": "Food-web arrows point from the food source to the consumer."
+        },
+        {
+          "q": "Why is a food web more informative than one food chain?",
+          "choices": [
+            "It shows many feeding connections",
+            "It includes only one organism",
+            "It shows no relationships",
+            "It measures rainfall"
+          ],
+          "answer": "It shows many feeding connections",
+          "why": "A food web shows multiple connected feeding relationships."
+        },
+        {
+          "q": "What can affect predator and prey numbers besides each other?",
+          "choices": [
+            "Disease and habitat conditions",
+            "Only the colour of the sky",
+            "The number of road signs",
+            "The spelling of species names"
+          ],
+          "answer": "Disease and habitat conditions",
+          "why": "Many factors, including disease and habitat, influence populations."
+        }
+      ],
+      "extension": "Draw a food web with at least four organisms. Use arrows to show energy flow and describe one possible effect if one population changes.",
+      "prerequisites": [
+        "year-5-science-165"
+      ],
+      "next_lessons": [
+        "year-5-science-167"
+      ]
+    },
+    {
+      "id": "year-5-science-167",
+      "title": "Competition for Limited Resources",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 167,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about competition for limited resources.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "Organisms need resources",
+          "Plants and animals need resources such as food, water, light, nutrients, shelter and space. When a resource is limited, organisms may compete for access to it."
+        ],
+        [
+          "Competition can happen within or between species",
+          "Plants of the same species may compete for light and water. Different bird species may use similar nesting spaces. Competition can influence where organisms live and how well they grow or reproduce."
+        ],
+        [
+          "Resources vary over time",
+          "Rainfall, seasons and habitat changes can alter resource availability. A resource that is plentiful at one time may become scarce later."
+        ]
+      ],
+      "example": "During a dry period, several plant species may compete for water in the same patch of soil. Their growth can change as water becomes less available.",
+      "quiz": [
+        {
+          "q": "What is a limited resource?",
+          "choices": [
+            "A resource that is not available in unlimited amounts",
+            "A resource every organism ignores",
+            "A type of microscope",
+            "A food web arrow"
+          ],
+          "answer": "A resource that is not available in unlimited amounts",
+          "why": "A limited resource may not be sufficient for every organism that needs it."
+        },
+        {
+          "q": "Which resource might plants compete for?",
+          "choices": [
+            "Light",
+            "Moonlight reflected by a mirror only",
+            "Plastic packaging",
+            "Metal tools"
+          ],
+          "answer": "Light",
+          "why": "Plants can compete for sunlight, water, nutrients and space."
+        },
+        {
+          "q": "Can different species compete?",
+          "choices": [
+            "Yes, if they need the same resource",
+            "No, competition only occurs in machines",
+            "Only if they are identical",
+            "Only in oceans"
+          ],
+          "answer": "Yes, if they need the same resource",
+          "why": "Different species can compete when their resource needs overlap."
+        },
+        {
+          "q": "Why might competition change with seasons?",
+          "choices": [
+            "Resource availability can change over time",
+            "Species names change every season",
+            "Gravity stops in winter",
+            "All plants become animals"
+          ],
+          "answer": "Resource availability can change over time",
+          "why": "Rainfall and other seasonal conditions can change the amount of available resources."
+        },
+        {
+          "q": "Which observation could suggest competition for light?",
+          "choices": [
+            "Plants growing taller or leaning where light is limited",
+            "A rock changing its colour",
+            "A cloud moving across the sky",
+            "A bird call recorded far away"
+          ],
+          "answer": "Plants growing taller or leaning where light is limited",
+          "why": "Plant growth patterns may provide clues about competition for light."
+        }
+      ],
+      "extension": "Describe a situation where two species might compete for a resource. Identify the resource and suggest one observation that could provide evidence of competition.",
+      "prerequisites": [
+        "year-5-science-166"
+      ],
+      "next_lessons": [
+        "year-5-science-168"
+      ]
+    },
+    {
+      "id": "year-5-science-168",
+      "title": "Decomposers and Nutrient Cycles in Ecosystems",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 168,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about decomposers and nutrient cycles in ecosystems.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "Matter moves through ecosystems",
+          "Living things take in materials from their surroundings and release materials back. When organisms produce waste or die, decomposers break down some of the organic matter."
+        ],
+        [
+          "Nutrients are reused",
+          "Decomposers such as fungi and bacteria help return nutrients to soil and water. Plants can take up some of these nutrients, and animals obtain materials by eating plants or other animals."
+        ],
+        [
+          "Cycles connect living and non-living parts",
+          "Materials move between organisms, soil, water and air. Unlike energy, which flows through ecosystems and is eventually transferred to the surroundings as heat, many materials are reused."
+        ]
+      ],
+      "example": "Fallen leaves are broken down by decomposers. Nutrients from the leaves can become part of the soil and later be taken up by growing plants.",
+      "quiz": [
+        {
+          "q": "What do decomposers break down?",
+          "choices": [
+            "Dead organic material",
+            "Sunlight",
+            "Rocks into living animals",
+            "Metal tools"
+          ],
+          "answer": "Dead organic material",
+          "why": "Decomposers break down dead organisms and organic waste."
+        },
+        {
+          "q": "Which organisms are important decomposers?",
+          "choices": [
+            "Many fungi and bacteria",
+            "Only eagles",
+            "Only sharks",
+            "All flowering plants"
+          ],
+          "answer": "Many fungi and bacteria",
+          "why": "Many fungi and bacteria break down organic matter."
+        },
+        {
+          "q": "What happens to some nutrients during decomposition?",
+          "choices": [
+            "They return to soil or water",
+            "They vanish from Earth",
+            "They become sunlight",
+            "They turn into plastic"
+          ],
+          "answer": "They return to soil or water",
+          "why": "Decomposition releases nutrients that can be reused by organisms."
+        },
+        {
+          "q": "How is energy different from matter in an ecosystem?",
+          "choices": [
+            "Energy flows through; many materials are reused",
+            "Energy cycles exactly like every nutrient",
+            "Matter disappears after one use",
+            "Neither energy nor matter moves"
+          ],
+          "answer": "Energy flows through; many materials are reused",
+          "why": "Energy is transferred through ecosystems, while many materials are recycled."
+        },
+        {
+          "q": "Which sequence shows nutrient reuse?",
+          "choices": [
+            "Fallen leaf, decomposers, soil, plant",
+            "Sunlight, plastic, metal, cloud",
+            "Rock, shoe, road, star",
+            "Rain, glass, battery, moon"
+          ],
+          "answer": "Fallen leaf, decomposers, soil, plant",
+          "why": "Decomposers break down the leaf and nutrients can later be taken up by plants."
+        }
+      ],
+      "extension": "Make a labelled diagram showing how nutrients from a fallen leaf can move through decomposers, soil, a plant and an animal.",
+      "prerequisites": [
+        "year-5-science-167"
+      ],
+      "next_lessons": [
+        "year-5-science-169"
+      ]
+    },
+    {
+      "id": "year-5-science-169",
+      "title": "Wetlands: Water-Rich Habitats",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 169,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about wetlands: water-rich habitats.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "Wetlands hold water",
+          "Wetlands are areas where water covers the soil or is present near the surface for part or all of the year. They include swamps, marshes, floodplains and some shallow coastal areas."
+        ],
+        [
+          "Wetland habitats support life",
+          "Wetlands provide feeding, breeding and shelter areas for many organisms. Plants, insects, fish, frogs and birds may depend on wetland conditions at different stages of their life cycles."
+        ],
+        [
+          "Wetlands can help surrounding places",
+          "Wetlands can slow water movement, trap some sediment and provide places where nutrients are processed. Their ability to do this depends on wetland type and condition."
+        ]
+      ],
+      "example": "A wetland beside a river may spread out floodwater and provide habitat for waterbirds. Draining the wetland can remove both its habitat and some of its water-storage functions.",
+      "quiz": [
+        {
+          "q": "What is a wetland?",
+          "choices": [
+            "An area where water covers or is near the soil surface for part or all of the year",
+            "A dry desert dune",
+            "A deep underground cave only",
+            "A mountain peak"
+          ],
+          "answer": "An area where water covers or is near the soil surface for part or all of the year",
+          "why": "Wetlands have water at or near the surface for some or all of the year."
+        },
+        {
+          "q": "Which is a type of wetland?",
+          "choices": [
+            "Marsh",
+            "Volcano",
+            "Glacier summit",
+            "Sandstone cliff"
+          ],
+          "answer": "Marsh",
+          "why": "A marsh is a wetland habitat."
+        },
+        {
+          "q": "Which organisms may use wetlands?",
+          "choices": [
+            "Frogs and waterbirds",
+            "Only desert cacti",
+            "Only deep-ocean whales",
+            "No living organisms"
+          ],
+          "answer": "Frogs and waterbirds",
+          "why": "Wetlands support many plants and animals, including frogs and waterbirds."
+        },
+        {
+          "q": "How can some wetlands affect floodwater?",
+          "choices": [
+            "They can slow and store some water",
+            "They create all rainfall",
+            "They stop rivers permanently",
+            "They turn water into rock"
+          ],
+          "answer": "They can slow and store some water",
+          "why": "Some wetlands spread and temporarily store water, slowing its movement."
+        },
+        {
+          "q": "Why can draining a wetland affect more than wildlife?",
+          "choices": [
+            "It can change water storage and sediment processes",
+            "It changes the speed of Earth's orbit",
+            "It stops all tides",
+            "It creates new mountain ranges"
+          ],
+          "answer": "It can change water storage and sediment processes",
+          "why": "Wetlands can influence water movement and sediment as well as providing habitat."
+        }
+      ],
+      "extension": "Describe two ways a wetland can support an ecosystem and one reason a wetland may be vulnerable to changes in water flow.",
+      "prerequisites": [
+        "year-5-science-168"
+      ],
+      "next_lessons": [
+        "year-5-science-170"
+      ]
+    },
+    {
+      "id": "year-5-science-170",
+      "title": "Mangroves and Coastal Protection",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 170,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about mangroves and coastal protection.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "Mangroves live at the coast",
+          "Mangroves are trees and shrubs adapted to grow in sheltered coastal areas where salt water and changing tides influence conditions. Their roots are specially shaped to cope with soft, waterlogged ground."
+        ],
+        [
+          "Roots create habitat",
+          "Mangrove roots provide shelter and feeding areas for young fish, crabs and other organisms. Fallen leaves and other material support food webs in nearby coastal waters."
+        ],
+        [
+          "Coastal protection",
+          "Mangrove forests can reduce wave energy and help trap sediment. Their protection depends on the width, health and location of the forest, as well as the strength of coastal conditions."
+        ]
+      ],
+      "example": "A young fish may shelter among mangrove roots before moving into a different coastal habitat as it grows. The mangrove area is part of a connected coastal ecosystem.",
+      "quiz": [
+        {
+          "q": "Where do mangroves commonly grow?",
+          "choices": [
+            "Sheltered coastal areas",
+            "High mountain snowfields",
+            "Dry inland caves",
+            "Polar ice sheets"
+          ],
+          "answer": "Sheltered coastal areas",
+          "why": "Mangroves are adapted to sheltered coastal environments influenced by tides and salt water."
+        },
+        {
+          "q": "What is one role of mangrove roots?",
+          "choices": [
+            "Providing shelter for young aquatic animals",
+            "Making ocean water disappear",
+            "Stopping every wave",
+            "Producing fresh water from rocks"
+          ],
+          "answer": "Providing shelter for young aquatic animals",
+          "why": "Root systems provide habitat and shelter for many organisms."
+        },
+        {
+          "q": "How can mangroves help coastlines?",
+          "choices": [
+            "They can reduce wave energy and trap sediment",
+            "They increase every storm",
+            "They remove all tides",
+            "They make coastlines move inland instantly"
+          ],
+          "answer": "They can reduce wave energy and trap sediment",
+          "why": "Mangrove forests can reduce wave energy and help trap sediment."
+        },
+        {
+          "q": "Which organisms may shelter among mangrove roots?",
+          "choices": [
+            "Young fish and crabs",
+            "Mountain goats",
+            "Desert camels only",
+            "Penguins in every region"
+          ],
+          "answer": "Young fish and crabs",
+          "why": "Mangrove roots provide habitat for young fish, crabs and other coastal organisms."
+        },
+        {
+          "q": "Why is a mangrove forest part of a wider ecosystem?",
+          "choices": [
+            "Its organisms interact with nearby coastal habitats",
+            "It has no connection to water",
+            "Only trees live there",
+            "It is separated from food webs"
+          ],
+          "answer": "Its organisms interact with nearby coastal habitats",
+          "why": "Mangrove organisms and materials connect with nearby coastal ecosystems."
+        }
+      ],
+      "extension": "Draw a mangrove food-web example with at least four organisms. Explain how the roots provide both shelter and a physical coastal function.",
+      "prerequisites": [
+        "year-5-science-169"
+      ],
+      "next_lessons": [
+        "year-5-science-171"
+      ]
+    },
+    {
+      "id": "year-5-science-171",
+      "title": "Coral Reef Ecosystems",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 171,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about coral reef ecosystems.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "Coral reefs are living ecosystems",
+          "Coral reefs are built by tiny animals called coral polyps. Many reef-building corals live with microscopic algae that provide food using sunlight. Reefs support a large variety of marine life."
+        ],
+        [
+          "Reef conditions matter",
+          "Many corals need clear, sunlit water within a suitable temperature range. Sediment, pollution and unusually warm water can place stress on corals and other reef organisms."
+        ],
+        [
+          "Connections across the reef",
+          "Fish, invertebrates, algae, corals and microbes interact in reef food webs. Damage to habitat can affect many species, not only the organisms directly affected."
+        ]
+      ],
+      "example": "A period of unusually warm ocean water can stress corals and cause them to lose some of the algae living in their tissues. This is called coral bleaching.",
+      "quiz": [
+        {
+          "q": "What builds a coral reef?",
+          "choices": [
+            "Structures made by coral animals",
+            "Sand dunes made by wind",
+            "Tree roots",
+            "Volcanic ash only"
+          ],
+          "answer": "Structures made by coral animals",
+          "why": "Reef-building corals produce hard structures that form reefs over time."
+        },
+        {
+          "q": "What are coral polyps?",
+          "choices": [
+            "Tiny animals that build coral structures",
+            "A type of seaweed only",
+            "Small fish",
+            "Mineral grains"
+          ],
+          "answer": "Tiny animals that build coral structures",
+          "why": "Coral polyps are the small animals that form coral colonies."
+        },
+        {
+          "q": "What can unusually warm water do to corals?",
+          "choices": [
+            "Cause stress and coral bleaching",
+            "Make all corals grow faster",
+            "Remove the ocean",
+            "Turn coral into a plant"
+          ],
+          "answer": "Cause stress and coral bleaching",
+          "why": "Unusually warm water can stress corals and cause bleaching."
+        },
+        {
+          "q": "Why is clear water important to many reef-building corals?",
+          "choices": [
+            "It allows sunlight to reach their algae partners",
+            "It removes the need for oxygen",
+            "It makes fish stop moving",
+            "It prevents all storms"
+          ],
+          "answer": "It allows sunlight to reach their algae partners",
+          "why": "Many coral-associated algae need sunlight, so water clarity can matter."
+        },
+        {
+          "q": "Why can reef habitat damage affect many species?",
+          "choices": [
+            "Many organisms depend on connected reef relationships",
+            "Every reef species lives alone",
+            "Only coral polyps use reefs",
+            "Food webs do not exist underwater"
+          ],
+          "answer": "Many organisms depend on connected reef relationships",
+          "why": "Reef organisms interact through habitat and feeding relationships."
+        }
+      ],
+      "extension": "Explain why a coral reef should be studied as an ecosystem rather than as a collection of separate animals. Include two examples of connections.",
+      "prerequisites": [
+        "year-5-science-170"
+      ],
+      "next_lessons": [
+        "year-5-science-172"
+      ]
+    },
+    {
+      "id": "year-5-science-172",
+      "title": "Drought and Ecosystem Responses",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 172,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about drought and ecosystem responses.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "Drought changes resource availability",
+          "Drought is a period of unusually low rainfall that can lead to water shortages. It can reduce water in soils, rivers and wetlands and affect plants, animals and people."
+        ],
+        [
+          "Organisms respond in different ways",
+          "Some plants reduce growth or lose leaves during dry conditions. Animals may travel further to find water or food, while others use shelter or become less active during hot periods."
+        ],
+        [
+          "Recovery takes time",
+          "When rain returns, some parts of an ecosystem may recover quickly while others take longer. The effects depend on drought length, habitat condition and the organisms present."
+        ]
+      ],
+      "example": "A wetland may shrink during a long drought, reducing feeding areas for waterbirds. If water returns, plants may regrow, but the habitat may take time to recover.",
+      "quiz": [
+        {
+          "q": "What is a drought?",
+          "choices": [
+            "A period of unusually low rainfall that can cause water shortages",
+            "A short period of heavy rain",
+            "A type of ocean current",
+            "A change in moonlight"
+          ],
+          "answer": "A period of unusually low rainfall that can cause water shortages",
+          "why": "Drought involves unusually low rainfall and can reduce available water."
+        },
+        {
+          "q": "Which may happen to soil during drought?",
+          "choices": [
+            "It can become drier",
+            "It always becomes flooded",
+            "It turns into metal",
+            "It stops containing minerals"
+          ],
+          "answer": "It can become drier",
+          "why": "Low rainfall can reduce soil moisture."
+        },
+        {
+          "q": "How might some animals respond to dry conditions?",
+          "choices": [
+            "Move further to find water or food",
+            "Stop needing water",
+            "Become plants",
+            "Make rain fall"
+          ],
+          "answer": "Move further to find water or food",
+          "why": "Some animals move to locate scarce resources."
+        },
+        {
+          "q": "Do all ecosystems recover at the same speed after drought?",
+          "choices": [
+            "No, recovery depends on conditions and organisms",
+            "Yes, every ecosystem recovers in one day",
+            "Only deserts recover",
+            "No ecosystem can ever recover"
+          ],
+          "answer": "No, recovery depends on conditions and organisms",
+          "why": "Recovery depends on drought duration, habitat condition and species present."
+        },
+        {
+          "q": "Why can a wetland shrink during drought?",
+          "choices": [
+            "Less water enters and water levels can fall",
+            "The Moon pulls it into space",
+            "Plants turn it into rock",
+            "All water becomes salt"
+          ],
+          "answer": "Less water enters and water levels can fall",
+          "why": "Low rainfall and reduced inflows can lower wetland water levels."
+        }
+      ],
+      "extension": "Compare two possible responses to drought: one by a plant and one by an animal. Explain how each response may help and what its limits could be.",
+      "prerequisites": [
+        "year-5-science-171"
+      ],
+      "next_lessons": [
+        "year-5-science-173"
+      ]
+    },
+    {
+      "id": "year-5-science-173",
+      "title": "Bushfire and Australian Ecosystems",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 173,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about bushfire and australian ecosystems.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "Fire is part of some Australian environments",
+          "Fire occurs naturally in some Australian ecosystems and has also been used by people for many purposes over a long time. The role of fire differs among ecosystems and depends on conditions and history."
+        ],
+        [
+          "Different species respond differently",
+          "Some plants can regrow after fire, while others rely on seeds. Animals may shelter, move to nearby areas or use new growth after a fire. Severe or frequent fires can make recovery difficult."
+        ],
+        [
+          "Fire and ecosystems need context",
+          "Fire outcomes depend on intensity, season, frequency, weather, vegetation and landscape. There is no single fire pattern that is suitable for every place."
+        ]
+      ],
+      "example": "Some Australian plants have seeds that can germinate after particular fire-related conditions. Other plants may be damaged by frequent fires, showing why local ecology matters.",
+      "quiz": [
+        {
+          "q": "Does fire have the same effect in every ecosystem?",
+          "choices": [
+            "No, effects depend on local conditions",
+            "Yes, every plant responds identically",
+            "Fire always helps every species",
+            "Fire never changes habitats"
+          ],
+          "answer": "No, effects depend on local conditions",
+          "why": "Fire effects vary with ecosystem, weather, intensity, season and frequency."
+        },
+        {
+          "q": "How might some plants respond after fire?",
+          "choices": [
+            "Some can regrow or germinate from seeds",
+            "All plants become animals",
+            "Every plant dies permanently",
+            "All plants need no water"
+          ],
+          "answer": "Some can regrow or germinate from seeds",
+          "why": "Some species have traits that allow regrowth or germination after fire."
+        },
+        {
+          "q": "What can frequent severe fires do?",
+          "choices": [
+            "Make recovery difficult for some species",
+            "Guarantee more biodiversity",
+            "Stop all erosion",
+            "Create rainfall"
+          ],
+          "answer": "Make recovery difficult for some species",
+          "why": "Frequent or severe fires can prevent some organisms and habitats from recovering."
+        },
+        {
+          "q": "Why consider local history when studying fire?",
+          "choices": [
+            "Different ecosystems have different fire patterns and relationships",
+            "Every place has identical vegetation",
+            "History changes the laws of gravity",
+            "It makes observations unnecessary"
+          ],
+          "answer": "Different ecosystems have different fire patterns and relationships",
+          "why": "Local ecology and fire history help explain how an ecosystem responds."
+        },
+        {
+          "q": "Which factors influence fire outcomes?",
+          "choices": [
+            "Intensity, frequency and weather",
+            "Only the colour of smoke",
+            "Only the name of the park",
+            "The number of maps used"
+          ],
+          "answer": "Intensity, frequency and weather",
+          "why": "Fire intensity, frequency, weather and vegetation all influence outcomes."
+        }
+      ],
+      "extension": "Explain why it is inaccurate to say that fire is always helpful or always harmful to Australian ecosystems. Identify three factors that influence its effects.",
+      "prerequisites": [
+        "year-5-science-172"
+      ],
+      "next_lessons": [
+        "year-5-science-174"
+      ]
+    },
+    {
+      "id": "year-5-science-174",
+      "title": "Environmental Indicators",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 174,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about environmental indicators.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "An indicator gives clues",
+          "An environmental indicator is something measurable or observable that provides information about environmental condition. Examples include water clarity, the presence of sensitive species or the amount of plant cover."
+        ],
+        [
+          "Choose indicators carefully",
+          "A useful indicator is connected to the question being investigated and can be measured consistently. One indicator rarely explains every part of an ecosystem."
+        ],
+        [
+          "Look for patterns",
+          "Repeated measurements can show whether an indicator changes over time or differs between sites. Scientists consider weather, season and other influences before drawing conclusions."
+        ]
+      ],
+      "example": "A class records water clarity at the same creek location each month. A change may signal a difference worth investigating, but it does not identify the cause by itself.",
+      "quiz": [
+        {
+          "q": "What is an environmental indicator?",
+          "choices": [
+            "A measurable clue about environmental condition",
+            "A type of food chain",
+            "A machine that changes weather",
+            "A species name only"
+          ],
+          "answer": "A measurable clue about environmental condition",
+          "why": "An indicator provides information about the condition of an environment."
+        },
+        {
+          "q": "Which could be an indicator for a creek?",
+          "choices": [
+            "Water clarity",
+            "The colour of a nearby car",
+            "The school bell time",
+            "A mountain's name"
+          ],
+          "answer": "Water clarity",
+          "why": "Water clarity can be measured and used as one clue about creek conditions."
+        },
+        {
+          "q": "Why is one indicator not enough?",
+          "choices": [
+            "It cannot describe every part of an ecosystem",
+            "Indicators are never useful",
+            "It always gives a false result",
+            "It replaces all other measurements"
+          ],
+          "answer": "It cannot describe every part of an ecosystem",
+          "why": "An ecosystem has many features, so several indicators may be needed."
+        },
+        {
+          "q": "Why repeat measurements?",
+          "choices": [
+            "To identify patterns and changes over time",
+            "To make every result identical",
+            "To avoid recording dates",
+            "To remove seasonal effects automatically"
+          ],
+          "answer": "To identify patterns and changes over time",
+          "why": "Repeated measurements help reveal patterns and variation."
+        },
+        {
+          "q": "What should scientists consider when interpreting a change?",
+          "choices": [
+            "Other influences such as season and rainfall",
+            "Only their first guess",
+            "The colour of their notebook",
+            "The number of letters in a species name"
+          ],
+          "answer": "Other influences such as season and rainfall",
+          "why": "Other conditions can influence indicators and need to be considered."
+        }
+      ],
+      "extension": "Choose an indicator for a local park or creek. Explain what it might tell you, how you would measure it and one reason it could be misleading.",
+      "prerequisites": [
+        "year-5-science-173"
+      ],
+      "next_lessons": [
+        "year-5-science-175"
+      ]
+    },
+    {
+      "id": "year-5-science-175",
+      "title": "Sampling Biodiversity Responsibly",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 175,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about sampling biodiversity responsibly.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "Biodiversity can be sampled",
+          "Biodiversity describes the variety of living things in an area. Scientists use sampling methods because counting every organism in a large habitat is often impractical."
+        ],
+        [
+          "Use consistent methods",
+          "A quadrat is a marked square area used to record organisms or plant cover. A transect is a line along which observations are made. Repeating the same method helps compare sites."
+        ],
+        [
+          "Respect living things",
+          "Sampling should avoid harming organisms or damaging habitats. Observe from a suitable distance, do not remove organisms without permission and follow local rules for the area."
+        ]
+      ],
+      "example": "A class places the same-sized quadrat at several points in a grassy area and records plant types. This gives a sample of the area, not a complete count of every plant.",
+      "quiz": [
+        {
+          "q": "What is biodiversity?",
+          "choices": [
+            "The variety of living things in an area",
+            "The amount of rainfall in one hour",
+            "The number of rocks on a beach",
+            "The age of a tree only"
+          ],
+          "answer": "The variety of living things in an area",
+          "why": "Biodiversity refers to the variety of life in an area."
+        },
+        {
+          "q": "What is a quadrat used for?",
+          "choices": [
+            "Sampling organisms or plant cover in a marked area",
+            "Measuring the distance to the Moon",
+            "Catching every animal in a habitat",
+            "Testing the strength of metal"
+          ],
+          "answer": "Sampling organisms or plant cover in a marked area",
+          "why": "A quadrat is a marked area used for ecological sampling."
+        },
+        {
+          "q": "What is a transect?",
+          "choices": [
+            "A line along which observations are recorded",
+            "A type of microscope lens",
+            "A food storage box",
+            "A weather satellite"
+          ],
+          "answer": "A line along which observations are recorded",
+          "why": "A transect is a line used to make observations across a habitat."
+        },
+        {
+          "q": "Why take several samples?",
+          "choices": [
+            "To get a more representative picture of the area",
+            "To guarantee every organism is counted",
+            "To make the habitat smaller",
+            "To avoid recording results"
+          ],
+          "answer": "To get a more representative picture of the area",
+          "why": "Several samples help account for variation across a habitat."
+        },
+        {
+          "q": "Which is responsible fieldwork?",
+          "choices": [
+            "Observe without damaging habitats or organisms",
+            "Remove every organism to identify it",
+            "Leave rocks and logs overturned",
+            "Ignore local rules"
+          ],
+          "answer": "Observe without damaging habitats or organisms",
+          "why": "Responsible sampling minimises disturbance and follows local guidance."
+        }
+      ],
+      "extension": "Plan a biodiversity survey using quadrats or a transect. State what you will record, how many samples you will take and how you will minimise disturbance.",
+      "prerequisites": [
+        "year-5-science-174"
+      ],
+      "next_lessons": [
+        "year-5-science-176"
+      ]
+    },
+    {
+      "id": "year-5-science-176",
+      "title": "Wildlife Corridors Connect Habitats",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 176,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about wildlife corridors connect habitats.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "Habitats can become separated",
+          "A wildlife corridor is a strip or chain of habitat that connects areas used by animals and plants. Corridors may follow rivers, vegetation strips or other natural features."
+        ],
+        [
+          "Connections support movement",
+          "Some organisms need to move to find food, mates, shelter or suitable conditions. Connected habitat may make movement easier and allow populations to interact."
+        ],
+        [
+          "Corridors need suitable design",
+          "A corridor must suit the organisms expected to use it. Width, vegetation, nearby roads, lighting and gaps can all affect how useful a connection is."
+        ]
+      ],
+      "example": "A line of native vegetation connecting two patches of woodland may help some birds and small animals move between them. Different species may need different corridor features.",
+      "quiz": [
+        {
+          "q": "What is a wildlife corridor?",
+          "choices": [
+            "A habitat connection between areas used by wildlife",
+            "A road for cars only",
+            "A fence around a zoo",
+            "A type of food chain"
+          ],
+          "answer": "A habitat connection between areas used by wildlife",
+          "why": "A wildlife corridor connects habitat areas and can support movement."
+        },
+        {
+          "q": "Why might animals use corridors?",
+          "choices": [
+            "To reach food, shelter or mates",
+            "To avoid all other organisms forever",
+            "To change their species",
+            "To stop needing a habitat"
+          ],
+          "answer": "To reach food, shelter or mates",
+          "why": "Corridors may help organisms move between habitat patches to access resources."
+        },
+        {
+          "q": "Which feature can affect corridor usefulness?",
+          "choices": [
+            "Width and vegetation",
+            "The colour of a nearby shop",
+            "The name of a street",
+            "The number of classroom desks"
+          ],
+          "answer": "Width and vegetation",
+          "why": "Corridor width and vegetation can influence which species use it."
+        },
+        {
+          "q": "Do all species use the same corridor features?",
+          "choices": [
+            "No, different species have different needs",
+            "Yes, every species needs identical conditions",
+            "Only birds use corridors",
+            "No animals move between habitats"
+          ],
+          "answer": "No, different species have different needs",
+          "why": "Species differ in size, movement and shelter requirements."
+        },
+        {
+          "q": "Which could form a wildlife corridor?",
+          "choices": [
+            "A strip of native vegetation",
+            "A line of plastic waste",
+            "A concrete wall without gaps",
+            "A brightly lit car park"
+          ],
+          "answer": "A strip of native vegetation",
+          "why": "A vegetated strip can connect patches of natural habitat."
+        }
+      ],
+      "extension": "Sketch a corridor linking two habitat patches. Label two features that could make it safer or more useful for local wildlife.",
+      "prerequisites": [
+        "year-5-science-175"
+      ],
+      "next_lessons": [
+        "year-5-science-177"
+      ]
+    },
+    {
+      "id": "year-5-science-177",
+      "title": "Land Use and Habitat Fragmentation",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 177,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about land use and habitat fragmentation.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "Land use changes habitats",
+          "People use land for homes, roads, farms, industry and recreation. These activities can change vegetation, water movement, soil and the places where organisms live."
+        ],
+        [
+          "Fragmentation breaks habitats apart",
+          "Habitat fragmentation occurs when a large habitat is divided into smaller, separated patches. Organisms may find it harder to move between patches or reach food and breeding areas."
+        ],
+        [
+          "Effects vary by species",
+          "Some organisms can cross open spaces or use changed environments, while others need continuous habitat. Scientists study particular species and locations to understand the effects."
+        ]
+      ],
+      "example": "A new road may divide a woodland into two smaller patches. Animals that avoid open areas may find it harder to move between the patches.",
+      "quiz": [
+        {
+          "q": "What is habitat fragmentation?",
+          "choices": [
+            "A large habitat being divided into smaller separated patches",
+            "A habitat becoming larger and connected",
+            "A food web gaining one arrow",
+            "A species changing its name"
+          ],
+          "answer": "A large habitat being divided into smaller separated patches",
+          "why": "Fragmentation divides continuous habitat into smaller, separated areas."
+        },
+        {
+          "q": "Which activity can contribute to fragmentation?",
+          "choices": [
+            "Building a road through woodland",
+            "Planting connected native vegetation",
+            "Protecting a riverbank",
+            "Removing a fence from a corridor"
+          ],
+          "answer": "Building a road through woodland",
+          "why": "A road can divide a habitat and create a barrier for some organisms."
+        },
+        {
+          "q": "Why can fragmentation be a problem?",
+          "choices": [
+            "Some organisms may find movement between patches difficult",
+            "It always increases every population",
+            "It makes all habitats identical",
+            "It removes all weather"
+          ],
+          "answer": "Some organisms may find movement between patches difficult",
+          "why": "Separated patches can make it harder to reach resources and interact with other populations."
+        },
+        {
+          "q": "Are all species affected in the same way?",
+          "choices": [
+            "No, species differ in movement and habitat needs",
+            "Yes, all species respond identically",
+            "Only plants are affected",
+            "Only aquatic animals are affected"
+          ],
+          "answer": "No, species differ in movement and habitat needs",
+          "why": "Some species cross open spaces while others need connected vegetation."
+        },
+        {
+          "q": "What is one way to reduce fragmentation effects?",
+          "choices": [
+            "Plan connected habitat areas",
+            "Remove every tree strip",
+            "Build more barriers",
+            "Drain all wetlands"
+          ],
+          "answer": "Plan connected habitat areas",
+          "why": "Connected habitat can help maintain movement between suitable areas."
+        }
+      ],
+      "extension": "Describe two possible effects of habitat fragmentation. Suggest one design or planning action that could reduce one of those effects.",
+      "prerequisites": [
+        "year-5-science-176"
+      ],
+      "next_lessons": [
+        "year-5-science-178"
+      ]
+    },
+    {
+      "id": "year-5-science-178",
+      "title": "Restoring a Local Ecosystem",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 178,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about restoring a local ecosystem.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "Restoration aims to improve ecosystem condition",
+          "Ecological restoration is work that helps a damaged or degraded ecosystem recover. It may include protecting soil, replanting local native species, improving water flow or controlling invasive species."
+        ],
+        [
+          "Start with the place",
+          "A restoration plan should consider what the ecosystem was like, what caused damage and which organisms naturally belong there. Local knowledge and scientific evidence can both be valuable."
+        ],
+        [
+          "Recovery needs monitoring",
+          "Planting is only one step. Follow-up observations can check plant survival, habitat structure, water condition and whether unwanted species are spreading."
+        ]
+      ],
+      "example": "A creek-bank restoration project may plant locally suitable native vegetation and protect the soil from being trampled. Later surveys check whether plants survive and erosion decreases.",
+      "quiz": [
+        {
+          "q": "What is ecological restoration?",
+          "choices": [
+            "Helping a damaged ecosystem recover",
+            "Building a shopping centre",
+            "Moving every animal into a zoo",
+            "Changing a habitat name"
+          ],
+          "answer": "Helping a damaged ecosystem recover",
+          "why": "Restoration aims to improve the condition of damaged or degraded ecosystems."
+        },
+        {
+          "q": "Which action may support creek-bank restoration?",
+          "choices": [
+            "Planting suitable native vegetation",
+            "Removing all plants",
+            "Adding plastic litter",
+            "Compacting the soil"
+          ],
+          "answer": "Planting suitable native vegetation",
+          "why": "Suitable native vegetation can help stabilise soil and provide habitat."
+        },
+        {
+          "q": "Why consider local species?",
+          "choices": [
+            "They are suited to the local ecosystem and relationships",
+            "They always grow instantly",
+            "They need no water",
+            "They are identical everywhere"
+          ],
+          "answer": "They are suited to the local ecosystem and relationships",
+          "why": "Local native species are part of the area's natural ecological relationships."
+        },
+        {
+          "q": "Why monitor after planting?",
+          "choices": [
+            "To check survival and habitat changes",
+            "To avoid future observations",
+            "To guarantee every plant survives",
+            "To stop all rainfall"
+          ],
+          "answer": "To check survival and habitat changes",
+          "why": "Monitoring shows whether restoration actions are working."
+        },
+        {
+          "q": "Which is a useful restoration measure?",
+          "choices": [
+            "Plant survival over time",
+            "The colour of the project folder",
+            "The number of people who saw a poster only",
+            "The length of the street name"
+          ],
+          "answer": "Plant survival over time",
+          "why": "Plant survival is a measurable indicator of restoration progress."
+        }
+      ],
+      "extension": "Develop a three-step restoration plan for a damaged local habitat. Include one action, one reason and one measurement for each step.",
+      "prerequisites": [
+        "year-5-science-177"
+      ],
+      "next_lessons": [
+        "year-5-science-179"
+      ]
+    },
+    {
+      "id": "year-5-science-179",
+      "title": "Monitoring Environmental Change",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 179,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about monitoring environmental change.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "Monitoring means checking repeatedly",
+          "Environmental monitoring is the repeated collection of information about a place or system. It can help people notice gradual changes that a single visit might miss."
+        ],
+        [
+          "Keep methods consistent",
+          "Use the same location, equipment, units and procedure when possible. Record dates and conditions such as recent rainfall so that results can be interpreted fairly."
+        ],
+        [
+          "Separate observation from explanation",
+          "A measurement is an observation. Explaining why it changed is an interpretation that may need more evidence. Scientists compare several possible explanations before deciding."
+        ]
+      ],
+      "example": "A creek is measured at the same marked point each month. If water clarity changes after heavy rain, the class can investigate whether runoff carried more sediment into the creek.",
+      "quiz": [
+        {
+          "q": "What is environmental monitoring?",
+          "choices": [
+            "Repeatedly collecting information about an environment",
+            "Taking one guess and stopping",
+            "Changing the environment to match a drawing",
+            "Counting only buildings"
+          ],
+          "answer": "Repeatedly collecting information about an environment",
+          "why": "Monitoring involves repeated data collection to observe environmental change."
+        },
+        {
+          "q": "Why use the same measurement location?",
+          "choices": [
+            "To make results more comparable",
+            "To guarantee no change occurs",
+            "To avoid recording dates",
+            "To remove the need for equipment"
+          ],
+          "answer": "To make results more comparable",
+          "why": "Consistent locations reduce differences caused by sampling different places."
+        },
+        {
+          "q": "What is an observation?",
+          "choices": [
+            "A recorded measurement or description",
+            "An explanation that has not been tested",
+            "A prediction guaranteed to happen",
+            "A personal preference"
+          ],
+          "answer": "A recorded measurement or description",
+          "why": "An observation is information collected using senses or instruments."
+        },
+        {
+          "q": "Why record rainfall alongside creek measurements?",
+          "choices": [
+            "Rainfall may influence creek conditions",
+            "Rainfall changes the measuring tape",
+            "It makes every result equal",
+            "It identifies every organism"
+          ],
+          "answer": "Rainfall may influence creek conditions",
+          "why": "Rainfall is relevant context that may help explain changes in a creek."
+        },
+        {
+          "q": "Does one measurement prove the cause of a change?",
+          "choices": [
+            "No, more evidence may be needed",
+            "Yes, every measurement proves a cause",
+            "Only if it is written in blue",
+            "Yes, if the value is large"
+          ],
+          "answer": "No, more evidence may be needed",
+          "why": "A measurement shows what was observed, but additional evidence is needed to explain why."
+        }
+      ],
+      "extension": "Create a simple monitoring table for a local environment. Include date, location, one measurement, weather context and a notes column.",
+      "prerequisites": [
+        "year-5-science-178"
+      ],
+      "next_lessons": [
+        "year-5-science-180"
+      ]
+    },
+    {
+      "id": "year-5-science-180",
+      "title": "Making an Evidence-Based Conservation Plan",
+      "module": "Module 9 — Ecosystems, Habitats and Conservation",
+      "sequence": 180,
+      "level": "Year 5",
+      "goals": [
+        "Explain key ideas about making an evidence-based conservation plan.",
+        "Describe connections between organisms and environmental conditions.",
+        "Use observations or evidence to support a scientific explanation."
+      ],
+      "sections": [
+        [
+          "A conservation plan starts with a clear goal",
+          "Conservation aims to protect species, habitats and natural processes. A useful plan identifies a specific place or issue and states what improvement is intended."
+        ],
+        [
+          "Actions should match evidence",
+          "Possible actions include protecting habitat, reducing pollution, restoring vegetation, managing invasive species or helping people understand local ecology. The right action depends on the cause of the problem."
+        ],
+        [
+          "Evaluate and adapt",
+          "A plan needs measures of success, a realistic time frame and ways to review progress. If evidence shows that an action is not working, the plan may need to change."
+        ]
+      ],
+      "example": "A creek-care group wants to reduce litter near a local waterway. It records litter at fixed locations before and after a clean-up and checks again later to see whether the change lasts.",
+      "quiz": [
+        {
+          "q": "What is conservation?",
+          "choices": [
+            "Protecting species, habitats and natural processes",
+            "Using every resource as quickly as possible",
+            "Removing all native organisms",
+            "Ignoring environmental changes"
+          ],
+          "answer": "Protecting species, habitats and natural processes",
+          "why": "Conservation aims to protect biodiversity and ecological systems."
+        },
+        {
+          "q": "What should a conservation goal be?",
+          "choices": [
+            "Specific and linked to a place or issue",
+            "So broad that it cannot be checked",
+            "Unrelated to the problem",
+            "Impossible to measure"
+          ],
+          "answer": "Specific and linked to a place or issue",
+          "why": "A clear goal helps guide action and later evaluation."
+        },
+        {
+          "q": "Which action may help a polluted creek?",
+          "choices": [
+            "Reducing pollution entering the water",
+            "Adding more litter",
+            "Removing all riverbank plants",
+            "Ignoring runoff"
+          ],
+          "answer": "Reducing pollution entering the water",
+          "why": "Reducing pollution addresses one possible cause of poor creek condition."
+        },
+        {
+          "q": "How can a project measure progress?",
+          "choices": [
+            "Use indicators collected over time",
+            "Rely only on a slogan",
+            "Avoid recording results",
+            "Change the goal every day"
+          ],
+          "answer": "Use indicators collected over time",
+          "why": "Repeated measurements can show whether the project is making progress."
+        },
+        {
+          "q": "What should happen if evidence shows an action is not working?",
+          "choices": [
+            "Review and adapt the plan",
+            "Ignore the evidence",
+            "Claim success without checking",
+            "Stop all monitoring permanently"
+          ],
+          "answer": "Review and adapt the plan",
+          "why": "Conservation plans should be adjusted when evidence shows changes are needed."
+        }
+      ],
+      "extension": "Write a conservation plan for one local environmental issue. Include a goal, two evidence-based actions and a way to measure progress.",
+      "prerequisites": [
+        "year-5-science-179"
+      ],
+      "next_lessons": []
+    }
+  ]
+}
